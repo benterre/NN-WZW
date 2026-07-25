@@ -1,0 +1,19 @@
+# Core dependencies for Wakimoto_claude.py
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+tqdm>=4.65
+
+# Notebook (examples.ipynb)
+jupyter
+ipykernel
+
+# --- Optional ---
+# GPU acceleration (10-100x speed-up).  Pick the wheel matching your CUDA
+# toolkit, e.g. cupy-cuda12x or cupy-cuda13x.  If absent, the code falls
+# back to NumPy on the CPU automatically.
+# cupy-cuda13x
+
+# Only needed to run the ORIGINAL Wakimoto.py (neural-network regulator).
+# Not required by Wakimoto_claude.py.
+# torch
