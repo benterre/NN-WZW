@@ -1,0 +1,285 @@
+{
+  "family": "BD_resolved",
+  "label": "B2_6__D3_5",
+  "passed": true,
+  "gate_table": {
+    "kinematic": true,
+    "algebraic": true,
+    "modular": true,
+    "categorical": true,
+    "bridge": true
+  },
+  "results": [
+    {
+      "name": "kinematic_pair[so(5)_6<->so(6)_5]",
+      "layer": "kinematic",
+      "passed": true,
+      "status": "KINEMATIC_CONSISTENT_NO_SUM_RULE",
+      "inputs": {
+        "source": [
+          "B",
+          2,
+          6
+        ],
+        "dual": [
+          "D",
+          3,
+          5
+        ]
+      },
+      "observables": {
+        "c_source": 6.666666666666667,
+        "c_dual": 8.333333333333336,
+        "c_sum": 15.000000000000004
+      },
+      "expected": {
+        "certified_sum_rule": null
+      },
+      "residuals": {},
+      "tolerances": {},
+      "diagnostics": {
+        "checks": {
+          "source_basic_sanity": true,
+          "dual_basic_sanity": true
+        },
+        "note": "No certified central-charge sum rule exists in the ported source material for this correspondence; both charges are reported as diagnostics only."
+      },
+      "provenance": "Wakimoto_claude.SimpleLieAlgebra (NN-WZW canonical kinematic source)"
+    },
+    {
+      "name": "bd_resolved_modular[B2_6__D3_5:B_even_tensor]",
+      "layer": "modular",
+      "passed": true,
+      "status": "MODULAR_DATA_CONSISTENT",
+      "inputs": {
+        "side": "B_even_tensor",
+        "spec": {
+          "b_rank": 2,
+          "half_b_level": 3
+        }
+      },
+      "observables": {
+        "n_labels": 28,
+        "simple_current_count": 2
+      },
+      "expected": {
+        "unitarity_residual": 0.0,
+        "symmetry_residual": 0.0,
+        "charge_conjugation_residual": 0.0,
+        "verlinde_integrality_residual": 0.0,
+        "vacuum_residual": 0
+      },
+      "residuals": {
+        "unitarity_residual": 1.3322676295501878e-15,
+        "symmetry_residual": 5.551115123125783e-17,
+        "charge_conjugation_residual": 1.3322676295501878e-15,
+        "verlinde_integrality_residual": 1.1546319456101628e-14,
+        "vacuum_residual": 0
+      },
+      "tolerances": {},
+      "diagnostics": {},
+      "provenance": "ported from bd_resolved_levelrank_experiment (BTypeEvenTensorBackend/DTypeOddBackend).modular_audit"
+    },
+    {
+      "name": "bd_resolved_modular[B2_6__D3_5:D_odd]",
+      "layer": "modular",
+      "passed": true,
+      "status": "MODULAR_DATA_CONSISTENT",
+      "inputs": {
+        "side": "D_odd",
+        "spec": {
+          "b_rank": 2,
+          "half_b_level": 3
+        }
+      },
+      "observables": {
+        "n_labels": 56,
+        "simple_current_count": 4
+      },
+      "expected": {
+        "unitarity_residual": 0.0,
+        "symmetry_residual": 0.0,
+        "charge_conjugation_residual": 0.0,
+        "verlinde_integrality_residual": 0.0,
+        "vacuum_residual": 0
+      },
+      "residuals": {
+        "unitarity_residual": 6.661338147750939e-16,
+        "symmetry_residual": 1.1102230246251565e-16,
+        "charge_conjugation_residual": 6.661541432556448e-16,
+        "verlinde_integrality_residual": 5.329070518200751e-15,
+        "vacuum_residual": 0
+      },
+      "tolerances": {},
+      "diagnostics": {},
+      "provenance": "ported from bd_resolved_levelrank_experiment (BTypeEvenTensorBackend/DTypeOddBackend).modular_audit"
+    },
+    {
+      "name": "bd_resolved_packet_map[B2_6__D3_5]",
+      "layer": "algebraic",
+      "passed": true,
+      "status": "BD_RESOLVED_PACKET_MAP_CONSISTENT",
+      "inputs": {
+        "spec": {
+          "b_rank": 2,
+          "half_b_level": 3
+        }
+      },
+      "observables": {
+        "b_tensor_orbits": 10,
+        "b_fixed_orbits": 4,
+        "d_simple_current_orbits": 14,
+        "d_spinor_symmetric_orbits": 6,
+        "d_resolved_packets": 10,
+        "map_bijective": true,
+        "vacuum_preserved": true,
+        "fixed_pair_resolution_passed": true
+      },
+      "expected": {
+        "s_relation_residual": 0.0,
+        "conformal_half_integer_residual": 0.0,
+        "packet_qdim_residual": 0.0
+      },
+      "residuals": {
+        "s_relation_residual": 4.440892098500626e-16,
+        "conformal_half_integer_residual": 0.0,
+        "packet_qdim_residual": 3.907985046680551e-14
+      },
+      "tolerances": {
+        "default": 1e-09,
+        "packet_qdim": 1e-08
+      },
+      "diagnostics": {
+        "resolved_packet_construction": "A spinor-symmetric D orbit forms a singleton packet; a non-symmetric D orbit is unioned with its spinor-conjugate orbit (swap of the last two Dynkin labels) into a multiplicity-2 packet. Each B tensor orbit -- fixed or length-2 -- maps to exactly one D resolved packet."
+      },
+      "provenance": "ported from bd_resolved_levelrank_experiment.BDResolvedLevelRankVerifier"
+    },
+    {
+      "name": "bd_resolved_fusion[B2_6__D3_5]",
+      "layer": "categorical",
+      "passed": true,
+      "status": "BD_RESOLVED_PACKET_FUSION_CERTIFIED",
+      "inputs": {
+        "triples_checked": 1000
+      },
+      "observables": {
+        "resolved_fusion_minimum": 0,
+        "resolved_fusion_vacuum_residual": 0,
+        "resolved_fusion_associativity_residual": 0
+      },
+      "expected": {
+        "resolved_fusion_mismatches": 0,
+        "resolved_fusion_integrality_residual": 0.0
+      },
+      "residuals": {
+        "resolved_fusion_mismatches": 0,
+        "resolved_fusion_max_residual": 0.0,
+        "resolved_fusion_integrality_residual": 0.0
+      },
+      "tolerances": {},
+      "diagnostics": {
+        "resolved_invariant": "M_B(A,B;C) = (1/|A||B|) sum N^B  ==  M_D(P_A,P_B;P_C) = (1/(4|P_C|)) sum N^D. Asymmetric by design: B side is an input-orbit average, D side is an output-packet average (4 = |G_D|, the odd-level D simple-current group order).",
+        "unresolved_single_orbit_negative_control": {
+          "mismatches": 252,
+          "control_fails_as_expected": true
+        },
+        "wrong_normalization_negative_controls": {
+          "same_input_average": {
+            "mismatches": 245,
+            "control_fails_as_expected": true
+          },
+          "orthonormal": {
+            "mismatches": 406,
+            "control_fails_as_expected": true
+          },
+          "raw": {
+            "mismatches": 463,
+            "control_fails_as_expected": true
+          }
+        },
+        "shuffled_packet_negative_control": {
+          "mismatches": 407,
+          "control_fails_as_expected": true
+        }
+      },
+      "provenance": "ported from bd_resolved_levelrank_experiment.BDResolvedLevelRankVerifier.audit"
+    },
+    {
+      "name": "bd_neural_primary_bridge[B2_6__D3_5]",
+      "layer": "bridge",
+      "passed": true,
+      "status": "BD_HIGHEST_WEIGHT_NEURAL_PRIMARY_BRIDGE_CERTIFIED",
+      "inputs": {
+        "spec": {
+          "b_rank": 2,
+          "half_b_level": 3
+        },
+        "selected_kernel_cutoff": 4096
+      },
+      "observables": {
+        "selected_convention": {
+          "current_phase_sign": 1,
+          "improvement_phase_sign": -1,
+          "vertex_phase_sign": 1,
+          "max_cartan_charge_residual": 0.0,
+          "max_conformal_weight_residual": 6.661338147750939e-16,
+          "passed": true
+        },
+        "b_primary_sector": {
+          "family": "B",
+          "rank": 2,
+          "level": 6,
+          "n_integrable_labels": 28,
+          "n_tensor_labels": 16,
+          "n_spinor_labels": 12,
+          "max_exact_cartan_charge_residual": 0.0,
+          "max_exact_conformal_weight_residual": 8.881784197001252e-16,
+          "max_finite_cutoff_cartan_charge_residual": 1.263588345068456e-09,
+          "max_finite_cutoff_conformal_weight_residual": 5.17941245448128e-11,
+          "positive_root_pole_residual": 0.0,
+          "passed": true
+        },
+        "d_primary_sector": {
+          "family": "D",
+          "rank": 3,
+          "level": 5,
+          "n_integrable_labels": 56,
+          "n_tensor_labels": null,
+          "n_spinor_labels": null,
+          "max_exact_cartan_charge_residual": 0.0,
+          "max_exact_conformal_weight_residual": 8.881784197001252e-16,
+          "max_finite_cutoff_cartan_charge_residual": 1.0529896954381002e-09,
+          "max_finite_cutoff_conformal_weight_residual": 2.277333877032106e-11,
+          "positive_root_pole_residual": 0.0,
+          "passed": true
+        },
+        "packet_map_bijective": true,
+        "vacuum_packet_preserved": true,
+        "fixed_pair_resolution_passed": true
+      },
+      "expected": {
+        "d_spinor_automorphism_orthogonality_residual": 0.0,
+        "d_spinor_charge_map_residual": 0.0,
+        "d_spinor_conformal_weight_residual": 0.0
+      },
+      "residuals": {
+        "d_spinor_automorphism_orthogonality_residual": 2.7755575615628914e-17,
+        "d_spinor_charge_map_residual": 4.440892098500626e-16,
+        "d_spinor_conformal_weight_residual": 0.0
+      },
+      "tolerances": {
+        "exact": 1e-10,
+        "finite_cutoff": 2e-05
+      },
+      "diagnostics": {
+        "convention_lock": "current_phase_sign=1, improvement_phase_sign=-1, vertex_phase_sign=1. The naive collaborator-code sign pair (sH,sQ)=(1,1) has no passing vertex phase: True.",
+        "wrong_spinor_node_map_negative_control": {
+          "charge_failures": 54,
+          "control_fails_as_expected": true
+        },
+        "claim_boundary": "Certified objects are typed highest-weight exponential readouts with Cartan-current, stress-tensor, and positive-root regularity gates, attached to every resolved fusion packet. Full lowering-current representation matrices and all weight-space components remain outside this certificate."
+      },
+      "provenance": "ported from bd_neural_primary_bridge_experiment.audit_pair"
+    }
+  ]
+}

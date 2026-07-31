@@ -1,0 +1,213 @@
+{
+  "family": "B_odd",
+  "label": "B2_7<->B3_5",
+  "passed": true,
+  "gate_table": {
+    "kinematic": true,
+    "algebraic": true,
+    "modular": true,
+    "categorical": true
+  },
+  "results": [
+    {
+      "name": "kinematic_pair[so(5)_7<->so(7)_5]",
+      "layer": "kinematic",
+      "passed": true,
+      "status": "KINEMATIC_CONSISTENT_NO_SUM_RULE",
+      "inputs": {
+        "source": [
+          "B",
+          2,
+          7
+        ],
+        "dual": [
+          "B",
+          3,
+          5
+        ]
+      },
+      "observables": {
+        "c_source": 7.0,
+        "c_dual": 10.5,
+        "c_sum": 17.5
+      },
+      "expected": {
+        "certified_sum_rule": null
+      },
+      "residuals": {},
+      "tolerances": {},
+      "diagnostics": {
+        "checks": {
+          "source_basic_sanity": true,
+          "dual_basic_sanity": true
+        },
+        "note": "No certified central-charge sum rule exists in the ported source material for this correspondence; both charges are reported as diagnostics only."
+      },
+      "provenance": "Wakimoto_claude.SimpleLieAlgebra (NN-WZW canonical kinematic source)"
+    },
+    {
+      "name": "b_odd_modular[B2_7]",
+      "layer": "modular",
+      "passed": true,
+      "status": "MODULAR_DATA_CONSISTENT",
+      "inputs": {
+        "side": "source",
+        "rank": 2,
+        "odd_level": 7
+      },
+      "observables": {
+        "n_labels": 36
+      },
+      "expected": {
+        "unitarity_residual": 0.0,
+        "symmetry_residual": 0.0,
+        "s2_residual": 0.0,
+        "verlinde_integrality_residual": 0.0,
+        "vacuum_residual": 0,
+        "associativity_residual": 0
+      },
+      "residuals": {
+        "unitarity_residual": 9.992007221626409e-16,
+        "symmetry_residual": 5.551115123125783e-17,
+        "s2_residual": 9.992007221626409e-16,
+        "verlinde_integrality_residual": 1.2434497875801753e-14,
+        "vacuum_residual": 0,
+        "associativity_residual": 0
+      },
+      "tolerances": {},
+      "diagnostics": {},
+      "provenance": "ported from b_odd_levelrank_experiment.BTypeOddFusionBackend.modular_audit"
+    },
+    {
+      "name": "b_odd_modular[B3_5]",
+      "layer": "modular",
+      "passed": true,
+      "status": "MODULAR_DATA_CONSISTENT",
+      "inputs": {
+        "side": "dual",
+        "rank": 3,
+        "odd_level": 5
+      },
+      "observables": {
+        "n_labels": 34
+      },
+      "expected": {
+        "unitarity_residual": 0.0,
+        "symmetry_residual": 0.0,
+        "s2_residual": 0.0,
+        "verlinde_integrality_residual": 0.0,
+        "vacuum_residual": 0,
+        "associativity_residual": 0
+      },
+      "residuals": {
+        "unitarity_residual": 6.661338147750939e-16,
+        "symmetry_residual": 1.1102230246251565e-16,
+        "s2_residual": 6.661338147750939e-16,
+        "verlinde_integrality_residual": 1.1546319456101628e-14,
+        "vacuum_residual": 0,
+        "associativity_residual": 0
+      },
+      "tolerances": {},
+      "diagnostics": {},
+      "provenance": "ported from b_odd_levelrank_experiment.BTypeOddFusionBackend.modular_audit"
+    },
+    {
+      "name": "b_odd_orbit_map[B2_7<->B3_5]",
+      "layer": "algebraic",
+      "passed": true,
+      "status": "B_ODD_ORBIT_MAP_CONSISTENT",
+      "inputs": {
+        "source": {
+          "rank": 2,
+          "odd_level": 7
+        },
+        "dual": {
+          "rank": 3,
+          "odd_level": 5
+        }
+      },
+      "observables": {
+        "source_orbits": 20,
+        "dual_orbits": 20,
+        "source_tensor_orbits": 10,
+        "source_spinor_orbits": 10,
+        "map_bijective": true,
+        "vacuum_preserved": true,
+        "sector_preserved": true,
+        "fixed_length_exchange_passed": true
+      },
+      "expected": {
+        "tensor_qdim_residual": 0.0,
+        "spinor_qdim_scaling_residual (Eq. 3.29)": 0.0,
+        "tensor_tensor_s_residual (Eq. 3.30)": 0.0,
+        "spinor_zero_pattern_violations": 0
+      },
+      "residuals": {
+        "tensor_qdim_residual": 4.618527782440651e-14,
+        "spinor_qdim_scaling_residual": 2.886579864025407e-15,
+        "tensor_tensor_s_residual": 6.869504964868156e-16,
+        "tensor_spinor_abs_s_residual": 1.942890293094024e-16,
+        "spinor_tensor_abs_s_residual": 1.6653345369377348e-16,
+        "spinor_zero_pattern_violations": 0
+      },
+      "tolerances": {
+        "default": 1e-09
+      },
+      "diagnostics": {
+        "sector_dependent_map": "The orbit map reflects tensor-sector subsets (x -> L+1-x on the complement) but leaves spinor-sector subsets unreflected; this is a genuinely sector-dependent map, not a single uniform complement."
+      },
+      "provenance": "ported from b_odd_levelrank_experiment.BOddLevelRankExperiment.audit_pair"
+    },
+    {
+      "name": "b_odd_orthonormal_orbit_fusion[B2_7<->B3_5]",
+      "layer": "categorical",
+      "passed": true,
+      "status": "B_ODD_LEVEL_ORTHONORMAL_ORBIT_FUSION_CERTIFIED",
+      "inputs": {
+        "normalization": "sqrt_orbit_basis"
+      },
+      "observables": {
+        "raw_sum": {
+          "all_mismatches": 1053,
+          "tensor_only_mismatches": 0
+        },
+        "input_average": {
+          "all_mismatches": 843,
+          "tensor_only_mismatches": 0
+        },
+        "output_average": {
+          "all_mismatches": 843,
+          "tensor_only_mismatches": 0
+        },
+        "sqrt_orbit_basis": {
+          "all_mismatches": 0,
+          "tensor_only_mismatches": 0
+        },
+        "all_average": {
+          "all_mismatches": 1053,
+          "tensor_only_mismatches": 0
+        }
+      },
+      "expected": {
+        "sqrt_orbit_basis.all_mismatches": 0
+      },
+      "residuals": {
+        "sqrt_orbit_basis.all_max_residual": 0.0
+      },
+      "tolerances": {},
+      "diagnostics": {
+        "orthonormal_orbit_sum_normalization": "Certified normalization divides the raw orbit-triple fusion sum by sqrt(|A|*|B|*|C|) -- i.e. each simple-current orbit is treated as an orthonormal basis vector, not merely an average. This is the ONLY normalization among ['raw_sum', 'input_average', 'output_average', 'sqrt_orbit_basis', 'all_average'] with zero mismatches.",
+        "naive_su_style_negative_control": {
+          "normalization": "input_average",
+          "all_mismatches": 843,
+          "control_fails_as_expected": true
+        },
+        "wrong_uniform_complement_map_negative_control": {
+          "mismatches": 2512,
+          "control_fails_as_expected": true
+        }
+      },
+      "provenance": "ported from b_odd_levelrank_experiment.BOddLevelRankExperiment.audit_pair"
+    }
+  ]
+}

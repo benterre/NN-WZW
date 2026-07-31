@@ -1,0 +1,169 @@
+{
+  "family": "C",
+  "label": "C2_3<->C3_2",
+  "passed": true,
+  "gate_table": {
+    "kinematic": true,
+    "modular": true,
+    "categorical": true
+  },
+  "results": [
+    {
+      "name": "kinematic_pair[sp(2)_3<->sp(3)_2]",
+      "layer": "kinematic",
+      "passed": true,
+      "status": "KINEMATIC_SUM_RULE_CERTIFIED",
+      "inputs": {
+        "source": [
+          "C",
+          2,
+          3
+        ],
+        "dual": [
+          "C",
+          3,
+          2
+        ]
+      },
+      "observables": {
+        "c_source": 5.0,
+        "c_dual": 7.0,
+        "c_sum": 12.0
+      },
+      "expected": {
+        "certified_sum_rule": 12.0
+      },
+      "residuals": {
+        "sum_rule_residual": 0.0
+      },
+      "tolerances": {
+        "sum_rule_tolerance": 1e-09
+      },
+      "diagnostics": {
+        "checks": {
+          "source_basic_sanity": true,
+          "dual_basic_sanity": true,
+          "certified_sum_rule": true
+        },
+        "note": "Sum rule certified by Wakimoto_claude.run_level_rank duals table."
+      },
+      "provenance": "Wakimoto_claude.SimpleLieAlgebra (NN-WZW canonical kinematic source)"
+    },
+    {
+      "name": "c_type_modular[C2_3]",
+      "layer": "modular",
+      "passed": true,
+      "status": "MODULAR_DATA_CONSISTENT",
+      "inputs": {
+        "side": "source",
+        "family": "C",
+        "rank": 2,
+        "level": 3
+      },
+      "observables": {
+        "n_labels": 10
+      },
+      "expected": {
+        "unitarity_residual": 0.0,
+        "symmetry_residual": 0.0,
+        "s2_residual": 0.0,
+        "verlinde_integrality_residual": 0.0,
+        "vacuum_residual": 0,
+        "associativity_residual": 0
+      },
+      "residuals": {
+        "unitarity_residual": 5.319818659662209e-16,
+        "symmetry_residual": 1.1102230246251565e-16,
+        "s2_residual": 5.96847636118912e-16,
+        "verlinde_integrality_residual": 1.3322676295501878e-15,
+        "vacuum_residual": 0,
+        "associativity_residual": 0,
+        "minimum_fusion_coefficient": 0
+      },
+      "tolerances": {},
+      "diagnostics": {},
+      "provenance": "ported from levelrank_fusion_bridge.CTypeFusionBackend.modular_audit"
+    },
+    {
+      "name": "c_type_modular[C3_2]",
+      "layer": "modular",
+      "passed": true,
+      "status": "MODULAR_DATA_CONSISTENT",
+      "inputs": {
+        "side": "dual",
+        "family": "C",
+        "rank": 3,
+        "level": 2
+      },
+      "observables": {
+        "n_labels": 10
+      },
+      "expected": {
+        "unitarity_residual": 0.0,
+        "symmetry_residual": 0.0,
+        "s2_residual": 0.0,
+        "verlinde_integrality_residual": 0.0,
+        "vacuum_residual": 0,
+        "associativity_residual": 0
+      },
+      "residuals": {
+        "unitarity_residual": 6.661338147750939e-16,
+        "symmetry_residual": 1.1102230246251565e-16,
+        "s2_residual": 6.661338147750939e-16,
+        "verlinde_integrality_residual": 2.275957200481571e-15,
+        "vacuum_residual": 0,
+        "associativity_residual": 0,
+        "minimum_fusion_coefficient": 0
+      },
+      "tolerances": {},
+      "diagnostics": {},
+      "provenance": "ported from levelrank_fusion_bridge.CTypeFusionBackend.modular_audit"
+    },
+    {
+      "name": "c_type_fusion[C2_3<->C3_2]",
+      "layer": "categorical",
+      "passed": true,
+      "status": "C_LEVEL_RANK_TARGET_FUSION_CERTIFIED",
+      "inputs": {
+        "source": {
+          "family": "C",
+          "rank": 2,
+          "level": 3
+        },
+        "dual": {
+          "family": "C",
+          "rank": 3,
+          "level": 2
+        }
+      },
+      "observables": {
+        "map_bijective": true,
+        "vacuum_preserved": true,
+        "qdim_residual": 5.329070518200751e-15,
+        "triples_checked": 1000
+      },
+      "expected": {
+        "fusion_mismatches": 0,
+        "qdim_residual": 0.0
+      },
+      "residuals": {
+        "fusion_mismatches": 0,
+        "qdim_residual": 5.329070518200751e-15
+      },
+      "tolerances": {},
+      "diagnostics": {
+        "vacuum_normalized_complement_correction": "The raw subset-complement map does not send vacuum to vacuum (raw_complement_vacuum_preserved=False); the certified map composes it with the order-two center simple current on the dual side.",
+        "raw_complement_negative_control": {
+          "vacuum_preserved": false,
+          "fusion_mismatches": 160,
+          "control_fails_as_expected": true
+        },
+        "shuffled_map_negative_control": {
+          "fusion_mismatches": 198,
+          "control_fails_as_expected": true
+        }
+      },
+      "provenance": "ported from levelrank_fusion_bridge.CTypeLevelRankVerifier.audit_pair"
+    }
+  ]
+}
