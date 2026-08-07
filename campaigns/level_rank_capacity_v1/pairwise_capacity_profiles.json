@@ -1,0 +1,226 @@
+{
+  "operational_definitions_only": true,
+  "capacity_language_policy": "operational costs only; no learning-theoretic capacity terms",
+  "profiles": [
+    {
+      "pair": "(2,3) vs (3,2)",
+      "certified_here": true,
+      "left": {
+        "C_primitive": 12,
+        "C_current_width": 3,
+        "C_current_compute": 12,
+        "C_kernel_effective": {
+          "0.001": 23.99852168333436,
+          "0.01": 23.985225244647282,
+          "0.1": 23.853088206430918,
+          "1.0": 22.609421807782844,
+          "10.0": 14.908792612567833
+        },
+        "C_semantic_backend": 10
+      },
+      "right": {
+        "C_primitive": 12,
+        "C_current_width": 8,
+        "C_current_compute": 18,
+        "C_kernel_effective": {
+          "0.001": 63.99408692035843,
+          "0.01": 63.94091965340311,
+          "0.1": 63.4141933589293,
+          "1.0": 58.597815137099595,
+          "10.0": 33.467466780785514
+        },
+        "C_semantic_backend": 10
+      },
+      "ratios": {
+        "C_primitive": 1.0,
+        "C_current_width": 0.375,
+        "C_current_compute": 0.6666666666666666,
+        "C_kernel_effective": {
+          "0.001": 0.3750115493201875,
+          "0.01": 0.3751154249056961,
+          "0.1": 0.3761474670413384,
+          "1.0": 0.3858406965325284,
+          "10.0": 0.4454712007401568
+        },
+        "C_semantic_backend": 1.0
+      },
+      "cheaper_side_by_current_compute": "(2,3)"
+    },
+    {
+      "pair": "(2,4) vs (4,2)",
+      "certified_here": true,
+      "left": {
+        "C_primitive": 16,
+        "C_current_width": 3,
+        "C_current_compute": 16,
+        "C_kernel_effective": {
+          "0.001": 23.998891244966693,
+          "0.01": 23.988917181869624,
+          "0.1": 23.88964276915717,
+          "1.0": 22.941360570359166,
+          "10.0": 16.459462398862858
+        },
+        "C_semantic_backend": 15
+      },
+      "right": {
+        "C_primitive": 16,
+        "C_current_width": 15,
+        "C_current_compute": 32,
+        "C_kernel_effective": {
+          "0.001": 119.98891297567204,
+          "0.01": 119.88922435013086,
+          "0.1": 118.90161254799244,
+          "1.0": 109.87090338206174,
+          "10.0": 62.751500213972825
+        },
+        "C_semantic_backend": 15
+      },
+      "ratios": {
+        "C_primitive": 1.0,
+        "C_current_width": 0.2,
+        "C_current_compute": 0.5,
+        "C_kernel_effective": {
+          "0.001": 0.2000092396022665,
+          "0.01": 0.20009235452062912,
+          "0.1": 0.2009194178044857,
+          "1.0": 0.20880287559467473,
+          "10.0": 0.2622959187069418
+        },
+        "C_semantic_backend": 1.0
+      },
+      "cheaper_side_by_current_compute": "(2,4)"
+    },
+    {
+      "pair": "(2,5) vs (5,2)",
+      "certified_here": true,
+      "left": {
+        "C_primitive": 20,
+        "C_current_width": 3,
+        "C_current_compute": 20,
+        "C_kernel_effective": {
+          "0.001": 23.999112987556785,
+          "0.01": 23.991132904501853,
+          "0.1": 23.911630774997402,
+          "1.0": 23.145361895122107,
+          "10.0": 17.557340727037655
+        },
+        "C_semantic_backend": 21
+      },
+      "right": {
+        "C_primitive": 20,
+        "C_current_width": 24,
+        "C_current_compute": 50,
+        "C_kernel_effective": {
+          "0.001": 191.98226076107528,
+          "0.01": 191.8227589602093,
+          "0.1": 190.2425800767879,
+          "1.0": 175.79344541129876,
+          "10.0": 100.40240034235651
+        },
+        "C_semantic_backend": 21
+      },
+      "ratios": {
+        "C_primitive": 1.0,
+        "C_current_width": 0.125,
+        "C_current_compute": 0.4,
+        "C_kernel_effective": {
+          "0.001": 0.12500692976745403,
+          "0.01": 0.1250692724604094,
+          "0.1": 0.12569021491059423,
+          "1.0": 0.13166225760562109,
+          "10.0": 0.174869730874659
+        },
+        "C_semantic_backend": 1.0
+      },
+      "cheaper_side_by_current_compute": "(2,5)"
+    },
+    {
+      "pair": "(3,4) vs (4,3)",
+      "certified_here": true,
+      "left": {
+        "C_primitive": 24,
+        "C_current_width": 8,
+        "C_current_compute": 36,
+        "C_kernel_effective": {
+          "0.001": 63.997043319911185,
+          "0.01": 63.97044581831901,
+          "0.1": 63.70571405108579,
+          "1.0": 61.17696152095777,
+          "10.0": 43.89189973030095
+        },
+        "C_semantic_backend": 35
+      },
+      "right": {
+        "C_primitive": 24,
+        "C_current_width": 15,
+        "C_current_compute": 48,
+        "C_kernel_effective": {
+          "0.001": 119.9926084166718,
+          "0.01": 119.92612622323641,
+          "0.1": 119.2654410321546,
+          "1.0": 113.04710903891421,
+          "10.0": 74.54396306283918
+        },
+        "C_semantic_backend": 35
+      },
+      "ratios": {
+        "C_primitive": 1.0,
+        "C_current_width": 0.5333333333333333,
+        "C_current_compute": 0.75,
+        "C_kernel_effective": {
+          "0.001": 0.5333415463199433,
+          "0.01": 0.5334154269207467,
+          "0.1": 0.534150660071851,
+          "1.0": 0.5411634321395943,
+          "10.0": 0.5888055575110877
+        },
+        "C_semantic_backend": 1.0
+      },
+      "cheaper_side_by_current_compute": "(3,4)"
+    },
+    {
+      "pair": "(3,7) vs (7,3)",
+      "certified_here": false,
+      "left": {
+        "C_primitive": 42,
+        "C_current_width": 8,
+        "C_current_compute": 63,
+        "C_kernel_effective": {
+          "0.001": 63.99831043416694,
+          "0.01": 63.98310846317242,
+          "0.1": 63.831495649966996,
+          "1.0": 62.354957590865205,
+          "10.0": 50.69182106441879
+        },
+        "C_semantic_backend": 120
+      },
+      "right": {
+        "C_primitive": 42,
+        "C_current_width": 48,
+        "C_current_compute": 147,
+        "C_kernel_effective": {
+          "0.001": 383.9763469333497,
+          "0.01": 383.7636039143564,
+          "0.1": 381.6494113028947,
+          "1.0": 361.75074892452545,
+          "10.0": 238.54068180108544
+        },
+        "C_semantic_backend": 120
+      },
+      "ratios": {
+        "C_primitive": 1.0,
+        "C_current_width": 0.16666666666666666,
+        "C_current_compute": 0.42857142857142855,
+        "C_kernel_effective": {
+          "0.001": 0.1666725332049573,
+          "0.01": 0.16672531686316813,
+          "0.1": 0.16725165494702507,
+          "1.0": 0.17236994747417855,
+          "10.0": 0.21250807485613601
+        },
+        "C_semantic_backend": 1.0
+      },
+      "cheaper_side_by_current_compute": "(3,7)"
+    }
+  ]
+}

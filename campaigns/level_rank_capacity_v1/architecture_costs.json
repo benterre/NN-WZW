@@ -1,0 +1,340 @@
+{
+  "architectural_vs_implementational": "primitive channels, current width, bilinear multiply/add counts and current memory follow from (N,K) and the readout alone. The linear projection onto a basis of su(N) is a fixed matrix and is reported as an implementation constant, never folded into the counts.",
+  "laws": {
+    "primitive": "2NK, invariant under N<->K",
+    "current_width": "N^2-1 (su) / N^2 (u), NOT invariant",
+    "current_compute": "N^2 K multiplications; ratio N/K under swap"
+  },
+  "rows": [
+    {
+      "N": 2,
+      "K": 3,
+      "theory": "SU(2)_3",
+      "certified_here": true,
+      "primitive_channels": 12,
+      "current_width_su": 3,
+      "current_width_u": 4,
+      "current_compute": {
+        "multiplications": 12,
+        "additions": 8,
+        "tensorized_total": 20,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 12
+      },
+      "current_memory": {
+        "current_words": 6,
+        "primitive_words": 24
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(2^2-1)/(3^2-1)",
+        "current_compute_ratio_NK_over_KN": "12/18 = 2/3",
+        "compute_ratio_value": 0.6666666666666666
+      },
+      "control_direct_contraction": {
+        "multiplications": 12,
+        "additions": 8,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    },
+    {
+      "N": 2,
+      "K": 4,
+      "theory": "SU(2)_4",
+      "certified_here": true,
+      "primitive_channels": 16,
+      "current_width_su": 3,
+      "current_width_u": 4,
+      "current_compute": {
+        "multiplications": 16,
+        "additions": 12,
+        "tensorized_total": 28,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 12
+      },
+      "current_memory": {
+        "current_words": 6,
+        "primitive_words": 32
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(2^2-1)/(4^2-1)",
+        "current_compute_ratio_NK_over_KN": "16/32 = 2/4",
+        "compute_ratio_value": 0.5
+      },
+      "control_direct_contraction": {
+        "multiplications": 16,
+        "additions": 12,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    },
+    {
+      "N": 2,
+      "K": 5,
+      "theory": "SU(2)_5",
+      "certified_here": true,
+      "primitive_channels": 20,
+      "current_width_su": 3,
+      "current_width_u": 4,
+      "current_compute": {
+        "multiplications": 20,
+        "additions": 16,
+        "tensorized_total": 36,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 12
+      },
+      "current_memory": {
+        "current_words": 6,
+        "primitive_words": 40
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(2^2-1)/(5^2-1)",
+        "current_compute_ratio_NK_over_KN": "20/50 = 2/5",
+        "compute_ratio_value": 0.4
+      },
+      "control_direct_contraction": {
+        "multiplications": 20,
+        "additions": 16,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    },
+    {
+      "N": 3,
+      "K": 2,
+      "theory": "SU(3)_2",
+      "certified_here": true,
+      "primitive_channels": 12,
+      "current_width_su": 8,
+      "current_width_u": 9,
+      "current_compute": {
+        "multiplications": 18,
+        "additions": 9,
+        "tensorized_total": 27,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 72
+      },
+      "current_memory": {
+        "current_words": 16,
+        "primitive_words": 24
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(3^2-1)/(2^2-1)",
+        "current_compute_ratio_NK_over_KN": "18/12 = 3/2",
+        "compute_ratio_value": 1.5
+      },
+      "control_direct_contraction": {
+        "multiplications": 18,
+        "additions": 9,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    },
+    {
+      "N": 3,
+      "K": 4,
+      "theory": "SU(3)_4",
+      "certified_here": true,
+      "primitive_channels": 24,
+      "current_width_su": 8,
+      "current_width_u": 9,
+      "current_compute": {
+        "multiplications": 36,
+        "additions": 27,
+        "tensorized_total": 63,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 72
+      },
+      "current_memory": {
+        "current_words": 16,
+        "primitive_words": 48
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(3^2-1)/(4^2-1)",
+        "current_compute_ratio_NK_over_KN": "36/48 = 3/4",
+        "compute_ratio_value": 0.75
+      },
+      "control_direct_contraction": {
+        "multiplications": 36,
+        "additions": 27,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    },
+    {
+      "N": 3,
+      "K": 7,
+      "theory": "SU(3)_7",
+      "certified_here": false,
+      "primitive_channels": 42,
+      "current_width_su": 8,
+      "current_width_u": 9,
+      "current_compute": {
+        "multiplications": 63,
+        "additions": 54,
+        "tensorized_total": 117,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 72
+      },
+      "current_memory": {
+        "current_words": 16,
+        "primitive_words": 84
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(3^2-1)/(7^2-1)",
+        "current_compute_ratio_NK_over_KN": "63/147 = 3/7",
+        "compute_ratio_value": 0.42857142857142855
+      },
+      "control_direct_contraction": {
+        "multiplications": 63,
+        "additions": 54,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    },
+    {
+      "N": 4,
+      "K": 2,
+      "theory": "SU(4)_2",
+      "certified_here": true,
+      "primitive_channels": 16,
+      "current_width_su": 15,
+      "current_width_u": 16,
+      "current_compute": {
+        "multiplications": 32,
+        "additions": 16,
+        "tensorized_total": 48,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 240
+      },
+      "current_memory": {
+        "current_words": 30,
+        "primitive_words": 32
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(4^2-1)/(2^2-1)",
+        "current_compute_ratio_NK_over_KN": "32/16 = 4/2",
+        "compute_ratio_value": 2.0
+      },
+      "control_direct_contraction": {
+        "multiplications": 32,
+        "additions": 16,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    },
+    {
+      "N": 4,
+      "K": 3,
+      "theory": "SU(4)_3",
+      "certified_here": true,
+      "primitive_channels": 24,
+      "current_width_su": 15,
+      "current_width_u": 16,
+      "current_compute": {
+        "multiplications": 48,
+        "additions": 32,
+        "tensorized_total": 80,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 240
+      },
+      "current_memory": {
+        "current_words": 30,
+        "primitive_words": 48
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(4^2-1)/(3^2-1)",
+        "current_compute_ratio_NK_over_KN": "48/36 = 4/3",
+        "compute_ratio_value": 1.3333333333333333
+      },
+      "control_direct_contraction": {
+        "multiplications": 48,
+        "additions": 32,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    },
+    {
+      "N": 5,
+      "K": 2,
+      "theory": "SU(5)_2",
+      "certified_here": true,
+      "primitive_channels": 20,
+      "current_width_su": 24,
+      "current_width_u": 25,
+      "current_compute": {
+        "multiplications": 50,
+        "additions": 25,
+        "tensorized_total": 75,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 600
+      },
+      "current_memory": {
+        "current_words": 48,
+        "primitive_words": 40
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(5^2-1)/(2^2-1)",
+        "current_compute_ratio_NK_over_KN": "50/20 = 5/2",
+        "compute_ratio_value": 2.5
+      },
+      "control_direct_contraction": {
+        "multiplications": 50,
+        "additions": 25,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    },
+    {
+      "N": 7,
+      "K": 3,
+      "theory": "SU(7)_3",
+      "certified_here": false,
+      "primitive_channels": 42,
+      "current_width_su": 48,
+      "current_width_u": 49,
+      "current_compute": {
+        "multiplications": 147,
+        "additions": 98,
+        "tensorized_total": 245,
+        "projection_is_implementation_dependent": true,
+        "projection_entries": 2352
+      },
+      "current_memory": {
+        "current_words": 96,
+        "primitive_words": 84
+      },
+      "swap_laws": {
+        "primitive_invariant": true,
+        "current_width_invariant": false,
+        "current_width_ratio": "(7^2-1)/(3^2-1)",
+        "current_compute_ratio_NK_over_KN": "147/63 = 7/3",
+        "compute_ratio_value": 2.3333333333333335
+      },
+      "control_direct_contraction": {
+        "multiplications": 147,
+        "additions": 98,
+        "matches_einsum": true
+      },
+      "control_matches_analytic": true
+    }
+  ]
+}
