@@ -1,0 +1,34 @@
+{
+  "gate": "LOCAL_TASK_LEARNABLE",
+  "CONSTANT": {
+    "mean": 0.4980666666666666,
+    "ci95": 0.003434487434937082,
+    "n": 40
+  },
+  "ORBIT_ID": {
+    "mean": 0.3900156794691873,
+    "ci95": 0.011556037235313659,
+    "n": 40
+  },
+  "PRIMARY_ID": {
+    "mean": 0.3902007073773466,
+    "ci95": 0.007362841530324558,
+    "n": 40
+  },
+  "LOCAL_ridge": {
+    "mean": 0.3793302165359019,
+    "ci95": 0.007148768081190254,
+    "n": 40
+  },
+  "LOCAL_mlp": {
+    "mean": 0.34068419477796247,
+    "ci95": 0.01603732184870961,
+    "n": 60
+  },
+  "rule": "LOCAL must beat CONSTANT by >0.02 MAE below its lower CI",
+  "log": [
+    "A: Theta relation on all 125 = True; values {1: 52, 0: 72, 2: 1}; residual 1.3e-15",
+    "C: CONSTANT 0.4981 | ORBIT_ID 0.3900 | PRIMARY_ID 0.3902 | LOCAL ridge 0.3793 mlp 0.3407 -> LOCAL_TASK_LEARNABLE"
+  ],
+  "runtime": 115.56
+}

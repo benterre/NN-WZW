@@ -1,0 +1,51 @@
+{
+  "campaign_id": "level_rank_triple_learning_v1",
+  "status": "PARTIAL",
+  "completed": [
+    "A target audit",
+    "B triple datasets",
+    "C learnability gate"
+  ],
+  "not_completed": {
+    "D_training_regimes": "NOT RUN -- the 5-regime sweep (300 trainings x 500 epochs over 3375+8000 examples) exceeded the session budget",
+    "E_bridge_sensitivity_gate": "NOT REACHED",
+    "F_G_metrics_and_hypotheses": "NOT EVALUATED -- gated behind E by the mission's own rule",
+    "H_controls": "only the feature-leakage and Theta-relation controls were run"
+  },
+  "learnability_gate": "LOCAL_TASK_LEARNABLE",
+  "baselines": {
+    "CONSTANT": {
+      "mean": 0.4980666666666666,
+      "ci95": 0.003434487434937082,
+      "n": 40
+    },
+    "ORBIT_ID": {
+      "mean": 0.3900156794691873,
+      "ci95": 0.011556037235313659,
+      "n": 40
+    },
+    "PRIMARY_ID": {
+      "mean": 0.3902007073773466,
+      "ci95": 0.007362841530324558,
+      "n": 40
+    },
+    "LOCAL_ridge": {
+      "mean": 0.3793302165359019,
+      "ci95": 0.007148768081190254,
+      "n": 40
+    },
+    "LOCAL_mlp": {
+      "mean": 0.34068419477796247,
+      "ci95": 0.01603732184870961,
+      "n": 60
+    }
+  },
+  "gate_rule": "LOCAL must beat CONSTANT by >0.02 MAE below its lower CI",
+  "hypotheses": {
+    "H1": "NOT_EVALUATED",
+    "H2": "NOT_EVALUATED",
+    "H3": "NOT_EVALUATED"
+  },
+  "no_duality_claimed": true,
+  "no_bridge_interpretation_made": true
+}
