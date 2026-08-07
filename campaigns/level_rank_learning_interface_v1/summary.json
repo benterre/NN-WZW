@@ -1,0 +1,120 @@
+{
+  "campaign_id": "level_rank_learning_interface_v1",
+  "runtime_seconds": 0.08,
+  "certification": {
+    "affine_PASS": true,
+    "affine_rows": 170,
+    "affine_status_counts": {
+      "PASS": 166,
+      "PASS_NEGATIVE_CONTROL": 4
+    },
+    "full_primary_alcove_PASS": true,
+    "primary_labels": {
+      "SU(3)_4": "SUN_NEURAL_PRIMARY_SECTOR_CERTIFIED",
+      "SU(4)_3": "SUN_NEURAL_PRIMARY_SECTOR_CERTIFIED"
+    },
+    "weights_tested": {
+      "SU(3)_4": 15,
+      "SU(4)_3": 20
+    },
+    "cominimal_orbit_map_PASS": true,
+    "orbit_fusion_PASS": true,
+    "fusion_triples_total": 125,
+    "final_label": "SUN_LEVEL_RANK_COMINIMAL_FUSION_CERTIFIED",
+    "artifact_sha256": {
+      "sun_neural_primary_certification_by_theory.csv": "2b04e0162372aeb1afc38d5b440b8d34f97c531d9efcd826b94f58b9ca3b2939",
+      "sun_cominimal_level_rank_closure_by_pair.csv": "f9e62b75f8a48e1fa9c613496b66516027b4996dbe7d0a29ddfc8007d46c5d19",
+      "sun_neural_affine_current_certification.csv": "96984923e625f07aeb5f04071f11d7af4f903250a19c3b6d366c5b856d7f8a81",
+      "sun_cominimal_level_rank_closure_audit.csv": "46c659eb066fa138378d2b12eb595c26be2fa9ddbf68319fd184fcc3fb63ac4f"
+    }
+  },
+  "capacity_profile": {
+    "left": {
+      "theory": "SU(3)_4",
+      "N": 3,
+      "K": 4,
+      "primitive_channels": 24,
+      "current_width": 8,
+      "tensorized_multiplications": 36,
+      "local_primary_count": 15,
+      "cominimal_orbit_count": 5,
+      "representatives_per_orbit": [
+        3
+      ]
+    },
+    "right": {
+      "theory": "SU(4)_3",
+      "N": 4,
+      "K": 3,
+      "primitive_channels": 24,
+      "current_width": 15,
+      "tensorized_multiplications": 48,
+      "local_primary_count": 20,
+      "cominimal_orbit_count": 5,
+      "representatives_per_orbit": [
+        4
+      ]
+    },
+    "matches_expected": {
+      "primitive_channels": true,
+      "current_width": true,
+      "tensorized_multiplications": true,
+      "local_primary_count": true,
+      "cominimal_orbit_count": true,
+      "representatives_per_orbit": true
+    },
+    "all_match": true
+  },
+  "feature_sets": {
+    "minimal_local": {
+      "left": 3,
+      "right": 4
+    },
+    "full_local": {
+      "left": 7,
+      "right": 8
+    }
+  },
+  "collapse_audit": {
+    "left.minimal_local": {
+      "rows": 15,
+      "distinct": 15,
+      "injective": true
+    },
+    "left.full_local": {
+      "rows": 15,
+      "distinct": 15,
+      "injective": true
+    },
+    "right.minimal_local": {
+      "rows": 20,
+      "distinct": 20,
+      "injective": true
+    },
+    "right.full_local": {
+      "rows": 20,
+      "distinct": 20,
+      "injective": true
+    }
+  },
+  "dataset_sizes": {
+    "left_primaries": 15,
+    "right_primaries": 20,
+    "orbit_pairs": 25,
+    "splits": 25
+  },
+  "splits_leakage_free": true,
+  "progress_log": [
+    "  [ok] affine_PASS",
+    "  [ok] full_primary_alcove_PASS",
+    "  [ok] cominimal_orbit_map_PASS",
+    "  [ok] orbit_fusion_PASS",
+    "  backend: SU(3)_4 15 primaries / 5 orbits; SU(4)_3 20 primaries / 5 orbits",
+    "  capacity profile matches all six declared values: True",
+    "  left: 15 primaries, minimal dim 3, full dim 7",
+    "  right: 20 primaries, minimal dim 4, full dim 8",
+    "  feature collapse audit: no accidental collapse = True",
+    "  targets: 5x5 orbit-fusion vectors per side; level-rank map bijective=True",
+    "  splits: 25 (5 seeds x 5 fractions), disjoint=True, leakage=False"
+  ]
+}
