@@ -1,0 +1,147 @@
+{
+  "declared_rule": "PASS requires the 95% intervals across all (split seed, init seed) pairs to be disjoint in the stated direction; a single split never decides",
+  "IND_L": {
+    "mean": 0.41455579372775425,
+    "ci95": 0.013154913600165083,
+    "n": 100
+  },
+  "IND_R": {
+    "mean": 0.41397533848035567,
+    "ci95": 0.011051116539217622,
+    "n": 100
+  },
+  "QUOT_L": {
+    "mean": 0.4208377838443912,
+    "ci95": 0.012054124030234429,
+    "n": 100
+  },
+  "GEN_DUAL": {
+    "mean": 0.41709735931297637,
+    "ci95": 0.01319748402552652,
+    "n": 100
+  },
+  "EXACT_DUAL": {
+    "mean": 0.4190320200642187,
+    "ci95": 0.013092364647248032,
+    "n": 100
+  },
+  "H1_bridge_aware_improves_left": {
+    "verdict": "NOT_SUPPORTED",
+    "EXACT_DUAL": {
+      "mean": 0.4190320200642187,
+      "ci95": 0.013092364647248032,
+      "n": 100
+    },
+    "QUOT_L": {
+      "mean": 0.4208377838443912,
+      "ci95": 0.012054124030234429,
+      "n": 100
+    },
+    "IND_L": {
+      "mean": 0.41455579372775425,
+      "ci95": 0.013154913600165083,
+      "n": 100
+    }
+  },
+  "H2_left_reaches_error_at_lower_cost": {
+    "verdict": "NOT_SUPPORTED",
+    "left_mae": {
+      "mean": 0.4190320200642187,
+      "ci95": 0.013092364647248032,
+      "n": 100
+    },
+    "right_mae": {
+      "mean": 0.41397533848035567,
+      "ci95": 0.011051116539217622,
+      "n": 100
+    },
+    "left_tensorized_multiplications": 36,
+    "right_tensorized_multiplications": 48
+  },
+  "H3_certified_beats_learned_alignment": {
+    "verdict": "NOT_SUPPORTED",
+    "EXACT_DUAL": {
+      "mean": 0.4190320200642187,
+      "ci95": 0.013092364647248032,
+      "n": 100
+    },
+    "GEN_DUAL": {
+      "mean": 0.41709735931297637,
+      "ci95": 0.01319748402552652,
+      "n": 100
+    }
+  },
+  "controls": {
+    "adapter_parameter_budget": {
+      "GEN_DUAL": 1598,
+      "EXACT_DUAL": 1573,
+      "difference": 25,
+      "note": "GEN_DUAL carries the extra 5x5 adapter by definition; EXACT_DUAL uses a frozen permutation. The difference is exactly 25 and is reported rather than hidden."
+    },
+    "shuffled_bridge_permutation": {
+      "honest_mae": {
+        "mean": 0.3958306900342465,
+        "ci95": 0.05235320899294206,
+        "n": 6
+      },
+      "shuffled_mae": {
+        "mean": 0.3958306900342465,
+        "ci95": 0.05235320899294206,
+        "n": 6
+      },
+      "degrades": false
+    },
+    "representative_level_split": {
+      "label": "LEAKAGE_CONTROL",
+      "representative_split_mae": 0.35872165462653977,
+      "semantic_split_mae": {
+        "mean": 0.39594781380197447,
+        "ci95": 0.026858952546511133,
+        "n": 5
+      },
+      "artificially_optimistic": true,
+      "note": "reported only as a leakage control; never as a result"
+    },
+    "symmetric_pair_map_ablation": {
+      "symmetric_commutativity_residual": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 4
+      },
+      "asymmetric_commutativity_residual": {
+        "mean": 0.10505637238816233,
+        "ci95": 0.03924307299336242,
+        "n": 4
+      },
+      "removing_symmetry_increases_residual": true
+    },
+    "target_feature_leakage": {
+      "banned_absent": true,
+      "status": "PASS"
+    },
+    "feature_comparison": {
+      "minimal_local": {
+        "mean": 0.4328035290038867,
+        "ci95": 0.020682822392237628,
+        "n": 100
+      },
+      "full_local": {
+        "mean": 0.41455579372775425,
+        "ci95": 0.013154913600165083,
+        "n": 100
+      }
+    },
+    "reverse_direction": {
+      "SU(4)_3 -> SU(3)_4 (compression, evaluated on left)": {
+        "mean": 0.4190320200642187,
+        "ci95": 0.013092364647248032,
+        "n": 100
+      },
+      "SU(3)_4 -> SU(4)_3 (reverse, evaluated on right)": {
+        "mean": 0.42350569781130404,
+        "ci95": 0.011338303575438326,
+        "n": 100
+      }
+    }
+  }
+}
