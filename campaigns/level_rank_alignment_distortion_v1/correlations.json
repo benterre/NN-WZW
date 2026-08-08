@@ -1,0 +1,104 @@
+{
+  "correlations": {
+    "d0_vs_student_mae": {
+      "pearson": 0.7871011786476332,
+      "spearman": 0.7952982846030974
+    },
+    "d1_vs_student_mae": {
+      "pearson": 0.7888459188970554,
+      "spearman": 0.7952982846030974
+    },
+    "d2_vs_student_mae": {
+      "pearson": 0.7009633496251163,
+      "spearman": 0.7952982846030974
+    },
+    "pseudo_mae_vs_student_mae": {
+      "pearson": 0.9624159041024343,
+      "spearman": 0.9204458642961315
+    }
+  },
+  "attenuation_by_alignment": {
+    "THETA": {
+      "pseudo": 0.3845091768675294,
+      "student": 0.38744416995525166,
+      "attenuation": 0.0029349930877222265
+    },
+    "IDENTITY": {
+      "pseudo": 0.39456472074939647,
+      "student": 0.39102662493760076,
+      "attenuation": -0.003538095811795741
+    },
+    "SHUFFLED": {
+      "pseudo": 0.49001548303967446,
+      "student": 0.4753596563420368,
+      "attenuation": -0.014655826697637634
+    },
+    "BEST_WRONG": {
+      "pseudo": 0.39456472074939647,
+      "student": 0.39102662493760076,
+      "attenuation": -0.003538095811795741
+    },
+    "MEDIAN_WRONG": {
+      "pseudo": 0.5943979446476821,
+      "student": 0.5824880479078828,
+      "attenuation": -0.011909896739799447
+    },
+    "WORST_WRONG": {
+      "pseudo": 0.49748990211337285,
+      "student": 0.49236356808511655,
+      "attenuation": -0.00512633402825626
+    }
+  },
+  "ridge_materially_attenuates": false,
+  "identity_is_anomalously_low_distortion": true,
+  "identity_d1_rank_of_60": 2,
+  "mlp_gate_open": true,
+  "paired_alignment_sensitivity": {
+    "mlp": {
+      "IDENTITY_minus_THETA": {
+        "mean_diff": 0.02728929714123998,
+        "boot_ci95": [
+          0.016646216543059252,
+          0.03934235821702774
+        ],
+        "n": 45,
+        "material": false
+      },
+      "SHUFFLED_minus_THETA": {
+        "mean_diff": 0.1171983831200187,
+        "boot_ci95": [
+          0.0959202564299747,
+          0.13713778341645527
+        ],
+        "n": 45,
+        "material": true
+      }
+    },
+    "ridge": {
+      "IDENTITY_minus_THETA": {
+        "mean_diff": 0.0035824549823490898,
+        "boot_ci95": [
+          0.002199677606571619,
+          0.004712608380155918
+        ],
+        "n": 20,
+        "material": false
+      },
+      "SHUFFLED_minus_THETA": {
+        "mean_diff": 0.08791548638678517,
+        "boot_ci95": [
+          0.07905482378190322,
+          0.09523481441164346
+        ],
+        "n": 20,
+        "material": true
+      }
+    }
+  },
+  "mlp_vs_ridge": {
+    "identity_minus_theta_ridge": 0.0035824549823490898,
+    "identity_minus_theta_mlp": 0.02728929714123998,
+    "mlp_sensitivity_ratio": 7.617485013962638,
+    "reading": "the spread over all four alignments is similar for both learners, but that summary is dominated by the badly wrong alignments. The discriminating comparison is Theta vs identity, where the MLP separates by 0.027 and ridge by 0.004 -- a 7.6x ratio. The MLP is more sensitive to the exact alignment; neither clears the strict 0.02 materiality bar with its full CI."
+  }
+}
