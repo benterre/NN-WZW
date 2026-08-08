@@ -1,0 +1,83 @@
+{
+  "campaign_id": "level_rank_alignment_atlas_v1",
+  "base_commit": "30e5caf",
+  "pairs": [
+    {
+      "label": "SU(2)_3 <-> SU(3)_2",
+      "left_NK": [
+        2,
+        3
+      ],
+      "right_NK": [
+        3,
+        2
+      ]
+    },
+    {
+      "label": "SU(2)_4 <-> SU(4)_2",
+      "left_NK": [
+        2,
+        4
+      ],
+      "right_NK": [
+        4,
+        2
+      ]
+    },
+    {
+      "label": "SU(2)_5 <-> SU(5)_2",
+      "left_NK": [
+        2,
+        5
+      ],
+      "right_NK": [
+        5,
+        2
+      ]
+    },
+    {
+      "label": "SU(3)_4 <-> SU(4)_3",
+      "left_NK": [
+        3,
+        4
+      ],
+      "right_NK": [
+        4,
+        3
+      ]
+    }
+  ],
+  "backend_artifact_sha256": {
+    "sun_neural_primary_certification_by_theory.csv": "2b04e0162372aeb1afc38d5b440b8d34f97c531d9efcd826b94f58b9ca3b2939",
+    "sun_cominimal_level_rank_closure_by_pair.csv": "f9e62b75f8a48e1fa9c613496b66516027b4996dbe7d0a29ddfc8007d46c5d19",
+    "sun_neural_affine_current_certification.csv": "96984923e625f07aeb5f04071f11d7af4f903250a19c3b6d366c5b856d7f8a81"
+  },
+  "frozen_capacity_campaign": "campaigns/level_rank_capacity_v1",
+  "coefficient_domain": "exact Fraction after a certified integer-rounding check",
+  "rounding_tolerance": 1e-06,
+  "max_rounding_residual_over_all_pairs": 3.70536934468646e-15,
+  "exact_subset_enumeration_limit": 400000,
+  "monte_carlo": {
+    "samples": 20000,
+    "seed": 20260808
+  },
+  "ridge_settings": {
+    "alpha": 1.0,
+    "fractions": [
+      40,
+      60,
+      80,
+      100
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "features": "full_local",
+    "no_mlp": true,
+    "no_new_training_sweep": true
+  }
+}
