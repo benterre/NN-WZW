@@ -7,7 +7,11 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-EXP = Path("/Users/brandonrobinson/Jupyter/nnwzw_experiments")
+# Backend location is resolved, never hard-coded: $NNWZW_EXPERIMENTS,
+# then a sibling nnwzw_experiments tree.  See nnwzw/levelrank/backend.py.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from nnwzw.levelrank.backend import experiments_root as _resolve_backend
+EXP = _resolve_backend()
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(EXP.parent))   # so `nnwzw_experiments` is importable
 sys.path.insert(0, str(EXP))

@@ -6,6 +6,12 @@ level-rank pair and re-runs the alignment experiment in the randomized gauge.
 The certified bridge must transform covariantly and stay exact at zero target
 calibration; every generic method must infer the relabelled correspondence from
 semantic calibration data.  No new duality claim.
+
+DEPRECATED ENTRY POINT -- use ``scripts/run_level_rank_gauge_transfer.py`` instead.
+
+Retained as the frozen campaign driver: the canonical runner imports it and
+the published results were produced by it.  It is no longer the
+collaborator-facing interface and has no argument parsing.
 """
 from __future__ import annotations
 import csv, hashlib, itertools, json, math, random, sys, time

@@ -7,6 +7,12 @@ hyperparameter search, no learned adapter.  Architecture, optimizer, learning
 rate and epoch budget are taken unchanged from the frozen triple-learning
 module; the only addition is source-side model selection, which the mission
 requires and which never sees a target label.
+
+DEPRECATED ENTRY POINT -- use ``scripts/run_level_rank_gauge_confirmation.py`` instead.
+
+Retained as the frozen campaign driver: the canonical runner imports it and
+the published results were produced by it.  It is no longer the
+collaborator-facing interface and has no argument parsing.
 """
 from __future__ import annotations
 import csv, hashlib, itertools, json, math, sys, time

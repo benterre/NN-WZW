@@ -17,3 +17,20 @@ ipykernel
 # Only needed to run the ORIGINAL Wakimoto.py (neural-network regulator).
 # Not required by Wakimoto_claude.py.
 # torch
+
+# --- Level-rank capacity / alignment / transfer experiments ---
+# Audited against the actual imports on the reproducibility path: these
+# experiments need only NumPy at runtime and pytest to verify.  SciPy and
+# matplotlib above are used by other parts of this repository, not by them.
+#
+# Python 3.11 (developed and frozen on 3.11.11)
+# numpy   (frozen run: 1.25.2)  -- exact tensors are integer/Fraction; NumPy is
+#                                 used for array bookkeeping and dense linear
+#                                 algebra, so the version is not numerically
+#                                 critical.  No pin.
+pytest>=7.4
+#
+# The experiments also read the separate, unversioned `nnwzw_experiments`
+# backend tree.  It is NOT a Python package dependency: point at it with
+# $NNWZW_EXPERIMENTS or --experiments-root.  See
+# docs/LEVEL_RANK_REPRODUCIBILITY.md.

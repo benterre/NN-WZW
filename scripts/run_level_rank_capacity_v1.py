@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Level-rank capacity audit: architecture-native cost and capacity profiles."""
+"""Level-rank capacity audit: architecture-native cost and capacity profiles.
+
+DEPRECATED ENTRY POINT -- use ``scripts/run_level_rank_capacity_audit.py`` instead.
+
+Retained as the frozen campaign driver: the canonical runner imports it and
+the published results were produced by it.  It is no longer the
+collaborator-facing interface and has no argument parsing.
+"""
 from __future__ import annotations
 import csv, hashlib, json, math, platform, subprocess, sys, time
 from pathlib import Path
@@ -8,7 +15,11 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 # The certified artifacts and the level-rank utilities live in the unversioned
 # nnwzw_experiments tree; they are read only, and pinned here by sha256.
-EXPERIMENTS = Path("/Users/brandonrobinson/Jupyter/nnwzw_experiments")
+# Backend location is resolved, never hard-coded: $NNWZW_EXPERIMENTS,
+# then a sibling nnwzw_experiments tree.  See nnwzw/levelrank/backend.py.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from nnwzw.levelrank.backend import experiments_root as _resolve_backend
+EXPERIMENTS = _resolve_backend()
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(EXPERIMENTS))
 from nnwzw.capacity import level_rank_capacity as C

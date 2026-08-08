@@ -5,7 +5,11 @@ import csv, hashlib, itertools, json, subprocess, sys, time
 from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
-EXP = Path("/Users/brandonrobinson/Jupyter/nnwzw_experiments")
+# Backend location is resolved, never hard-coded: $NNWZW_EXPERIMENTS,
+# then a sibling nnwzw_experiments tree.  See nnwzw/levelrank/backend.py.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from nnwzw.levelrank.backend import experiments_root as _resolve_backend
+EXP = _resolve_backend()
 for p in (ROOT, ROOT / "scripts", EXP.parent, EXP, EXP / "experiments"): sys.path.insert(0, str(p))
 import run_level_rank_triple_learning_v1 as T
 from nnwzw.capacity import level_rank_capacity as C

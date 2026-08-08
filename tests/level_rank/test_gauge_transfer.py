@@ -4,7 +4,7 @@ import csv, itertools, json, math, sys
 from pathlib import Path
 import pytest
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "scripts"))
 C = ROOT / "campaigns" / "level_rank_gauge_transfer_v1"
 ATLAS = ROOT / "campaigns" / "level_rank_alignment_atlas_v1"

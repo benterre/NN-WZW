@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from nnwzw.bridge.learning import (BridgeMLP, exact_vector_accuracy, pair_features,
                                    relative_l1, ridge_fit, ridge_predict,

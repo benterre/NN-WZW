@@ -4,7 +4,7 @@ import csv, json, math, sys
 from pathlib import Path
 import pytest
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "scripts"))
 C = ROOT / "campaigns" / "level_rank_gauge_transfer_confirmation_v1"
 GAUGE = ROOT / "campaigns" / "level_rank_gauge_transfer_v1"

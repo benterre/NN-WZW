@@ -6,6 +6,12 @@ are already certified in the frozen backend.
 Parts A-J are exact combinatorics on the frozen orbit-fusion tensors.  Part K
 is a cheap ridge sanity check only, run after everything exact is settled.
 Nothing here trains a new neural sweep and nothing here is called neural.
+
+DEPRECATED ENTRY POINT -- use ``scripts/run_level_rank_alignment_atlas.py`` instead.
+
+Retained as the frozen campaign driver: the canonical runner imports it and
+the published results were produced by it.  It is no longer the
+collaborator-facing interface and has no argument parsing.
 """
 from __future__ import annotations
 import csv, hashlib, itertools, json, math, random, subprocess, sys, time
@@ -14,7 +20,11 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-EXP = Path("/Users/brandonrobinson/Jupyter/nnwzw_experiments")
+# Backend location is resolved, never hard-coded: $NNWZW_EXPERIMENTS,
+# then a sibling nnwzw_experiments tree.  See nnwzw/levelrank/backend.py.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from nnwzw.levelrank.backend import experiments_root as _resolve_backend
+EXP = _resolve_backend()
 for p in (ROOT, EXP.parent, EXP, EXP / "experiments"):
     sys.path.insert(0, str(p))
 from nnwzw.interface.level_rank_features import FEATURE_SETS

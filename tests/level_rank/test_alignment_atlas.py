@@ -5,7 +5,7 @@ from fractions import Fraction
 from pathlib import Path
 import pytest
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "scripts"))
 C = ROOT / "campaigns" / "level_rank_alignment_atlas_v1"
 PAIRS = ["SU(2)_3 <-> SU(3)_2", "SU(2)_4 <-> SU(4)_2",
