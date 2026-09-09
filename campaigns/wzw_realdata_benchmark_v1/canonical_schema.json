@@ -3,12 +3,13 @@
   "committed": false,
   "reason": "derived table reproduces the numerical values of the AAAS supplementary Data File S1 almost verbatim, so it is not redistributed here; regenerate with scripts/run_realdata_acquire.py",
   "rows": 1668,
-  "sha256": "cdaffee22639b4d925cc16d17b550bd60c92cd5cab4227521151abc8a9443a09",
+  "sha256": "c0e42e6d5167bd6620dc6c5943e80b05bc1408fa112e18b79d8335c030d7fda7",
   "columns": [
     "dataset_id",
     "figure",
     "panel",
     "configuration_id",
+    "regime",
     "k",
     "T_mK",
     "T_K",
@@ -34,6 +35,7 @@
     "uncertainty": "published error bar where the source panel supplies one",
     "T_kondo_K": "fitted Kondo temperature from Fig4 panel annotations; a fitted quantity, NOT to be used as an input feature",
     "G2_aux": "channel-2 conductance, available only in the Fig6 grid",
-    "source_file/row/col": "provenance back to the published table"
+    "source_file/row/col": "provenance back to the published table",
+    "regime": "scientific regime of the tuning: 2CK_SYMMETRIC_FIXEDPOINT_ARM, 3CK_SYMMETRIC_FIXEDPOINT_ARM or CROSSOVER_ASYMMETRIC. Distinct from k, which is only the microscopic channel count"
   }
 }

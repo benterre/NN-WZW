@@ -181,7 +181,8 @@ def main() -> int:
     rows = I.load_all(STAGE / "iftikhar2018")
     checks = cross_checks(rows)
 
-    fields = ["dataset_id", "figure", "panel", "configuration_id", "k", "T_mK", "T_K",
+    fields = ["dataset_id", "figure", "panel", "configuration_id", "regime",
+              "k", "T_mK", "T_K",
               "tau1", "tau2", "tau3", "g_label", "G", "uncertainty", "T_kondo_K",
               "G2_aux", "G2_aux_uncertainty", "source_file", "source_row", "source_col"]
     with (DERIVED / "canonical_iftikhar2018.csv").open("w", newline="") as fh:
@@ -190,6 +191,11 @@ def main() -> int:
         w.writerows(rows)
 
     cfgs = sorted({r["configuration_id"] for r in rows})
+    from collections import Counter
+    regime_rows = Counter(r["regime"] for r in rows)
+    regime_cfgs = Counter()
+    for c in cfgs:
+        regime_cfgs[next(r["regime"] for r in rows if r["configuration_id"] == c)] += 1
     temps = sorted({round(r["T_mK"], 4) for r in rows})
     summary = dict(
         campaign="wzw_realdata_benchmark_v1", access_date=access_date,
@@ -208,7 +214,9 @@ def main() -> int:
                              rows_with_uncertainty=sum(1 for r in rows
                                                        if r["uncertainty"] is not None),
                              rows_with_T_kondo=sum(1 for r in rows
-                                                   if r["T_kondo_K"] is not None)),
+                                                   if r["T_kondo_K"] is not None),
+                             rows_by_regime=dict(regime_rows),
+                             configurations_by_regime=dict(regime_cfgs)),
         known_ambiguities=[
             "DataFig6.dat rounds the temperature axis (7.8 / 12.0 mK) where "
             "DataFig2A/2B/4A/4B give 7.899 / 12.052 mK; matched to 2% for the "
@@ -219,6 +227,22 @@ def main() -> int:
             "so it is not the same observable as Fig2B's G_123.",
         ],
     )
+    schema_path = OUT / "canonical_schema.json"
+    schema = json.loads(schema_path.read_text()) if schema_path.exists() else {}
+    schema.update(
+        path="external_data/derived/canonical_iftikhar2018.csv", committed=False,
+        reason=("derived table reproduces the numerical values of the AAAS "
+                "supplementary Data File S1 almost verbatim, so it is not "
+                "redistributed here; regenerate with "
+                "scripts/run_realdata_acquire.py"),
+        rows=len(rows), columns=fields,
+        sha256=hashlib.sha256((DERIVED / "canonical_iftikhar2018.csv").read_bytes())
+        .hexdigest())
+    schema.setdefault("column_notes", {})["regime"] = (
+        "scientific regime of the tuning: 2CK_SYMMETRIC_FIXEDPOINT_ARM, "
+        "3CK_SYMMETRIC_FIXEDPOINT_ARM or CROSSOVER_ASYMMETRIC. Distinct from k, "
+        "which is only the microscopic channel count")
+    schema_path.write_text(json.dumps(schema, indent=2) + "\n")
     (OUT / "hash_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     (OUT / "raw_inventory.json").write_text(json.dumps(inv, indent=2) + "\n")
     (OUT / "acquisition_summary.json").write_text(json.dumps(summary, indent=2) + "\n")

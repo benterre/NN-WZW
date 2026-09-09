@@ -170,8 +170,38 @@ def load_all(root: Path):
     for r in rows:
         r.setdefault("G2_aux", None)
         r.setdefault("G2_aux_uncertainty", None)
+        r["regime"] = regime(r)
         r["configuration_id"] = configuration_id(r)
     return rows
+
+
+#: Scientific regime of a device tuning.  This is deliberately separate from the
+#: microscopic channel count ``k``: ``k`` says how many QPCs are open, the regime
+#: says which fixed point (if any) the tuning actually sits at.
+REGIME_2CK = "2CK_SYMMETRIC_FIXEDPOINT_ARM"
+REGIME_3CK = "3CK_SYMMETRIC_FIXEDPOINT_ARM"
+REGIME_CROSSOVER = "CROSSOVER_ASYMMETRIC"
+
+#: transmissions are published to 3 decimals, so "equal within source precision"
+TAU_TOL = 5e-4
+
+
+def regime(r) -> str:
+    """Classify a tuning by fixed-point membership, not by channel count.
+
+    ``tau_2 == 0``            -> the two-channel symmetric arm;
+    ``tau_2 == tau_13``       -> the three-channel symmetric arm;
+    anything else             -> a point on the 2CK -> 3CK crossover surface.
+
+    The last class is NOT a set of independent realisations of the symmetric 3CK
+    fixed point: those tunings are asymmetric and flow along an RG crossover.
+    """
+    t1, t2 = r["tau1"], r["tau2"]
+    if t2 is None or t2 == 0.0:
+        return REGIME_2CK
+    if abs(t2 - t1) <= TAU_TOL:
+        return REGIME_3CK
+    return REGIME_CROSSOVER
 
 
 def configuration_id(r) -> str:
