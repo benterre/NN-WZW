@@ -1,0 +1,117 @@
+{
+  "release": "realdata_v1",
+  "verdict": "REALDATA_V1_RELEASE_PASS",
+  "n_certificates": 21,
+  "n_failed": 0,
+  "failed": [],
+  "certificates": [
+    {
+      "certificate": "manifest_present",
+      "passed": true,
+      "detail": "RELEASE_MANIFEST.json"
+    },
+    {
+      "certificate": "frozen_artifact_hashes",
+      "passed": true,
+      "detail": "39/39 verified"
+    },
+    {
+      "certificate": "manifest_self_hash",
+      "passed": true,
+      "detail": "bf9f0a520652dc79..."
+    },
+    {
+      "certificate": "manifest_verifier_recomputes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "certificate": "benchmark_F_hash",
+      "passed": true,
+      "detail": "F-v1 26038f051571902a..."
+    },
+    {
+      "certificate": "benchmark_F_overwrite_protection",
+      "passed": true,
+      "detail": "plain run refused"
+    },
+    {
+      "certificate": "benchmark_F_new_id_must_relocate",
+      "passed": true,
+      "detail": "new id must use its own dir"
+    },
+    {
+      "certificate": "raw_source_archive_hashes",
+      "passed": true,
+      "detail": "2 archives"
+    },
+    {
+      "certificate": "no_salted_hash_in_split_paths",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "certificate": "splits_invariant_under_PYTHONHASHSEED",
+      "passed": true,
+      "detail": "1 distinct digest(s)"
+    },
+    {
+      "certificate": "w2_deterministic_reproduction_certificate",
+      "passed": true,
+      "detail": "w2r records frozen W2 untouched"
+    },
+    {
+      "certificate": "w2r_unit_invariance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "certificate": "w2r_diagonal_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "certificate": "w1a_w1b_sidecars_present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "certificate": "all_gates_represented",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "certificate": "closure_doc_FINAL_STATUS.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "certificate": "closure_doc_SPLIT_PROVENANCE.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "certificate": "closure_doc_FUTURE_REPLICATION.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "certificate": "theory_before_target_commit_order",
+      "passed": true,
+      "detail": "W1B-T0: ok; W2-T0: ok"
+    },
+    {
+      "certificate": "no_forbidden_fitted_inputs",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "certificate": "pytest_suite",
+      "passed": true,
+      "detail": "394 passed, 836 warnings in 28.89s"
+    }
+  ],
+  "head_commit": "2d77baa2c183",
+  "verification_only": true,
+  "training_performed": false
+}

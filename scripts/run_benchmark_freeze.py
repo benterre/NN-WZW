@@ -41,6 +41,64 @@ from nnwzw.realdata import splits as SP  # noqa: E402
 from nnwzw.realdata import iftikhar2018 as I  # noqa: E402
 
 CAMP = ROOT / "campaigns" / "wzw_realdata_benchmark_v1"
+
+#: Benchmark F is IMMUTABLE.  Its committed fold realisation is frozen data
+#: provenance: the historical generator used Python's process-salted hash(), so a
+#: deterministic regeneration (correct though it now is) yields a DIFFERENT and
+#: equally valid fold draw.  W1A, W1B and every frozen verdict were computed
+#: against the committed draw, so replacing it would silently invalidate them.
+#: Changing the split is allowed only by minting a NEW benchmark id.
+BENCHMARK_ID = "F-v1"
+AUTHORITATIVE_SHA256 = ("26038f051571902a3e8dcd4f31200534"
+                        "ea7c5486de605a1b42a63f07e80c62d0")
+
+
+def authoritative_path() -> Path:
+    return CAMP / "benchmark_freeze.json"
+
+
+def verify_authoritative() -> dict:
+    """Recompute the frozen Benchmark F hash; never trusts a recorded value."""
+    import hashlib
+    p = authoritative_path()
+    if not p.exists():
+        return dict(present=False, matches=False, benchmark_id=BENCHMARK_ID,
+                    expected=AUTHORITATIVE_SHA256, actual=None)
+    actual = hashlib.sha256(p.read_bytes()).hexdigest()
+    return dict(present=True, matches=actual == AUTHORITATIVE_SHA256,
+                benchmark_id=BENCHMARK_ID, expected=AUTHORITATIVE_SHA256,
+                actual=actual)
+
+
+class BenchmarkImmutable(RuntimeError):
+    """Raised when a run would replace the frozen Benchmark F definition."""
+
+
+def guard_benchmark_immutability(out_dir, new_benchmark_id=None) -> None:
+    """Refuse to replace the authoritative Benchmark F.
+
+    ``--overwrite`` deliberately does NOT unlock this: a changed split is a new
+    scientific object, so it must be given its own benchmark id and written
+    somewhere else.
+    """
+    target = Path(out_dir) / "benchmark_freeze.json"
+    if target.resolve() != authoritative_path().resolve():
+        return
+    if not target.exists():
+        return
+    state = verify_authoritative()
+    if new_benchmark_id and new_benchmark_id != BENCHMARK_ID:
+        raise BenchmarkImmutable(
+            f"benchmark id {new_benchmark_id!r} must be written to its own "
+            f"directory, not over {BENCHMARK_ID}; pass --out "
+            f"campaigns/wzw_realdata_benchmark_{new_benchmark_id}")
+    raise BenchmarkImmutable(
+        f"Benchmark {BENCHMARK_ID} is frozen and will not be regenerated "
+        f"(sha256 {state['actual'][:16]}...).\n"
+        "  --overwrite is NOT sufficient: the historical fold draw is frozen "
+        "data provenance and every W1A/W1B verdict depends on it.\n"
+        "  To introduce a changed split, mint a new id: "
+        "--new-benchmark-id F-v2 --out campaigns/wzw_realdata_benchmark_F-v2")
 DERIVED = ROOT / "external_data" / "derived"
 
 # ---- predeclared, before any fit ------------------------------------------
@@ -179,8 +237,15 @@ def affine_feature_spec():
 def main(argv=None) -> int:
     parser = cli.build_parser(
         "Freeze Benchmark F (fixed-point) and Benchmark X (RG crossover).",
-        cli.EXACT_CHEAP, "campaigns/wzw_realdata_benchmark_v1", seeded=True)
+        cli.EXACT_CHEAP, "campaigns/wzw_realdata_benchmark_v1", seeded=True,
+        extra=[(["--new-benchmark-id"], dict(
+            default=None,
+            help="mint a NEW benchmark id; required to introduce a changed "
+                 "split. --overwrite alone will not replace the frozen one"))])
     args = parser.parse_args(argv)
+    guard_benchmark_immutability(args.out, args.new_benchmark_id)
+    Path(args.out).mkdir(parents=True, exist_ok=True)
+    DERIVED.mkdir(parents=True, exist_ok=True)
     started = cli.announce(args, "benchmark freeze (no training)")
     seed = args.seed if args.seed is not None else SEED
 
