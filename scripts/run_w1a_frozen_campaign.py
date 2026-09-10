@@ -25,6 +25,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from nnwzw.levelrank import cli  # noqa: E402
+from nnwzw.realdata import splits as SP  # noqa: E402
 from nnwzw.realdata import representations as R  # noqa: E402
 
 CAMP = ROOT / "campaigns" / "wzw_realdata_benchmark_v1"
@@ -148,7 +149,7 @@ def nested_config_order(cfgs, seed):
     for c in cfgs:
         arms["k2" if c.startswith("k2") else "k3"].append(c)
     for a in arms:
-        arms[a] = sorted(arms[a], key=lambda s: (hash((seed, s)) & 0xFFFFFFFF))
+        arms[a] = SP.stable_order(arms[a], seed)
     out, i = [], 0
     while len(out) < len(cfgs):
         for a in ("k2", "k3"):

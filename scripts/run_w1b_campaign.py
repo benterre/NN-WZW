@@ -29,6 +29,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from nnwzw.levelrank import cli  # noqa: E402
+from nnwzw.realdata import splits as SP  # noqa: E402
 from nnwzw.realdata import bcft_theory as TH  # noqa: E402
 
 CAMP = ROOT / "campaigns" / "wzw_realdata_benchmark_v1"
@@ -170,7 +171,7 @@ def nested_order(cfgs, seed):
     for c in cfgs:
         arms["k2" if c.startswith("k2") else "k3"].append(c)
     for a in arms:
-        arms[a] = sorted(arms[a], key=lambda s: (hash((seed, s)) & 0xFFFFFFFF))
+        arms[a] = SP.stable_order(arms[a], seed)
     out, i = [], 0
     while len(out) < len(cfgs):
         for a in ("k2", "k3"):
@@ -186,6 +187,8 @@ def main(argv=None) -> int:
                               "campaigns/wzw_realdata_benchmark_v1/w1b", seeded=True)
     args = parser.parse_args(argv)
     started = cli.announce(args, "W1B (theory map frozen at gate T0)")
+    if cli.guard_output(args, "summary_marker_absent.json"):
+        return 0
     seed = args.seed if args.seed is not None else SEED
 
     rows = load_rows()

@@ -53,7 +53,7 @@ def grouped_folds(configs, n_folds, seed):
     folds = defaultdict(list)
     for k in sorted({c[0] for c in configs}):
         members = sorted(c[1] for c in configs if c[0] == k)
-        rng_order = sorted(members, key=lambda s: (hash((seed, s)) & 0xFFFFFFFF))
+        rng_order = SP.stable_order(members, seed)
         for i, cfg in enumerate(rng_order):
             folds[i % n_folds].append(cfg)
     return {i: sorted(v) for i, v in folds.items()}

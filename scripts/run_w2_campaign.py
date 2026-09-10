@@ -25,6 +25,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from nnwzw.levelrank import cli  # noqa: E402
+from nnwzw.realdata import splits as SP  # noqa: E402
 from nnwzw.realdata import w2_theory as W  # noqa: E402
 
 STAGE = ROOT / "external_data" / "staging" / "iftikhar2018"
@@ -191,6 +192,8 @@ def main(argv=None) -> int:
                               "campaigns/wzw_realdata_benchmark_v1/w2", seeded=True)
     args = parser.parse_args(argv)
     started = cli.announce(args, "W2 (theory frozen at gate W2-T0)")
+    if cli.guard_output(args, "summary_marker_absent.json"):
+        return 0
     seed = args.seed if args.seed is not None else SEED
 
     rows, ladder = load_fig6()
@@ -202,11 +205,9 @@ def main(argv=None) -> int:
     warm = [r for r in rows if r["T_mK"] >= T_CUT_mK]
     cold = [r for r in rows if r["T_mK"] < T_CUT_mK]
 
-    # Stable digest, NOT Python's hash(): str hashing is salted per process
-    # (PYTHONHASHSEED), which would make the fold assignment differ on every run.
-    def stable_key(c):
-        return hashlib.sha256(f"{seed}:{c}".encode()).hexdigest()
-    order = sorted(cfgs, key=stable_key)
+    # Shared deterministic helper: Python's hash() on str is salted per process
+    # (PYTHONHASHSEED), which would redraw the folds on every run.
+    order = SP.stable_order(cfgs, seed)
     fold_of = {c: i % N_FOLDS for i, c in enumerate(order)}
 
     results, ylog = [], []

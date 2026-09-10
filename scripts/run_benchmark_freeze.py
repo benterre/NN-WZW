@@ -37,6 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from nnwzw.levelrank import cli  # noqa: E402
+from nnwzw.realdata import splits as SP  # noqa: E402
 from nnwzw.realdata import iftikhar2018 as I  # noqa: E402
 
 CAMP = ROOT / "campaigns" / "wzw_realdata_benchmark_v1"
@@ -104,8 +105,7 @@ def grouped_folds(cfgs_by_arm, n_folds, seed):
     """Deterministic, stratified by arm so every fold holds out both."""
     folds = defaultdict(list)
     for arm in sorted(cfgs_by_arm):
-        members = sorted(cfgs_by_arm[arm],
-                         key=lambda s: (hash((seed, s)) & 0xFFFFFFFF))
+        members = SP.stable_order(cfgs_by_arm[arm], seed)
         for i, cfg in enumerate(members):
             folds[i % n_folds].append(cfg)
     return {i: sorted(v) for i, v in folds.items()}

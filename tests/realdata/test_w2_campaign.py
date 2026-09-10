@@ -188,6 +188,8 @@ def test_fold_assignment_is_deterministic_across_processes():
     it for fold assignment makes a campaign unreproducible run to run.  W2 uses
     a stable digest instead; this pins that."""
     src = (ROOT / "scripts" / "run_w2_campaign.py").read_text()
-    assert "hashlib.sha256" in src
     assert "hash((seed" not in src
-    assert "salted per process" in src
+    # R0 moved the digest into the shared helper; W2 now routes through it
+    assert "SP.stable_order" in src
+    helper = (ROOT / "nnwzw" / "realdata" / "splits.py").read_text()
+    assert "hashlib.sha256" in helper and "salted per process" in helper
