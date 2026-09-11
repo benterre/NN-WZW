@@ -1,0 +1,72 @@
+{
+  "question": "at fixed primitive budget 2NK = 24, do semantic distances vanish only on the certified level-rank edges?",
+  "tolerance": 1e-10,
+  "tolerance_declared_before_results": true,
+  "dual_edges": [
+    {
+      "edge": "SU(2)_6|SU(6)_2",
+      "D_sem": 5.571469657136537e-16,
+      "vanishes": true
+    },
+    {
+      "edge": "SU(3)_4|SU(4)_3",
+      "D_sem": 2.848667026880464e-17,
+      "vanishes": true
+    }
+  ],
+  "nondual_edges": [
+    {
+      "edge": "SU(2)_6|SU(3)_4",
+      "D_sem": 0.19725092839933245,
+      "nonzero": true
+    },
+    {
+      "edge": "SU(2)_6|SU(4)_3",
+      "D_sem": 0.19725092839933245,
+      "nonzero": true
+    },
+    {
+      "edge": "SU(6)_2|SU(3)_4",
+      "D_sem": 0.19725092839933234,
+      "nonzero": true
+    },
+    {
+      "edge": "SU(6)_2|SU(4)_3",
+      "D_sem": 0.19725092839933234,
+      "nonzero": true
+    }
+  ],
+  "max_dual_D_sem": 5.571469657136537e-16,
+  "min_nondual_D_sem": 0.19725092839933234,
+  "Delta_budget": 0.19725092839933178,
+  "condition_1_duals_vanish": true,
+  "condition_2_nonduals_positive": true,
+  "condition_3_Delta_positive": true,
+  "verdict": "EQUAL_BUDGET_SEPARATION_PASS",
+  "local_inequivalence": [
+    {
+      "edge": "SU(2)_6|SU(6)_2",
+      "screening_rank_a": 1,
+      "screening_rank_b": 5,
+      "ranks_match_predeclared": true,
+      "E_LR_descriptive": 0.8660254037844388,
+      "D_screening_full": 0.8660254037844388,
+      "D_screening_shape": 4.0,
+      "locally_inequivalent": true,
+      "semantic_distance": 5.571469657136537e-16
+    },
+    {
+      "edge": "SU(3)_4|SU(4)_3",
+      "screening_rank_a": 2,
+      "screening_rank_b": 3,
+      "ranks_match_predeclared": true,
+      "E_LR_descriptive": 0.20203050891044225,
+      "D_screening_full": 0.20203050891044225,
+      "D_screening_shape": 0.75,
+      "locally_inequivalent": true,
+      "semantic_distance": 2.848667026880464e-17
+    }
+  ],
+  "all_dual_edges_locally_separated": true,
+  "note": "dual edges are NOT required to be locally farther apart than non-dual controls; that is not a prediction of level-rank duality"
+}

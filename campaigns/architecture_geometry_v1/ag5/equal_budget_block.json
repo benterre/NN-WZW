@@ -1,0 +1,481 @@
+{
+  "block": "B12",
+  "declared_before_distances": true,
+  "members": [
+    "SU(2)_6",
+    "SU(6)_2",
+    "SU(3)_4",
+    "SU(4)_3"
+  ],
+  "primitive_budgets": {
+    "SU(2)_6": 24,
+    "SU(6)_2": 24,
+    "SU(3)_4": 24,
+    "SU(4)_3": 24
+  },
+  "expected_budget": 24,
+  "all_equal_expected_budget": true,
+  "n_edges": 6,
+  "predeclared_dual_edges": [
+    "SU(2)_6|SU(6)_2",
+    "SU(3)_4|SU(4)_3"
+  ],
+  "predeclared_nondual_controls": [
+    "SU(2)_6|SU(3)_4",
+    "SU(2)_6|SU(4)_3",
+    "SU(6)_2|SU(3)_4",
+    "SU(6)_2|SU(4)_3"
+  ],
+  "semantic_tolerance": 1e-10,
+  "tolerance_source": "the value already used by the frozen AG4 test suite",
+  "new_theories": [
+    "SU(2)_6",
+    "SU(6)_2"
+  ],
+  "expected_screening_ranks": {
+    "SU(2)_6": 1,
+    "SU(6)_2": 5,
+    "SU(3)_4": 2,
+    "SU(4)_3": 3
+  },
+  "new_theory_verification": {
+    "SU(2)_6": {
+      "theory": "SU(2)_6",
+      "N": 2,
+      "K": 6,
+      "modular_backend": {
+        "n_primaries": 7,
+        "s_unitary": true,
+        "s_symmetric": true,
+        "probability_rows_sum_to_one": true,
+        "max_row_sum_deviation": 5.551115123125783e-16,
+        "nonnegative": true,
+        "phase_invariant": true,
+        "phase_invariance_max_deviation": 1.1102230246251565e-16
+      },
+      "simple_current_orbits": {
+        "Q": 4,
+        "orbit_sizes": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "orbits": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3
+          ]
+        ],
+        "simple_current_order": 2,
+        "has_fixed_point": true,
+        "action_is_free": false,
+        "orbit_rows_sum_to_one": true,
+        "max_orbit_row_deviation": 2.220446049250313e-16
+      },
+      "quantum_dimensions": {
+        "d": [
+          1.0,
+          1.8477590650225735,
+          2.414213562373095,
+          2.613125929752753,
+          2.414213562373095,
+          1.8477590650225737,
+          1.0000000000000002
+        ],
+        "matches_backend_qdim": true,
+        "max_deviation_from_backend": 0.0,
+        "total_quantum_dimension_squared": 27.313708498984763,
+        "d_0_is_one": true
+      },
+      "orbit_quantum_dimension": {
+        "orbit_qdim_total": [
+          2.0,
+          3.695518130045147,
+          4.82842712474619,
+          2.613125929752753
+        ],
+        "orbit_qdim_share": [
+          0.1522409349774265,
+          0.281304567672052,
+          0.36754212997086355,
+          0.19891236737965803
+        ],
+        "orbit_sizes": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      "semantic_geometry": {
+        "p_orbit": [
+          [
+            0.07322330470336294,
+            0.25000000000000006,
+            0.42677669529663675,
+            0.25
+          ],
+          [
+            0.25,
+            0.5,
+            0.2500000000000001,
+            1.8746997283273217e-32
+          ],
+          [
+            0.42677669529663675,
+            0.2500000000000001,
+            0.07322330470336323,
+            0.25
+          ],
+          [
+            0.5,
+            3.7493994566546435e-32,
+            0.5,
+            1.4997597826618576e-32
+          ]
+        ],
+        "d_intrinsic": [
+          [
+            0.0,
+            0.42954259759782015,
+            0.38268343236508967,
+            0.5888280882921701
+          ],
+          [
+            0.42954259759782015,
+            0.0,
+            0.42954259759782,
+            0.5411961001461969
+          ],
+          [
+            0.38268343236508967,
+            0.42954259759782,
+            0.0,
+            0.58882808829217
+          ],
+          [
+            0.5888280882921701,
+            0.5411961001461969,
+            0.58882808829217,
+            0.0
+          ]
+        ],
+        "measure_orbit_size": [
+          0.2857142857142857,
+          0.2857142857142857,
+          0.2857142857142857,
+          0.14285714285714285
+        ]
+      },
+      "screening_geometry": {
+        "rank": 1,
+        "denominator": 8.0,
+        "full_spectrum": [
+          0.24999999999999994
+        ],
+        "shape_spectrum": [
+          1.0
+        ],
+        "scale_trace": 0.24999999999999994,
+        "rank_matches_N_minus_1": true,
+        "rank_matches_predeclared": true
+      },
+      "primitive_channels": 24
+    },
+    "SU(6)_2": {
+      "theory": "SU(6)_2",
+      "N": 6,
+      "K": 2,
+      "modular_backend": {
+        "n_primaries": 21,
+        "s_unitary": true,
+        "s_symmetric": true,
+        "probability_rows_sum_to_one": true,
+        "max_row_sum_deviation": 3.774758283725532e-15,
+        "nonnegative": true,
+        "phase_invariant": true,
+        "phase_invariance_max_deviation": 6.938893903907228e-17
+      },
+      "simple_current_orbits": {
+        "Q": 4,
+        "orbit_sizes": [
+          6,
+          6,
+          6,
+          3
+        ],
+        "orbits": [
+          [
+            0,
+            3,
+            8,
+            14,
+            18,
+            20
+          ],
+          [
+            1,
+            5,
+            11,
+            16,
+            19,
+            9
+          ],
+          [
+            2,
+            7,
+            13,
+            17,
+            6,
+            12
+          ],
+          [
+            4,
+            10,
+            15
+          ]
+        ],
+        "simple_current_order": 6,
+        "has_fixed_point": true,
+        "action_is_free": false,
+        "orbit_rows_sum_to_one": true,
+        "max_orbit_row_deviation": 1.7763568394002505e-15
+      },
+      "quantum_dimensions": {
+        "d": [
+          1.0,
+          1.8477590650225741,
+          2.4142135623730976,
+          1.0,
+          2.6131259297527474,
+          1.8477590650225741,
+          2.414213562373097,
+          2.4142135623730976,
+          1.0000000000000009,
+          1.8477590650225724,
+          2.6131259297527474,
+          1.847759065022573,
+          2.4142135623730985,
+          2.414213562373096,
+          1.000000000000002,
+          2.6131259297527474,
+          1.8477590650225713,
+          2.414213562373093,
+          0.9999999999999999,
+          1.8477590650225724,
+          1.0000000000000002
+        ],
+        "matches_backend_qdim": true,
+        "max_deviation_from_backend": 8.43769498715119e-15,
+        "total_quantum_dimension_squared": 81.94112549695424,
+        "d_0_is_one": true
+      },
+      "orbit_quantum_dimension": {
+        "orbit_qdim_total": [
+          6.000000000000003,
+          11.086554390135438,
+          14.485281374238578,
+          7.839377789258242
+        ],
+        "orbit_qdim_share": [
+          0.1522409349774266,
+          0.281304567672052,
+          0.36754212997086383,
+          0.19891236737965762
+        ],
+        "orbit_sizes": [
+          6,
+          6,
+          6,
+          3
+        ]
+      },
+      "semantic_geometry": {
+        "p_orbit": [
+          [
+            0.07322330470336334,
+            0.25000000000000033,
+            0.42677669529663836,
+            0.24999999999999958
+          ],
+          [
+            0.25000000000000044,
+            0.49999999999999933,
+            0.2500000000000005,
+            4.1843577643619396e-32
+          ],
+          [
+            0.4267766952966383,
+            0.2500000000000004,
+            0.07322330470336326,
+            0.24999999999999967
+          ],
+          [
+            0.49999999999999917,
+            9.54333564973942e-32,
+            0.4999999999999995,
+            1.2710539444789342e-31
+          ]
+        ],
+        "d_intrinsic": [
+          [
+            0.0,
+            0.42954259759781965,
+            0.38268343236509056,
+            0.5888280882921693
+          ],
+          [
+            0.42954259759781965,
+            0.0,
+            0.42954259759781976,
+            0.541196100146196
+          ],
+          [
+            0.38268343236509056,
+            0.42954259759781976,
+            0.0,
+            0.5888280882921696
+          ],
+          [
+            0.5888280882921693,
+            0.541196100146196,
+            0.5888280882921696,
+            0.0
+          ]
+        ],
+        "measure_orbit_size": [
+          0.2857142857142857,
+          0.2857142857142857,
+          0.2857142857142857,
+          0.14285714285714285
+        ]
+      },
+      "screening_geometry": {
+        "rank": 5,
+        "denominator": 7.999999999999997,
+        "full_spectrum": [
+          0.4665063509461096,
+          0.3749999999999997,
+          0.24999999999999994,
+          0.125,
+          0.03349364905389034
+        ],
+        "shape_spectrum": [
+          0.37320508075688774,
+          0.2999999999999998,
+          0.19999999999999998,
+          0.10000000000000002,
+          0.026794919243112274
+        ],
+        "scale_trace": 1.2499999999999998,
+        "rank_matches_N_minus_1": true,
+        "rank_matches_predeclared": true
+      },
+      "primitive_channels": 24
+    }
+  },
+  "new_bridge": {
+    "pair": "SU(2)_6 <-> SU(6)_2",
+    "Q": 4,
+    "theta": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "theta_intertwines_orbit_fusion": true,
+    "theta_source": "backend transpose canonicalisation of the weights",
+    "theta_inferred_from_semantic_distance": false,
+    "orbit_sizes_left": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "orbit_sizes_right": [
+      3,
+      6,
+      6,
+      6
+    ],
+    "simple_current_free_left": false,
+    "simple_current_free_right": false,
+    "max_rounding_residual": 6.702971511174383e-15,
+    "local_primaries_left": 7,
+    "local_primaries_right": 21
+  },
+  "neural_primary_certification": {
+    "SU(2)_6": {
+      "final_label": "SUN_NEURAL_PRIMARY_SECTOR_CERTIFIED",
+      "n_weights_tested": 7,
+      "n_primary_readouts_implemented": 7,
+      "max_highest_weight_residual": 0.0,
+      "max_current_primary_residual": 1.4078222252940532e-14,
+      "max_representation_commutator_residual": 8.702335715267317e-15,
+      "max_conformal_weight_residual": 7.105427357601002e-15,
+      "simple_current_primary_action_status": "PASS",
+      "negative_controls_status": "PASS_NEGATIVE_CONTROL"
+    },
+    "SU(6)_2": {
+      "final_label": "SUN_NEURAL_PRIMARY_SECTOR_CERTIFIED",
+      "n_weights_tested": 21,
+      "n_primary_readouts_implemented": 21,
+      "max_highest_weight_residual": 0.0,
+      "max_current_primary_residual": 1.2826053288440127e-14,
+      "max_representation_commutator_residual": 4.970282776124983e-15,
+      "max_conformal_weight_residual": 5.803507243336549e-14,
+      "simple_current_primary_action_status": "PASS",
+      "negative_controls_status": "PASS_NEGATIVE_CONTROL"
+    },
+    "frozen_THEORIES_list": [
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "new_theories_in_frozen_list": false,
+    "generic_constructor_used": "_certify_theory(N, K)",
+    "new_assumptions_introduced": false,
+    "frozen_backend_csvs_rewritten": false
+  }
+}
