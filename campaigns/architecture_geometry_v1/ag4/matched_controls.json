@@ -1,0 +1,399 @@
+{
+  "bridge_scramble": {
+    "statement": "certified Theta should not be beaten by any non-automorphism scramble on held-out modular semantic geometry",
+    "per_pair": {
+      "SU(2)_3 <-> SU(3)_2": {
+        "modular_probability": {
+          "theta_rank": 1,
+          "n_candidates": 2,
+          "no_scramble_better": true,
+          "n_scrambles": 0,
+          "n_scrambles_tied": 0,
+          "vacuous": true
+        },
+        "quantum_dimension": {
+          "theta_rank": 1,
+          "n_candidates": 2,
+          "no_scramble_better": true,
+          "n_scrambles": 0,
+          "n_scrambles_tied": 0,
+          "vacuous": true
+        },
+        "intrinsic_distance": {
+          "theta_rank": 1,
+          "n_candidates": 2,
+          "no_scramble_better": true,
+          "n_scrambles": 0,
+          "n_scrambles_tied": 0,
+          "vacuous": true
+        }
+      },
+      "SU(2)_4 <-> SU(4)_2": {
+        "modular_probability": {
+          "theta_rank": 1,
+          "n_candidates": 6,
+          "no_scramble_better": true,
+          "n_scrambles": 5,
+          "n_scrambles_tied": 0,
+          "vacuous": false
+        },
+        "quantum_dimension": {
+          "theta_rank": 1,
+          "n_candidates": 6,
+          "no_scramble_better": true,
+          "n_scrambles": 5,
+          "n_scrambles_tied": 1,
+          "vacuous": false
+        },
+        "intrinsic_distance": {
+          "theta_rank": 1,
+          "n_candidates": 6,
+          "no_scramble_better": true,
+          "n_scrambles": 5,
+          "n_scrambles_tied": 0,
+          "vacuous": false
+        }
+      },
+      "SU(2)_5 <-> SU(5)_2": {
+        "modular_probability": {
+          "theta_rank": 1,
+          "n_candidates": 6,
+          "no_scramble_better": true,
+          "n_scrambles": 5,
+          "n_scrambles_tied": 0,
+          "vacuous": false
+        },
+        "quantum_dimension": {
+          "theta_rank": 1,
+          "n_candidates": 6,
+          "no_scramble_better": true,
+          "n_scrambles": 5,
+          "n_scrambles_tied": 0,
+          "vacuous": false
+        },
+        "intrinsic_distance": {
+          "theta_rank": 1,
+          "n_candidates": 6,
+          "no_scramble_better": true,
+          "n_scrambles": 5,
+          "n_scrambles_tied": 5,
+          "vacuous": false
+        }
+      },
+      "SU(3)_4 <-> SU(4)_3": {
+        "modular_probability": {
+          "theta_rank": 1,
+          "n_candidates": 120,
+          "no_scramble_better": true,
+          "n_scrambles": 118,
+          "n_scrambles_tied": 2,
+          "vacuous": false
+        },
+        "quantum_dimension": {
+          "theta_rank": 1,
+          "n_candidates": 120,
+          "no_scramble_better": true,
+          "n_scrambles": 118,
+          "n_scrambles_tied": 2,
+          "vacuous": false
+        },
+        "intrinsic_distance": {
+          "theta_rank": 1,
+          "n_candidates": 120,
+          "no_scramble_better": true,
+          "n_scrambles": 118,
+          "n_scrambles_tied": 12,
+          "vacuous": false
+        }
+      }
+    },
+    "status": "PASS"
+  },
+  "pair_label_permutation_full": {
+    "statement": "exact enumeration of all C(28,4) four-edge subsets; descriptive only -- edges share theories, so these are not independent draws and no iid p-value is claimed",
+    "observed_mean_C_rank": 0.5277777777777778,
+    "n_subsets": 20475,
+    "n_subsets_at_least_as_extreme": 51,
+    "exact_percentile": 0.9975091575091575,
+    "subset_mean": -8.32870606019165e-18,
+    "subset_max": 0.6574074074074073,
+    "observed_is_maximum": false,
+    "iid_significance_claimed": false
+  },
+  "pair_label_permutation_shape": {
+    "statement": "exact enumeration of all C(28,4) four-edge subsets; descriptive only -- edges share theories, so these are not independent draws and no iid p-value is claimed",
+    "observed_mean_C_rank": 0.6018518518518519,
+    "n_subsets": 20475,
+    "n_subsets_at_least_as_extreme": 22,
+    "exact_percentile": 0.998925518925519,
+    "subset_mean": -1.3881176766986084e-17,
+    "subset_max": 0.6944444444444444,
+    "observed_is_maximum": false,
+    "iid_significance_claimed": false
+  },
+  "rank_difference_match_full": {
+    "statement": "compare certified edges with controls at equal screening-rank difference",
+    "strata": {
+      "|drank|=0": {
+        "stratum": "|screening rank difference| = 0",
+        "n_pairs": 5,
+        "n_dual": 0,
+        "n_control": 5,
+        "dual_mean_C_rank": null,
+        "control_mean_C_rank": -0.4888888888888888,
+        "dual_min_C_rank": null,
+        "control_max_C_rank": -0.20370370370370372,
+        "separated": false,
+        "controls_exist": true
+      },
+      "|drank|=1": {
+        "stratum": "|screening rank difference| = 1",
+        "n_pairs": 12,
+        "n_dual": 2,
+        "n_control": 10,
+        "dual_mean_C_rank": 0.3333333333333333,
+        "control_mean_C_rank": -0.18333333333333335,
+        "dual_min_C_rank": 0.3333333333333333,
+        "control_max_C_rank": 0.20370370370370372,
+        "separated": true,
+        "controls_exist": true
+      },
+      "|drank|=2": {
+        "stratum": "|screening rank difference| = 2",
+        "n_pairs": 8,
+        "n_dual": 1,
+        "n_control": 7,
+        "dual_mean_C_rank": 0.6296296296296295,
+        "control_mean_C_rank": 0.21164021164021166,
+        "dual_min_C_rank": 0.6296296296296295,
+        "control_max_C_rank": 0.6111111111111112,
+        "separated": true,
+        "controls_exist": true
+      },
+      "|drank|=3": {
+        "stratum": "|screening rank difference| = 3",
+        "n_pairs": 3,
+        "n_dual": 1,
+        "n_control": 2,
+        "dual_mean_C_rank": 0.8148148148148148,
+        "control_mean_C_rank": 0.34259259259259256,
+        "dual_min_C_rank": 0.8148148148148148,
+        "control_max_C_rank": 0.574074074074074,
+        "separated": true,
+        "controls_exist": true
+      }
+    }
+  },
+  "N_plus_K_match_full": {
+    "statement": "compare certified edges with non-dual pairs having equal N+K",
+    "equal_N_plus_K": {
+      "stratum": "equal N+K",
+      "n_pairs": 8,
+      "n_dual": 4,
+      "n_control": 4,
+      "dual_mean_C_rank": 0.5277777777777778,
+      "control_mean_C_rank": 0.2777777777777778,
+      "dual_min_C_rank": 0.3333333333333333,
+      "control_max_C_rank": 0.462962962962963,
+      "separated": false,
+      "controls_exist": true
+    },
+    "pairs_equal_N_plus_K": [
+      "SU(2)_3|SU(3)_2  [DUAL]",
+      "SU(2)_4|SU(4)_2  [DUAL]",
+      "SU(2)_5|SU(3)_4  [control]",
+      "SU(2)_5|SU(4)_3  [control]",
+      "SU(2)_5|SU(5)_2  [DUAL]",
+      "SU(3)_4|SU(4)_3  [DUAL]",
+      "SU(3)_4|SU(5)_2  [control]",
+      "SU(4)_3|SU(5)_2  [control]"
+    ]
+  },
+  "orbit_count_match_full": {
+    "statement": "compare within semantic-sector-count strata, especially Q=3",
+    "strata": {
+      "Q=2": {
+        "stratum": "both sectors Q=2",
+        "n_pairs": 1,
+        "n_dual": 1,
+        "n_control": 0,
+        "dual_mean_C_rank": 0.3333333333333333,
+        "control_mean_C_rank": null,
+        "dual_min_C_rank": 0.3333333333333333,
+        "control_max_C_rank": null,
+        "separated": false,
+        "controls_exist": false
+      },
+      "Q=3": {
+        "stratum": "both sectors Q=3",
+        "n_pairs": 6,
+        "n_dual": 2,
+        "n_control": 4,
+        "dual_mean_C_rank": 0.7222222222222221,
+        "control_mean_C_rank": -0.25925925925925924,
+        "dual_min_C_rank": 0.6296296296296295,
+        "control_max_C_rank": 0.11111111111111116,
+        "separated": true,
+        "controls_exist": true
+      },
+      "Q=5": {
+        "stratum": "both sectors Q=5",
+        "n_pairs": 1,
+        "n_dual": 1,
+        "n_control": 0,
+        "dual_mean_C_rank": 0.3333333333333333,
+        "control_mean_C_rank": null,
+        "dual_min_C_rank": 0.3333333333333333,
+        "control_max_C_rank": null,
+        "separated": false,
+        "controls_exist": false
+      }
+    }
+  },
+  "rank_difference_match_shape": {
+    "statement": "compare certified edges with controls at equal screening-rank difference",
+    "strata": {
+      "|drank|=0": {
+        "stratum": "|screening rank difference| = 0",
+        "n_pairs": 5,
+        "n_dual": 0,
+        "n_control": 5,
+        "dual_mean_C_rank": null,
+        "control_mean_C_rank": -0.5777777777777778,
+        "dual_min_C_rank": null,
+        "control_max_C_rank": -0.2962962962962963,
+        "separated": false,
+        "controls_exist": true
+      },
+      "|drank|=1": {
+        "stratum": "|screening rank difference| = 1",
+        "n_pairs": 12,
+        "n_dual": 2,
+        "n_control": 10,
+        "dual_mean_C_rank": 0.41666666666666663,
+        "control_mean_C_rank": -0.1888888888888889,
+        "dual_min_C_rank": 0.3333333333333333,
+        "control_max_C_rank": 0.33333333333333337,
+        "separated": false,
+        "controls_exist": true
+      },
+      "|drank|=2": {
+        "stratum": "|screening rank difference| = 2",
+        "n_pairs": 8,
+        "n_dual": 1,
+        "n_control": 7,
+        "dual_mean_C_rank": 0.6851851851851851,
+        "control_mean_C_rank": 0.23544973544973544,
+        "dual_min_C_rank": 0.6851851851851851,
+        "control_max_C_rank": 0.6296296296296297,
+        "separated": true,
+        "controls_exist": true
+      },
+      "|drank|=3": {
+        "stratum": "|screening rank difference| = 3",
+        "n_pairs": 3,
+        "n_dual": 1,
+        "n_control": 2,
+        "dual_mean_C_rank": 0.8888888888888888,
+        "control_mean_C_rank": 0.36111111111111105,
+        "dual_min_C_rank": 0.8888888888888888,
+        "control_max_C_rank": 0.574074074074074,
+        "separated": true,
+        "controls_exist": true
+      }
+    }
+  },
+  "N_plus_K_match_shape": {
+    "statement": "compare certified edges with non-dual pairs having equal N+K",
+    "equal_N_plus_K": {
+      "stratum": "equal N+K",
+      "n_pairs": 8,
+      "n_dual": 4,
+      "n_control": 4,
+      "dual_mean_C_rank": 0.6018518518518519,
+      "control_mean_C_rank": 0.33796296296296297,
+      "dual_min_C_rank": 0.3333333333333333,
+      "control_max_C_rank": 0.6296296296296297,
+      "separated": false,
+      "controls_exist": true
+    },
+    "pairs_equal_N_plus_K": [
+      "SU(2)_3|SU(3)_2  [DUAL]",
+      "SU(2)_4|SU(4)_2  [DUAL]",
+      "SU(2)_5|SU(3)_4  [control]",
+      "SU(2)_5|SU(4)_3  [control]",
+      "SU(2)_5|SU(5)_2  [DUAL]",
+      "SU(3)_4|SU(4)_3  [DUAL]",
+      "SU(3)_4|SU(5)_2  [control]",
+      "SU(4)_3|SU(5)_2  [control]"
+    ]
+  },
+  "orbit_count_match_shape": {
+    "statement": "compare within semantic-sector-count strata, especially Q=3",
+    "strata": {
+      "Q=2": {
+        "stratum": "both sectors Q=2",
+        "n_pairs": 1,
+        "n_dual": 1,
+        "n_control": 0,
+        "dual_mean_C_rank": 0.5,
+        "control_mean_C_rank": null,
+        "dual_min_C_rank": 0.5,
+        "control_max_C_rank": null,
+        "separated": false,
+        "controls_exist": false
+      },
+      "Q=3": {
+        "stratum": "both sectors Q=3",
+        "n_pairs": 6,
+        "n_dual": 2,
+        "n_control": 4,
+        "dual_mean_C_rank": 0.787037037037037,
+        "control_mean_C_rank": -0.30092592592592593,
+        "dual_min_C_rank": 0.6851851851851851,
+        "control_max_C_rank": 0.14814814814814814,
+        "separated": true,
+        "controls_exist": true
+      },
+      "Q=5": {
+        "stratum": "both sectors Q=5",
+        "n_pairs": 1,
+        "n_dual": 1,
+        "n_control": 0,
+        "dual_mean_C_rank": 0.3333333333333333,
+        "control_mean_C_rank": null,
+        "dual_min_C_rank": 0.3333333333333333,
+        "control_max_C_rank": null,
+        "separated": false,
+        "controls_exist": false
+      }
+    }
+  },
+  "primitive_budget_confound": {
+    "statement": "within this eight-theory atlas the certified level-rank pairs are EXACTLY the equal-2NK pairs, so AG4 cannot by itself disentangle duality from this structural selection property",
+    "n_equal_budget_pairs": 4,
+    "equal_budget_pairs": [
+      "SU(2)_3|SU(3)_2",
+      "SU(2)_4|SU(4)_2",
+      "SU(2)_5|SU(5)_2",
+      "SU(3)_4|SU(4)_3"
+    ],
+    "equal_budget_set_equals_certified_set": true,
+    "confound_unresolved": true
+  },
+  "matched_control_summary": {
+    "statement": "a stratum tests the hypothesis only if it holds both a certified edge and a control; uninformative strata are excluded",
+    "informative_strata": [
+      "rank_difference_match_full:|drank|=1",
+      "rank_difference_match_full:|drank|=2",
+      "rank_difference_match_full:|drank|=3",
+      "orbit_count_match_full:Q=3",
+      "N_plus_K_match_full"
+    ],
+    "n_informative": 5,
+    "strata_failing_separation": [
+      "N_plus_K_match_full"
+    ],
+    "all_informative_strata_separated": false
+  }
+}

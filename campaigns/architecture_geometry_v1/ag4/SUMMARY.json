@@ -1,0 +1,90 @@
+{
+  "campaign": "architecture_geometry_v1/ag4",
+  "head_commit": "fa77b4a3ecf27d4c7634217bc024568b538a4de1",
+  "python": "3.11.11",
+  "numpy": "1.25.2",
+  "n_pairs": 28,
+  "n_dual_edges": 4,
+  "bridge_verdict": "SEMANTIC_BRIDGE_HELDOUT_PASS",
+  "contraction_verdict": "DUALITY_CONTRACTION_MIXED",
+  "verdicts_are_independent": true,
+  "K_enters_only_through_screening_scale": {
+    "N=2": {
+      "N": 2,
+      "Ks": [
+        3,
+        4,
+        5
+      ],
+      "max_shape_deviation": 0.0,
+      "shape_is_K_independent": true,
+      "trace_times_N_plus_K": [
+        1.9999999999999996,
+        1.9999999999999996,
+        1.9999999999999996
+      ],
+      "scale_is_exactly_one_over_N_plus_K": true
+    },
+    "N=3": {
+      "N": 3,
+      "Ks": [
+        2,
+        4
+      ],
+      "max_shape_deviation": 2.7755575615628914e-17,
+      "shape_is_K_independent": true,
+      "trace_times_N_plus_K": [
+        3.999999999999999,
+        3.999999999999999
+      ],
+      "scale_is_exactly_one_over_N_plus_K": true
+    },
+    "N=4": {
+      "N": 4,
+      "Ks": [
+        2,
+        3
+      ],
+      "max_shape_deviation": 1.1102230246251565e-16,
+      "shape_is_K_independent": true,
+      "trace_times_N_plus_K": [
+        5.999999999999998,
+        5.999999999999999
+      ],
+      "scale_is_exactly_one_over_N_plus_K": true
+    }
+  },
+  "dual_C_rank_full": [
+    0.3333333333333333,
+    0.6296296296296295,
+    0.8148148148148148,
+    0.3333333333333333
+  ],
+  "dual_C_rank_shape": [
+    0.5,
+    0.6851851851851851,
+    0.8888888888888888,
+    0.3333333333333333
+  ],
+  "dual_semantic_distances": [
+    0.0,
+    1.3687748718835772e-16,
+    9.435081445006127e-17,
+    2.848667026880464e-17
+  ],
+  "control_min_semantic_distance": 0.17222918644036192,
+  "model_trained": false,
+  "controls": {
+    "bridge_scramble": "PASS",
+    "pair_label_permutation_full": "REPORTED",
+    "pair_label_permutation_shape": "REPORTED",
+    "rank_difference_match_full": "REPORTED",
+    "N_plus_K_match_full": "REPORTED",
+    "orbit_count_match_full": "REPORTED",
+    "rank_difference_match_shape": "REPORTED",
+    "N_plus_K_match_shape": "REPORTED",
+    "orbit_count_match_shape": "REPORTED",
+    "primitive_budget_confound": "REPORTED",
+    "matched_control_summary": "REPORTED"
+  }
+}
