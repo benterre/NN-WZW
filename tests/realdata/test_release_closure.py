@@ -225,19 +225,38 @@ def test_release_verifier_checks_every_required_certificate():
         assert required in names, required
 
 
+def _sha256_file(p: Path) -> str:
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
 def test_verifier_detects_a_corrupted_frozen_artifact(tmp_path):
-    """The verifier must recompute hashes, not trust the manifest."""
+    """The verifier must recompute hashes, not trust the manifest.
+
+    The verifier WRITES RELEASE_VERIFICATION.json to --out, which defaults to the
+    released campaign directory.  Every invocation here must therefore redirect
+    --out to a temporary path: without it, running the test suite silently
+    overwrote the frozen RealData v1 certification record, degrading its
+    pytest_suite detail to "skipped by flag" and rewriting head_commit.
+    """
+    frozen = CAMP / "RELEASE_VERIFICATION.json"
+    before = _sha256_file(frozen)
+    out_corrupt = tmp_path / "corrupt"; out_corrupt.mkdir()
+    out_restored = tmp_path / "restored"; out_restored.mkdir()
     victim = CAMP / "w2" / "w2_results.json"
     backup = tmp_path / "w2_results.json"
     shutil.copy2(victim, backup)
     try:
         victim.write_text(victim.read_text() + "\n")      # one byte changed
         r = subprocess.run([sys.executable, "scripts/verify_realdata_release.py",
-                            "--skip-tests"], cwd=ROOT, capture_output=True, text=True)
+                            "--skip-tests", "--out", str(out_corrupt)],
+                           cwd=ROOT, capture_output=True, text=True)
         assert "REALDATA_V1_RELEASE_FAIL" in r.stdout
         assert "frozen_artifact_hashes" in r.stdout
     finally:
         shutil.copy2(backup, victim)
     r = subprocess.run([sys.executable, "scripts/verify_realdata_release.py",
-                        "--skip-tests"], cwd=ROOT, capture_output=True, text=True)
+                        "--skip-tests", "--out", str(out_restored)],
+                       cwd=ROOT, capture_output=True, text=True)
     assert "REALDATA_V1_RELEASE_PASS" in r.stdout, "restore failed"
+    assert _sha256_file(frozen) == before, (
+        "the frozen RealData v1 certification record was modified by the test")
