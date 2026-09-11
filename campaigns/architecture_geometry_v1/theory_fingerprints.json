@@ -1,0 +1,311 @@
+{
+  "conventions": {
+    "probe_grid": "x_m = linspace(-1.0, 1.0, 16); real, deterministic, no sampling; chosen so H_eps = G.G is PSD (Schur product)",
+    "epsilon": 0.3,
+    "current_normalization": "tr(T^A T^B) = delta^{AB}/2  (certified su_generators)",
+    "lambda_grid": [
+      0.001,
+      0.001333521432163324,
+      0.0017782794100389228,
+      0.0023713737056616554,
+      0.0031622776601683794,
+      0.004216965034285823,
+      0.005623413251903491,
+      0.007498942093324558,
+      0.01,
+      0.01333521432163324,
+      0.01778279410038923,
+      0.023713737056616554,
+      0.03162277660168379,
+      0.042169650342858224,
+      0.05623413251903491,
+      0.07498942093324558,
+      0.1,
+      0.1333521432163324,
+      0.1778279410038923,
+      0.23713737056616552,
+      0.31622776601683794,
+      0.4216965034285822,
+      0.5623413251903491,
+      0.7498942093324559,
+      1.0,
+      1.333521432163324,
+      1.7782794100389228,
+      2.371373705661655,
+      3.1622776601683795,
+      4.216965034285822,
+      5.623413251903491,
+      7.498942093324558,
+      10.0,
+      13.33521432163324,
+      17.78279410038923,
+      23.71373705661655,
+      31.622776601683793,
+      42.169650342858226,
+      56.23413251903491,
+      74.98942093324558,
+      100.0
+    ],
+    "screening_convention": "G^screen_ab = (alpha_a, alpha_b)/(k + h_vee); the 1/sqrt(k+h_vee) boson normalisation is implemented in Wakimoto_claude.py"
+  },
+  "theories": {
+    "SU(2)_3": {
+      "theory": "SU(2)_3",
+      "N": 2,
+      "K": 3,
+      "primitive_channels": 12,
+      "current_dimension": 3,
+      "boson_rank": 1,
+      "positive_root_count": 1,
+      "n_integrable_primaries": 4,
+      "dual_coxeter": 1.9999999999999996,
+      "current_normalization": "tr(T^A T^B) = delta^{AB}/2  (certified su_generators)",
+      "generator_normalization_verified": {
+        "dimension": 3,
+        "kappa_is_half_identity": true,
+        "kappa_scale": 0.5,
+        "max_offdiag": 0.0
+      },
+      "probe_grid": "x_m = linspace(-1.0, 1.0, 16); real, deterministic, no sampling; chosen so H_eps = G.G is PSD (Schur product)",
+      "probe_points": 16,
+      "epsilon": 0.3,
+      "lambda_grid_size": 41,
+      "screening_count": 1,
+      "simple_current_orbits": {
+        "n_orbits": 2,
+        "orbit_sizes": [
+          2,
+          2
+        ],
+        "simple_current_order": 2
+      }
+    },
+    "SU(2)_4": {
+      "theory": "SU(2)_4",
+      "N": 2,
+      "K": 4,
+      "primitive_channels": 16,
+      "current_dimension": 3,
+      "boson_rank": 1,
+      "positive_root_count": 1,
+      "n_integrable_primaries": 5,
+      "dual_coxeter": 1.9999999999999996,
+      "current_normalization": "tr(T^A T^B) = delta^{AB}/2  (certified su_generators)",
+      "generator_normalization_verified": {
+        "dimension": 3,
+        "kappa_is_half_identity": true,
+        "kappa_scale": 0.5,
+        "max_offdiag": 0.0
+      },
+      "probe_grid": "x_m = linspace(-1.0, 1.0, 16); real, deterministic, no sampling; chosen so H_eps = G.G is PSD (Schur product)",
+      "probe_points": 16,
+      "epsilon": 0.3,
+      "lambda_grid_size": 41,
+      "screening_count": 1,
+      "simple_current_orbits": {
+        "n_orbits": 3,
+        "orbit_sizes": [
+          1,
+          2,
+          2
+        ],
+        "simple_current_order": 2
+      }
+    },
+    "SU(2)_5": {
+      "theory": "SU(2)_5",
+      "N": 2,
+      "K": 5,
+      "primitive_channels": 20,
+      "current_dimension": 3,
+      "boson_rank": 1,
+      "positive_root_count": 1,
+      "n_integrable_primaries": 6,
+      "dual_coxeter": 1.9999999999999996,
+      "current_normalization": "tr(T^A T^B) = delta^{AB}/2  (certified su_generators)",
+      "generator_normalization_verified": {
+        "dimension": 3,
+        "kappa_is_half_identity": true,
+        "kappa_scale": 0.5,
+        "max_offdiag": 0.0
+      },
+      "probe_grid": "x_m = linspace(-1.0, 1.0, 16); real, deterministic, no sampling; chosen so H_eps = G.G is PSD (Schur product)",
+      "probe_points": 16,
+      "epsilon": 0.3,
+      "lambda_grid_size": 41,
+      "screening_count": 1,
+      "simple_current_orbits": {
+        "n_orbits": 3,
+        "orbit_sizes": [
+          2,
+          2,
+          2
+        ],
+        "simple_current_order": 2
+      }
+    },
+    "SU(3)_2": {
+      "theory": "SU(3)_2",
+      "N": 3,
+      "K": 2,
+      "primitive_channels": 12,
+      "current_dimension": 8,
+      "boson_rank": 2,
+      "positive_root_count": 3,
+      "n_integrable_primaries": 6,
+      "dual_coxeter": 2.999999999999999,
+      "current_normalization": "tr(T^A T^B) = delta^{AB}/2  (certified su_generators)",
+      "generator_normalization_verified": {
+        "dimension": 8,
+        "kappa_is_half_identity": true,
+        "kappa_scale": 0.5,
+        "max_offdiag": 0.0
+      },
+      "probe_grid": "x_m = linspace(-1.0, 1.0, 16); real, deterministic, no sampling; chosen so H_eps = G.G is PSD (Schur product)",
+      "probe_points": 16,
+      "epsilon": 0.3,
+      "lambda_grid_size": 41,
+      "screening_count": 2,
+      "simple_current_orbits": {
+        "n_orbits": 2,
+        "orbit_sizes": [
+          3,
+          3
+        ],
+        "simple_current_order": 3
+      }
+    },
+    "SU(3)_4": {
+      "theory": "SU(3)_4",
+      "N": 3,
+      "K": 4,
+      "primitive_channels": 24,
+      "current_dimension": 8,
+      "boson_rank": 2,
+      "positive_root_count": 3,
+      "n_integrable_primaries": 15,
+      "dual_coxeter": 2.999999999999999,
+      "current_normalization": "tr(T^A T^B) = delta^{AB}/2  (certified su_generators)",
+      "generator_normalization_verified": {
+        "dimension": 8,
+        "kappa_is_half_identity": true,
+        "kappa_scale": 0.5,
+        "max_offdiag": 0.0
+      },
+      "probe_grid": "x_m = linspace(-1.0, 1.0, 16); real, deterministic, no sampling; chosen so H_eps = G.G is PSD (Schur product)",
+      "probe_points": 16,
+      "epsilon": 0.3,
+      "lambda_grid_size": 41,
+      "screening_count": 2,
+      "simple_current_orbits": {
+        "n_orbits": 5,
+        "orbit_sizes": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "simple_current_order": 3
+      }
+    },
+    "SU(4)_2": {
+      "theory": "SU(4)_2",
+      "N": 4,
+      "K": 2,
+      "primitive_channels": 16,
+      "current_dimension": 15,
+      "boson_rank": 3,
+      "positive_root_count": 6,
+      "n_integrable_primaries": 10,
+      "dual_coxeter": 3.9999999999999996,
+      "current_normalization": "tr(T^A T^B) = delta^{AB}/2  (certified su_generators)",
+      "generator_normalization_verified": {
+        "dimension": 15,
+        "kappa_is_half_identity": true,
+        "kappa_scale": 0.5,
+        "max_offdiag": 0.0
+      },
+      "probe_grid": "x_m = linspace(-1.0, 1.0, 16); real, deterministic, no sampling; chosen so H_eps = G.G is PSD (Schur product)",
+      "probe_points": 16,
+      "epsilon": 0.3,
+      "lambda_grid_size": 41,
+      "screening_count": 3,
+      "simple_current_orbits": {
+        "n_orbits": 3,
+        "orbit_sizes": [
+          2,
+          4,
+          4
+        ],
+        "simple_current_order": 4
+      }
+    },
+    "SU(4)_3": {
+      "theory": "SU(4)_3",
+      "N": 4,
+      "K": 3,
+      "primitive_channels": 24,
+      "current_dimension": 15,
+      "boson_rank": 3,
+      "positive_root_count": 6,
+      "n_integrable_primaries": 20,
+      "dual_coxeter": 3.9999999999999996,
+      "current_normalization": "tr(T^A T^B) = delta^{AB}/2  (certified su_generators)",
+      "generator_normalization_verified": {
+        "dimension": 15,
+        "kappa_is_half_identity": true,
+        "kappa_scale": 0.5,
+        "max_offdiag": 0.0
+      },
+      "probe_grid": "x_m = linspace(-1.0, 1.0, 16); real, deterministic, no sampling; chosen so H_eps = G.G is PSD (Schur product)",
+      "probe_points": 16,
+      "epsilon": 0.3,
+      "lambda_grid_size": 41,
+      "screening_count": 3,
+      "simple_current_orbits": {
+        "n_orbits": 5,
+        "orbit_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "simple_current_order": 4
+      }
+    },
+    "SU(5)_2": {
+      "theory": "SU(5)_2",
+      "N": 5,
+      "K": 2,
+      "primitive_channels": 20,
+      "current_dimension": 24,
+      "boson_rank": 4,
+      "positive_root_count": 10,
+      "n_integrable_primaries": 15,
+      "dual_coxeter": 4.9999999999999964,
+      "current_normalization": "tr(T^A T^B) = delta^{AB}/2  (certified su_generators)",
+      "generator_normalization_verified": {
+        "dimension": 24,
+        "kappa_is_half_identity": true,
+        "kappa_scale": 0.5,
+        "max_offdiag": 1.3877787807814457e-17
+      },
+      "probe_grid": "x_m = linspace(-1.0, 1.0, 16); real, deterministic, no sampling; chosen so H_eps = G.G is PSD (Schur product)",
+      "probe_points": 16,
+      "epsilon": 0.3,
+      "lambda_grid_size": 41,
+      "screening_count": 4,
+      "simple_current_orbits": {
+        "n_orbits": 3,
+        "orbit_sizes": [
+          5,
+          5,
+          5
+        ],
+        "simple_current_order": 5
+      }
+    }
+  }
+}

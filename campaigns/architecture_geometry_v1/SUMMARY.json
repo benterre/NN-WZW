@@ -1,0 +1,478 @@
+{
+  "campaign": "architecture_geometry_v1",
+  "head_commit": "30b30ea74d22678f4460ef851dcfc109be689972",
+  "python": "3.11.11",
+  "numpy": "1.25.2",
+  "atlas": [
+    "SU(2)_3",
+    "SU(2)_4",
+    "SU(2)_5",
+    "SU(3)_2",
+    "SU(3)_4",
+    "SU(4)_2",
+    "SU(4)_3",
+    "SU(5)_2"
+  ],
+  "certified_level_rank_edges": [
+    "SU(2)_3|SU(3)_2",
+    "SU(2)_4|SU(4)_2",
+    "SU(2)_5|SU(5)_2",
+    "SU(3)_4|SU(4)_3"
+  ],
+  "n_pairs": 28,
+  "n_dual_edges": 4,
+  "gates": {
+    "AG0": "PASS",
+    "AG1": "PASS",
+    "AG2": "PASS",
+    "AG3": "PTK_COLLAPSES_TO_PRIOR"
+  },
+  "controls": {
+    "primitive_budget": {
+      "statement": "every certified level-rank pair has identical 2NK",
+      "per_edge": [
+        {
+          "pair": "SU(2)_3|SU(3)_2",
+          "budget_a": 12,
+          "budget_b": 12,
+          "equal": true
+        },
+        {
+          "pair": "SU(2)_4|SU(4)_2",
+          "budget_a": 16,
+          "budget_b": 16,
+          "equal": true
+        },
+        {
+          "pair": "SU(2)_5|SU(5)_2",
+          "budget_a": 20,
+          "budget_b": 20,
+          "equal": true
+        },
+        {
+          "pair": "SU(3)_4|SU(4)_3",
+          "budget_a": 24,
+          "budget_b": 24,
+          "equal": true
+        }
+      ],
+      "status": "PASS"
+    },
+    "current_normalization": {
+      "statement": "after J/sqrt(K) the intensive (mean-one normalised) current spectral shape is identical for EVERY pair in the atlas, for both equal and differing N; multiplicity is extensive, not intensive",
+      "max_intensive_distance_all_pairs": 1.2193909436482173e-15,
+      "max_intensive_distance_equal_N": 0.0,
+      "max_intensive_distance_differing_N": 1.2193909436482173e-15,
+      "n_pairs_equal_N": 5,
+      "n_pairs_differing_N": 23,
+      "estimator": "exact step-CDF W1; quantile matching between order statistics of differing sample sizes produces a spurious ~1e-2 residual here",
+      "status": "PASS"
+    },
+    "extensive_current": {
+      "statement": "certified level-rank pairs with N != K retain current multiplicity/rank separation in the extensive sector, and across all 28 pairs the extensive distance is non-zero exactly when the current dimensions differ",
+      "per_edge": [
+        {
+          "pair": "SU(2)_3|SU(3)_2",
+          "n_equals_k": false,
+          "current_dimension_difference": -5,
+          "rank_separated": true,
+          "extensive_distance": 1935.1771637092302
+        },
+        {
+          "pair": "SU(2)_4|SU(4)_2",
+          "n_equals_k": false,
+          "current_dimension_difference": -12,
+          "rank_separated": true,
+          "extensive_distance": 4644.425192902152
+        },
+        {
+          "pair": "SU(2)_5|SU(5)_2",
+          "n_equals_k": false,
+          "current_dimension_difference": -21,
+          "rank_separated": true,
+          "extensive_distance": 8127.744087578766
+        },
+        {
+          "pair": "SU(3)_4|SU(4)_3",
+          "n_equals_k": false,
+          "current_dimension_difference": -7,
+          "rank_separated": true,
+          "extensive_distance": 2709.248029192923
+        }
+      ],
+      "extensive_nonzero_iff_dimension_differs": true,
+      "status": "PASS"
+    },
+    "screening": {
+      "statement": "for N != K the dual partners share the denominator N+K but differ in screening rank and spectrum",
+      "per_edge": [
+        {
+          "pair": "SU(2)_3|SU(3)_2",
+          "rank_a": 1,
+          "rank_b": 2,
+          "denominator_a": 5.0,
+          "denominator_b": 4.999999999999999,
+          "same_denominator": true,
+          "ranks_differ": true
+        },
+        {
+          "pair": "SU(2)_4|SU(4)_2",
+          "rank_a": 1,
+          "rank_b": 3,
+          "denominator_a": 6.0,
+          "denominator_b": 6.0,
+          "same_denominator": true,
+          "ranks_differ": true
+        },
+        {
+          "pair": "SU(2)_5|SU(5)_2",
+          "rank_a": 1,
+          "rank_b": 4,
+          "denominator_a": 7.0,
+          "denominator_b": 6.9999999999999964,
+          "same_denominator": true,
+          "ranks_differ": true
+        },
+        {
+          "pair": "SU(3)_4|SU(4)_3",
+          "rank_a": 2,
+          "rank_b": 3,
+          "denominator_a": 6.999999999999999,
+          "denominator_b": 7.0,
+          "same_denominator": true,
+          "ranks_differ": true
+        }
+      ],
+      "status": "PASS"
+    },
+    "basis_invariance": {
+      "statement": "declared invariants are unchanged by channel permutation, current generator permutation, unitary generator basis change, simple-root permutation, and global current rescaling followed by renormalization",
+      "checks": [
+        {
+          "theory": "SU(2)_3",
+          "transform": "perm_primitive_channels",
+          "max_spectral_deviation": 4.263256414560601e-14,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_3",
+          "transform": "perm_current_generators",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_3",
+          "transform": "unitary_generator_basis",
+          "max_spectral_deviation": 8.526512829121202e-14,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_3",
+          "transform": "global_normalization_then_renormalize",
+          "max_spectral_deviation": 5.551115123125783e-17,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_3",
+          "transform": "perm_simple_roots",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_4",
+          "transform": "perm_primitive_channels",
+          "max_spectral_deviation": 1.4210854715202004e-13,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_4",
+          "transform": "perm_current_generators",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_4",
+          "transform": "unitary_generator_basis",
+          "max_spectral_deviation": 1.7053025658242404e-13,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_4",
+          "transform": "global_normalization_then_renormalize",
+          "max_spectral_deviation": 9.71445146547012e-17,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_4",
+          "transform": "perm_simple_roots",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_5",
+          "transform": "perm_primitive_channels",
+          "max_spectral_deviation": 5.684341886080802e-14,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_5",
+          "transform": "perm_current_generators",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_5",
+          "transform": "unitary_generator_basis",
+          "max_spectral_deviation": 1.1368683772161603e-13,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_5",
+          "transform": "global_normalization_then_renormalize",
+          "max_spectral_deviation": 4.85722573273506e-17,
+          "invariant": true
+        },
+        {
+          "theory": "SU(2)_5",
+          "transform": "perm_simple_roots",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_2",
+          "transform": "perm_primitive_channels",
+          "max_spectral_deviation": 7.105427357601002e-14,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_2",
+          "transform": "perm_current_generators",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_2",
+          "transform": "unitary_generator_basis",
+          "max_spectral_deviation": 1.4921397450962104e-13,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_2",
+          "transform": "global_normalization_then_renormalize",
+          "max_spectral_deviation": 4.163336342344337e-17,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_2",
+          "transform": "perm_simple_roots",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_4",
+          "transform": "perm_primitive_channels",
+          "max_spectral_deviation": 1.4210854715202004e-13,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_4",
+          "transform": "perm_current_generators",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_4",
+          "transform": "unitary_generator_basis",
+          "max_spectral_deviation": 2.984279490192421e-13,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_4",
+          "transform": "global_normalization_then_renormalize",
+          "max_spectral_deviation": 4.163336342344337e-17,
+          "invariant": true
+        },
+        {
+          "theory": "SU(3)_4",
+          "transform": "perm_simple_roots",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_2",
+          "transform": "perm_primitive_channels",
+          "max_spectral_deviation": 5.684341886080802e-14,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_2",
+          "transform": "perm_current_generators",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_2",
+          "transform": "unitary_generator_basis",
+          "max_spectral_deviation": 1.8474111129762605e-13,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_2",
+          "transform": "global_normalization_then_renormalize",
+          "max_spectral_deviation": 1.3877787807814457e-17,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_2",
+          "transform": "perm_simple_roots",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_3",
+          "transform": "perm_primitive_channels",
+          "max_spectral_deviation": 4.263256414560601e-14,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_3",
+          "transform": "perm_current_generators",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_3",
+          "transform": "unitary_generator_basis",
+          "max_spectral_deviation": 2.0605739337042905e-13,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_3",
+          "transform": "global_normalization_then_renormalize",
+          "max_spectral_deviation": 1.214306433183765e-17,
+          "invariant": true
+        },
+        {
+          "theory": "SU(4)_3",
+          "transform": "perm_simple_roots",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(5)_2",
+          "transform": "perm_primitive_channels",
+          "max_spectral_deviation": 5.684341886080802e-14,
+          "invariant": true
+        },
+        {
+          "theory": "SU(5)_2",
+          "transform": "perm_current_generators",
+          "max_spectral_deviation": 0.0,
+          "invariant": true
+        },
+        {
+          "theory": "SU(5)_2",
+          "transform": "unitary_generator_basis",
+          "max_spectral_deviation": 2.1316282072803006e-13,
+          "invariant": true
+        },
+        {
+          "theory": "SU(5)_2",
+          "transform": "global_normalization_then_renormalize",
+          "max_spectral_deviation": 1.0408340855860843e-17,
+          "invariant": true
+        },
+        {
+          "theory": "SU(5)_2",
+          "transform": "perm_simple_roots",
+          "max_spectral_deviation": 2.220446049250313e-16,
+          "invariant": true
+        }
+      ],
+      "n_checks": 40,
+      "status": "PASS"
+    },
+    "exact_vs_numerical": {
+      "statement": "every closed-form expression agrees with its numerical construction",
+      "per_theory": [
+        {
+          "theory": "SU(2)_3",
+          "current_analytic_vs_constructor": 0.0,
+          "kronecker_certificate_deviation": 0.0,
+          "current_analytic_checks": true,
+          "screening_gram_is_cartan_over_N_plus_K": true,
+          "cartan_spectrum_matches_analytic": true,
+          "h_vee_equals_N": true
+        },
+        {
+          "theory": "SU(2)_4",
+          "current_analytic_vs_constructor": 0.0,
+          "kronecker_certificate_deviation": 0.0,
+          "current_analytic_checks": true,
+          "screening_gram_is_cartan_over_N_plus_K": true,
+          "cartan_spectrum_matches_analytic": true,
+          "h_vee_equals_N": true
+        },
+        {
+          "theory": "SU(2)_5",
+          "current_analytic_vs_constructor": 0.0,
+          "kronecker_certificate_deviation": 0.0,
+          "current_analytic_checks": true,
+          "screening_gram_is_cartan_over_N_plus_K": true,
+          "cartan_spectrum_matches_analytic": true,
+          "h_vee_equals_N": true
+        },
+        {
+          "theory": "SU(3)_2",
+          "current_analytic_vs_constructor": 1.7763568394002505e-15,
+          "kronecker_certificate_deviation": 0.0,
+          "current_analytic_checks": true,
+          "screening_gram_is_cartan_over_N_plus_K": true,
+          "cartan_spectrum_matches_analytic": true,
+          "h_vee_equals_N": true
+        },
+        {
+          "theory": "SU(3)_4",
+          "current_analytic_vs_constructor": 3.552713678800501e-15,
+          "kronecker_certificate_deviation": 0.0,
+          "current_analytic_checks": true,
+          "screening_gram_is_cartan_over_N_plus_K": true,
+          "cartan_spectrum_matches_analytic": true,
+          "h_vee_equals_N": true
+        },
+        {
+          "theory": "SU(4)_2",
+          "current_analytic_vs_constructor": 1.7763568394002505e-15,
+          "kronecker_certificate_deviation": 0.0,
+          "current_analytic_checks": true,
+          "screening_gram_is_cartan_over_N_plus_K": true,
+          "cartan_spectrum_matches_analytic": true,
+          "h_vee_equals_N": true
+        },
+        {
+          "theory": "SU(4)_3",
+          "current_analytic_vs_constructor": 3.552713678800501e-15,
+          "kronecker_certificate_deviation": 3.552713678800501e-15,
+          "current_analytic_checks": true,
+          "screening_gram_is_cartan_over_N_plus_K": true,
+          "cartan_spectrum_matches_analytic": true,
+          "h_vee_equals_N": true
+        },
+        {
+          "theory": "SU(5)_2",
+          "current_analytic_vs_constructor": 1.7763568394002505e-15,
+          "kronecker_certificate_deviation": 0.0,
+          "current_analytic_checks": true,
+          "screening_gram_is_cartan_over_N_plus_K": true,
+          "cartan_spectrum_matches_analytic": true,
+          "h_vee_equals_N": true
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "model_trained": false,
+  "semantic_contraction_claimed": false,
+  "composite_metric_constructed": false,
+  "note": "this pass does not claim that dual pairs are locally closest; it only shows that the metrics expose distinct layers of architecture geometry"
+}
