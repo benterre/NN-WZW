@@ -1,0 +1,58 @@
+{
+  "campaign": "architecture_geometry_v1/ml1",
+  "head_commit": "556964599ada6fd92fcb957374de66f2db463179",
+  "python": "3.11.11",
+  "numpy": "1.25.2",
+  "ml0_status": "ML0_PASS",
+  "ml1a_controls": {
+    "psd": "PASS",
+    "exact_vs_direct": "PASS",
+    "diagram_automorphism_invariance": "PASS",
+    "charge_convention": "PASS"
+  },
+  "ml1a_control_detail": {
+    "psd": {
+      "statement": "K_primary is positive semidefinite",
+      "all_psd": true,
+      "status": "PASS"
+    },
+    "exact_vs_direct": {
+      "statement": "K_primary equals the direct (lambda,mu)/(k+h_vee) construction",
+      "max_deviation": 2.6645352591003757e-15,
+      "status": "PASS"
+    },
+    "diagram_automorphism_invariance": {
+      "statement": "the kernel spectrum is invariant under the A_r Dynkin-diagram automorphism (reversal); arbitrary simple-root permutations are NOT automorphisms for r >= 3 and are not a valid control",
+      "max_spectral_deviation": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    "charge_convention": {
+      "statement": "q_lambda = lambda / sqrt(k+h_vee) with background charge Q = rho / sqrt(k+h_vee) reproduces the exact Sugawara weight h = (lambda, lambda+2rho) / (2(k+h_vee))",
+      "max_deviation": 1.7763568394002505e-15,
+      "status": "PASS"
+    }
+  },
+  "charge_convention": "q_lambda = lambda / sqrt(k + h_vee)",
+  "background_charge": "Q = rho / sqrt(k + h_vee)",
+  "kernel": "K_primary(lambda,mu) = (lambda,mu) / (k + h_vee)",
+  "stop_condition_triggered": true,
+  "stages_executed": [
+    "ML0",
+    "ML1A",
+    "ML1B"
+  ],
+  "stages_not_executed": [
+    "ML1C",
+    "ML1D",
+    "ML1E",
+    "ML1F",
+    "ML1G",
+    "ML1H"
+  ],
+  "dual_learning_verdict": "DUAL_LEARNING_GEOMETRY_NULL",
+  "local_excursion_verdict": "LOCAL_EXCURSION_ASSOCIATION_NULL",
+  "excursion_verdict_is_undefined_not_measured": true,
+  "model_trained": false,
+  "nonlinear_kernel_substituted": false,
+  "mlp_used": false
+}
