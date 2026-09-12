@@ -239,3 +239,35 @@ def test_frozen_realdata_hashes_unchanged():
            if not (ROOT / a["path"]).exists()
            or hashlib.sha256((ROOT / a["path"]).read_bytes()).hexdigest() != a["sha256"]]
     assert not bad, bad
+
+
+# ---------------------------------------------- primary-level gate diagnostic
+@pytest.mark.parametrize("n,k", ALL)
+def test_every_simple_current_invariant_target_is_kernel_blind(n, k):
+    """The general obstruction behind both ML1 failures.
+
+    For f constant on simple-current orbits,
+        sum_lambda f_lambda q_lambda = qbar sum_lambda f_lambda ,
+    using the ML1B fact that every orbit-mean charge coincides; hence the
+    centered target is exactly orthogonal to the linear-in-charge RKHS.
+    Fusion multiplicities and quantum dimensions are J-invariant, so they all
+    lie in this blind subspace.
+    """
+    theory = BK.load_backend()._load_theory(n, k)
+    q = np.array([PK.primary_charge(n, k, tuple(p)) for p in theory.parts])
+    orbits = [list(o) for o in theory.orbits]
+    rng = np.random.default_rng(3)
+    for _ in range(20):
+        f = np.zeros(len(theory.parts))
+        for o, v in zip(orbits, rng.normal(size=len(orbits))):
+            f[o] = v
+        assert np.max(np.abs((f - f.mean()) @ q)) < 1e-12
+
+
+@pytest.mark.parametrize("n,k", ALL)
+def test_quantum_dimension_is_simple_current_invariant(n, k):
+    theory = BK.load_backend()._load_theory(n, k)
+    parts = [tuple(p) for p in theory.parts]
+    d = np.array([float(theory.qdim[p]) for p in parts])
+    perm = np.array([theory.simple_current_perm[i] for i in range(len(parts))])
+    assert np.allclose(d, d[perm], atol=1e-12)
