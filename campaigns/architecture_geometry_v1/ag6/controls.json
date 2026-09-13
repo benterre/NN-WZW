@@ -1,0 +1,253 @@
+{
+  "second_order_null": {
+    "statement": "normalised covariance intensive geometry is level-blind (frozen AG1 result, recomputed)",
+    "max_intensive_distance": 1.2193909436482173e-15,
+    "status": "PASS"
+  },
+  "ptk_null": {
+    "statement": "frozen AG3 certificate Theta = 2 C_raw (analytic, cheap)",
+    "max_deviation": 0.0,
+    "status": "PASS"
+  },
+  "same_direction_odd_moment": {
+    "statement": "a single repeated adjoint direction annihilates the mixed third tensor because f^{abc} is antisymmetric",
+    "per_theory": {
+      "SU(2)_3": {
+        "same_direction_abs": 8.673617379884035e-19,
+        "mixed_direction_abs": 0.09456728436370795
+      },
+      "SU(2)_4": {
+        "same_direction_abs": 8.673617379884035e-19,
+        "mixed_direction_abs": 0.12608971248494388
+      },
+      "SU(2)_5": {
+        "same_direction_abs": 8.673617379884035e-19,
+        "mixed_direction_abs": 0.1576121406061799
+      },
+      "SU(2)_6": {
+        "same_direction_abs": 1.734723475976807e-18,
+        "mixed_direction_abs": 0.1891345687274159
+      },
+      "SU(3)_2": {
+        "same_direction_abs": 1.0842021724855044e-19,
+        "mixed_direction_abs": 0.0077789765648991135
+      },
+      "SU(3)_4": {
+        "same_direction_abs": 2.168404344971009e-19,
+        "mixed_direction_abs": 0.015557953129798227
+      },
+      "SU(4)_2": {
+        "same_direction_abs": 2.9815559743351372e-18,
+        "mixed_direction_abs": 0.01111367964490006
+      },
+      "SU(4)_3": {
+        "same_direction_abs": 3.415236843329339e-18,
+        "mixed_direction_abs": 0.016670519467350074
+      },
+      "SU(5)_2": {
+        "same_direction_abs": 6.776263578034403e-19,
+        "mixed_direction_abs": 0.02957186751360326
+      },
+      "SU(6)_2": {
+        "same_direction_abs": 3.2526065174565133e-19,
+        "mixed_direction_abs": 0.00997726116535007
+      }
+    },
+    "max_same_direction": 3.415236843329339e-18,
+    "min_mixed_direction": 0.0077789765648991135,
+    "status": "PASS"
+  },
+  "basis_invariance": {
+    "statement": "the invariant tensor norm is unchanged by orthogonal changes of the adjoint generator basis",
+    "per_theory": [
+      {
+        "theory": "SU(2)_3",
+        "max_relative_change": 7.894919286223331e-16
+      },
+      {
+        "theory": "SU(2)_4",
+        "max_relative_change": 5.921189464667499e-16
+      },
+      {
+        "theory": "SU(2)_5",
+        "max_relative_change": 7.5791225147744e-16
+      },
+      {
+        "theory": "SU(2)_6",
+        "max_relative_change": 7.894919286223331e-16
+      },
+      {
+        "theory": "SU(3)_2",
+        "max_relative_change": 5.921189464667498e-16
+      },
+      {
+        "theory": "SU(3)_4",
+        "max_relative_change": 5.921189464667498e-16
+      }
+    ],
+    "status": "PASS"
+  },
+  "generator_normalization": {
+    "statement": "perturbing the generator normalisation changes the raw tensor but the declared invariant follows the exact analytic rescaling law f -> s f",
+    "per_theory": [
+      {
+        "theory": "SU(2)_3",
+        "raw_changes": true,
+        "rescaled_matches_analytic": true
+      },
+      {
+        "theory": "SU(2)_4",
+        "raw_changes": true,
+        "rescaled_matches_analytic": true
+      },
+      {
+        "theory": "SU(2)_5",
+        "raw_changes": true,
+        "rescaled_matches_analytic": true
+      },
+      {
+        "theory": "SU(2)_6",
+        "raw_changes": true,
+        "rescaled_matches_analytic": true
+      },
+      {
+        "theory": "SU(3)_2",
+        "raw_changes": true,
+        "rescaled_matches_analytic": true
+      },
+      {
+        "theory": "SU(3)_4",
+        "raw_changes": true,
+        "rescaled_matches_analytic": true
+      }
+    ],
+    "status": "PASS"
+  },
+  "channel_scaling": {
+    "statement": "exact K^{-1/2} and K^{-1} channel scaling at fixed N",
+    "per_N": [
+      {
+        "N": 2,
+        "Ks": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "third_invariant_times_sqrtK": [
+          0.3061862178478973,
+          0.3061862178478973,
+          0.3061862178478973,
+          0.3061862178478973
+        ],
+        "third_scaling_constant": true,
+        "fourth_invariant_times_K2": [
+          0.75,
+          0.75,
+          0.7500000000000002,
+          0.75
+        ],
+        "fourth_scaling_constant": true
+      },
+      {
+        "N": 3,
+        "Ks": [
+          2,
+          4
+        ],
+        "third_invariant_times_sqrtK": [
+          0.6123724356957946,
+          0.6123724356957946
+        ],
+        "third_scaling_constant": true,
+        "fourth_invariant_times_K2": [
+          1.6875000000000002,
+          1.6875000000000002
+        ],
+        "fourth_scaling_constant": true
+      },
+      {
+        "N": 4,
+        "Ks": [
+          2,
+          3
+        ],
+        "third_invariant_times_sqrtK": [
+          0.9682458365518543,
+          0.9682458365518543
+        ],
+        "third_scaling_constant": true,
+        "fourth_invariant_times_K2": [
+          3.0000000000000004,
+          3.0000000000000004
+        ],
+        "fourth_scaling_constant": true
+      }
+    ],
+    "status": "PASS"
+  },
+  "exact_vs_monte_carlo": {
+    "statement": "MC connected moments converge to the exact tensors",
+    "checks": [
+      {
+        "theory": "SU(2)_3",
+        "order": 3,
+        "rel_max_deviation": 0.028209259594959218
+      },
+      {
+        "theory": "SU(3)_2",
+        "order": 3,
+        "rel_max_deviation": 0.03311349090776864
+      },
+      {
+        "theory": "SU(2)_3",
+        "order": 4,
+        "rel_max_deviation": 0.050395229115344255
+      },
+      {
+        "theory": "SU(3)_2",
+        "order": 4,
+        "rel_max_deviation": 0.04414491689050252
+      }
+    ],
+    "status": "PASS"
+  },
+  "no_semantic_leakage": {
+    "statement": "AG6 computation modules must not import or call fusion targets, simple-current orbit labels, semantic distances or level-rank bridge data; pair labels are attached from the frozen DUAL_EDGES constant only",
+    "banned_modules": [
+      "semantic",
+      "contraction",
+      "levelrank",
+      "backend",
+      "primary_kernel"
+    ],
+    "banned_names": [
+      "load_pair",
+      "load_backend",
+      "exact_orbit_tensor",
+      "orbit_kernel",
+      "orbit_probabilities",
+      "derive_theta",
+      "CERTIFIED_PAIRS",
+      "fusion",
+      "qdim",
+      "orbits",
+      "simple_current_perm"
+    ],
+    "ast_findings": [],
+    "dual_labels_source": "frozen DUAL_EDGES literal in this runner",
+    "status": "PASS"
+  },
+  "frozen_artifacts": {
+    "statement": "AG0-AG5, ML0/ML1 and RealData frozen artifacts unchanged",
+    "checks": {
+      "realdata_manifest_ok": true,
+      "realdata_bad": [],
+      "ag3_verdict": "PTK_COLLAPSES_TO_PRIOR",
+      "ag4_bridge": "SEMANTIC_BRIDGE_HELDOUT_PASS",
+      "ag5_budget": "PRIMITIVE_BUDGET_CONFOUND_BROKEN",
+      "ml1_stop": true
+    },
+    "status": "PASS"
+  }
+}
