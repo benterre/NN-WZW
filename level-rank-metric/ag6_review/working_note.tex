@@ -1,0 +1,156 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\title{Current correlators and stochastic representation dependence\\\large Working note: AG6 consistency review}
+\author{NN--WZW project}
+\date{14 September 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We examine the finite Gaussian quadratic-current construction supplied with AG6.
+The reduced cubic invariant is confirmed. The actual chiral double pole has
+negative level in the stated generator convention. The connected fourth tensor
+at separated Cauchy probes reduces to products of antisymmetric structure
+constants. More substantially, nonunitary similarity changes preserve every
+holomorphic current moment while changing the covariance-whitened positive
+probability law. A small auxiliary learning experiment establishes a limited,
+target-dependent use of the cubic information. None of these results certifies
+a positive-level continuum WZW neural-network ensemble.
+\end{abstract}
+
+\section{Finite construction and covariance}
+Let $T^a$ be Hermitian generators of $\mathfrak{su}(N)$ with
+$\operatorname{tr}(T^aT^b)=\delta^{ab}/2$ and
+$[T^a,T^b]=if^{abc}T^c$. There are $D=N^2-1$ generators.
+For distinct probes $z_m$, set $A_{mn}=(z_m-z_n)^{-1}$ off the diagonal and
+$A_{mm}=0$. Let $E_m$ project onto probe $m$, and define
+\begin{equation}
+B_{a,m}=T^a\otimes E_mA,\qquad
+\widehat J^a_m=K^{-1/2}\sum_{r=1}^K\eta_r^\dagger B_{a,m}\eta_r,
+\end{equation}
+where the $\eta_r$ are independent standard circular complex Gaussian vectors.
+The unnormalized current is $J=\sqrt K\,\widehat J$. Direct contractions give
+\begin{align}
+\mathbb E[\widehat J^a_m\widehat J^b_n]&=-\tfrac12\delta^{ab}A_{mn}^2,\\
+\mathbb E[\widehat J^a_m\overline{\widehat J^b_n}]&=
+\tfrac12\delta^{ab}\delta_{mn}\sum_p|A_{mp}|^2.
+\end{align}
+These are different matrices. The first has the negative bosonic affine
+double pole, contrary to the positive-level convention asserted in AG6;
+compare the standard bosonic construction in Appendix A.3.2 of
+Gaiotto and Rap\v{c}\'ak, arXiv:1703.00982.
+
+Stack real and imaginary current components into $R$, and write their Hermitian
+quadratic matrices as $H_u$. The real covariance is
+$\Sigma_{uv}=\operatorname{tr}(H_uH_v)$. At square probes
+$1,i,-1,-i$, its eigenvalues per color are
+\begin{equation}
+0,\quad 1/8,\quad 1/4,\quad 1/4,\quad 3/8,\quad 3/8,\quad 1/2,\quad 5/8.
+\end{equation}
+Thus full-field whitening is restricted to rank $7D$ in dimension $8D$.
+The particular six-dimensional mixed projections used in the experiments have
+nonsingular covariance.
+
+\section{Third and fourth connected tensors}
+Gaussian quadratic cumulants are sums over cyclic traces. For three probes,
+opposite orientations have opposite spatial factors. With
+$F=A_{12}A_{23}A_{31}$,
+\begin{equation}
+\langle J^a_1J^b_2J^c_3\rangle_c=\frac{iK}{2}f^{abc}F.
+\end{equation}
+After dividing out $F$ and normalizing the color metric, the squared color
+tensor norm per generator is
+\begin{equation}
+\widetilde I_3=\frac{2}{KD}\sum_{abc}(f^{abc})^2=\frac{2N}{K}.
+\end{equation}
+This is a reduced color statistic, not an arbitrary full real-whitened norm.
+
+For four distinct probes, put
+$p=A_{12}A_{23}A_{34}A_{41}$ and
+$r=A_{13}A_{32}A_{24}A_{41}$. The Cauchy cycle identity reduces the complete
+connected tensor to
+\begin{equation}
+Q_4^{abcd}=-\frac K2\left(p f^{abe}f^{cde}+r f^{ace}f^{bde}\right).
+\end{equation}
+The repeated index $e$ is summed. An overcomplete fit containing symmetric
+Lie tensors does not establish independent symmetric-tensor content.
+For the scalar norm used in AG6,
+\begin{equation}
+\frac{\widetilde I_4}{\widetilde I_3^2}
+=|p|^2+|r|^2+\operatorname{Re}(p\overline r).
+\end{equation}
+At the square, $p=1/4$ and $r=-1/8$, giving $3/64$.
+The tensor reduction was independently checked for $N=2,\ldots,6$ at two
+probe configurations, with error below $1.8\times10^{-16}$.
+
+\section{Mean tangent and positive-law nonuniqueness}
+Write $\eta=(x+iy)/\sqrt2$ with standard real Gaussian $x,y$ and collect these
+coordinates into $\theta$. Differentiating the quadratic outputs gives
+\begin{equation}
+\mathbb E\!\left[\sum_j\partial_{\theta_j}R_u\,
+\partial_{\theta_j}R_v\right]=2\Sigma_{uv}.
+\end{equation}
+This proves the mean tangent identity within the actual AG6 ensemble. It is
+coordinate-dependent and does not specify a trained NN's tangent dynamics.
+
+For real Fourier coefficients $t_u$, put $H(t)=\sum_ut_uH_u$. The exact
+characteristic function is
+\begin{equation}
+\varphi_K(t)=\det\left(I-iH(t)/\sqrt K\right)^{-K}.
+\end{equation}
+It describes the selected positive law, including conjugated moments.
+Replacing all $B_\alpha$ by $S^{-1}B_\alpha S$ for an invertible nonunitary
+$S$, while keeping standard Gaussian inputs, preserves every holomorphic
+trace cycle. It need not preserve the positive law.
+
+A concrete example uses three real probes $0,1,2$, orthogonal Pauli colors,
+and probe scales $(r,1,1)$. The raw holomorphic mixed cubic is unchanged.
+After complete real covariance whitening, the squared real third-tensor norm
+$V_3$ is
+\begin{equation}
+V_3(r)=\frac{6}{K d_1d_2d_3},\qquad
+(d_1,d_2,d_3)=\left(\frac5{4r^2},r^2+1,\frac{r^2}4+1\right).
+\end{equation}
+In particular, $V_3(1)=1.92/K$ and $V_3(4)=0.9035294117647059/K$.
+These different orthogonally invariant norms demonstrate representation
+dependence even after whitening. Adding probes to the original finite
+construction also changes old Hermitian variances, so arbitrary probe
+enlargements are not consistent marginals of one positive stochastic field.
+
+\section{A bounded learning consequence}
+Use the common embedded Pauli projection at square probes and whiten its
+six real outputs $R_0,\ldots,R_5$. Consider
+\begin{equation}
+g(R)=\operatorname{Im}[(R_0+iR_1)(R_2+iR_3)(R_4+iR_5)].
+\end{equation}
+Its mean and variance are
+\begin{equation}
+\mu_K=-\frac8{5\sqrt{5K}},\qquad
+v_K=4+\frac{756}{125K}+\frac{368}{125K^2}.
+\end{equation}
+The variance was cross-checked by exact enumeration of 720 Wick permutations.
+For balanced labels $Y=-1,+1$ identifying channel counts $K_0,K_1$, set
+$\Delta=\mu_{K_1}-\mu_{K_0}$ and
+$V=(v_{K_0}+v_{K_1})/2+\Delta^2/4$. The optimal intercept-plus-cubic
+squared risk is $1-\Delta^2/(4V)$; all degree-two population regressions
+have constant optimum because their class feature means agree.
+
+The exact risk reductions are $0.000305528$ for $K=2$ versus $3$ and
+$0.005976246$ for $K=1$ versus $8$. With 6000 training observations per
+class and four seeds, fitted cubic reductions on new test observations were
+$0.000103986\pm0.000184864$ and
+$0.006005542\pm0.000132537$, respectively. Errors are standard errors
+across four seeds. The trained close-pair benefit is unresolved; the wider
+comparison resolves a benefit. This is finite-prior label prediction, not
+conformal-block learning or compression.
+
+\section{Validation and scope}
+All 97 archived tests and 17 additional checks pass. Fresh covariance,
+cubic, fourth-moment, and tangent validation used 1,048,576 CPU draws.
+The full Markdown report records protocols, source hashes, block results,
+exact characteristic functions, generic-fit failures, the executed cubic
+repair, and reproduction commands. Positive affine-level consistency,
+a projectively consistent NN field measure, and a mapped conformal-block
+task remain prerequisites for a physical architecture comparison.
+\end{document}

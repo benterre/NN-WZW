@@ -1,0 +1,31 @@
+{
+  "version": "ag6-consistency-v1",
+  "scope": "Finite positive Gaussian quadratic-form diagnostic; not a positive-level WZW certification or conformal-block learning experiment",
+  "device": "CPU",
+  "points": [[1,0],[0,1],[-1,0],[0,-1]],
+  "pairs": [[2,3],[3,2]],
+  "validation_seeds": [2026091401,2026091402],
+  "blocks": 32,
+  "block_size": 8192,
+  "smoke_blocks": 4,
+  "smoke_block_size": 512,
+  "matrix_tolerance": 1e-10,
+  "mc_absolute_z_limit": 5.0,
+  "moment_estimation": "Known zero means; unbiased raw cubic projection and fourth moment minus exact covariance pairings. Independent blocks estimate standard errors; independent seeds validate. No sample centering or clipping of cross-products.",
+  "similarity_probe_scales": [1,2,0.7,1.3],
+  "extra_point": [0.3,0.4],
+  "cf_direction_seed": 777,
+  "cf_directions": 16,
+  "cf_radii": [0.5,1,1.5,2,3],
+  "cf_comparison": "Exact determinants in the archived projection convention, plus common embedded SU(2) generators",
+  "learning": {
+    "scope": "Auxiliary finite-prior discrimination only; no WZW target or dual compression claim",
+    "channel_pairs": [[2,3],[1,8]],
+    "seeds": [701,702,703,704],
+    "train_per_class": 6000,
+    "test_per_class": 20000,
+    "degrees": [1,2,3],
+    "ridge": 0.001,
+    "max_iterations": 250
+  }
+}
