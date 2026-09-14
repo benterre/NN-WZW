@@ -1,0 +1,134 @@
+{
+  "car": {
+    "n_modes": 4,
+    "fock_dimension": 16,
+    "max_anticommutator_cc": 0.0,
+    "max_deviation_cc_dagger": 0.0,
+    "car_exact": true
+  },
+  "fock_positivity": {
+    "number_operator_min_eigenvalue": 0.0,
+    "number_operator_is_psd": true,
+    "vacuum_annihilated": true,
+    "gram_min_eigenvalue": 1.0,
+    "inner_product_positive_definite": true,
+    "hilbert_space_positivity": true,
+    "classical_probability_claim": false
+  },
+  "per_theory": {
+    "SU(2)_3": {
+      "N": 2,
+      "K": 3,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 3,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    },
+    "SU(2)_4": {
+      "N": 2,
+      "K": 4,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 4,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    },
+    "SU(2)_5": {
+      "N": 2,
+      "K": 5,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 5,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    },
+    "SU(2)_6": {
+      "N": 2,
+      "K": 6,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 6,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    },
+    "SU(3)_2": {
+      "N": 3,
+      "K": 2,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 2,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    },
+    "SU(3)_4": {
+      "N": 3,
+      "K": 4,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 4,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    },
+    "SU(4)_2": {
+      "N": 4,
+      "K": 2,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 2,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    },
+    "SU(4)_3": {
+      "N": 4,
+      "K": 3,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 3,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    },
+    "SU(5)_2": {
+      "N": 5,
+      "K": 2,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 2,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    },
+    "SU(6)_2": {
+      "N": 6,
+      "K": 2,
+      "cutoff": 10,
+      "max_structure_residual_interior": 0.0,
+      "max_central_deviation": 0.0,
+      "level_realised": 2,
+      "kappa": "delta^{ab}/2",
+      "double_pole_sign": 1,
+      "simple_pole": "commutator"
+    }
+  },
+  "ope": "J_M(z) J_L(w) ~ K tr(ML)/(z-w)^2 + J_[M,L](w)/(z-w); for tr(T^aT^b)=delta^{ab}/2 this is J^a J^b ~ K delta^{ab}/2 /(z-w)^2 + i f^{abc} J^c/(z-w)",
+  "sign_origin": "the closed fermion loop contributes an extra -1 which, with the antisymmetry of 1/(z-w), makes the central term POSITIVE; commuting bilinears lack that loop sign and give -1",
+  "derived_not_inserted": true,
+  "verdict": "FERMIONIC_AFFINE_SUN_K_CERTIFIED"
+}

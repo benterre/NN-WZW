@@ -1,0 +1,92 @@
+{
+  "positivity_contrast": {
+    "chiral_kernel_is_antisymmetric": true,
+    "chiral_hermitised_min_eigenvalue": -1.920286436967152,
+    "chiral_kernel_positive_definite": false,
+    "szego_min_eigenvalue": 0.17186396793975758,
+    "szego_positive_definite": true
+  },
+  "convergence": [
+    {
+      "width": 2,
+      "max_error": 0.1720404367890278,
+      "predicted_bound": 0.21267361111111113
+    },
+    {
+      "width": 4,
+      "max_error": 0.03292961485414996,
+      "predicted_bound": 0.04070705837673611
+    },
+    {
+      "width": 8,
+      "max_error": 0.0012064209787722602,
+      "predicted_bound": 0.0014913581415183016
+    },
+    {
+      "width": 16,
+      "max_error": 1.6192851739377487e-06,
+      "predicted_bound": 2.00173419564563e-06
+    },
+    {
+      "width": 32,
+      "max_error": 2.9175388539394152e-12,
+      "predicted_bound": 3.6062458110153513e-12
+    },
+    {
+      "width": 64,
+      "max_error": 4.965068306494546e-16,
+      "predicted_bound": 1.1704507964519191e-23
+    }
+  ],
+  "car_lift": [
+    {
+      "width": 8,
+      "one_particle_gram_deviation_from_identity": 2.309724214262959e-16,
+      "features_orthonormal": true,
+      "contraction_max_error": 0.0012064209787722602,
+      "car_exact_independent_of_features": true
+    },
+    {
+      "width": 16,
+      "one_particle_gram_deviation_from_identity": 2.3678538585035285e-16,
+      "features_orthonormal": true,
+      "contraction_max_error": 1.6192851739377487e-06,
+      "car_exact_independent_of_features": true
+    },
+    {
+      "width": 32,
+      "one_particle_gram_deviation_from_identity": 2.3678538585035285e-16,
+      "features_orthonormal": true,
+      "contraction_max_error": 2.9175388539394152e-12,
+      "car_exact_independent_of_features": true
+    },
+    {
+      "width": 64,
+      "one_particle_gram_deviation_from_identity": 2.606764759542952e-16,
+      "features_orthonormal": true,
+      "contraction_max_error": 4.965068306494546e-16,
+      "car_exact_independent_of_features": true
+    }
+  ],
+  "random_features": {
+    "width": 32,
+    "n_draws": 200,
+    "mean_per_draw_error": 0.6856356997072447,
+    "ensemble_mean_error": 0.045802103334062615,
+    "single_draw_reproduces_propagator": false,
+    "only_the_average_does": true
+  },
+  "learned_isometry": {
+    "width": 32,
+    "unitary_deviation": 6.661338147750939e-16,
+    "contraction_max_error": 2.9173202479957847e-12,
+    "kernel_preserved": true
+  },
+  "verdict": "NEURAL_CAR_LIFT_CERTIFIED",
+  "neural_contribution": {
+    "deterministic_hardy_truncation": "mathematically valid one-particle CAR architecture, but a FIXED basis: the network plays no mathematical role beyond relabelling modes",
+    "random_neural_features": "each draw is a valid CAR algebra with the WRONG contraction (per-draw error 0.69 at width 32); only the ensemble average approaches the propagator, and averaging over draws is a classical average over operator algebras, not a single fermionic Fock space",
+    "learned_isometry": "the one non-vacuous role found: a parameterised isometry U on mode space preserves CAR exactly and leaves the contraction unchanged, so the network can carry genuine parameters without breaking the algebra",
+    "vacuity_warning": "with the deterministic basis alone the neural contribution IS mathematically vacuous (hard stop 5); the operator reconstruction does not depend on it"
+  }
+}

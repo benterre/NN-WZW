@@ -1,0 +1,8 @@
+{
+  "source": "nnwzw_experiments/kernels.py::finite_radial_bg_kernel",
+  "feature_map": "Phi_Lambda(z) = (z^-1, z^-2, ..., z^-(Lambda+1))",
+  "cofeature_map": "Phibar_Lambda(w) = (1, w, ..., w^Lambda)",
+  "finite_width_kernel": "K_Lambda(z,w) = sum_{n=0}^{Lambda} z^{-n-1} w^n = (1 - (w/z)^{Lambda+1})/(z-w)",
+  "identification": "this is exactly the radially ordered mode expansion of the chiral propagator truncated at mode Lambda; in half-integer labels the features are z^{-n-1/2}, the positive-mode Hardy basis",
+  "old_classical_interpretation_reused": false
+}
