@@ -1,0 +1,30 @@
+{
+  "quantities": [
+    "NK",
+    "m",
+    "L",
+    "p_train",
+    "d_grass",
+    "M_peak",
+    "ops",
+    "t_train",
+    "t_eval",
+    "t_transport"
+  ],
+  "NK": 6,
+  "ambient_L": 24,
+  "ranks": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    16
+  ],
+  "equal_2NK_CK_budget_used_as_primary": false,
+  "historical_controls_only": "equal-2NK CK and Wakimoto budgets are auxiliary historical comparisons after P0/R1",
+  "transport_cost_included": true,
+  "fock_basis_enumerated": false,
+  "algorithm": "least-squares / SVD on the ambient one-particle design matrix"
+}

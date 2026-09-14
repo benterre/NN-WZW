@@ -1,0 +1,416 @@
+{
+  "campaign": "wzw_realdata_benchmark_v1",
+  "predeclared": {
+    "T_cut_mK": 18.0,
+    "n_folds": 5,
+    "seed": 20260909,
+    "subsample_fractions": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "declared_before_any_fit": true,
+    "sample_efficiency_is_a_primary_endpoint": true,
+    "hypothesis_may_be_low_data_advantage_only": true
+  },
+  "regime_definitions": {
+    "2CK_SYMMETRIC_FIXEDPOINT_ARM": "tau_2 = 0, channels 1 and 3 symmetric; observable G_13",
+    "3CK_SYMMETRIC_FIXEDPOINT_ARM": "|tau_2 - tau_13| <= 0.0005 (source precision); observable G_123",
+    "CROSSOVER_ASYMMETRIC": "every other Fig.6 tuning; RG crossover surface"
+  },
+  "deduplication": {
+    "collisions_collapsed": 268,
+    "value_conflicts": [],
+    "temperature_ladder_K": [
+      0.007899,
+      0.009464,
+      0.012052,
+      0.018,
+      0.0289,
+      0.0401,
+      0.0551,
+      0.0754
+    ],
+    "fig6_temperature_match_rel": 0.02
+  },
+  "regime_census": {
+    "2CK_SYMMETRIC_FIXEDPOINT_ARM": {
+      "unique_measurements": 112,
+      "configurations": 14,
+      "observables": {
+        "G_13": 112
+      },
+      "temperatures_mK": [
+        7.899,
+        9.464,
+        12.052,
+        18.0,
+        28.9,
+        40.1,
+        55.1,
+        75.4
+      ],
+      "n_temperatures": 8
+    },
+    "3CK_SYMMETRIC_FIXEDPOINT_ARM": {
+      "unique_measurements": 196,
+      "configurations": 14,
+      "observables": {
+        "G_123": 112,
+        "G_13": 84
+      },
+      "temperatures_mK": [
+        7.899,
+        9.464,
+        12.052,
+        18.0,
+        28.9,
+        40.1,
+        55.1,
+        75.4
+      ],
+      "n_temperatures": 8
+    },
+    "CROSSOVER_ASYMMETRIC": {
+      "unique_measurements": 1092,
+      "configurations": 182,
+      "observables": {
+        "G_13": 1092
+      },
+      "temperatures_mK": [
+        7.899,
+        12.052,
+        18.0,
+        28.9,
+        40.1,
+        55.1
+      ],
+      "n_temperatures": 6
+    }
+  },
+  "benchmark_F": {
+    "status": "FROZEN",
+    "arms": {
+      "2CK_SYMMETRIC_FIXEDPOINT_ARM": "G_13",
+      "3CK_SYMMETRIC_FIXEDPOINT_ARM": "G_123"
+    },
+    "unique_measurements": 224,
+    "configurations": 28,
+    "configurations_per_arm": {
+      "2CK_SYMMETRIC_FIXEDPOINT_ARM": 14,
+      "3CK_SYMMETRIC_FIXEDPOINT_ARM": 14
+    },
+    "observations_per_arm": {
+      "2CK_SYMMETRIC_FIXEDPOINT_ARM": 112,
+      "3CK_SYMMETRIC_FIXEDPOINT_ARM": 112
+    },
+    "temperatures_mK": [
+      7.899,
+      9.464,
+      12.052,
+      18.0,
+      28.9,
+      40.1,
+      55.1,
+      75.4
+    ],
+    "warm_observations": 140,
+    "cold_observations": 84,
+    "primary_task": {
+      "description": "train T >= 18 mK, predict measured G at T < 18 mK",
+      "folds": [
+        {
+          "fold": 0,
+          "train_observations": 110,
+          "train_configurations": 22,
+          "test_cold_seen_config": 66,
+          "test_cold_heldout_config": 18,
+          "heldout_configurations": 6,
+          "heldout_2CK": 3,
+          "heldout_3CK": 3
+        },
+        {
+          "fold": 1,
+          "train_observations": 110,
+          "train_configurations": 22,
+          "test_cold_seen_config": 66,
+          "test_cold_heldout_config": 18,
+          "heldout_configurations": 6,
+          "heldout_2CK": 3,
+          "heldout_3CK": 3
+        },
+        {
+          "fold": 2,
+          "train_observations": 110,
+          "train_configurations": 22,
+          "test_cold_seen_config": 66,
+          "test_cold_heldout_config": 18,
+          "heldout_configurations": 6,
+          "heldout_2CK": 3,
+          "heldout_3CK": 3
+        },
+        {
+          "fold": 3,
+          "train_observations": 110,
+          "train_configurations": 22,
+          "test_cold_seen_config": 66,
+          "test_cold_heldout_config": 18,
+          "heldout_configurations": 6,
+          "heldout_2CK": 3,
+          "heldout_3CK": 3
+        },
+        {
+          "fold": 4,
+          "train_observations": 120,
+          "train_configurations": 24,
+          "test_cold_seen_config": 72,
+          "test_cold_heldout_config": 12,
+          "heldout_configurations": 4,
+          "heldout_2CK": 2,
+          "heldout_3CK": 2
+        }
+      ]
+    },
+    "secondary_task": {
+      "description": "grouped interpolation over held-out device tunings",
+      "folds": [
+        {
+          "fold": 0,
+          "train_observations": 176,
+          "test_observations": 48,
+          "train_configurations": 22,
+          "test_configurations": 6
+        },
+        {
+          "fold": 1,
+          "train_observations": 176,
+          "test_observations": 48,
+          "train_configurations": 22,
+          "test_configurations": 6
+        },
+        {
+          "fold": 2,
+          "train_observations": 176,
+          "test_observations": 48,
+          "train_configurations": 22,
+          "test_configurations": 6
+        },
+        {
+          "fold": 3,
+          "train_observations": 176,
+          "test_observations": 48,
+          "train_configurations": 22,
+          "test_configurations": 6
+        },
+        {
+          "fold": 4,
+          "train_observations": 192,
+          "test_observations": 32,
+          "train_configurations": 24,
+          "test_configurations": 4
+        }
+      ]
+    },
+    "folds": {
+      "0": [
+        "k2_tau13-0.101_tau2-0.000",
+        "k2_tau13-0.197_tau2-0.000",
+        "k2_tau13-0.854_tau2-0.000",
+        "k3_tau13-0.560_tau2-0.560",
+        "k3_tau13-0.791_tau2-0.791",
+        "k3_tau13-0.898_tau2-0.898"
+      ],
+      "1": [
+        "k2_tau13-0.824_tau2-0.000",
+        "k2_tau13-0.943_tau2-0.000",
+        "k2_tau13-0.985_tau2-0.000",
+        "k3_tau13-0.683_tau2-0.683",
+        "k3_tau13-0.738_tau2-0.738",
+        "k3_tau13-0.985_tau2-0.985"
+      ],
+      "2": [
+        "k2_tau13-0.683_tau2-0.000",
+        "k2_tau13-0.791_tau2-0.000",
+        "k2_tau13-0.898_tau2-0.000",
+        "k3_tau13-0.197_tau2-0.197",
+        "k3_tau13-0.824_tau2-0.824",
+        "k3_tau13-0.854_tau2-0.854"
+      ],
+      "3": [
+        "k2_tau13-0.485_tau2-0.000",
+        "k2_tau13-0.636_tau2-0.000",
+        "k2_tau13-0.738_tau2-0.000",
+        "k3_tau13-0.101_tau2-0.101",
+        "k3_tau13-0.636_tau2-0.636",
+        "k3_tau13-0.943_tau2-0.943"
+      ],
+      "4": [
+        "k2_tau13-0.343_tau2-0.000",
+        "k2_tau13-0.560_tau2-0.000",
+        "k3_tau13-0.343_tau2-0.343",
+        "k3_tau13-0.485_tau2-0.485"
+      ]
+    },
+    "excluded_rows": {
+      "count": 84,
+      "reason": "Fig6 reports G_13 at the symmetric 3-channel tuning, a different observable from Fig2B's G_123; kept out of the 3CK arm rather than mixed in"
+    }
+  },
+  "benchmark_X": {
+    "status": "FROZEN_NOT_TRAINED_IN_W0A",
+    "mapping": "(T, tau_13, tau_2) -> G_13",
+    "interpretation": "RG crossover surface between the 2CK and 3CK fixed points; NOT independent realisations of the symmetric SU(2)_3 fixed point",
+    "unique_measurements": 1092,
+    "configurations": 182,
+    "tau_13_levels": [
+      0.101,
+      0.197,
+      0.343,
+      0.485,
+      0.56,
+      0.636,
+      0.683,
+      0.738,
+      0.791,
+      0.824,
+      0.854,
+      0.898,
+      0.943,
+      0.985
+    ],
+    "tau_2_levels": [
+      0.101,
+      0.197,
+      0.343,
+      0.485,
+      0.56,
+      0.636,
+      0.683,
+      0.738,
+      0.791,
+      0.824,
+      0.854,
+      0.898,
+      0.943,
+      0.985
+    ],
+    "temperatures_mK": [
+      7.899,
+      12.052,
+      18.0,
+      28.9,
+      40.1,
+      55.1
+    ],
+    "grid_shape": [
+      14,
+      14,
+      6
+    ],
+    "observable": "G_13 (channel 1&3 conductance, retained even when tau_2>0)"
+  },
+  "fair_comparison_contract": {
+    "shared_experimental_inputs": [
+      "T_mK",
+      "tau_13",
+      "tau_2",
+      "k"
+    ],
+    "contract": "k is supplied to GENERIC and GLOBAL_SU2 as well as to the affine learners; no representation may win merely by having access to the integer k",
+    "representations": {
+      "GENERIC": {
+        "features": [
+          "T_mK",
+          "log T",
+          "tau_13",
+          "tau_2",
+          "k"
+        ],
+        "depends_on_k_only": [
+          "k"
+        ],
+        "depends_on_inputs": [
+          "T",
+          "tau"
+        ]
+      },
+      "GLOBAL_SU2": {
+        "description": "finite-dimensional SU(2) representation structure only; no affine level enters",
+        "features": [
+          "shared inputs",
+          "Casimir j(j+1) of the impurity spin-1/2",
+          "dim(2j+1) for the finite SU(2) irreps",
+          "Clebsch-Gordan multiplicities of spin-1/2 x spin-1/2"
+        ],
+        "depends_on_k_only": [
+          "k"
+        ],
+        "depends_on_inputs": [
+          "T",
+          "tau"
+        ],
+        "level_dependent_terms": []
+      },
+      "AFFINE_CORRECT": {
+        "description": "certified su(2)_k current-algebra data at the physical channel number (k=2 -> SU(2)_2 certified in this gate, k=3 -> SU(2)_3 already certified)",
+        "level_only_terms": [
+          "conformal weights h_j = j(j+1)/(k+2) of the integrable primaries",
+          "central charge c = 3k/(k+2)",
+          "number of integrable primaries k+1",
+          "quantum dimensions from the Kac-Peterson S matrix",
+          "fusion multiplicities N_{ij}^l of su(2)_k"
+        ],
+        "input_dependent_terms": [
+          "x = log(T / T_ref) folded against each h_j: T^{2h_j} style scaling coordinates evaluated at the measured T",
+          "tau-dependent boundary-coupling coordinate g(tau_13, tau_2) entering the same primary channels",
+          "per-primary channel weights w_j(tau) built from the fusion multiplicities contracted with the measured transmissions"
+        ],
+        "note": "the level-only terms are constants within an arm, so they cannot by themselves separate temperatures or tunings; the inductive bias lives in how the input-dependent terms are organised by the primary/fusion structure"
+      },
+      "AFFINE_WRONG_K": {
+        "description": "identical construction at the wrong level, global SU(2) preserved",
+        "swap": "k=2 <-> k=3 on the fixed-point benchmark",
+        "mandatory": true
+      },
+      "CFT_SCALING": {
+        "description": "separate future baseline for analytic predictions that explicitly use known asymptotic exponents",
+        "excluded_from_affine": true,
+        "reason": "encoding the measured low-temperature conductance exponent as a feature would test knowledge of the answer, not a representational inductive bias"
+      }
+    },
+    "downstream": {
+      "one_matched_small_architecture": true,
+      "hyperparameter_search_before_first_frozen_run": false
+    }
+  },
+  "statistical_unit": {
+    "primary_unit": "device tuning (configuration_id)",
+    "independent_units_total": 28,
+    "independent_units_per_arm": {
+      "2CK_SYMMETRIC_FIXEDPOINT_ARM": 14,
+      "3CK_SYMMETRIC_FIXEDPOINT_ARM": 14
+    },
+    "repeated_measurements": "rows at several temperatures from one tuning are repeated measurements of one unit",
+    "confidence_intervals": "configuration-level paired comparisons; never treat rows as independent samples",
+    "predeclared_paired_comparisons": [
+      "AFFINE_CORRECT vs GENERIC",
+      "AFFINE_CORRECT vs GLOBAL_SU2",
+      "AFFINE_CORRECT vs AFFINE_WRONG_K",
+      "AFFINE_CORRECT vs CFT_SCALING"
+    ]
+  },
+  "leakage_audit": {
+    "no_row_level_random_split": true,
+    "grouping_key": "configuration_id = (k, tau_13, tau_2)",
+    "each_configuration_in_exactly_one_fold": true,
+    "duplicate_measurements_collapsed": 268,
+    "duplicate_value_conflicts": 0,
+    "observable_mixing_prevented": true,
+    "excluded_symmetric_3CK_G13_rows": 84,
+    "fitted_T_kondo_excluded_from_features": true,
+    "analytic_exponent_excluded_from_AFFINE_CORRECT": true,
+    "cft_scaling_is_a_separate_baseline": true
+  },
+  "training_performed": false
+}

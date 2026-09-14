@@ -1,5 +1,10 @@
 # Level-rank architecture metrics: reports and reproducible results
 
+## Phase 2b: target directions and transported predictors
+
+The follow-up to the collaborator's Tests One and Three is complete. Read the [Phase 2b report](phase2b/REPORT.md) and [collaborator summary](phase2b/COLLABORATOR_SUMMARY.md). It distinguishes the automatic four-output rank ceiling from physical coefficient geometry, tests all frozen held-out intervals, and provides an equation-informed repair with explicit limits. All 45 regression and independent mathematical checks pass. Original Phase 1 and AG6 results remain preserved below.
+
+
 This directory contains the complete Phase 1 metric study and the subsequent AG6 consistency review. Read the AG6 review alongside the earlier report: it corrects several interpretations of the collaborator's finite current construction.
 
 ## Reports

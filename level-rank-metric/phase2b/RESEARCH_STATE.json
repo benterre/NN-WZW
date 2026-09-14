@@ -1,0 +1,27 @@
+{
+  "date": "2026-09-14",
+  "phase": "2b",
+  "status": "COMPLETED_FOR_FROZEN_BLOCK_BENCHMARK",
+  "source_commit": "06aacac470dccc1634972655402eefe86928b424",
+  "final_results": [
+    "results/main_v2",
+    "results/followup_final"
+  ],
+  "tests": 45,
+  "findings": [
+    "Four-column target gives automatic supervised rank-four ceiling",
+    "Same span can have sharply different physical coefficient and whitened kernel spectra",
+    "Quadratic features repair the two-orbit linear null; normalized Gaussian adds no distinction",
+    "Training-only polynomial and KZ-residual fits fail endpoint extrapolation",
+    "Domain-wide known-KZ constraints reach heldout error <1.8e-8 and noise amplification <1.51",
+    "M6 with cross-kernels and nonlinear transport bounds verified"
+  ],
+  "limitations": [
+    "No O9 training",
+    "No complete projector-to-block physical forward map supplied",
+    "No total-cost compression established",
+    "Known KZ equation supplied to successful repair",
+    "One fixed sector and interval; monodromy convergence unchanged"
+  ],
+  "progress_relay": "Live connection, failure/cancellation, and bounded flush verified; viewer unconfirmed"
+}

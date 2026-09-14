@@ -1,0 +1,41 @@
+{
+  "path": "external_data/derived/canonical_iftikhar2018.csv",
+  "committed": false,
+  "reason": "derived table reproduces the numerical values of the AAAS supplementary Data File S1 almost verbatim, so it is not redistributed here; regenerate with scripts/run_realdata_acquire.py",
+  "rows": 1668,
+  "sha256": "c0e42e6d5167bd6620dc6c5943e80b05bc1408fa112e18b79d8335c030d7fda7",
+  "columns": [
+    "dataset_id",
+    "figure",
+    "panel",
+    "configuration_id",
+    "regime",
+    "k",
+    "T_mK",
+    "T_K",
+    "tau1",
+    "tau2",
+    "tau3",
+    "g_label",
+    "G",
+    "uncertainty",
+    "T_kondo_K",
+    "G2_aux",
+    "G2_aux_uncertainty",
+    "source_file",
+    "source_row",
+    "source_col"
+  ],
+  "column_notes": {
+    "k": "channel count read off the measured configuration: 2 when tau_2==0, else 3",
+    "tau1/tau3": "symmetric QPC1=QPC3 transmission (tau_13 / tau_123 in the source)",
+    "tau2": "QPC2 transmission; 0 in the two-channel regime",
+    "g_label": "which conductance the row reports: G_13 (2CK) or G_123 (3CK)",
+    "G": "conductance in units of e^2/h, exactly as published",
+    "uncertainty": "published error bar where the source panel supplies one",
+    "T_kondo_K": "fitted Kondo temperature from Fig4 panel annotations; a fitted quantity, NOT to be used as an input feature",
+    "G2_aux": "channel-2 conductance, available only in the Fig6 grid",
+    "source_file/row/col": "provenance back to the published table",
+    "regime": "scientific regime of the tuning: 2CK_SYMMETRIC_FIXEDPOINT_ARM, 3CK_SYMMETRIC_FIXEDPOINT_ARM or CROSSOVER_ASYMMETRIC. Distinct from k, which is only the microscopic channel count"
+  }
+}

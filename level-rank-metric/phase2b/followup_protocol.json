@@ -1,0 +1,16 @@
+{
+  "version": "phase2b-followup-v1",
+  "main_results_sha256": "ff063380c92b11ea9210afef60a0df9cd71ca45016f48de6d1dd05cf18aa10da",
+  "reason": "Main run finds rank-four output ceiling, ill-conditioned monomial evaluation, and unstable endpoint extrapolation despite small training residuals.",
+  "unchanged": "source checkpoint, sector, pairing, original grid, five blocked train/test masks, L=24",
+  "higher_precision": "80 decimal digits; exact transformation of stored Legendre coefficients into monomials, no refitting; compare float64 cancellation and 80-digit evaluation",
+  "repair": "Fit 24 Legendre coefficients per matrix entry to training labels plus KZ residual at training x only. Multiply KZ equation by x(1-x); weight squared residual=1; no hyperparameter search. This adds exact connection information, is a benchmark-assisted baseline and not neural training or direct WZW estimation.",
+  "control": "wrong connection: flip residue_0 sign, retain residue_1; label noise independent seed20260915, relative scale1e-7, eight repetitions per side/fold",
+  "validation": "Original grid always reported. New midpoint queries x=.1025+.005*j, j=0..159, assigned to original held-out intervals; queries never enter training, features, coefficients or parameter selection. Numerical confirmation on same deterministic family, not independent CFTs.",
+  "comparisons": [
+    "ordinary unregularized L24 polynomial",
+    "KZ constrained L24 polynomial",
+    "wrong-KZ constrained L24 polynomial"
+  ],
+  "transport_sensitivity": "Actual nonlinear predictor discrepancy plus first-order pushforward of readout kernels at exact B blocks, explicitly oracle sensitivity only. Finite-difference Jacobian and second-order remainder checks."
+}
