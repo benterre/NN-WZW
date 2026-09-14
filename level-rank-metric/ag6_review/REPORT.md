@@ -129,7 +129,7 @@ Thus the complete real field has rank $7D$ in dimension $8D$. For $N=2$, this is
 
 Full whitening must be defined on this support. In contrast, AG6's particular six-dimensional mixed projection can have strictly positive covariance; its numerical whitening is valid. The correction is to specify which covariance and which space are being whitened, rather than assert universal full-rank whitening.
 
-![Fresh cubic measurements and full real covariance eigenvalues](C:/Users/benja/Documents/PhD/dCFT-NN/WZW-numerics/level-rank-metric/ag6_review/figures/moments_and_covariance.png)
+![Fresh cubic measurements and full real covariance eigenvalues](figures/moments_and_covariance.png)
 
 Left: the matched cubic coefficient defined in Section 7; bars are approximate 95% intervals from independent blocks, and red marks are exact values. Right: the full $N=2$ covariance spectrum.
 
@@ -304,7 +304,7 @@ There is a related finite-probe issue. Adding a new point $z_*$ to AG6's matrix 
 
 Old holomorphic correlators remain unchanged. For the square plus $z_*=0.3+0.4i$, the variance increments are approximately 0.769231, 1.111111, 0.270270, and 0.243902. Therefore these finite sampling prescriptions are not consistent marginals of one stochastic field as the probe set is freely enlarged. This does not invalidate a fixed finite experiment. It does prevent identifying that experiment with the original NN field evaluated on arbitrary additional data without another construction.
 
-![Representation dependence and exact projected characteristic functions](C:/Users/benja/Documents/PhD/dCFT-NN/WZW-numerics/level-rank-metric/ag6_review/figures/representation_and_laws.png)
+![Representation dependence and exact projected characteristic functions](figures/representation_and_laws.png)
 
 Left: two representations with identical holomorphic moments but different full real-whitened cubic norms. Right: exact projected characteristic-function differences for the archived comparison.
 
@@ -360,7 +360,7 @@ The trained benefit for the close pair remains unresolved at this training size.
 
 The repair changed both the feature choice and the loss, so it does not establish a same-loss superiority over the generic logistic experiment. It establishes a narrower, exactly understood consequence: a mixed cubic feature can predict the finite-prior label when population degree-two regression cannot. It remains unrelated to a claim of optimal WZW architecture or neural-network compression.
 
-![Generic polynomial fits and the symmetry-defined cubic repair](C:/Users/benja/Documents/PhD/dCFT-NN/WZW-numerics/level-rank-metric/ag6_review/figures/learning_controls.png)
+![Generic polynomial fits and the symmetry-defined cubic repair](figures/learning_controls.png)
 
 Error bars show one standard error across four independently trained runs. Red horizontal marks on the right are exact population optima. The close-pair trained gain is not resolved.
 
@@ -430,6 +430,6 @@ The first attempt to invoke pytest found it missing; that output is preserved as
 1. The supplied AG6 archive, with the hash above, is the source of all claims being examined. Code and saved output were both read; passing its tests is reported separately from the mathematical conclusions.
 2. [Gaiotto and Rapčák, *Vertex Algebras at the Corner*, arXiv:1703.00982](https://arxiv.org/pdf/1703.00982), Appendix A.3.2 and equation A.38: bosonic bilinear affine level convention. The finite-sampler sign is independently derived here.
 3. [Jacot, Gabriel and Hongler, *Neural Tangent Kernel: Convergence and Generalization in Neural Networks*, arXiv:1806.07572](https://arxiv.org/abs/1806.07572): distinction between a specified trainable network's tangent kernel and an unrelated prior-coordinate Jacobian.
-4. [Phase 1 report](C:/Users/benja/Documents/PhD/dCFT-NN/WZW-numerics/level-rank-metric/PHASE1_REPORT.md): the earlier metric catalogue and target-dependent feasibility analysis. This review qualifies its interpretation of the collaborator's finite current surrogates; it does not change the unrelated experiments or the direct compact WZW state.
+4. [Phase 1 report](../PHASE1_REPORT.md): the earlier metric catalogue and target-dependent feasibility analysis. This review qualifies its interpretation of the collaborator's finite current surrogates; it does not change the unrelated experiments or the direct compact WZW state.
 
 All other displayed identities in this review are derived from the finite Gaussian quadratic-form representation, or explicitly identified as algebraic inputs and checked independently. None of the exact characteristic-function, representation-dependence, or auxiliary learning results is claimed as a new literature theorem about the continuum WZW model.

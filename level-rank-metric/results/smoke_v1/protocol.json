@@ -1,0 +1,68 @@
+{
+  "bilinear_levels": [
+    2,
+    3,
+    4,
+    6,
+    12
+  ],
+  "bilinear_replicates": 2,
+  "bilinear_samples_per_replicate": 500,
+  "device": "CPU",
+  "kernel_spectrum": [
+    8.0,
+    0.08
+  ],
+  "noise_std": 0.05,
+  "notes": "All output norms Euclidean on real samples. RFF inputs uniform on [-1,1]^2; target cos(1.2*x0)+0.5*cos(2*x1). Annular radii log-uniform; no extra exponential regulator. RBF bandwidth fixed before results. No significance claim from toy experiments.",
+  "orbit_rbf_bandwidth": 1.0,
+  "orbit_theories": [
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "rff_radial_cutoffs": [
+    0.2,
+    4.0
+  ],
+  "rff_replicates": 2,
+  "rff_ridges": [
+    1e-06,
+    0.0001,
+    0.01,
+    1.0
+  ],
+  "rff_train_validation_test": [
+    64,
+    64,
+    512
+  ],
+  "rff_widths": [
+    16,
+    32
+  ],
+  "ridge": 0.1,
+  "scope": "Phase 1 metric demonstrations only; no WZW sampling or dual training claim",
+  "seed": 20260913
+}
