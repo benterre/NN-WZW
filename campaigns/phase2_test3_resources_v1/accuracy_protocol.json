@@ -1,0 +1,23 @@
+{
+  "thresholds": [
+    0.01,
+    0.003,
+    0.001
+  ],
+  "frozen_before_model_evaluation": true,
+  "metrics": [
+    "relative block error",
+    "amplitude error",
+    "phase-sensitive error",
+    "monodromy residual",
+    "KZ residual as validity constraint"
+  ],
+  "benchmark_error": {
+    "su2_3_kz_residual": 3.637140899570568e-08,
+    "su3_2_kz_residual": 9.965797431732426e-08
+  },
+  "thresholds_dropped": [],
+  "meaningful_reduction": 0.2,
+  "cost_match_tolerance": 0.05,
+  "statistical_unit": "complete trained model / run"
+}
