@@ -1,0 +1,90 @@
+{
+  "A4": {
+    "verdict": "POSITIVE_GAUSSIAN_BILINEAR_NO_GO",
+    "gated_by_A2": true,
+    "reason": "A2 proves the obstruction from commutativity alone, which the enlarged Gaussian class (chi = L_chi xi + M_chi conj(xi), psi = L_psi xi + M_psi conj(xi)) does not escape: every such variable still commutes, so E[chi(w) psi(z)] = E[psi(z) chi(w)] and the two orientations remain a single function",
+    "extra_contractions_analysed": {
+      "psi_psi": "forbidden by colour invariance for N >= 3 (no singlet in fundamental (x) fundamental); for N = 2 the epsilon tensor exists but the corresponding single contraction leaves a non-current bilinear and breaks affine closure",
+      "chi_chi": "same argument by conjugation"
+    },
+    "positivity_of_augmented_covariance_required": true,
+    "positivity_was_not_the_binding_constraint": true,
+    "finite_probe_search_used_only_as_falsification": true
+  },
+  "A2_gate": {
+    "verdict": "CLASSICAL_SIGN_NO_GO_PROVED",
+    "statement": "for commuting complex random fields with a bilinear current chi M psi, a single chiral cross-contraction with a first-order pole, and affine closure (commutator simple pole), the OPE signs obey sigma_k = -sigma_f^2, hence sigma_k/sigma_f^2 = -1",
+    "hypotheses": {
+      "commuting_variables": true,
+      "bilinear_current": true,
+      "single_cross_contraction_with_first_order_pole": true,
+      "affine_closure_commutator_simple_pole": true,
+      "positivity_used": false,
+      "gaussianity_used": false,
+      "locality_or_probe_assumption_used": false
+    },
+    "certified_requires_invariant": 1.0,
+    "classical_invariant": -1.0,
+    "checks": [
+      {
+        "c": "1.0",
+        "sigma_f": "(1+0j)",
+        "sigma_k": "(-1+0j)",
+        "invariant": "(-1+0j)",
+        "equals_minus_one": true
+      },
+      {
+        "c": "-1.0",
+        "sigma_f": "(-1+0j)",
+        "sigma_k": "(-1+0j)",
+        "invariant": "(-1+0j)",
+        "equals_minus_one": true
+      },
+      {
+        "c": "2.0",
+        "sigma_f": "(2+0j)",
+        "sigma_k": "(-4+0j)",
+        "invariant": "(-1+0j)",
+        "equals_minus_one": true
+      },
+      {
+        "c": "0.5",
+        "sigma_f": "(0.5+0j)",
+        "sigma_k": "(-0.25+0j)",
+        "invariant": "(-1+0j)",
+        "equals_minus_one": true
+      },
+      {
+        "c": "1j",
+        "sigma_f": "1j",
+        "sigma_k": "(1-0j)",
+        "invariant": "(-1-0j)",
+        "equals_minus_one": true
+      },
+      {
+        "c": "(-0-1j)",
+        "sigma_f": "(-0-1j)",
+        "sigma_k": "(1-0j)",
+        "invariant": "(-1-0j)",
+        "equals_minus_one": true
+      },
+      {
+        "c": "(1+1j)",
+        "sigma_f": "(1+1j)",
+        "sigma_k": "-2j",
+        "invariant": "(-1-0j)",
+        "equals_minus_one": true
+      }
+    ],
+    "psi_psi_contraction_invariants": {
+      "su(2)": 1,
+      "su(3)": 0,
+      "su(4)": 0,
+      "su(5)": 0,
+      "su(6)": 0
+    },
+    "psi_psi_forbidden_for_N_ge_3": true,
+    "su2_loophole_closed_by": "a single psi-psi contraction leaves a chi(z)chi(w) bilinear, which is not a current, so the algebra fails to close on currents",
+    "obstruction_is_commutativity_not_positivity": true
+  }
+}

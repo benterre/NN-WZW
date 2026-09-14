@@ -1,0 +1,197 @@
+{
+  "benchmark": "AUX-CUBIC-LEARN",
+  "physical_status": "NOT_WZW_PHYSICAL",
+  "why": "P0 established that this auxiliary sampler carries the opposite affine double-pole sign, is not projectively consistent, and is not identified by its holomorphic moments",
+  "permitted_claim": "a symmetry-informed cubic statistic can provide finite-sample predictive information for distinguishing the auxiliary positive priors where generic polynomial features fail to exploit the signal efficiently",
+  "forbidden_claims": [
+    "conformal-block learning",
+    "level-rank learning",
+    "WZW compression",
+    "physical current classification"
+  ],
+  "n_colour": 2,
+  "probes": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      -0.4999999999999998,
+      0.8660254037844388
+    ],
+    [
+      -0.5000000000000004,
+      -0.8660254037844384
+    ]
+  ],
+  "population_optimum": {
+    "K=1 vs K=8": {
+      "bayes_accuracy_estimate": 0.6186924999999999,
+      "overlap": 0.7626150000000004,
+      "n_per_class": 400000,
+      "standard_error": 0.0005430378560051661,
+      "closed_form": false
+    },
+    "K=2 vs K=3": {
+      "bayes_accuracy_estimate": 0.5246262499999992,
+      "overlap": 0.9507475000000016,
+      "n_per_class": 400000,
+      "standard_error": 0.0005583385485202252,
+      "closed_form": false
+    }
+  },
+  "learning_curves": {
+    "K=1 vs K=8": [
+      {
+        "n_train_per_class": 50,
+        "cubic_mean": 0.55667,
+        "cubic_std": 0.0015049813121763543,
+        "cubic_sq_mean": 0.5538875000000001,
+        "cubic_sq_std": 0.006079216643614552,
+        "generic_mean": 0.542055,
+        "generic_std": 0.010027199727491215,
+        "linear_mean": 0.49994249999999996
+      },
+      {
+        "n_train_per_class": 100,
+        "cubic_mean": 0.5574975,
+        "cubic_std": 0.0005582758054940285,
+        "cubic_sq_mean": 0.557845,
+        "cubic_sq_std": 0.000755738463358872,
+        "generic_mean": 0.5582225,
+        "generic_std": 0.00801857901220657,
+        "linear_mean": 0.4977475
+      },
+      {
+        "n_train_per_class": 200,
+        "cubic_mean": 0.55732,
+        "cubic_std": 0.0004606890220094201,
+        "cubic_sq_mean": 0.554925,
+        "cubic_sq_std": 0.003623383260158952,
+        "generic_mean": 0.582085,
+        "generic_std": 0.008767912023395299,
+        "linear_mean": 0.5034124999999999
+      },
+      {
+        "n_train_per_class": 500,
+        "cubic_mean": 0.5576375,
+        "cubic_std": 4.419417382417398e-05,
+        "cubic_sq_mean": 0.5572825,
+        "cubic_sq_std": 0.0006539901566537515,
+        "generic_mean": 0.6095499999999999,
+        "generic_std": 0.010467975717635199,
+        "linear_mean": 0.501755
+      },
+      {
+        "n_train_per_class": 1000,
+        "cubic_mean": 0.55747,
+        "cubic_std": 0.00030176563754015056,
+        "cubic_sq_mean": 0.5568525,
+        "cubic_sq_std": 0.0003919502519453367,
+        "generic_mean": 0.6453725,
+        "generic_std": 0.004188688264242142,
+        "linear_mean": 0.49975749999999997
+      },
+      {
+        "n_train_per_class": 2000,
+        "cubic_mean": 0.5576825,
+        "cubic_std": 5.1991585857729846e-05,
+        "cubic_sq_mean": 0.5572025,
+        "cubic_sq_std": 0.0003878425904926022,
+        "generic_mean": 0.667525,
+        "generic_std": 0.0024872016152696417,
+        "linear_mean": 0.5023325000000001
+      },
+      {
+        "n_train_per_class": 5000,
+        "cubic_mean": 0.55759,
+        "cubic_std": 0.00020679851305073485,
+        "cubic_sq_mean": 0.5571425000000001,
+        "cubic_sq_std": 0.000338378486313786,
+        "generic_mean": 0.6963475,
+        "generic_std": 0.0018036724688812,
+        "linear_mean": 0.5000950000000001
+      }
+    ],
+    "K=2 vs K=3": [
+      {
+        "n_train_per_class": 50,
+        "cubic_mean": 0.5095525000000001,
+        "cubic_std": 0.014151903030158182,
+        "cubic_sq_mean": 0.503995,
+        "cubic_sq_std": 0.0130452685388228,
+        "generic_mean": 0.50568,
+        "generic_std": 0.0024278430499107707,
+        "linear_mean": 0.5013825
+      },
+      {
+        "n_train_per_class": 100,
+        "cubic_mean": 0.5158400000000001,
+        "cubic_std": 0.00023140197708750469,
+        "cubic_sq_mean": 0.5030224999999999,
+        "cubic_sq_std": 0.013354120384735184,
+        "generic_mean": 0.506095,
+        "generic_std": 0.003650455879064978,
+        "linear_mean": 0.5003650000000001
+      },
+      {
+        "n_train_per_class": 200,
+        "cubic_mean": 0.510055,
+        "cubic_std": 0.014575944973654366,
+        "cubic_sq_mean": 0.50949,
+        "cubic_sq_std": 0.006131472345611613,
+        "generic_mean": 0.5062525,
+        "generic_std": 0.0034341051418091684,
+        "linear_mean": 0.5007925
+      },
+      {
+        "n_train_per_class": 500,
+        "cubic_mean": 0.49672499999999997,
+        "cubic_std": 0.018119281425459467,
+        "cubic_sq_mean": 0.5023525,
+        "cubic_sq_std": 0.016401168022430627,
+        "generic_mean": 0.5085824999999999,
+        "generic_std": 0.0011549012403665093,
+        "linear_mean": 0.4996675
+      },
+      {
+        "n_train_per_class": 1000,
+        "cubic_mean": 0.5163500000000001,
+        "cubic_std": 0.00048444555937689215,
+        "cubic_sq_mean": 0.515795,
+        "cubic_sq_std": 6.993300365349855e-05,
+        "generic_mean": 0.5099325,
+        "generic_std": 0.0021839900411861008,
+        "linear_mean": 0.5004475
+      },
+      {
+        "n_train_per_class": 2000,
+        "cubic_mean": 0.5166999999999999,
+        "cubic_std": 0.00046945779895536546,
+        "cubic_sq_mean": 0.5161624999999999,
+        "cubic_sq_std": 0.0005462228254110106,
+        "generic_mean": 0.5124449999999999,
+        "generic_std": 0.002058890781464615,
+        "linear_mean": 0.49939
+      },
+      {
+        "n_train_per_class": 5000,
+        "cubic_mean": 0.516415,
+        "cubic_std": 0.00019190655278024607,
+        "cubic_sq_mean": 0.51644,
+        "cubic_sq_std": 0.000569017794097892,
+        "generic_mean": 0.519505,
+        "generic_std": 0.002614048584093282,
+        "linear_mean": 0.49886749999999996
+      }
+    ]
+  },
+  "n_test_per_class": 40000,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ]
+}

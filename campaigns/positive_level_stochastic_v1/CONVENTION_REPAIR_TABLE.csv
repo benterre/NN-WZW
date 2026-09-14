@@ -1,0 +1,10 @@
+transformation,sigma_k_after,sigma_f_after,invariant_after,lie_bracket_convention,hermiticity,cubic_tensor,repairs_double_pole_only,repairs_full_algebra,note
+J -> -J,(-1+0j),(-1+0j),(-1+0j),unchanged,preserved,f^{abc} -> f^{abc},False,False,pure rescaling
+J -> iJ,(1-0j),1j,(-1-0j),unchanged,BROKEN (current becomes anti-Hermitian),f^{abc} -> f^{abc},True,False,flips the double pole but squares into sigma_f too
+T^a -> -T^a,(-1+0j),(1+0j),(-1+0j),f -> -f,preserved,f^{abc} -> -f^{abc},False,False,f -> -f and J -> -J together
+anti-Hermitian generators T -> iT,(-1+0j),(-1+0j),(-1+0j),f -> -f,changes generator class,f^{abc} -> -f^{abc},False,False,"different convention, not a map to the frozen one"
+transpose generators T -> T^T,(-1+0j),(-1+0j),(-1+0j),f -> -f,preserved,f^{abc} -> -f^{abc},False,False,"f -> -f, tr(TT) unchanged"
+conjugate generators T -> conj(T),(-1+0j),(-1+0j),(-1+0j),f -> -f,preserved,f^{abc} -> -f^{abc},False,False,f -> -f
+exchange chi <-> psi,(-1+0j),(-1+0j),(-1+0j),unchanged,preserved,f^{abc} -> f^{abc},False,False,"H(z,w) -> H(w,z) = -H(z,w)"
+reverse Cauchy kernel A -> -A,(-1+0j),(-1+0j),(-1+0j),unchanged,preserved,f^{abc} -> f^{abc},False,False,c -> -c
+reverse radial/OPE ordering z <-> w,(-1+0j),(-1+0j),(-1+0j),unchanged,preserved,f^{abc} -> f^{abc},False,False,swaps the two orientations

@@ -1,0 +1,30 @@
+{
+  "source": "experiments/run_sun_neural_affine_current_certification.py",
+  "source_sha256": "5a9c3ce0559e5846772c7be91e7a8d65e6aef996ce954d3163a4a15a77907923",
+  "generator_normalization": "tr(T^a T^b) = delta^{ab}/2, [T^a,T^b] = i f^{abc} T^c",
+  "current_definition": "J_M(z) = sum_{r=1}^K : chi_{r,i}(z) M^i_j psi^j_r(z) :",
+  "propagator": "<psi_i(z) chi_j(w)> = delta_ij / (z - w)",
+  "propagator_code": [
+    "return 1.0 / deltas"
+  ],
+  "double_pole_target": "+ K tr(A B) / (z-w)^2",
+  "double_pole_code": [
+    "values = K * _trace_metric(a.matrix, b.matrix) * cvals**2",
+    "values = K * _trace_metric(e.matrix, f.matrix) * cvals**2"
+  ],
+  "double_pole_target_code": [
+    "target = K * _trace_metric(a.matrix, b.matrix)"
+  ],
+  "simple_pole_target": "+ J_[A,B](w) / (z-w)   (commutator)",
+  "simple_pole_code": [
+    "measured_simple = _decompose(N, _comm(e.matrix, f.matrix))"
+  ],
+  "sigma_k": 1,
+  "sigma_f": 1,
+  "invariant_sigma_k_over_sigma_f_squared": 1.0,
+  "how_the_certificate_forms_the_double_pole": "values = K * tr(A B) * cvals**2, i.e. K tr(AB) H(z,w)^2 -- the SAME orientation of the propagator twice",
+  "wick_double_pole_for_commuting_fields": "K tr(AB) H(z,w) H(w,z) = -K tr(AB) H(z,w)^2 -- the two orientations, which differ by a sign because H is antisymmetric",
+  "certificate_sign_mismatch": true,
+  "mismatch_factor": -1.0,
+  "note": "the certification never contracts two currents from a sampler; it asserts the double-pole form and then verifies that a Laurent fit recovers it, so the double-pole sign it reports is a property of the asserted expression, not of any stochastic realization"
+}

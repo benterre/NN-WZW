@@ -1,0 +1,88 @@
+{
+  "reflection_condition": "J(z)^dagger = zbar^{-2} J(1/zbar); on |z| = 1 this is J(z)^dagger = z^2 J(z), so the star equation is B^dagger G = z^2 G B",
+  "vectorisation": "column-major, vec(A X B) = (B^T (x) A) vec(X)",
+  "solutions": [
+    {
+      "N": 2,
+      "n_probes": 3,
+      "dim_latent": 6,
+      "n_equations": 324,
+      "solution_space_dimension": 1,
+      "max_residual": 7.473417450352271e-17,
+      "smallest_singular_values": [
+        2.7041183258804255e-16,
+        0.8660254037844384,
+        0.8660254037844384,
+        0.8660254037844385,
+        0.8660254037844389
+      ],
+      "n_hermitian_solutions": 0,
+      "any_hermitian_solution": false,
+      "any_positive_definite_solution": false,
+      "n_solutions_tested": 1
+    },
+    {
+      "N": 2,
+      "n_probes": 4,
+      "dim_latent": 8,
+      "n_equations": 768,
+      "solution_space_dimension": 1,
+      "max_residual": 1.3877787807814457e-16,
+      "smallest_singular_values": [
+        5.884021211170827e-16,
+        1.0606601717798207,
+        1.0606601717798223,
+        1.1726039399558572,
+        1.1726039399558572
+      ],
+      "n_hermitian_solutions": 0,
+      "any_hermitian_solution": false,
+      "any_positive_definite_solution": false,
+      "n_solutions_tested": 1
+    },
+    {
+      "N": 3,
+      "n_probes": 3,
+      "dim_latent": 9,
+      "n_equations": 1944,
+      "solution_space_dimension": 1,
+      "max_residual": 7.505561329662603e-17,
+      "smallest_singular_values": [
+        3.9012538483832945e-16,
+        1.154700538379252,
+        1.1547005383792524,
+        1.269295517643984,
+        1.269295517643984
+      ],
+      "n_hermitian_solutions": 0,
+      "any_hermitian_solution": false,
+      "any_positive_definite_solution": false,
+      "n_solutions_tested": 1
+    },
+    {
+      "N": 3,
+      "n_probes": 4,
+      "dim_latent": 12,
+      "n_equations": 4608,
+      "solution_space_dimension": 1,
+      "max_residual": 1.4579172477763597e-16,
+      "smallest_singular_values": [
+        4.4068731430676497e-16,
+        1.414213562373097,
+        1.4142135623730976,
+        1.6329931618554523,
+        1.7320508075688767
+      ],
+      "n_hermitian_solutions": 0,
+      "any_hermitian_solution": false,
+      "any_positive_definite_solution": false,
+      "n_solutions_tested": 1
+    }
+  ],
+  "solution_space_dimension": [
+    1
+  ],
+  "any_positive_definite_metric": false,
+  "any_hermitian_solution": false,
+  "verdict": "STAR_STRUCTURE_INCOMPATIBLE_WITH_POSITIVE_METRIC"
+}
