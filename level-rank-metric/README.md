@@ -1,5 +1,9 @@
 # Level-rank architecture metrics: reports and reproducible results
 
+## Phase 2c: physical training and higher current measurements
+
+Read the [comprehensive Phase 2c report](phase2c/REPORT.md), [collaborator handoff](phase2c/COLLABORATOR_SUMMARY.md), and [labelled working note](phase2c/WORKING_NOTE.pdf). Fresh-seed geometry-assisted O9 fitting succeeds in all 48 comparisons for a defined neutral CAR task; ordinary parameter training and the earlier charged block remain distinct. Actual positive neural-prior measurements reveal shared-initialization fourth-cumulant terms and a small learned fourth-feature benefit. All failed pilots, independent tests and reproducible results are preserved.
+
 ## Phase 2b: target directions and transported predictors
 
 The follow-up to the collaborator's Tests One and Three is complete. Read the [Phase 2b report](phase2b/REPORT.md) and [collaborator summary](phase2b/COLLABORATOR_SUMMARY.md). It distinguishes the automatic four-output rank ceiling from physical coefficient geometry, tests all frozen held-out intervals, and provides an equation-informed repair with explicit limits. All 45 regression and independent mathematical checks pass. Original Phase 1 and AG6 results remain preserved below.

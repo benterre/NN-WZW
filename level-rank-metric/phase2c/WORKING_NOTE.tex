@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\title{Phase 2c: physical subspace fitting and current measurements}
+\author{Level-rank architecture metrics project}
+\date{15 September 2026 --- working note}
+\begin{document}
+\maketitle
+\section{A physical fitting problem}
+\label{sec:readout}
+Let $L=24$, $m=4$, and $P=QQ^\dagger$ for an $L\times m$ matrix $Q$ with orthonormal columns. With $a(w)=(1,w,\ldots,w^{L-1})^T$ and $h(z)=(z^{-1},\ldots,z^{-L})^T$, the finite CAR vacuum readouts are
+\begin{equation}\label{eq:readout}
+G_P(z,w)=h(z)^TPa(w),\qquad K_P(u,w)=a(u)^\dagger Pa(w),\qquad
+G_P(1/\bar u,w)=\bar u K_P(u,w).
+\end{equation}
+Here $z$ is an outer radial point, $u,w$ are disk points, and the dagger denotes conjugate transpose. The neutral two-fermion/two-antifermion amplitude is the determinant of the two-by-two matrix of $G_P$ contractions. No fitted output coefficients follow $P$.
+
+For normalized training probes $q_j=a(w_j)/\|a(w_j)\|_2$, define $C=n^{-1}\sum_{j=1}^nq_jq_j^\dagger$ and loss $\mathcal L(P)=\operatorname{Tr}[(I-P)C]$. The optimal rank-$m$ projector $P_*$ spans the leading eigenspace of $C$. If $\delta=\lambda_m-\lambda_{m+1}>0$ is its spectral gap, then
+\begin{equation}\label{eq:gap}
+\mathcal L(P)-\mathcal L(P_*)\ge\frac{\delta}{2}\|P-P_*\|_F^2.
+\end{equation}
+Eigenvalues are decreasingly ordered, $I$ is the ambient identity, and $F$ denotes Frobenius norm. Oracle eigenvectors enter evaluation only.
+
+\section{What training established}
+\label{sec:training}
+The supplied fixed-latent O9 tanh network outputs a complex $(L-m)\times m$ matrix $B$ and realizes $P=e^{A(B)}P_0e^{-A(B)}$, where $A(B)$ has off-diagonal blocks $-B^\dagger,B$ and $P_0=\operatorname{diag}(I_m,0)$. Its free output bias gives the same representable projectors as direct-$B$ fitting.
+
+Three retained parameter-training pilots failed the fixed subspace-recovery threshold, even after longer optimization and principal-angle recentering. The executed repair uses the physical tangent direction
+\begin{equation}\label{eq:repair}
+T=(I-QQ^\dagger)CQ,\qquad Q_{\rm new}=\operatorname{qf}(Q+T).
+\end{equation}
+The function $\operatorname{qf}$ returns an orthonormal basis by thin QR. Since $C$ is positive with trace one, this step decreases the loss in exact arithmetic. The final projector is mapped back into the O9 output bias, with physical readout preservation checked. These iterations take place in coefficient space: the result is \textbf{geometry-assisted O9 fitting}, not ordinary backpropagation alone.
+
+Fresh-seed validation and held-out results are recorded in the accompanying Markdown report and numerical arrays. The angular control has a diagonal training covariance and selects the first four Hardy modes. Real-axis adaptation need not generalize to excluded radii or preserve rotation covariance. The earlier charged four-column KZ oracle solves a different objective; its projector-dependent charged vertex readout remains unspecified.
+
+\newpage
+\section{Positive measurements and ordered currents}
+\label{sec:currents}
+For a finite filled Slater state with initialized projector $P_\theta$, select a fixed measurement basis $V$ and put $C_\theta=VP_\theta V^\dagger$. The probability of the occupied-site set $S$ is $\det(C_{\theta,S,S})$ for $|S|=m$. Independent Gaussian neural initialization together with these Born probabilities defines a positive law. It is not a joint classical value assignment to noncommuting currents.
+
+In a separate fixed Hardy sea, take currents $J^a=\sum_{r=1}^K:\bar\psi_rT^a\psi_r:$ with $\operatorname{tr}(T^aT^b)=\delta^{ab}/2$ and $[T^a,T^b]=if^{abc}T^c$. For separated radially ordered coordinates, set $A_{ij}=(z_i-z_j)^{-1}$. The continuum connected cubic is
+\begin{equation}\label{eq:cubic}
+\langle J^a_1J^b_2J^c_3\rangle_c=-\frac{iK}{2}f^{abc}A_{12}A_{23}A_{31}.
+\end{equation}
+The subscript $c$ denotes the connected part. Its sign agrees with the positive double pole and the stated commutator convention. Independent finite Fock matrices verify the Wick loops. With $p=A_{12}A_{23}A_{34}A_{41}$ and $r=A_{13}A_{32}A_{24}A_{41}$, the connected fourth tensor reduces to
+\begin{equation}\label{eq:fourth}
+\langle J^a_1J^b_2J^c_3J^d_4\rangle_c
+=\frac K2\left(pf^{abe}f^{cde}+rf^{ace}f^{bde}\right),
+\end{equation}
+with repeated color index $e$ summed. The Cauchy identity removes independent symmetric-generator terms in this continuum connected expression. Finite regulators and measurement cumulants must be treated separately.
+
+\section{Shared initialization and learning}
+\label{sec:mixture}
+For the common embedded Pauli charge, let $u_\theta=(C_\theta)_{00}$, $s_\theta=u_\theta(1-u_\theta)$ and $\bar s=\mathbb E_\theta s_\theta$. Conditional on $\theta$, draw independent counts $A,B\sim\mathrm{Binomial}(K,u_\theta)$ and define $Z=(A-B)/\sqrt{2K\bar s}$. Total cumulance gives
+\begin{equation}\label{eq:mixture}
+\kappa_4(Z)=\frac{\mathbb E_\theta[s_\theta(1-6s_\theta)]}{2K\bar s^2}
++\frac{3\operatorname{Var}_\theta(s_\theta)}{\bar s^2}.
+\end{equation}
+The second term survives increasing channel count when the channels share the same initialization. Actual width-eight and width-32 O9 draws give contributions near $0.135$ and $0.148$. This is not an infinite-width claim.
+
+A specified noisy charge observation and a fourth-Hermite feature yield a small positive held-out squared-risk improvement, including fresh neural-mixture validation. The fixed-sea Gaussian MMD test does not resolve its close comparison at the declared sample size. Neither result establishes conformal-block learning or level-rank compression. Full definitions, protocols, failures, sample counts, uncertainty conventions and reproduction commands accompany this note.
+
+\textbf{References.} Edelman--Arias--Smith, \href{https://arxiv.org/abs/physics/9806030}{physics/9806030}; Klich, \href{https://arxiv.org/abs/cond-mat/0209642}{cond-mat/0209642}; Brillinger, Ann. Inst. Stat. Math. 21 (1969), 215--218. The displayed experiment-specific identities are derived and independently tested in this project.
+\end{document}
