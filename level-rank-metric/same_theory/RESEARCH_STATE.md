@@ -1,4 +1,4 @@
-# Same observable WZW comparison — current-sector study completed
+# Same observable WZW comparison â€” current-sector study completed
 
 Date: 2026-09-16. CPU only; no accelerator queried or initialized.
 
@@ -20,3 +20,7 @@ Historical PhysicalModel.test is a discovery holdout with three complex calibrat
 The latest collaborator sewing report supersedes the finite local-wedge obstruction, but leaves frozen pairing/monodromy checks pending. Its newer implementation was not found locally, in the supplied archive, or in fetched integration source b97ae7a. A request for its location is pending. The current sector is complete independently of this external charged dependency. Closed higher-current Monte Carlo campaigns were not rerun.
 
 Preserve all older data and unrelated root research. This scoped work, the reports and provenance are to be committed and published to main under the user's continuing authorization. Source/result hashes and final checks are recorded in VALIDATION.json. No statement that the whole NN-WZW research program is solved is made.
+
+## Finite-annulus and manuscript reconciliation (2026-09-16)
+
+Completed continuation in [finite_annulus/REPORT.md](finite_annulus/REPORT.md), with the complete [convention ledger](finite_annulus/CONVENTION_LEDGER.md) and [collaborator summary](finite_annulus/COLLABORATOR_SUMMARY.md). The external manuscript was read only and hashed. Finite kernels, normal products, sharing conventions, five learning arms, larger independent neural ensembles and matched-precision CPU cost were checked. Use validation_v2 for excluded-component claims. The 3.12 deterministic timing must not be interpreted as a stochastic speedup. Earlier results are preserved with their original scope.

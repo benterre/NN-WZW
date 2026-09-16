@@ -1,0 +1,105 @@
+{
+  "purpose": "Independent confirmation after the measured pilot; no targets used in estimators",
+  "matched_physical_absolute_error_with_95_margin": 0.1,
+  "matched_standard_error": 0.03,
+  "allocation": [
+    {
+      "model": "A",
+      "pilot_se": 0.05009146583936312,
+      "target_se": 0.03,
+      "safety_factor": 1.2,
+      "matched_draws": 2048
+    },
+    {
+      "model": "B",
+      "pilot_se": 0.1546852883815943,
+      "target_se": 0.03,
+      "safety_factor": 1.2,
+      "matched_draws": 16384
+    }
+  ],
+  "cases": [
+    {
+      "ir": 0.001,
+      "uv": 1000.0,
+      "epsilon": 0.075,
+      "positions": [
+        [
+          1.3,
+          0.1
+        ],
+        [
+          0.3,
+          0.05
+        ]
+      ],
+      "batch_size": 32,
+      "extrapolate": true,
+      "pools": "independent",
+      "method": "conditional_boson",
+      "model": "A",
+      "width": 2048,
+      "draws": 8192,
+      "checkpoint_draws": [
+        2048
+      ],
+      "seed": 93001
+    },
+    {
+      "ir": 0.001,
+      "uv": 1000.0,
+      "epsilon": 0.075,
+      "positions": [
+        [
+          1.3,
+          0.1
+        ],
+        [
+          0.3,
+          0.05
+        ]
+      ],
+      "batch_size": 32,
+      "extrapolate": true,
+      "pools": "independent",
+      "method": "conditional_boson",
+      "model": "B",
+      "width": 2048,
+      "draws": 16384,
+      "checkpoint_draws": [
+        16384
+      ],
+      "seed": 93002
+    },
+    {
+      "ir": 0.001,
+      "uv": 1000.0,
+      "epsilon": 0.075,
+      "positions": [
+        [
+          1.3,
+          0.1
+        ],
+        [
+          0.3,
+          0.05
+        ]
+      ],
+      "batch_size": 32,
+      "extrapolate": true,
+      "pools": "independent",
+      "method": "conditional_boson",
+      "model": "A",
+      "width": 8192,
+      "draws": 8192,
+      "checkpoint_draws": [],
+      "seed": 93011
+    }
+  ],
+  "source_sha256": {
+    "ensembles.py": "4eba45c942732b69a2d6697ae01b1741f0b442b5def4fa04c594f367e66dd41a",
+    "kernels.py": "7502285b45d9593b9384ff2c9a8e4f7b052731b149c8720b825d1ed41058a948",
+    "test_reconciliation.py": "425205e4b6edde3e98fec11c93e29f8031cf5a07c8771d3e4685ce35398bf488",
+    "validation.py": "2bfa6c9f6316fac763cc6a39e25f2fa747671444762f994e37346712cff1ef51"
+  }
+}

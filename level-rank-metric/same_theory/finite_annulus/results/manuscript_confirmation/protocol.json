@@ -1,0 +1,54 @@
+{
+  "ir": 0.001,
+  "uv": 1000.0,
+  "epsilon": 0.1,
+  "positions": [
+    [
+      0.97,
+      0.17
+    ],
+    [
+      0.16,
+      -0.08
+    ]
+  ],
+  "variances": [
+    1.0,
+    1.0
+  ],
+  "level": 3,
+  "cases": [
+    {
+      "pools": "shared",
+      "width": 2048,
+      "draws": 8192,
+      "seed": 97001
+    },
+    {
+      "pools": "shared",
+      "width": 8192,
+      "draws": 8192,
+      "seed": 97002
+    },
+    {
+      "pools": "independent",
+      "width": 2048,
+      "draws": 8192,
+      "seed": 97011
+    },
+    {
+      "pools": "independent",
+      "width": 8192,
+      "draws": 8192,
+      "seed": 97012
+    }
+  ],
+  "source_sha256": {
+    "ensembles.py": "4eba45c942732b69a2d6697ae01b1741f0b442b5def4fa04c594f367e66dd41a",
+    "independent_checks.py": "953eb0d93bec2df66f2cce0ebe7b0800050826cacac535fb65cc5dda7eff0bef",
+    "kernels.py": "7502285b45d9593b9384ff2c9a8e4f7b052731b149c8720b825d1ed41058a948",
+    "manuscript_confirmation.py": "57fb3edb94ff9e0634f17bc0886bd4ff76ff70117d856a18b585115f5c249dcd",
+    "test_reconciliation.py": "425205e4b6edde3e98fec11c93e29f8031cf5a07c8771d3e4685ce35398bf488",
+    "validation.py": "2bfa6c9f6316fac763cc6a39e25f2fa747671444762f994e37346712cff1ef51"
+  }
+}
