@@ -99,3 +99,57 @@ def test_physical_basis_map(models):
     new=[add(*(scale(p,c[i,j]) for j,p in enumerate(currents))) for i in range(3)]
     restored=[add(*(scale(p,inverse[i,j]) for j,p in enumerate(new))) for i in range(3)]
     for a,b in zip(currents,restored):assert pnorm(add(a,scale(b,-1)))<1e-12
+
+
+def test_covariance_matched_wrong_is_not_a_basis_change(models):
+    from covariance_matched_control import make_wrong
+    wrong=make_wrong(models['B'],.1);w=Wick()
+    for a in range(3):
+        for b in range(3):
+            assert abs(w.moment([wrong['currents'][a],wrong['currents'][b]],[1.,0.])-(1.5 if a==b else 0))<1e-10
+    with pytest.raises(ValueError):DerivedModes(wrong['currents'])
+
+
+def test_source_boson_sign_and_legacy_stress(models):
+    # s=-i*dphi, p=-beta, q=-gamma. This fixes both h and the
+    # background-charge sign, rather than just their two-point norms.
+    beta=field('p','original');gamma=field('q','original');phi=field('s','original_phi')
+    def substitute(poly):
+        out={}
+        for mon,c in poly.items():
+            terms=[]
+            for kind,sid,d in mon:
+                base={'p':beta,'q':gamma,'s':phi}[kind]
+                terms.append(scale(derivative(base,d),-1j if kind=='s' else -1))
+            out=add(out,scale(mul(*terms),c))
+        return out
+    x,y,z=models['A']['currents']
+    original_h=add(scale(phi,1j*np.sqrt(10)),scale(mul(beta,gamma),2))
+    assert pnorm(add(substitute(scale(z,2)),scale(original_h,-1)))<1e-12
+    original_t=add(scale(mul(phi,phi),-.5),scale(derivative(phi),-1j/np.sqrt(10)),scale(mul(beta,derivative(gamma)),-1))
+    assert pnorm(add(substitute(models['A']['stress']),scale(original_t,-1)))<1e-12
+    e=add(x,scale(y,1j));f=add(x,scale(y,-1j));h=scale(z,2)
+    legacy=scale(add(scale(mul(h,h),.5),scale(mul(e,f),2)),1/8)
+    assert abs(2*Wick().ope(legacy,legacy)[4][()]-2.6875)<1e-12
+
+
+def test_new_position_interface_and_extrapolated_derivatives():
+    from extrapolate_regulator import Extrapolated
+    root=Path(__file__).parent/'results/probes_main'
+    base=PhysicalModel.load(root,'A');model=Extrapolated(base)
+    eta=np.array([.01,-.02]);epsilon=.002;z=[1.11+.13j,.35-.09j,-.07+.03j]
+    p=(0,1,2);value,d=model.correlator(p,z,eta,epsilon,True);h=1e-6
+    fd=np.array([(model.correlator(p,z,eta+np.eye(2)[j]*h,epsilon)-model.correlator(p,z,eta-np.eye(2)[j]*h,epsilon))/(2*h) for j in range(2)])
+    assert np.linalg.norm(d-fd)/np.linalg.norm(d)<1e-8
+    assert abs(value-(2*base.correlator(p,z,eta,epsilon/2)-base.correlator(p,z,eta,epsilon)))<1e-12
+    with pytest.raises(ValueError):base.correlator((0,0),[1.,1.])
+    assert len(np.intersect1d(base.heldout_after_calibration,np.union1d(base.train,base.cal)))==0
+
+
+def test_extrapolation_cancels_leading_cutoff_bias():
+    from extrapolate_regulator import Extrapolated
+    root=Path(__file__).parent/'results/probes_main'
+    base=PhysicalModel.load(root,'A');model=Extrapolated(base);target=base.evaluate()
+    e1=np.linalg.norm(model.evaluate(epsilon=.001)-target)
+    e2=np.linalg.norm(model.evaluate(epsilon=.0005)-target)
+    assert 3.8<e1/e2<4.2

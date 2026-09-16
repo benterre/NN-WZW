@@ -1,0 +1,92 @@
+{
+  "fresh_positions": [
+    [
+      [
+        1.75,
+        0.12
+      ],
+      [
+        1.02,
+        0.25
+      ],
+      [
+        0.44,
+        -0.11
+      ],
+      [
+        -0.07,
+        0.03
+      ]
+    ],
+    [
+      [
+        1.2,
+        -0.27
+      ],
+      [
+        0.69,
+        -0.01
+      ],
+      [
+        0.29,
+        0.17
+      ],
+      [
+        0.06,
+        -0.09
+      ]
+    ],
+    [
+      [
+        1.41,
+        0.31
+      ],
+      [
+        0.52,
+        -0.15
+      ],
+      [
+        0.47,
+        -0.13
+      ],
+      [
+        -0.03,
+        0.06
+      ]
+    ],
+    [
+      [
+        1.37,
+        -0.08
+      ],
+      [
+        0.95,
+        0.13
+      ],
+      [
+        0.16,
+        0.08
+      ],
+      [
+        -0.07,
+        -0.01
+      ]
+    ]
+  ],
+  "selection": "per model and epsilon, minimize mean original calibration error across four seeds; no fresh target used",
+  "candidates": [
+    "ordinary",
+    "fixed_geometry",
+    "trust_geometry",
+    "bounded_quadratic"
+  ],
+  "cost_scenario": "one construction, diagram compilation, starting-error matching, one training run, 1000 repeated 52-observable queries",
+  "timing_batches": 12,
+  "queries_per_timing_batch": 200,
+  "source_commit": "6aab579",
+  "this_script_sha256": "1512f5ac12e6637e1809864874393e3020fc640f55bcc8ac54bf341f900d85e5",
+  "program_hashes": {
+    "A": "544ea0aa65f1d3dc67acf54c13975d397b65a72f8127f550b822816c95417ed0",
+    "B": "83868091b6a64dbac60a442b9fb52f90bb3336f296d8a6954ad84e5edaf4207c"
+  }
+}

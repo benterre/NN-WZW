@@ -46,8 +46,8 @@ def descent(model,target,initial,epsilon,steps,indices,change=None,transport=Tru
     return np.asarray(trace),change@theta,{'seconds':time.perf_counter()-begin,'forward_calls':forward_calls,'last_iteration':int(trace[-1][0]),'accepted_final_step':bool(accepted if steps else True)}
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--programs',required=True);p.add_argument('--output',required=True);p.add_argument('--steps',type=int,default=160);p.add_argument('--method',choices=['trust_geometry','bounded_quadratic'],default='trust_geometry');p.add_argument('--seed-offset',type=int,default=0);args=p.parse_args();out=Path(args.output);out.mkdir(parents=True,exist_ok=False)
-    protocol={'seeds':[x+args.seed_offset for x in [8117,9029,10037,11047]],'method':args.method,'steps':args.steps,'epsilons':[0.,.01,.04],
+    p=argparse.ArgumentParser();p.add_argument('--programs',required=True);p.add_argument('--output',required=True);p.add_argument('--steps',type=int,default=160);p.add_argument('--method',choices=['trust_geometry','bounded_quadratic'],default='trust_geometry');p.add_argument('--seed-offset',type=int,default=0);p.add_argument('--epsilons',default='0,.01,.04');args=p.parse_args();out=Path(args.output);out.mkdir(parents=True,exist_ok=False)
+    protocol={'seeds':[x+args.seed_offset for x in [8117,9029,10037,11047]],'method':args.method,'steps':args.steps,'epsilons':[float(x) for x in args.epsilons.split(',')],
         'max_parameter_step':.02,'eta_bound':.3,'metric_ridge':1e-5,'training_information':['original discovery','discovery plus calibration'],
         'heldout_unchanged':True,'initial_conditions':'scalar law changes, matched discovery error above max zero-eta error plus 0.04*U(.8,1.2)',
         'frozen_before_results':True}
@@ -63,7 +63,7 @@ def main():
             t2,e2,_=descent(model,target,initial,0.,60,model.train,c,False,'ordinary')
             arrays[name+'_coordinate_original']=t0;arrays[name+'_coordinate_transported']=t1;arrays[name+'_coordinate_euclidean']=t2
             results['coordinate_controls'][name]={'transported_final_parameter_discrepancy':float(np.linalg.norm(e0-e1)),'untransported_final_parameter_discrepancy':float(np.linalg.norm(e0-e2)),'transported_trajectory_discrepancy':float(np.max(abs(t0-t1)))}
-        with run.task('Independent-seed bounded learning repairs',total=2*2*3*4,unit='runs') as task:
+        with run.task('Independent-seed bounded learning repairs',total=2*2*len(protocol['epsilons'])*4,unit='runs') as task:
             for epsilon in protocol['epsilons']:
                 for seed in protocol['seeds']:
                     from scipy.optimize import brentq

@@ -1,5 +1,9 @@
 # Level-rank architecture metrics: reports and reproducible results
 
+## Same observable theory: direct versus actual parent Wakimoto
+
+Read the [focused same-theory report](same_theory/REPORT.md), [collaborator handoff](same_theory/COLLABORATOR_SUMMARY.md) and [CPU reproduction commands](same_theory/REPRODUCING.md). The direct SU(2) level-three construction and the physical commutant of a fully implemented SU(6) level-one Wakimoto parent agree on current/stress data and grade-four null reduction. Their covariance approximation families have different accessible responses. After an executed cutoff repair, both meet the declared physical checks, and the tested direct implementation is cheaper. Finite-width sampling remains noisy; newer charged sewing awaits its source. Earlier reports and failures are preserved.
+
 ## Phase 2c: physical training and higher current measurements
 
 Read the [comprehensive Phase 2c report](phase2c/REPORT.md), [collaborator handoff](phase2c/COLLABORATOR_SUMMARY.md), and [labelled working note](phase2c/WORKING_NOTE.pdf). Fresh-seed geometry-assisted O9 fitting succeeds in all 48 comparisons for a defined neutral CAR task; ordinary parameter training and the earlier charged block remain distinct. Actual positive neural-prior measurements reveal shared-initialization fourth-cumulant terms and a small learned fourth-feature benefit. All failed pilots, independent tests and reproducible results are preserved.

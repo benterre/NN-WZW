@@ -145,7 +145,7 @@ def recursive_wakimoto(n,level,offset=0):
     """Full sl(n) matrix, free stress tensor and field manifest.
 
     Each new independent s has unit positive holomorphic contraction, i.e.
-    s=i*dphi in the original negative dphi*dphi convention.
+    s=-i*dphi in the original negative dphi*dphi convention.
     """
     if n==1:return [[{}]],{},[]
     child,stress,manifest=recursive_wakimoto(n-1,level+1,offset+1)

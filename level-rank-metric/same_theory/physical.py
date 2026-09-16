@@ -23,6 +23,9 @@ class PhysicalModel:
         self.train=np.r_[self.train_complex,self.train_complex+n]
         self.cal=np.r_[self.cal_complex,self.cal_complex+n]
         self.test=np.r_[self.test_complex,self.test_complex+n]
+        # Historical test is the discovery holdout. Once calibration is used
+        # in fitting, exclude its three overlapping withheld-pattern entries.
+        self.heldout_after_calibration=np.setdiff1d(self.test,self.cal)
         # W=I/(2*number of complex probes) in these FIXED scaled coordinates.
         self.weight=1/(2*n)
 
@@ -40,6 +43,23 @@ class PhysicalModel:
             return np.r_[values.real,values.imag],np.concatenate([grad.real,grad.imag],axis=0)
         values=np.asarray([p.evaluate(eta,epsilon,None if edge_factors is None else edge_factors[i]) for i,p in enumerate(self.programs)])*self.scales
         return np.r_[values.real,values.imag]
+
+    def correlator(self,pattern,positions,eta=None,epsilon=0.,jacobian=False):
+        """An unscaled complex correlator on new separated insertion points.
+
+        Patterns are those actually compiled from the chosen current formulas.
+        No affine/CFT formula is used to service a new position query.
+        """
+        import copy
+        pattern=tuple(pattern)
+        if pattern not in PATTERNS:raise ValueError('Compile the requested operator pattern first')
+        if len(positions)!=len(pattern):raise ValueError('One position per operator is required')
+        if len(set(positions))!=len(positions):raise ValueError('Contact configurations are excluded')
+        q=copy.copy(self.programs[PATTERNS.index(pattern)*len(POSITIONS)])
+        q.positions=np.asarray(positions,complex);q._terms_cache={}
+        q.base=np.asarray([(q.positions[i]-q.positions[j])**(-n) for kind,s,i,j,n in q.edges],complex)
+        q.radii=np.asarray([abs(q.positions[i]-q.positions[j]) for kind,s,i,j,n in q.edges])
+        return q.evaluate(eta,epsilon,jacobian=jacobian)
 
     def distance(self,a,b,subset=None):
         r=np.asarray(a)-np.asarray(b)

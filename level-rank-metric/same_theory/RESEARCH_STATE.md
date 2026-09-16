@@ -1,23 +1,22 @@
-# Same observable WZW comparison — work in progress
+# Same observable WZW comparison � current-sector study completed
 
 Date: 2026-09-16. CPU only; no accelerator queried or initialized.
 
-The active request is the user's attached “Refocus: equivalent WZW representations, physical distance, and learning cost”. It replaces bare SU(2)/SU(3) comparison by direct SU(2)_3 (A), actual parent Wakimoto SU(6)_1 with SU(3)_2 denominator (B), and independent existing CAR reference (C).
+The active attached refocus request is implemented for direct SU(2)_3 Wakimoto A and the physical SU(2)_3 commutant of an actual full SU(6)_1 Wakimoto parent B. The denominator is from the same parent. Existing CAR loops are an independent current reference. See REPORT.md and COLLABORATOR_SUMMARY.md for scientific claims and limitations.
 
-Implemented: full recursive de Boer–Feher Wakimoto matrix, exact elementary normal ordering/OPE, explicit parent denominator and coset stress, literal cross-Wick diagram compiler, fixed complex/real physical probes, covariance-law derivatives, incorrect-current controls, affine current-word Gram forms derived only after actual OPE closure, finite-width original Fourier Cartan estimator, independent-feature U-statistic and quadrature controls, actual ensemble calibration and coordinate controls.
+Completed evidence:
 
-Executed evidence so far:
+- Exact fixed-bank A/B distance 3.8602e-14; same-parent coset central charge 1.8; physical/denominator OPE commute. Common grade-four Gram dimension/rank 51/42 and null decoupling. Auxiliary stress equality is only claimed in the physical quotient.
+- Wrong derivative, background, contraction and composite controls change the measured data. A new same-parent covariance-matched mixture fails affine closure and has nonzero mixed higher data; an earlier orientation control is correctly labelled a fixed-map convention test.
+- Actual log covariance response has exact-point ranks A=2, B=8 with A range contained in B. Transported coordinate kernels and trajectories agree; untransported Euclidean ones differ. Local rate predictions were checked against actual gradient trajectories.
+- Unguarded overshoot, constrained stalls, coarse-cutoff overfitting and stress Ward failures are retained. Bounded local fitting and a fixed two-resolution cutoff estimator were executed as repairs.
+- Final corrected-estimator training at epsilon=.000125: fresh relative errors 3.575e-7 and 3.151e-6; excluded-component errors 4.855e-7 and 3.606e-6; tighter TJJ Ward errors 0.0352% and 0.315%. Four matched scalar initial scales were checked. These are deterministic ensemble calibration results, not full finite-neural training.
+- Prospectively hashed final confirmation: four new seeds with random parameter directions and new configurations; all eight fits pass without retuning. Maximum closer TJJ Ward errors are 0.0455% and 0.408%. See results/frozen_confirmation.
+- Matched complete current task: mean 0.348965 s A versus 1.087282 s B, excluding interpreter startup. No optimality theorem. Finite-width conditional Fourier Cartan sampling and its exact 1/width correction are separately documented and remain noisy.
+- Final suite: 15 scientific/interface tests plus 10 offline progress lifecycle tests passed. Separate live complete/failure/cancellation checks connected, flushed and shut down within bounds. Actual new scripts connected and flushed; viewer display not confirmed.
 
-- `results/construction_pilot`: A/B current OPEs agree; cross-factor OPE zero; coset central charge 1.8; stress-current checks pass.
-- `results/probe_pilot`: exact cross-Wick diagrams independently agree with OPE evaluation.
-- `results/distance_pilot`: incorrect derivative, boson coefficient, ghost covariance, allowed composite, and background changes detected; covariance-matched reversed currents have zero two-point distance and nonzero three-point distance. Grade 4: dimension 51, quotient rank 42, null overlaps below 5e-14; A/B Gram entries agree within 1.5e-13.
-- `results/response_smoke`: unguarded parent preconditioning overshoots, and the original one-dimensional start-matching choice fails at nonzero regulator. Retained failure.
-- `results/response_repair`: loss-based acceptance reaches a numerical/constrained stall and the first implementation raises an exception; partial output retained.
-- `results/response_repair2`: matched starts and bounded acceptance complete; extra parent directions do not automatically improve held-out calibration. Further trust-region repair is being executed.
-- `results/fourier_smoke`: actual finite-width conditional Gaussian integration and the angular U-statistic run successfully.
-- `results/car_reference`: existing deterministic fermion-loop implementation agrees with A/B at 2.4e-15; cutoff 64 discrepancy 3.9e-12 on its declared radial current bank. No earlier higher-current sampling campaign was rerun.
-- 11 new scientific tests and 10 existing offline Progress Relay tests passed. All completed live new-script smoke runs so far connected and flushed; viewer display has not been confirmed.
+Historical PhysicalModel.test is a discovery holdout with three complex calibration overlaps. The reusable heldout_after_calibration attribute excludes them; the final evidence uses further positions, tighter Ward checks and entirely excluded components. Archived result metadata was not rewritten; corrections are in results/report_figures/summary.json.
 
-The latest collaborator sewing report is read. New affine module/Gram/Ward/L0 code was not present in local files or the fetched integration branch, whose latest commit was b97ae7a. An asynchronous request for its location is pending. The report itself leaves frozen sewing-pairing/monodromy checks pending. This does not block current-sector work.
+The latest collaborator sewing report supersedes the finite local-wedge obstruction, but leaves frozen pairing/monodromy checks pending. Its newer implementation was not found locally, in the supplied archive, or in fetched integration source b97ae7a. A request for its location is pending. The current sector is complete independently of this external charged dependency. Closed higher-current Monte Carlo campaigns were not rerun.
 
-Next: finish independent-seed main runs, uncertainty and cost summaries, local-dynamics and scientific checks, figures, comprehensive report and collaborator summary. Preserve all prior data and unrelated work. Commit/publish only this task's scoped results, respecting the user's earlier main-branch publication authorization.
+Preserve all older data and unrelated root research. This scoped work, the reports and provenance are to be committed and published to main under the user's continuing authorization. Source/result hashes and final checks are recorded in VALIDATION.json. No statement that the whole NN-WZW research program is solved is made.
