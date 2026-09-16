@@ -21,10 +21,11 @@ Declared before training
 The compressed block keeps the exact channel prefactor ``x^{alpha_lambda}``,
 which is fixed by the declared external and channel labels (representation
 theory), and compresses only the descendant series -- i.e. the Gram matrices.
-The compressed Sugawara weight ``hhat_lambda`` is reported separately as one of
-the quantified affine violations.  This scoping is fixed in the protocol before
-any training run so that the trainability statistic measures subspace learning
-rather than one scalar exponent.
+This scoping is fixed in the protocol before any training run so that the
+trainability statistic measures subspace learning rather than one scalar
+exponent.  The affine relations that compression *does* break are measured, not
+assumed: the structure-constant residual and the Schwinger-term residual of the
+compressed symbols are recorded for every rank in ``hardy_baseline.csv``.
 """
 from __future__ import annotations
 
@@ -305,15 +306,19 @@ def block_coefficients(grams, ccov, dcov, threshold: float) -> torch.Tensor:
 
 def tikhonov_pinv_apply(gram: torch.Tensor, rhs: torch.Tensor,
                         tau: float) -> torch.Tensor:
-    """``G^+ rhs`` as ``G (G^2 + eps^2)^{-1} rhs`` with ``eps = tau ||G||``.
+    """``G^+ rhs`` as ``G (G^2 + eps^2)^{-1} rhs`` with ``eps = tau max_I G_II``.
 
     A smooth surrogate for the frozen hard rank cut: eigenvalues far above
     ``eps`` invert normally and those far below are suppressed, with no
-    eigendecomposition (whose gradient is singular on the degenerate null space).
-    Equivalence with the hard cut is checked on the reference theory before use.
+    eigendecomposition (whose gradient is singular on the degenerate null space)
+    and no division by a vanishing diagonal.  The scale is the largest diagonal
+    entry, which is smooth and strictly positive, so the whole readout is
+    Lipschitz in ``theta`` -- essential, because the *exact* Hardy truncation sits
+    on the boundary where several descendant words become null.
     """
     n = gram.shape[0]
-    eps = tau * n
+    scale = torch.clamp(torch.diagonal(gram).abs().max(), min=1e-30)
+    eps = tau * scale
     sol = torch.linalg.solve(gram @ gram + (eps ** 2) * torch.eye(
         n, dtype=gram.dtype), rhs)
     return gram @ sol
@@ -346,7 +351,14 @@ class CompressedTask:
         self._primary_trace = None
 
     def freeze_quotient(self, ref_modules, threshold):
-        """Fix the physical descendant quotient from the exact reference modules."""
+        """Attach the (theta-independent) Ward coupling covectors, grade by grade.
+
+        ``C_n`` and ``D_n`` come from the affine Ward identity and the finite
+        representation data alone, so they are fixed once from the exact
+        reference modules and never re-derived during training.  ``threshold``
+        is accepted for signature compatibility with the reference rank cut; the
+        compressed readout uses ``tikhonov_pinv_apply`` instead.
+        """
         for label, _rep in self.channels:
             mod = ref_modules[label]
             us, cs, ds = [], [], []
@@ -425,13 +437,9 @@ class CompressedTask:
             for n in range(self.n_max + 1):
                 states = module_states(self.pattern, ops, mod.basis[n], prim, cache)
                 gram = states @ states.T
-                # basis-normalise the PBW words (exactly invariant; `d` carries no
-                # gradient because the contraction does not depend on the choice)
-                d = torch.sqrt(torch.clamp(torch.diagonal(gram).abs().detach(),
-                                           min=1e-24))
-                gn = gram / torch.outer(d, d)
-                c = self.cred[label][n] / d[:, None]
-                dv = self.dred[label][n] / d[:, None]
+                gn = gram
+                c = self.cred[label][n]
+                dv = self.dred[label][n]
                 y = tikhonov_pinv_apply(gn, c, self.tau)
                 tens = dv.T @ y
                 coeffs.append(self.phi[label] @ tens.reshape(-1))
