@@ -1,0 +1,88 @@
+{
+  "campaign": "positive_level_stochastic_v1",
+  "head_commit": "b4ec955defba3bfe6ebd3705b7335812e560e153",
+  "python": "3.11.11",
+  "numpy": "1.25.2",
+  "A0_certified_convention": {
+    "sigma_k": 1,
+    "sigma_f": 1,
+    "invariant": 1.0,
+    "certificate_sign_mismatch": true
+  },
+  "A1_sampler": {
+    "SU(2)_3": {
+      "holomorphic_mc_rel_deviation": 0.008290802243412663,
+      "hermitian_mc_rel_deviation": 0.005200086946779691,
+      "realised_double_pole_sign": -1,
+      "certified_double_pole_sign": 1,
+      "sign_agrees": false,
+      "exact_holomorphic_01": [
+        2.220446049250313e-16,
+        -0.7500000000000002
+      ],
+      "hermitian_is_probe_diagonal": true
+    },
+    "SU(3)_2": {
+      "holomorphic_mc_rel_deviation": 0.008898813693476813,
+      "hermitian_mc_rel_deviation": 0.00504362159592091,
+      "realised_double_pole_sign": -1,
+      "certified_double_pole_sign": 1,
+      "sign_agrees": false,
+      "exact_holomorphic_01": [
+        1.1102230246251565e-16,
+        -0.5000000000000001
+      ],
+      "hermitian_is_probe_diagonal": true
+    }
+  },
+  "A2": {
+    "verdict": "CLASSICAL_SIGN_NO_GO_PROVED",
+    "obstruction_is_commutativity_not_positivity": true
+  },
+  "A3_any_repair_works": false,
+  "A3_repairs_double_pole_only": [
+    "J -> iJ"
+  ],
+  "A4": "POSITIVE_GAUSSIAN_BILINEAR_NO_GO",
+  "A5": {
+    "grassmann": "anticommuting auxiliaries reverse the reordering sign in the double contraction and do reach sigma_k/sigma_f^2 = +1; this is an algebraic/path-integral representation, NOT a positive probability law",
+    "signed_or_complex_measure": "a complex-weight representation can carry c = i and hence sigma_k = +1, but the weight is not a probability measure and it is not an ML prior",
+    "non_gaussian_positive_commuting": "NOT PURSUED: A2's obstruction uses commutativity alone, so no positive commuting law of any kind escapes it"
+  },
+  "assumption_that_must_be_abandoned": "commutativity of the auxiliary variables",
+  "B1_B2": {
+    "holomorphic_invariant_under_nonunitary": true,
+    "conjugated_changes_under_nonunitary": true,
+    "both_invariant_under_unitary": true
+  },
+  "B3": "STAR_STRUCTURE_INCOMPATIBLE_WITH_POSITIVE_METRIC",
+  "B3_metric_moduli_dimension": [
+    1
+  ],
+  "B4": "PROJECTIVE_CONSISTENCY_FAIL",
+  "singular_covariance_checks": [
+    {
+      "n_probes": 3,
+      "dimension": 6,
+      "rank": 6,
+      "is_singular": false,
+      "n_null_directions": 0
+    },
+    {
+      "n_probes": 4,
+      "dimension": 8,
+      "rank": 8,
+      "is_singular": false,
+      "n_null_directions": 0
+    },
+    {
+      "n_probes": 5,
+      "dimension": 10,
+      "rank": 10,
+      "is_singular": false,
+      "n_null_directions": 0
+    }
+  ],
+  "P0C_status": "NO_POSITIVE_STOCHASTIC_COMPLETION_IN_TESTED_CLASS",
+  "ml_claim_made": false
+}

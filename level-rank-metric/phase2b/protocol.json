@@ -1,0 +1,53 @@
+{
+  "version": "phase2b-v1",
+  "source_commit": "06aacac470dccc1634972655402eefe86928b424",
+  "handoff_sha256": "b8cf33f5f416bd828ce6a6fc76bff8033abe3c72bc5daf3643051e4c326a8ee5",
+  "cpu_only": true,
+  "target": "both independently integrated 2x2 fundamental solutions, identity at x=0.1; B transported using frozen P and C=f(0.1)P",
+  "grid_and_intervals": "unchanged from handoff",
+  "fold_rule": "five leave-one-contiguous-interval-out folds; left inclusive/right exclusive except last includes 0.9",
+  "ranks": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    12,
+    16,
+    24
+  ],
+  "ridge_values": [
+    0.01,
+    0.0001,
+    1e-06,
+    1e-08,
+    1e-10,
+    1e-12
+  ],
+  "feature_svd_relative_cutoff": 1e-12,
+  "kernel_normalization": "center train features and target; mean squared feature norm=1; separate unpenalized intercept; loss divided by n_train",
+  "spatial_gaussian_bandwidth": 0.2,
+  "orbit_bandwidth": 1.0,
+  "orbit_baselines": [
+    "averaged linear charge",
+    "averaged second tensor moment plus intercept",
+    "averaged Gaussian charge features"
+  ],
+  "orbit_product": "spatial Gaussian times orbit Gram, in fixed residue-zero eigenchannel coordinates",
+  "orbit_normalizations": [
+    "raw trace normalized",
+    "constant plus unit contrast variance"
+  ],
+  "control_disclosure": "No random-label seed or wrong-bridge definition exists in checkpoint Test1/Test3 handoff, specifications, or script. The following are NEW Phase2b choices frozen before numerical evaluation, not inherited preregistration.",
+  "wrong_bridge": "P_wrong = P @ [[0,1],[1,0]], C_wrong=f(0.1)P_wrong (same identity normalization)",
+  "random_labels": "shuffle training x rows jointly across four outputs, seed20260914+fold; true held-out labels unchanged",
+  "seed": 20260914,
+  "adaptive_fit": "train-only reduced rank regression; whole-grid fit labelled oracle; no neural optimization",
+  "numerical_repairs": [
+    "Legendre coordinates on fixed interval [0.1,0.9] for same polynomial span",
+    "coefficient-space CAR projector reconstructed with monomial coefficients and QR; quantify cancellation"
+  ],
+  "independent_validation": "original five blocked test intervals, unchanged; dense midpoint grid used only integration/numerical representation check, no selection",
+  "scope": "fixed block benchmark/readout geometry, not a direct CAR correlator estimator or trained O9 NTK"
+}

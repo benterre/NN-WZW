@@ -1,0 +1,69 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue}
+\title{Level-rank target geometry\\\large Phase 2b working note}
+\author{NN--WZW numerical project}
+\date{14 September 2026}
+\begin{document}
+\maketitle
+\noindent\textbf{Status.} Finite block/readout benchmark completed; no O9 training or total-cost compression claim. The accompanying \texttt{REPORT.md} contains all metric definitions, references, provenance, controls and reproduction commands. Input checkpoint: \texttt{06aacac}.
+
+\section{The four-output ceiling}
+The frozen target samples a two-by-two fundamental KZ solution on 161 real cross-ratios. Its flattened target matrix $Y$ therefore has four columns. For an ambient design $F=QR$, with $Q$ orthonormal and $R$ invertible in exact arithmetic,
+\begin{equation}\label{eq:ceiling}
+\operatorname{rank}(Q^T Y)\le 4.
+\end{equation}
+Every supervised reduced-rank oracle of rank at least four equals the full ambient projection. This holds for arbitrary four-column targets; it does not identify a special intrinsic CFT rank.
+
+Nevertheless, adapted combinations approximate the specified functions much better than the first few monomials. On side A, first-four Hardy error is $1.4853\times10^{-2}$; first-sixteen error is $1.8132\times10^{-6}$. A stable rank-four approximation in the degree-23 span gives $5.4071\times10^{-9}$. The rank-three oracle gives $1.7632\times10^{-3}$.
+
+\section{A subspace does not determine its learning metric}
+Let $U_m$ contain the leading left singular vectors of $Q^TY$. The sample projector and corresponding coefficient-space CAR projector are
+\begin{equation}\label{eq:projectors}
+\Pi_m=QU_mU_m^TQ^T,\quad V_m=R^{-1}U_m,\quad
+P_m=V_m(V_m^TV_m)^{-1}V_m^T.
+\end{equation}
+Their kernels, $K_{\mathrm{white}}=\Pi_m$ and $K_{\mathrm{CAR}}=FP_mF^T$, have the same unregularized span but generally different spectra. For the whole-grid fitted A polynomial, the trace-normalized CAR spectrum is
+\begin{equation}\label{eq:spectrum}
+(0.975206,\ 0.0247936,\ 1.83388\times10^{-11},\ 7.88304\times10^{-15}).
+\end{equation}
+Approximately $1.0104\%$ of its squared target norm occupies the last two directions. At ridge $\alpha=10^{-8}$, effective dimension is $2.00183$ and relative squared bias is $0.0100694$. A whitened rank-four projector has eigenvalues $1/4$ and bias $1.60\times10^{-15}$. Both comparisons are uncentered, identically trace-normalized, and have no free intercept. The target is the fitted polynomial, not the exact KZ solution.
+
+The monomial design has condition number about $7\times10^{17}$; stable Legendre coordinates for the same span give $6.81$. High-precision evaluation removes cancellation. An independent 110-digit coefficient construction confirms the small CAR eigenvalues. Changing to isotropic Legendre ridge changes the penalty, even though the polynomial span is unchanged.
+
+\newpage
+\section{Held-out prediction and an executed repair}
+Five frozen contiguous intervals are each held out in turn. A stable, training-only degree-23 fit has endpoint errors $0.874$ and $0.194$ on A, despite almost complete training-target accessibility. Training-only differential constraints do not repair this failure.
+
+Let $R_0,R_1$ be the supplied KZ residues and $\widehat B(x)$ a degree-23 matrix polynomial. Its weighted residual is
+\begin{equation}\label{eq:residual}
+\mathcal R[\widehat B](x)=x(1-x)\widehat B'(x)-[(1-x)R_0-xR_1]\widehat B(x).
+\end{equation}
+The successful repair minimizes mean squared training-label error plus mean squared residual at all 161 frozen input positions, with both weights one. It uses equation information throughout the domain, but no held-out labels. It does not learn the equation.
+
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+Fresh midpoint error range & Side A & Side B\\
+\midrule
+Ordinary polynomial & $1.06\times10^{-7}$--$0.740$ & $1.61\times10^{-7}$--$1.84$\\
+Domain-wide KZ & $5.83$--$9.33\times10^{-9}$ & $1.25$--$1.75\times10^{-8}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent In the final row the shared power of ten applies to both endpoints. The 160 midpoints are new evaluation positions, not fitting or collocation inputs. Wrong-residue controls have errors $0.0206$--$0.339$. Eight label-noise repetitions per side and interval, at relative scale $10^{-7}$, retain corrected errors below $3.75\times10^{-8}$.
+
+If $L_*$ maps training labels to test predictions, its operator norm falls from as much as $9.01\times10^8$ to at most $1.51$ after the successful repair. This explains the stability improvement more directly than training rank. For independent entry noise of variance $\sigma^2$ and $q$ output columns, the expected squared output perturbation is $q\sigma^2\|L_*\|_F^2$.
+
+\section{Transport and the remaining neural question}
+The supplied pairing $P$ induces a nonlinear map. With $f(x)=x^{1/6}(1-x)^{1/3}$, $C=f(0.1)P$ and $M=f(x)PB(x)$, define $T_x(B)=M^{-T}C^T$. For perturbation $H$, put $D=f(x)PHM^{-1}$ and $\rho=\|D\|_{\rm op}$. If $\rho<1$,
+\begin{equation}\label{eq:transport}
+\frac{\|T_x(B+H)-T_x(B)\|_F}{\|T_x(B)\|_F}\le\frac{\rho}{1-\rho}.
+\end{equation}
+The derivative is $-D^TT_x(B)$ and its relative remainder is at most $\rho^2/(1-\rho)$. The full report also derives a ridge predictor bound involving both training and test cross-kernels. All numerical bounds pass. A Jacobian evaluated at exact blocks is an oracle sensitivity diagnostic, not an O9 parameter NTK.
+
+Quadratic orbit moments restore the two-channel distinction lost by linear orbit means. After fixing the sole contrast variance, quadratic and Gaussian two-orbit Grams both become $2I_2$; this is a normalization identity, not physical kernel equivalence.
+
+\noindent\textbf{Remaining scope.} A physical projector-to-block readout and its parameter metric are still needed for the neural training experiment. Existing $4m$ resource counts omit dense feature mixing and mix per-query with whole-grid transport costs. This phase establishes target alignment, numerical stability, and a useful equation-informed baseline; it establishes neither trained-network compression nor generalization to another sector.
+\end{document}

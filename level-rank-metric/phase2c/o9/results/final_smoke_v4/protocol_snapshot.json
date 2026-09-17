@@ -1,0 +1,56 @@
+{
+  "version": "phase2c-o9-validation-v4",
+  "handoff_sha256": "b8cf33f5f416bd828ce6a6fc76bff8033abe3c72bc5daf3643051e4c326a8ee5",
+  "L": 24,
+  "rank": 4,
+  "hidden": 12,
+  "readout": "G_P(z,w)=h(z)^T P a(w), K_P(u,w)=a(u)^dag P a(w), vacuum CAR; neutral two-fermion Wick determinant; no learned output coefficients",
+  "scope": "New explicitly defined ambient neutral CAR task. Same radial grid, coefficient space and O9 family as previous phase; NOT the original charged KZ block sector or its four-column coefficient oracle.",
+  "training_probes": "Frozen161 real cross ratios as disk radii; q(w)=a(w)/norm(a(w)); five original leave-one-interval-out partitions",
+  "loss": "mean q(w)^dag(I-P)q(w); target projection norm one, no KZ target labels",
+  "oracle": "top rank eigenvectors of training C=mean q qdag, evaluation only; never initialization, loss normalization or optimizer input beyond C",
+  "models": [
+    "O9 full fixed-latent tanh MLP exponential projector",
+    "direct B exponential projector with same initial B",
+    "fixed first-rank Hardy projector",
+    "internal-unitary null"
+  ],
+  "initialization": "Exact collaborator FeatureNetwork numpy law: fixed latent 8 normals, w1 N/sqrt8, w2 N/sqrth, biases zero; real+imag output B. Both models start identical P per seed.",
+  "seeds": [
+    2026091511,
+    2026091512,
+    2026091513,
+    2026091514
+  ],
+  "optimizer": {
+    "adam_steps": 800,
+    "adam_lr": 0.01,
+    "lbfgs_maxiter": 600,
+    "lbfgs_maxeval": 1000,
+    "lbfgs_history": 80,
+    "line_search": "strong_wolfe",
+    "tolerance_grad": 1e-11,
+    "tolerance_change": 1e-16,
+    "rechart": true,
+    "lbfgs_blocks": 3,
+    "grassmann_steps": 60000,
+    "grassmann_lr": 1.0,
+    "grassmann_tolerance": 1e-11
+  },
+  "cpu": "float64/complex128, torch CPU tensors, one thread, no CUDA calls",
+  "success_criteria": {
+    "normalized_projector_error_max": 0.01,
+    "loss_excess_relative_to_oracle_max": 0.05,
+    "projector_idempotence_max": 1e-10
+  },
+  "heldout": "Original heldout radii; new midpoint radii in same intervals; all pairs for kernel,128 deterministic two-particle Gram determinants, no test-based selection",
+  "symmetry_control": "Uniform32 angles for every training radius yields exact diagonal covariance at L24. Train additional models on complete radial-angular grid; Hardy projector is analytic global optimum. Measure real-trained P on angular probes and angular covariance defect.",
+  "continuum_comparison": "Report fullL vs infinite Szego relative errors separately; no continuum certification at fixed L",
+  "progress": "one Reporter per command; local tqdm and bounded remote flush; offline tests no productionrelay",
+  "parent_protocol_sha256": "c5c2da3bc9b611536a3b6264da49346731f203d54ac9e64c8d02a492e5486d7c",
+  "repair_reason": "Longer pilot still misses1% projector criterion. Final off-diagonal B singularvalues include3.1412 nearpi, making exponential coordinates singular. Re-express CURRENT projector with principal Grassmann angles<=pi/2 using currentP only, update outputbias toexactlysameP, resetoptimizer. No target covariance eigenvectors used.",
+  "angular_evaluation_repair": "Original subsampling would have retained only two phases. Before any angular run, restrict whole radius rows instead, retainingall32 phases; test andmidpoint metrics refer tosamefreshangulararray, notindependenttests.",
+  "repair": "Retain failed parameter-only results. Refine the physical objective by Q <- qr(Q + (I-QQ*) C Q), step 1, then lift final projector into O9 output bias. This is geometry-assisted training, not ordinary neural gradient descent. No oracle eigenvectors are used.",
+  "parent_sha256": "20dcfaba6f7b2dc9a0d004c5ab5d4ab2ca0db825b5e2f648d5f20f532713de50",
+  "validation": "Four fresh initialization seeds, all five fixed blocked folds and uniform angular control. Parameter-only stage retained for every run. Original pilot seeds excluded."
+}

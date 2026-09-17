@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "date": "2026-09-15",
+  "purpose": "CAR ordered currents and positive Born measurements; no continuum stochastic field claim",
+  "radial_points": [
+    1.6,
+    1.3,
+    1.05,
+    0.85
+  ],
+  "cutoffs": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "measurement_L": 8,
+  "occupied_rank": 3,
+  "hidden_widths": [
+    8,
+    32
+  ],
+  "neural_draws_per_width": 4096,
+  "shots_per_neural_draw": 32,
+  "neural_seed_bases": [
+    20260915000,
+    20260925000
+  ],
+  "channel_counts": [
+    2,
+    3,
+    8
+  ],
+  "noise_sd": 0.35,
+  "fixed_law_seed": 2026091561,
+  "train_per_class": 20000,
+  "test_per_class": 200000,
+  "learning_repeats": 4,
+  "mmd_bandwidth": 1.0,
+  "mmd_sample_per_class": 1000,
+  "mmd_permutations": 499,
+  "source": "level-rank-metric/phase2b/source/nnwzw/blocks/subspace.py",
+  "source_sha256": "3d95d5de762289f5ba47b7f11f6053a139e98d3e67ec4313f7374b74949770f1"
+}

@@ -1,0 +1,13 @@
+{
+  "version": "ag6-followup-v1",
+  "reason": "Full cubic logistic features did not improve held-out log loss; test the single symmetry-specified cubic feature and its exact population risk instead of expanding the feature search.",
+  "scope": "Auxiliary prior-label regression, not conformal-block prediction",
+  "points": [[1,0],[0,1],[-1,0],[0,-1]],
+  "pairs": [[2,3],[1,8]],
+  "seeds": [811,812,813,814],
+  "train_per_class": 6000,
+  "test_per_class": 100000,
+  "feature": "imaginary part of (R0+iR1)(R2+iR3)(R4+iR5), with population real covariance whitening",
+  "estimators": ["ordinary least squares on intercept and the single cubic feature", "exact population-optimal intercept and coefficient"],
+  "report": "held-out MSE and paired standard error for improvement over the constant zero predictor"
+}

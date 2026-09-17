@@ -1,0 +1,7 @@
+{
+  "reason": "Train-only KZ collocation did not control endpoint extrapolation in first repair.",
+  "choice": "Add a third baseline with equation residual enforced on all 161 frozen input positions, while labels still come only from training intervals. Weight1, L24 unchanged. This uses physics throughout the held-out domain but never held-out label values. No hyperparameter search.",
+  "new_validation": "Midpoints remain fresh queries; neither labels nor residuals at midpoints are used.",
+  "additional_measurement": "Compare the actual coefficient-space rank4 CAR readout kernel to its sample-space whitened projector using 80-digit coefficient orthonormalization/evaluation; both whole-grid oracle diagnostics.",
+  "arithmetic_correction": "r_perp computed as direct projection residual instead of cancellation-prone 1-mass; rename M6 bound field absolute_bound."
+}
