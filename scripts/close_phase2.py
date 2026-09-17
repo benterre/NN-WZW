@@ -35,6 +35,28 @@ CAVEATS = """## Readings that must not be taken at face value
   that also admits a compressed model, so the declared fallback was used and the
   per-block figures are reported instead of a single summary number.
 
+## Status of the compressed object (frozen interpretation)
+
+Two things must not be conflated.
+
+* **CAR after compression: exact.**  ``Gamma(Q_theta)`` is induced by an isometry,
+  so the canonical anticommutation relations hold identically in the compressed
+  Fock space for every parameter value.  Measured: ``||Q^T Q - I|| = 0.0`` at every
+  rank, and the ``O(m_-) x O(m_+)`` gauge-null certificate holds to ``3e-15`` on the
+  projector and ``5e-14`` on the block.
+* **Affine/WZW algebra after compression: destroyed.**  The compressed current
+  modes have relative affine structure-constant residual ``1`` and relative
+  Schwinger/central residual ``1`` at every rank, scored on the mixed-mode
+  relations that carry the central term.
+
+Therefore, stated explicitly and without qualification:
+
+> **Finite-rank projectors are reduced-order approximations to observables of the
+> exact affine CAR/Fock theory; they are not finite exact WZW realizations.**
+
+Every trainability number below is a statement about approximation quality of a
+reduced-order model, not about a finite exact conformal field theory.
+
 ## What compression destroys
 
 At every rank the compressed current modes fail the affine relations completely:
@@ -149,7 +171,26 @@ def main():
         lines.append(f"| {tag} | {s_['direct_parameters']} | {s_['o9_parameters']} | "
                      f"{s_['grassmann_tangent_rank']} | {s_['fock_states']} | "
                      f"{s_['setup_seconds']:.1f} |")
-    lines += ["", "No compression claim is made and no cost advantage is asserted; the "
+    lines += ["", "## Preserved trainability record (do not restate more strongly)", "",
+              "Adaptive gain, asymmetric SU(2)_3 ranks:", "",
+              "* `eta_direct = 0.626` (m = 14) and `0.942` (m = 16);",
+              "* `eta_O9 = 0.436` (m = 14) and `1.001` (m = 16).", "",
+              "Negative neural conclusion, all of which stand together:", "",
+              "* O9 uses roughly 24x more parameters than direct Grassmann "
+              "(14544-17184 against 576-768);",
+              "* O9 is less stable, and diverges on some seeds (held-out 46.4 at "
+              "m = 12 and 16.6 at m = 16) where direct Grassmann never did;",
+              "* geometry-assisted O9 does not improve the overall picture and is "
+              "worse than plain O9 at every configuration;",
+              "* direct Grassmann is the more robust adaptive-subspace baseline.", "",
+              "The `m = 16` result that O9 reaches `0.2972` against a global-oracle "
+              "`0.2973` is an oracle *match*, reached from a geometrically distinct "
+              "subspace (`|P_O9 - P_oracle| = 3.35` against "
+              "`|P_direct - P_oracle| = 0.65`).  It must not be restated as a neural "
+              "advantage: direct Grassmann reaches `0.3098` at the same rank, which "
+              "is within the preregistered 10% margin, and O9 pays ~24x the "
+              "parameters and loses two of three seeds to divergence.", "",
+              "No compression claim is made and no cost advantage is asserted; the "
               "earlier 33-60% partial-cost figure is not revived.", ""]
     lines.append(CAVEATS)
     (P2F / "PHASE2_CLOSURE.md").write_text("\n".join(lines))

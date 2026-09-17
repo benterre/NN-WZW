@@ -1,0 +1,77 @@
+{
+  "all_three_in_one_history": true,
+  "branch": "integration/pre-discovery-levelrank-verifiers",
+  "destructive_operations_performed": "none",
+  "generated": "2026-09-17",
+  "head": "84a719fe40242866d7dc82f8ac4ebe46ded34c5e",
+  "integration": {
+    "collaborator_tree_byte_identical": true,
+    "files_changed_by_merge": 515,
+    "historical_result_files_rewritten": false,
+    "merge_commit": "84a719fe40242866d7dc82f8ac4ebe46ded34c5e",
+    "method": "--no-ff merge, no conflicts",
+    "modifications_or_deletions_introduced": 0,
+    "note": "The integration and collaborator lines had disjoint file sets, so the merge is pure addition; every campaign artifact on both sides is preserved unchanged.",
+    "parents": [
+      "895739e7805903124c33c907a4192b34e7eb0695",
+      "10b5034910ca6286bdf49b50254a45118e4791a7"
+    ]
+  },
+  "manifest_hashes": {
+    "campaigns/phase2_test1_common_observable_v1/block_transport_map.json": "ce7015ce836aaa23c3f328c5054e5c75605ac909731c01209cca01ddd4a42ada",
+    "campaigns/phase2_test1_common_observable_v1/cross_ratio_protocol.json": "aa537c7f33768cf505faa9e99b5cebb23284dc25a08fa8a86d077f4f6080d245",
+    "level-rank-metric/hardy_criticality/hardy_criticality_evidence.json": "87604702c177ef8d7122e8669fd70923cb3ec8643105d838dbeead7ec46b947f",
+    "level-rank-metric/phase2d/PHASE4_REGRESSION.json": "0ebe903e1f703e8c3809805af61d620b220b44e7d8cb9e50071e73167898a42e",
+    "level-rank-metric/phase2d/UPSTREAM_HASHES.json": "8cd7615c8dedac070f1edecb2d12def96d0cf5db96beaed812a46a0439387411",
+    "level-rank-metric/phase2e_affine_sewing/AFFINE_SEWING_VERDICTS.json": "a0e0d6fb95bd1e6476d26a669814706cad34563ee1fe1d5d35f8edd8d373e64c",
+    "level-rank-metric/phase2e_affine_sewing/level_rank_sewing.json": "68fd342a057e7396d5b8b32922ac212d780524f7f1d13f4cd0f22358c47345a3",
+    "level-rank-metric/phase2f_charged_training/RESEARCH_STATE.json": "5f656c27d54d37f6f9b89bf8d5b896c3abe85225ab48d6233f04232b0ab89b5b",
+    "level-rank-metric/phase2f_charged_training/VALIDATION.json": "f76ed63d73016f1bfff409acc8606788ce962a91db867f33688aa30187440123",
+    "level-rank-metric/phase2f_charged_training/training_summary.json": "93533a3f65ac990656a8ee30c21527cdbec194619570a917e3edd8d1d0df543d",
+    "level-rank-metric/same_theory/RESEARCH_EVIDENCE.jsonl": "3df9302ffcc961a46787e14b66e1b037cc6a894bb8cdb6437ebd0de98f07d3d5",
+    "level-rank-metric/same_theory/VALIDATION.json": "f2d75e92c1cdca9d02083fc2e10eef98e12fc8fe9ec989c348112f9ecd09cc8d"
+  },
+  "result_lines": {
+    "phase2e_affine_sewing": {
+      "author": "BrandonJRobinson",
+      "date": "2026-09-16T13:49:51+02:00",
+      "full": "ddc4906c341840a68832622f1e05c9c95651ad05",
+      "reachable_from_head": true,
+      "short": "ddc4906",
+      "subject": "Phase 2e: affine-sewn CAR block certified; local wedge closed by skew Howe"
+    },
+    "phase2f_charged_compression": {
+      "author": "BrandonJRobinson",
+      "date": "2026-09-16T23:08:29+02:00",
+      "full": "895739e7805903124c33c907a4192b34e7eb0695",
+      "reachable_from_head": true,
+      "short": "895739e",
+      "subject": "Phase 2f: charged CAR compression trains, but the neural parameterisation adds nothing"
+    },
+    "same_theory_wakimoto_comparison": {
+      "author": "benterre",
+      "date": "2026-09-16T14:47:21+02:00",
+      "full": "10b5034910ca6286bdf49b50254a45118e4791a7",
+      "reachable_from_head": true,
+      "short": "10b5034",
+      "subject": "Complete same-theory WZW distance, physical calibration and CPU cost study"
+    }
+  },
+  "working_tree": {
+    "dirty_tracked": [
+      "evel-rank-metric/phase2f_charged_training/PHASE2_CLOSURE.md"
+    ],
+    "untracked": [
+      "FINAL_CLAIM_LEDGER.md",
+      "MANUSCRIPT_REBUILD_PLAN.md",
+      "level-rank-metric/hardy_criticality/",
+      "level-rank-metric/phase2e_affine_sewing/REPRODUCTION_KIT.md",
+      "level-rank-metric/same_theory_addendum/",
+      "scripts/reproduce_affine_sewing.py",
+      "scripts/reproduce_hardy_criticality.py",
+      "scripts/write_baseline_provenance.py",
+      "scripts/write_project_state.py",
+      "tests/test_closure_artifacts.py"
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "clean_process": true,
+  "exponents": {
+    "su2_3": {
+      "j=0": "-3/10",
+      "j=1": "1/10"
+    },
+    "su3_2": {
+      "3bar": "-4/15",
+      "6": "2/15"
+    }
+  },
+  "exponents_match_expected": true,
+  "frozen_chord_integrator": {
+    "12000": {
+      "ratio_to_previous": 1.99972542530485,
+      "residual": 0.00018714035090318097
+    },
+    "24000": {
+      "ratio_to_previous": 1.9998628172257538,
+      "residual": 9.35765939999752e-05
+    },
+    "6000": {
+      "ratio_to_previous": null,
+      "residual": 0.0003742293178015624
+    }
+  },
+  "full_report": {
+    "matches_recorded_verdicts": true,
+    "monodromy_analytic_residual": 6.069846772046872e-16,
+    "monodromy_arc_residual_1500_steps": 2.695059246136369e-14,
+    "monodromy_eigenvalue_deviation": [
+      4.01138266781842e-14,
+      2.4209227057555546e-14
+    ],
+    "monodromy_frozen_chord_integrator": {
+      "12000": {
+        "ratio_to_previous": 1.99972542530485,
+        "residual": 0.00018714035090318097
+      },
+      "24000": {
+        "ratio_to_previous": 1.9998628172257538,
+        "residual": 9.35765939999752e-05
+      },
+      "6000": {
+        "ratio_to_previous": null,
+        "residual": 0.0003742293178015624
+      }
+    },
+    "pairing_channel_rows": [
+      {
+        "expected_pair": false,
+        "exponent_sum": "-2/5",
+        "series_relative_tail": null,
+        "su2": "j=0",
+        "su3": "3bar"
+      },
+      {
+        "expected_pair": true,
+        "exponent_sum": "0",
+        "series_relative_tail": 1.4956376449649937e-16,
+        "su2": "j=0",
+        "su3": "6"
+      },
+      {
+        "expected_pair": true,
+        "exponent_sum": "0",
+        "series_relative_tail": 1.8017605761446292e-16,
+        "su2": "j=1",
+        "su3": "3bar"
+      },
+      {
+        "expected_pair": false,
+        "exponent_sum": "2/5",
+        "series_relative_tail": null,
+        "su2": "j=1",
+        "su3": "6"
+      }
+    ],
+    "pairing_horizontality_residuals": [
+      1.249000902703301e-16,
+      1.3877787807814457e-16
+    ],
+    "pairing_matrix": [
+      [
+        0.18417659836758019,
+        0.6826997734097668
+      ],
+      [
+        0.6826997734097668,
+        -0.1841765983675797
+      ]
+    ],
+    "pairing_solution_space_dimension": 1,
+    "recorded_max_kz_series_residual": {
+      "su2_3": 5.470222055453316e-15,
+      "su3_2": 1.1729189914199095e-15
+    },
+    "recorded_pairing_deviation": 0.0,
+    "su2_3_basis_identification_residual": 6.1393303139040815e-15,
+    "su2_3_exponents": {
+      "j=0": "-3/10",
+      "j=1": "1/10"
+    },
+    "su2_3_frozen_residue_eigenvalues": [
+      -0.3,
+      0.10000000000000006
+    ],
+    "su2_3_max_kz_series_residual": 5.470222055453316e-15,
+    "su2_3_max_singlet_projection_residual": 5.572312941024058e-15,
+    "su2_3_null_states_match_singular_submodule": true,
+    "su3_2_basis_identification_residual": 2.220446049250313e-16,
+    "su3_2_exponents": {
+      "3bar": "-4/15",
+      "6": "2/15"
+    },
+    "su3_2_frozen_residue_eigenvalues": [
+      -0.2666666666666665,
+      0.13333333333333344
+    ],
+    "su3_2_max_kz_series_residual": 1.1729189914199095e-15,
+    "su3_2_max_singlet_projection_residual": 1.5197563016229856e-15,
+    "su3_2_null_states_match_singular_submodule": true,
+    "verdicts": {
+      "AFFINE_CHANNEL_EXPONENTS_CERTIFIED": true,
+      "AFFINE_SEWN_LEVEL_RANK_BLOCK_CERTIFIED": true,
+      "AFFINE_SEWN_SU2_3_BLOCK_CERTIFIED": true,
+      "AFFINE_SEWN_SU3_2_BLOCK_CERTIFIED": true,
+      "MONODROMY_HARDENED": true
+    }
+  },
+  "generated": "2026-09-17",
+  "independence_note": "Same author, same code, clean process. This establishes only that the recorded artifacts follow from the committed library. It is NOT independent verification.",
+  "independent_collaborator_status": "PENDING",
+  "null_states_match_singular_submodule": true,
+  "relative_channel_exponent": {
+    "su2_3": "2/5",
+    "su3_2": "2/5"
+  },
+  "script_sha256": "4c5c2b6d84c042d3e4aa423e6bea5fb2e6bc1984ba942184d7bc4c12727d6d4a",
+  "singlet_projection_residual": {
+    "su2_3": 5.572312941024058e-15,
+    "su3_2": 1.5197563016229856e-15
+  },
+  "status": "SELF_REPRODUCED",
+  "tolerance_checks": [
+    {
+      "frozen": 5.470222055453316e-15,
+      "quantity": "su2_3_max_kz_series_residual",
+      "recomputed": 5.470222055453316e-15,
+      "tolerance": 1e-12,
+      "within": true
+    },
+    {
+      "frozen": 1.1729189914199095e-15,
+      "quantity": "su3_2_max_kz_series_residual",
+      "recomputed": 1.1729189914199095e-15,
+      "tolerance": 1e-12,
+      "within": true
+    },
+    {
+      "frozen": 1.4956376449649937e-16,
+      "quantity": "pairing_tail_j=0_6",
+      "recomputed": 1.4956376449649937e-16,
+      "tolerance": 1e-14,
+      "within": true
+    },
+    {
+      "frozen": 1.8017605761446292e-16,
+      "quantity": "pairing_tail_j=1_3bar",
+      "recomputed": 1.8017605761446292e-16,
+      "tolerance": 1e-14,
+      "within": true
+    },
+    {
+      "frozen": 6.069846772046872e-16,
+      "quantity": "monodromy_analytic_residual",
+      "recomputed": 6.069846772046872e-16,
+      "tolerance": 1e-12,
+      "within": true
+    },
+    {
+      "frozen": 0.0,
+      "quantity": "pairing_deviation_from_frozen_matrix",
+      "recomputed": 0.0,
+      "tolerance": 1e-12,
+      "within": true
+    }
+  ],
+  "training_used": false,
+  "verdicts": {
+    "AFFINE_CHANNEL_EXPONENTS_CERTIFIED": true,
+    "AFFINE_SEWN_LEVEL_RANK_BLOCK_CERTIFIED": true,
+    "AFFINE_SEWN_SU2_3_BLOCK_CERTIFIED": true,
+    "AFFINE_SEWN_SU3_2_BLOCK_CERTIFIED": true,
+    "MONODROMY_HARDENED": true
+  },
+  "wall_seconds": 15.61584997177124,
+  "wrote_into_frozen_directories": false
+}

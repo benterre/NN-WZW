@@ -1,0 +1,111 @@
+{
+  "all_three_in_one_history": true,
+  "artifact_hashes": {
+    "AFFINE_SEWING_REPRODUCTION.json": "8cb1c558739980f1f3f1b3dbe1f5dd8a9f853f5461f8efc36fa4ab65023b208b",
+    "FINAL_BASELINE_PROVENANCE.json": "d41a3cda9849b79e2044c1098d84652b45476db59592dc13a9b72d8053fcc48d",
+    "FINAL_CLAIM_LEDGER.md": "250fc5f74317f10ecabb0e94093e7ee6f9caf61994d2e254b2dfb7121677578f",
+    "MANUSCRIPT_REBUILD_PLAN.md": "2c0c7604c595cf6cae9a40c69db5aa5b0d4019ed6d9d7d0f2e89e74e931cfefb",
+    "level-rank-metric/hardy_criticality/hardy_criticality_evidence.json": "54dcafd3b3912483d3712c1a89cd8f2081ad6b1cf5b7a9e085ed5dff0e9d92b8",
+    "level-rank-metric/phase2d/PHASE4_REGRESSION.json": "0ebe903e1f703e8c3809805af61d620b220b44e7d8cb9e50071e73167898a42e",
+    "level-rank-metric/phase2e_affine_sewing/AFFINE_SEWING_VERDICTS.json": "a0e0d6fb95bd1e6476d26a669814706cad34563ee1fe1d5d35f8edd8d373e64c",
+    "level-rank-metric/phase2e_affine_sewing/level_rank_sewing.json": "68fd342a057e7396d5b8b32922ac212d780524f7f1d13f4cd0f22358c47345a3",
+    "level-rank-metric/phase2e_affine_sewing/local_wedge_no_go.json": "26416ff2a63e49f500000b65b1cc13c9f46641e75e9f19cbc3721a2499f92405",
+    "level-rank-metric/phase2f_charged_training/PHASE2_FINAL_INTERPRETATION.md": "75674db82f7cf13e90f9e7ae989e46219511cbfb704ace71d0b09cb9ed1f50d3",
+    "level-rank-metric/phase2f_charged_training/RESEARCH_STATE.json": "5f656c27d54d37f6f9b89bf8d5b896c3abe85225ab48d6233f04232b0ab89b5b",
+    "level-rank-metric/phase2f_charged_training/training_summary.json": "93533a3f65ac990656a8ee30c21527cdbec194619570a917e3edd8d1d0df543d",
+    "level-rank-metric/same_theory/VALIDATION.json": "f2d75e92c1cdca9d02083fc2e10eef98e12fc8fe9ec989c348112f9ecd09cc8d"
+  },
+  "branch": "integration/pre-discovery-levelrank-verifiers",
+  "campaign_verdicts": {
+    "affine_sewing": {
+      "S0": "FINITE_L_LOCAL_WEDGE_BACKGROUND_NO_GO",
+      "S5": "AFFINE_CHANNEL_EXPONENTS_CERTIFIED",
+      "S6": "AFFINE_SEWN_SU2_3_BLOCK_CERTIFIED",
+      "S7": "AFFINE_SEWN_SU3_2_BLOCK_CERTIFIED",
+      "S8": "AFFINE_SEWN_LEVEL_RANK_BLOCK_CERTIFIED",
+      "S9": "MONODROMY_HARDENED"
+    },
+    "local_wedge": "FINITE_L_LOCAL_WEDGE_BACKGROUND_NO_GO",
+    "phase2_principal": "PHASE2_CLOSED_ADAPTIVE_SUBSPACE_NO_NEURAL_ADVANTAGE",
+    "phase2_training": {
+      "charged_direct_grassmann": "CHARGED_DIRECT_GRASSMANN_LEARNS",
+      "charged_o9_geometry_assisted": "CHARGED_O9_GEOMETRY_ASSISTED_LEARNS",
+      "charged_o9_parameter_training": "CHARGED_O9_PARAMETER_TRAINING_LEARNS",
+      "cost": "COST_ADVANTAGE_NOT_ESTABLISHED",
+      "dual_training": "DUAL_TRAINING_DIFFERENT",
+      "equation_informed_arm": "NOT_RUN",
+      "neural_value": "ADAPTIVE_SUBSPACE_ONLY_NO_NEURAL_ADVANTAGE"
+    },
+    "phase4": "PHASE4_HIGHER_CURRENT_MOMENTS_CLOSED_FINITE_CAR"
+  },
+  "collaborator_reproduction": {
+    "handoff": "COLLABORATOR_AFFINE_SEWING_HANDOFF.md",
+    "independent": "PENDING",
+    "note": "Same author, same code, clean process. This establishes only that the recorded artifacts follow from the committed library. It is NOT independent verification.",
+    "self_reproduced": "SELF_REPRODUCED"
+  },
+  "final_baseline_commit": "84a719fe40242866d7dc82f8ac4ebe46ded34c5e",
+  "generated": "2026-09-17",
+  "hardy_classification": {
+    "su2_3_m6+6": "strict local minimum",
+    "su2_3_m8+6": "saddle",
+    "su3_2_m6+6": "strict local minimum",
+    "su3_2_m8+6": "saddle"
+  },
+  "hardy_verdict": "HARDY_CRITICALITY_PROVED_MECHANISM_PARTIAL",
+  "high_level_status": {
+    "AFFINE_SEWING": "CLOSED",
+    "CAR_POSITIVE_LEVEL_REBUILD": "CLOSED",
+    "FINITE_WIDTH_NEURAL_WZW": "OPEN",
+    "HARDY_CRITICALITY": "PROVED_MECHANISM_PARTIAL",
+    "INDEPENDENT_AFFINE_SEWING_REPRODUCTION": "PENDING",
+    "LEVEL_RANK_BLOCK_TRANSPORT": "CLOSED",
+    "LOCAL_WEDGE_READOUT": "NO_GO",
+    "MONODROMY": "CLOSED",
+    "NEURAL_ADVANTAGE": "NOT_ESTABLISHED",
+    "P0_CLASSICAL_COMMUTING_NO_GO": "CLOSED",
+    "PHASE2_CHARGED_COMPRESSION": "CLOSED",
+    "PHASE4_HIGHER_CURRENTS_FINITE_CAR": "CLOSED",
+    "SAME_THEORY_WAKIMOTO_COMPARISON": "CLOSED",
+    "UNIVERSAL_COST_ADVANTAGE": "NOT_ESTABLISHED"
+  },
+  "integration_baseline_commit": "84a719fe40242866d7dc82f8ac4ebe46ded34c5e",
+  "integration_baseline_short": "84a719f",
+  "known_environmental_failures": {
+    "all_failures_environmental": true,
+    "cause": "gitignored external_data/ raw files absent in this environment; the identical set failed before the closure changes",
+    "count": 10,
+    "location": "tests/realdata",
+    "scientific_failures": []
+  },
+  "next_campaign_launched": false,
+  "note": "State certificate only. No scientific campaign is launched by it.",
+  "remaining_open_questions": [
+    "Independent collaborator reproduction of the five affine-sewing verdicts (PENDING; non-blocking).",
+    "Analytic explanation of the vanishing first variation at partially retained grading shells (measured, unexplained; non-blocking).",
+    "Finite-width neural sampling remains too noisy for the deterministic precision claim (OPEN; non-blocking).",
+    "No universal cost theorem; only a task-specific measurement exists (NOT_ESTABLISHED; non-blocking).",
+    "Width scaling of the higher-current mixture floor, deferred as P4_PLUS."
+  ],
+  "result_lines": {
+    "phase2e_affine_sewing": "ddc4906c341840a68832622f1e05c9c95651ad05",
+    "phase2f_charged_compression": "895739e7805903124c33c907a4192b34e7eb0695",
+    "same_theory_wakimoto_comparison": "10b5034910ca6286bdf49b50254a45118e4791a7"
+  },
+  "test_outcomes": {
+    "failed": 10,
+    "failed_tests": [
+      "tests/realdata/test_benchmark_freeze.py::test_benchmark_F_counts_unique_measurements_not_panel_repeats",
+      "tests/realdata/test_benchmark_freeze.py::test_each_arm_uses_a_single_consistent_observable",
+      "tests/realdata/test_realdata_acquisition.py::test_canonical_table_matches_its_recorded_schema",
+      "tests/realdata/test_realdata_acquisition.py::test_channel_count_is_consistent_with_the_transmissions",
+      "tests/realdata/test_realdata_acquisition.py::test_measured_values_are_preserved_not_interpolated",
+      "tests/realdata/test_realdata_acquisition.py::test_pinned_hashes_still_match_the_files_on_disk",
+      "tests/realdata/test_release_closure.py::test_a_new_benchmark_id_can_be_minted_into_its_own_directory",
+      "tests/realdata/test_release_closure.py::test_raw_source_archive_hashes_are_carried_and_correct",
+      "tests/realdata/test_release_closure.py::test_verifier_detects_a_corrupted_frozen_artifact",
+      "tests/realdata/test_w1b_campaign.py::test_no_published_T_K_or_fitted_alpha_enters_any_model"
+    ],
+    "passed": 1031
+  }
+}
