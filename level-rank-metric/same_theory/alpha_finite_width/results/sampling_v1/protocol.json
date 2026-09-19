@@ -1,0 +1,110 @@
+{
+  "law": {
+    "ir": 0.03,
+    "uv": 24.0,
+    "eps": 0.3,
+    "p0": 1.0
+  },
+  "raw_cells": [
+    [
+      1,
+      -0.5
+    ],
+    [
+      1,
+      0.0
+    ],
+    [
+      1,
+      1.05
+    ],
+    [
+      1,
+      2.0
+    ],
+    [
+      2,
+      -0.5
+    ],
+    [
+      2,
+      0.0
+    ],
+    [
+      2,
+      1.05
+    ],
+    [
+      2,
+      2.0
+    ],
+    [
+      256,
+      -0.5
+    ],
+    [
+      256,
+      0.0
+    ],
+    [
+      256,
+      1.05
+    ],
+    [
+      256,
+      2.0
+    ]
+  ],
+  "conditional_cells": [
+    [
+      2048,
+      -0.5
+    ],
+    [
+      2048,
+      0.0
+    ],
+    [
+      2048,
+      0.5
+    ],
+    [
+      2048,
+      1.05
+    ],
+    [
+      2048,
+      2.0
+    ],
+    [
+      8192,
+      -0.5
+    ],
+    [
+      8192,
+      0.0
+    ],
+    [
+      8192,
+      0.5
+    ],
+    [
+      8192,
+      1.05
+    ],
+    [
+      8192,
+      2.0
+    ]
+  ],
+  "pilot": 256,
+  "raw_maximum_production": 4096,
+  "conditional_maximum_production": 16384,
+  "conditional_target_real_SE": 0.005,
+  "raw_target_metric_SE": 1.0,
+  "pilot_seed": 2026091901,
+  "production_seed": 2026091941,
+  "allocation": "ceil(1.25*pilot_variance/target_variance), multiple of 32, minimum 2048; caps labelled",
+  "raw_sampler": "all full current and coset stress fields; no conditional reordering",
+  "conditional": "scalar integration plus radial ghost statistic, retains repeated indices, one cutoff"
+}

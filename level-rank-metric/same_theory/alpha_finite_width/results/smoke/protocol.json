@@ -1,0 +1,26 @@
+{
+  "version": "alpha-finite-width-v1",
+  "date": "2026-09-19",
+  "device": "CPU",
+  "readout": "unchanged transported canonical polynomials; full 575-term parent coset stress",
+  "pools": "independent species; paired ghost amplitudes and frequencies retained",
+  "objective": "original 13 patterns x 4 positions; complex engineering scales; realified W=I/104",
+  "selection": "original physical bank only; fresh positions and three new component patterns held out",
+  "connected": "extra diagnostics, not added to original metric",
+  "alpha_interval": [-2,2],
+  "alpha_step": 0.05,
+  "widths": "powers of two from 1 through 65536",
+  "near_optimal": "E <= 1.05 E_min + independently measured quadrature discrepancy",
+  "tolerances": [0.1,0.03,0.01,0.003,0.001],
+  "regulators": [
+    {"name":"main", "law":{"ir":0.03,"uv":24.0,"eps":0.3,"p0":1.0}},
+    {"name":"validation", "law":{"ir":0.015,"uv":36.0,"eps":0.22,"p0":1.0}},
+    {"name":"undamped", "law":{"ir":0.03,"uv":12.0,"eps":0.0,"p0":1.0}}
+  ],
+  "uncertainty": "analytic map cells carry quadrature/rounding estimates, never Monte Carlo confidence intervals",
+  "precision_pilot_seed": 2026091901,
+  "production_seed": 2026091941,
+  "raw_mc": "pilot variance chooses independent production budget; unresolved high-variance components retained and labelled",
+  "resource_counts": {"A":{"scalar_pools":1,"ghost_pools":1,"real_parameters_per_feature":9},"B":{"scalar_pools":5,"ghost_pools":15,"real_parameters_per_feature":85}},
+  "normalization": "exact finite L_alpha; no fitted width normalization, extrapolation or dropped diagonals"
+}
