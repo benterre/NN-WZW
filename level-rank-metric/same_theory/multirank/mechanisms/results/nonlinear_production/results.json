@@ -1,0 +1,78 @@
+{
+  "samples": 262144,
+  "seed": 20260922097,
+  "distinction": "Parameter-map depth preserves whole law; a spatial pointwise nonlinear activation generally changes the joint kernel.",
+  "relay_connected": true,
+  "amplitude_parameter_control": {
+    "layers": [
+      0.2,
+      0.3
+    ],
+    "variance": [
+      0.9939760671744583,
+      0.9988144715361251
+    ],
+    "fourth": [
+      2.9596363781592414,
+      2.9872112569364058
+    ],
+    "fourth_exact": 3.0,
+    "fourth_exact_standard_error": 0.019136638615493577,
+    "fourth_Chebyshev95_halfwidth": 0.0855816496101822,
+    "radius_max_error": 1.0658141036401503e-14,
+    "samplewise_map_change_rms": 1.4110785366699168,
+    "composition_vs_single_rotation_max_error": 1.2212453270876722e-14,
+    "proof": "Gaussian radius and uniform independent angle; map keeps radius and rotates angle by a radius-dependent shift; the full parameter density is unchanged."
+  },
+  "spatial_activation_counterexamples": [
+    {
+      "rho_original": 0.2,
+      "lambda": 0.2,
+      "kernel_exact": 0.1502863375532134,
+      "kernel_sample": 0.14860305909340804,
+      "exact_standard_error": 0.0013905929674501863,
+      "Chebyshev95_interval": [
+        0.1423841382849045,
+        0.15482197990191157
+      ],
+      "original_excluded_by_Chebyshev95": true,
+      "marginal_variances": [
+        0.9991505976581394,
+        0.998863757718043
+      ]
+    },
+    {
+      "rho_original": 0.5,
+      "lambda": 0.2,
+      "kernel_exact": 0.39859693877551017,
+      "kernel_sample": 0.39725217893540543,
+      "exact_standard_error": 0.0014395449764455638,
+      "Chebyshev95_interval": [
+        0.3908143380874042,
+        0.4036900197834067
+      ],
+      "original_excluded_by_Chebyshev95": true,
+      "marginal_variances": [
+        0.9981944975690096,
+        1.0023843846467382
+      ]
+    },
+    {
+      "rho_original": 0.8,
+      "lambda": 0.2,
+      "kernel_exact": 0.7152322731111572,
+      "kernel_sample": 0.7140928392430393,
+      "exact_standard_error": 0.0015771205421413776,
+      "Chebyshev95_interval": [
+        0.7070397417611605,
+        0.7211459367249182
+      ],
+      "original_excluded_by_Chebyshev95": true,
+      "marginal_variances": [
+        0.9967657258674489,
+        1.0011732536877216
+      ]
+    }
+  ],
+  "relay_flush_ok": true
+}

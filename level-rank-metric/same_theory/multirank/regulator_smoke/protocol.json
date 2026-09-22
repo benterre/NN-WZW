@@ -1,0 +1,27 @@
+{
+  "paths": {
+    "I": "p_IR=t,p_UV=t^-2,eps=t",
+    "II": "p_IR=t\u00b2,p_UV=t^-3,eps=t"
+  },
+  "domain": [
+    [
+      "I",
+      0.0125
+    ],
+    [
+      "II",
+      0.0125
+    ]
+  ],
+  "selection_alpha_interval": [
+    -0.2,
+    1.2
+  ],
+  "selection_grid_step": 0.02,
+  "metric": "original 52 complex bank, W=I/104; no whitening",
+  "robust_objective": "maximum leading-coefficient physical RMS over the six frozen regulator cells; also report minimax relative regret separately",
+  "width_path": "ceil(t^-6.25), common across paths and alpha choices in this declared interval; conservative bound in report",
+  "validation": "fresh positions and intermediate t=.025,.00625 after selection; not continuum-wide guarantee",
+  "endpoint_control": "exact finite L; Laplace integral minus IR; propagate absolute omitted UV bounds; floating error separately checked",
+  "smoke": true
+}

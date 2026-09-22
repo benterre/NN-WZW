@@ -1,0 +1,59 @@
+{
+  "cpu_only": true,
+  "baseline_modified": false,
+  "attempts": [
+    {
+      "output": "results",
+      "status": "completed in checkpointed stages",
+      "initial_completed_pairs": 21,
+      "initial_terminal_flush": "not confirmed; manually stopped for unbounded inherited cache retention",
+      "resumed_expanded_attempt": "stopped before additional pairs; replaced with exact Cartan reduction",
+      "final_remaining_pairs": 8,
+      "final_elapsed_pair_loop_seconds": 19.4
+    },
+    {
+      "output": "lift_validation",
+      "status": "two completed pairs retained; interrupted before third",
+      "completed_pairs": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "terminal_flush": "not confirmed"
+    },
+    {
+      "output": "lift_validation_remaining",
+      "status": "interrupted with no completed output; memory retention diagnosed"
+    },
+    {
+      "output": "lift_validation_bounded",
+      "status": "interrupted with no completed output; redundant expanded Q-current calculation replaced by exact affine Sugawara identity"
+    },
+    {
+      "output": "lift_validation_final",
+      "status": "completed both fresh pairs",
+      "completed_pairs": [
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "terminal_flush": true,
+      "symbolic_reversal_repair": "recipes_canonical.pkl applies exact negative-wave parity; original integrated values unchanged"
+    },
+    {
+      "output": "lift_full_bank_results",
+      "status": "completed; original frozen metric and fresh Ward probes"
+    }
+  ],
+  "invalid_diagnostic": "lift_validation_final/cubic_obstruction_precanonical_invalid.json ignored Fourier-wave parity equivalence and is excluded from scientific conclusions"
+}

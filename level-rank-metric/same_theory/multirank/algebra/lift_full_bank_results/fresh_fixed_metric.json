@@ -1,0 +1,63 @@
+{
+  "source": "lift_full_bank_results/coefficients.npz",
+  "source_sha256": "5a555f2c548f59b567fe35c979c56add27cd7c86d40bae2e71dc7bb6d3ca7b4f",
+  "ordering_source": "lift_full_bank.py uses PATTERNS then EXTRA at all four FRESH positions",
+  "fixed_metric": "First thirteen patterns at four fresh positions, original engineering scales, I104/104",
+  "extra_constraints": "Final three patterns at four fresh positions; separately reported, no selection or combined-objective change",
+  "rows": [
+    {
+      "lift": "coset",
+      "alpha": 0.0,
+      "width": 8192,
+      "fresh_original_52_complex_RMS_I104": 0.2891026478733099,
+      "fresh_extra_12_complex_RMS_I24": 0.034384063464981206,
+      "fresh_extra_worst_complex_absolute_error": 0.14265480681348855,
+      "fresh_combined_64_complex_RMS_I128": 0.2610185846540384
+    },
+    {
+      "lift": "coset",
+      "alpha": 1.04,
+      "width": 8192,
+      "fresh_original_52_complex_RMS_I104": 0.009502781428049523,
+      "fresh_extra_12_complex_RMS_I24": 0.003315523868748712,
+      "fresh_extra_worst_complex_absolute_error": 0.00807621506122979,
+      "fresh_combined_64_complex_RMS_I128": 0.008685171302547109
+    },
+    {
+      "lift": "midpoint",
+      "alpha": 0.0,
+      "width": 8192,
+      "fresh_original_52_complex_RMS_I104": 0.2893051573696297,
+      "fresh_extra_12_complex_RMS_I24": 0.041110397649905275,
+      "fresh_extra_worst_complex_absolute_error": 0.17107796132567443,
+      "fresh_combined_64_complex_RMS_I128": 0.26138302324288637
+    },
+    {
+      "lift": "midpoint",
+      "alpha": 1.04,
+      "width": 8192,
+      "fresh_original_52_complex_RMS_I104": 0.009631796603095353,
+      "fresh_extra_12_complex_RMS_I24": 0.004884667793999772,
+      "fresh_extra_worst_complex_absolute_error": 0.01719606767098102,
+      "fresh_combined_64_complex_RMS_I128": 0.008935915991860477
+    },
+    {
+      "lift": "physical",
+      "alpha": 0.0,
+      "width": 8192,
+      "fresh_original_52_complex_RMS_I104": 0.2895464257084909,
+      "fresh_extra_12_complex_RMS_I24": 0.047909235608321214,
+      "fresh_extra_worst_complex_absolute_error": 0.19957065518818748,
+      "fresh_combined_64_complex_RMS_I128": 0.26181680247085876
+    },
+    {
+      "lift": "physical",
+      "alpha": 1.04,
+      "width": 8192,
+      "fresh_original_52_complex_RMS_I104": 0.010015125889462628,
+      "fresh_extra_12_complex_RMS_I24": 0.007347945300699489,
+      "fresh_extra_worst_complex_absolute_error": 0.028660313285833204,
+      "fresh_combined_64_complex_RMS_I128": 0.009571809540224796
+    }
+  ]
+}

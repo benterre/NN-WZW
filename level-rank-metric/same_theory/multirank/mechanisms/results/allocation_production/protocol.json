@@ -1,0 +1,33 @@
+{
+  "law": {
+    "ir": 0.03,
+    "uv": 24.0,
+    "eps": 0.3,
+    "p0": 1.0
+  },
+  "alpha_bounds": [
+    -0.5,
+    1.3
+  ],
+  "scalar_fraction_bounds": [
+    0.05,
+    0.95
+  ],
+  "budgets": {
+    "A": 512,
+    "B": 5120
+  },
+  "scalar_pools": {
+    "A": 1,
+    "B": 5
+  },
+  "ghost_pools": {
+    "A": 1,
+    "B": 15
+  },
+  "metric": "sum of52 squared complex physical residual magnitudes/104, same fixed13 patterns and4 positions",
+  "selection": "Discovery positions only. Differential evolution on directly integrated polynomial splines, followed by constrained direct optimization and integer widths. No global certificate.",
+  "validation": "Four FRESH positions, fixed original13 patterns, revealed after selection file hash.",
+  "seed": 20260922083,
+  "smoke": false
+}

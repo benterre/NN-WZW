@@ -132,6 +132,18 @@ class ProgressTests(unittest.TestCase):
         self.assertTrue(captured)
         self.assertNotIn(marker,str(captured[-1].message))
 
+    def test_adaptive_shutdown_covers_terminal_burst_and_is_bounded(self):
+        with patch.object(RealReporter,'close',return_value=True) as close:
+            with self.run_progress(local=False) as run:
+                for i in range(240):
+                    with run.task('Synthetic phase',total=1) as task:task.advance()
+            self.assertAlmostEqual(run.shutdown_timeout_used,20.4)
+            close.assert_called_once_with(timeout=run.shutdown_timeout_used,status='completed')
+        with patch.object(RealReporter,'close',return_value=True):
+            with self.run_progress(local=False,close_timeout=3) as run:pass
+            self.assertEqual(run.shutdown_timeout_used,3)
+        with self.assertRaises(ValueError):self.run_progress(close_timeout=56)
+
     def test_invalid_counts_and_totals_are_rejected(self):
         with self.run_progress(local=False) as run:
             with self.assertRaises(ValueError):run.task('Empty known total',total=0)

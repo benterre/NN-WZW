@@ -1,0 +1,97 @@
+{
+  "connected": true,
+  "amplitude_basis_Gram": [
+    [
+      1.0000000000000002,
+      -8.136490756731631e-16,
+      2.532516314295635e-16
+    ],
+    [
+      -7.577422832242157e-16,
+      1.0000000000000013,
+      -1.4829386987075617e-15
+    ],
+    [
+      2.4322319336766826e-16,
+      -1.4837118804110116e-15,
+      1.0000000000000022
+    ]
+  ],
+  "amplitude_basis_max_error": 2.220446049250313e-15,
+  "models": {
+    "A": {
+      "field_jacobian_relative_error": 1.2885908244643753e-10,
+      "original_per_gradient_equals_twice_optimizer_gradient_error": 2.583117877251304e-16,
+      "output_NTK_drift_explicit": 0.0679015723118067,
+      "output_NTK_drift_small_Gram_formula": 0.06790157231181115,
+      "parameter_Gram_drift_different_quantity": 0.03778941851469152
+    },
+    "B": {
+      "field_jacobian_relative_error": 1.0764520863355523e-10,
+      "original_per_gradient_equals_twice_optimizer_gradient_error": 0.0,
+      "output_NTK_drift_explicit": 0.11243256030877315,
+      "output_NTK_drift_small_Gram_formula": 0.11243256030877093,
+      "parameter_Gram_drift_different_quantity": 0.03206975212374239
+    }
+  },
+  "exact_endpoint_exponents": [
+    {
+      "model": "A",
+      "IR_power": 1,
+      "alpha": "-1/5",
+      "gamma_exact": "24/5",
+      "gamma": 4.8
+    },
+    {
+      "model": "A",
+      "IR_power": 1,
+      "alpha": "6/5",
+      "gamma_exact": "4",
+      "gamma": 4.0
+    },
+    {
+      "model": "A",
+      "IR_power": 2,
+      "alpha": "-1/5",
+      "gamma_exact": "26/5",
+      "gamma": 5.2
+    },
+    {
+      "model": "A",
+      "IR_power": 2,
+      "alpha": "6/5",
+      "gamma_exact": "68/15",
+      "gamma": 4.533333333333333
+    },
+    {
+      "model": "B",
+      "IR_power": 1,
+      "alpha": "-1/5",
+      "gamma_exact": "24/5",
+      "gamma": 4.8
+    },
+    {
+      "model": "B",
+      "IR_power": 1,
+      "alpha": "6/5",
+      "gamma_exact": "4",
+      "gamma": 4.0
+    },
+    {
+      "model": "B",
+      "IR_power": 2,
+      "alpha": "-1/5",
+      "gamma_exact": "26/5",
+      "gamma": 5.2
+    },
+    {
+      "model": "B",
+      "IR_power": 2,
+      "alpha": "6/5",
+      "gamma_exact": "68/15",
+      "gamma": 4.533333333333333
+    }
+  ],
+  "uniform_interval_argument": "Each recipe exponent is convex in alpha; finite maximum remains convex; supremum on[-1/5,6/5] is at an endpoint. Positive slack absorbs logarithms.",
+  "flush": true
+}

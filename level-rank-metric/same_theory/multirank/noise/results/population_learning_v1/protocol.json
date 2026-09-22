@@ -1,0 +1,135 @@
+{
+  "law": {
+    "ir": 0.03,
+    "uv": 24.0,
+    "eps": 0.3,
+    "p0": 1.0
+  },
+  "models": [
+    "A",
+    "B"
+  ],
+  "alphas": [
+    0.0,
+    0.48,
+    1.04
+  ],
+  "width": 128,
+  "training_networks_initial": 512,
+  "training_networks_maximum": 2048,
+  "pilot_networks": 256,
+  "pilot_RMS_SE_goal": 0.05,
+  "validation_networks": 2048,
+  "repeats": 12,
+  "starts": {
+    "canonical": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "perturbed": [
+      0.08,
+      -0.06,
+      0.04
+    ]
+  },
+  "theta_bounds": [
+    -0.15,
+    0.15
+  ],
+  "optimizer": "12 fixed damped projected Gauss-Newton steps; rate0.7 damping1e-4",
+  "basis": [
+    "p/(1+p)",
+    "[p/(1+p)]^2",
+    "exp(-log(p)^2/2)"
+  ],
+  "train_positions": [
+    [
+      [
+        1.3,
+        0.1
+      ],
+      [
+        0.8,
+        0.2
+      ]
+    ],
+    [
+      [
+        1.55,
+        0.3
+      ],
+      [
+        0.91,
+        -0.1
+      ]
+    ],
+    [
+      [
+        1.6,
+        0.15
+      ],
+      [
+        0.61,
+        0.21
+      ]
+    ],
+    [
+      [
+        1.42,
+        -0.23
+      ],
+      [
+        0.67,
+        0.08
+      ]
+    ]
+  ],
+  "fresh_positions": [
+    [
+      [
+        1.17,
+        0.21
+      ],
+      [
+        0.73,
+        -0.13
+      ]
+    ],
+    [
+      [
+        0.97,
+        0.17
+      ],
+      [
+        0.16,
+        -0.08
+      ]
+    ],
+    [
+      [
+        1.67,
+        -0.12
+      ],
+      [
+        1.17,
+        -0.01999999999999999
+      ]
+    ],
+    [
+      [
+        1.2838356712673087,
+        0.9188394686677421
+      ],
+      [
+        0.8688459124470665,
+        0.28845585524309325
+      ]
+    ]
+  ],
+  "target": "own-regulator canonical Gaussian Cartan mean; alpha independent within each representation",
+  "estimator": "finite-width radial conditional estimator retaining repeated features",
+  "metric": "eight-real Cartan RMS, I8/8; differs from fullbank I104 normalization",
+  "protocol_is_not_covariance_preserving": true,
+  "seed_base": 2026092290
+}

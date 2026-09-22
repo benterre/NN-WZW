@@ -79,14 +79,14 @@ class ProgressTask:
         return False
 
 class RunProgress:
-    def __init__(self,name,description='',*,require_connected=False,close_timeout=5.,local=True,stream=None):
-        if not math.isfinite(close_timeout) or not 0<=close_timeout<=10:
-            raise ValueError('shutdown timeout must be finite and between zero and ten seconds')
+    def __init__(self,name,description='',*,require_connected=False,close_timeout=None,local=True,stream=None):
+        if close_timeout is not None and (not math.isfinite(close_timeout) or not 0<=close_timeout<=55):
+            raise ValueError('shutdown timeout must be None or finite between zero and 55 seconds')
         self.name,self.description=name,description
         self.require_connected=require_connected;self.close_timeout=close_timeout
         self.local,self.stream=local,stream
         self._reporter=None;self._active=set();self._lock=threading.RLock();self._closed=False
-        self.flush_ok=None;self.session_status=None
+        self.flush_ok=None;self.session_status=None;self.shutdown_timeout_used=None
     def __enter__(self):
         if self._reporter is not None or self._closed:raise RuntimeError('each progress run can be entered once')
         missing=[name for name,present in configuration_presence().items() if not present]
@@ -126,7 +126,14 @@ class RunProgress:
         if active and status=='completed':status='cancelled'
         for task in active:task._finish(status)
         self.session_status=status
-        try:self.flush_ok=bool(self._reporter.close(timeout=self.close_timeout,status=status)) if self._reporter else True
+        # The installed client paces progress sends at 0.05 s. A five-second
+        # deadline cannot drain a large terminal task burst. Budget for every
+        # latest task state plus connection closure, while retaining a hard cap.
+        # Only documented snapshot() and close() interfaces are used here.
+        count=len(self.snapshot())
+        self.shutdown_timeout_used=(min(55.,max(10.,6.+.06*count))
+            if self.close_timeout is None else self.close_timeout)
+        try:self.flush_ok=bool(self._reporter.close(timeout=self.shutdown_timeout_used,status=status)) if self._reporter else True
         except Exception:self.flush_ok=False
         if not self.flush_ok:
             warnings.warn('Progress Relay terminal flush was not confirmed within bounded shutdown; numerical work is preserved.',RuntimeWarning,stacklevel=2)
