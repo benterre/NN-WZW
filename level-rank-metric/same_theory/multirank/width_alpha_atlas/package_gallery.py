@@ -125,8 +125,8 @@ def fingerprints(path):
     return digest.hexdigest(), f"{crc & 0xffffffff:08x}"
 
 
-def package(root, destination, files, run):
-    archive_path = destination / "gallery_and_reproduction.zip"
+def package(root, destination, files, run, archive_name="gallery_and_reproduction.zip"):
+    archive_path = destination / archive_name
     if archive_path.exists():
         raise FileExistsError("Refuse to replace an existing gallery archive")
     records = []
@@ -195,10 +195,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--atlas", type=Path, default=HERE)
     parser.add_argument("--output", type=Path, default=HERE / "bundles")
+    parser.add_argument("--archive-name", default="gallery_and_reproduction.zip")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--plan-file", type=Path)
     parser.add_argument("--max-mb", type=float, default=100.0)
     args = parser.parse_args()
+    if Path(args.archive_name).name != args.archive_name or not args.archive_name.endswith(".zip"):
+        raise ValueError("Archive name must be a plain ZIP filename")
     root = args.atlas.resolve()
     files = selection(root)
     state = readiness(root)
@@ -223,7 +226,7 @@ def main():
             catalogue = args.output / "catalogue_gallery.json"
             if catalogue.exists():
                 raise FileExistsError("Refuse to replace a completed gallery catalogue")
-            record = package(root, args.output, files, run)
+            record = package(root, args.output, files, run, args.archive_name)
             result["archives"].append(record)
             if record["bytes"] > args.max_mb * 1_000_000:
                 raise RuntimeError("Gallery ZIP exceeds the requested size cap; preserved for inspection without a completed catalogue")

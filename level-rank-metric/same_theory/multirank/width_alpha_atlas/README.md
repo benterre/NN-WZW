@@ -8,6 +8,22 @@ This atlas contains **797 matched A/B comparisons**, representing 305 supported 
 
 A is direct $SU(N)_k $ Wakimoto. B is the physical $SU(N)_k $ current sector in $SU(Nk)_1/SU(k)_N $, with the inherited baseline coset stress. B is never replaced by bare $SU(k)_N $. The 12 core pairs and 2 identity controls have selected current/stress banks. All 15 extensions are explicitly **Cartan-sector only**; unavailable root/stress components are listed as unavailable, not assigned zero.
 
+## Non-Cartan correlators
+
+The [same HTML gallery](index.html#non-cartan) now has a **Beyond the Cartan subsector** section, direct example links, and a **Non-Cartan currents** filter. The existing atlas already contains **128 individual matched non-Cartan comparisons across the 12 core pairs and two identity controls**, all with the same genuinely evaluated 301 × 301 grids and both position configurations. No supported non-Cartan component plot was missing.
+
+| Component | Current/stress insertions | Matched maps |
+|---|---|---:|
+| EF | $J[E_{01}], J[E_{10}]$ | 28 |
+| HEF | $J[H_0], J[E_{01}], J[E_{10}]$ | 28 |
+| EFEF | $J[E_{01}], J[E_{10}], J[E_{01}], J[E_{10}]$ | 28 |
+| Root cycle | $J[E_{01}], J[E_{12}], J[E_{20}]$ | 16 |
+| TEF | $T, J[E_{01}], J[E_{10}]$ | 28 |
+
+Here $E_{ij}$ is an off-diagonal matrix unit for $i \ne j$, $H_0$ is the first diagonal Cartan generator, and $T$ is the frozen stress readout. Root cycles require $N \ge 3$. HEF has both diagonal and off-diagonal currents. The filter selects individual components with off-diagonal current insertions; sector/aggregate summaries and stress-only TT remain separately labelled.
+
+The 15 larger extension pairs remain Cartan-sector only. The existing connected-four-current maps also contain only Cartan insertions; EFEF above is the full fourth moment. The current update improves access to existing validated results and does not claim new non-Cartan recipes for those missing sectors. All numerical arrays, coefficients and full-resolution figures are unchanged. The updated downloadable gallery is `gallery_and_reproduction_noncartan.zip`; the original gallery archive remains available.
+
 ## Six representative comparisons
 
 Every figure below has a genuinely evaluated 301 × 301 array behind each square A/B panel. Full-resolution PNGs and PDFs, standalone A/B panels, dominance maps, and all remaining supported components are in the gallery and downloads. The color scale is shared between A/B and across comparably normalized maps in the same family.
@@ -165,3 +181,6 @@ Each command creates one progress session and retains local progress. Actual coe
 All 6,376 full PNG/PDF exports and 797 map previews passed the independent artifact checks. All 6,511 local gallery links resolve. The gallery contains 797 matched comparisons, six featured comparisons, and 42 supporting figures; an isolated CPU-only Chrome session verified its structure, decoded the featured/supporting previews and filtered examples, and exercised the pair/correlator filters. The rendered pages were visually inspected. The in-app browser helper was unavailable because of a Windows sandbox ACL error; the successful isolated browser check is recorded separately.
 
 See [completion counts](COMPLETION.json), [artifact checks](verification_artifacts/checks.json), [browser checks](browser_verification/results.json), and [environment versions](ENVIRONMENT.json). The manuscript SHA256 remains `88905fdab37128aa4c4dde48e0ea8fed6f21a7dfc730ad7ccbf6577e6333e91b`. Archive CRC checks and SHA256 manifests accompany 37 numerical and 37 figure ZIP parts; the separate gallery ZIP includes the documentation and compact reproduction materials. The upload records compare GitHub's asset digests with local archive hashes.
+
+
+The non-Cartan navigation update is recorded in [GALLERY_UPDATE.json](GALLERY_UPDATE.json), with [final browser checks](browser_verification_noncartan_v2/results.json). All original arrays and figure manifests are unchanged. The updated link check passed all 6,511 local links; the final navigation adjustment only changes the scroll offset and preserves every embedded preview. Build the current index with `build_gallery.py --release-base https://github.com/benterre/NN-WZW/releases/download/width-alpha-atlas-301-2026-09-22 --gallery-bundle gallery_and_reproduction_noncartan.zip`. Package it with `package_gallery.py --archive-name gallery_and_reproduction_noncartan.zip --output <new-output-directory>`.

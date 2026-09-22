@@ -45,3 +45,8 @@ Six representative comparisons follow. Every displayed A/B pair uses configurati
 The report defines the generator convention, both position configurations, exact normalization and reproduction commands. WZW.tex remains unchanged at SHA256 88905fdab37128aa4c4dde48e0ea8fed6f21a7dfc730ad7ccbf6577e6333e91b. All computations used CPU; no new Monte Carlo, training, depth or global-optimality campaign was started.
 
 The final artifact verification passed all 6,376 full exports and 6,511 local gallery links. Browser checks passed the 29 pair groups, 797 map cards, six featured cards, 42 supporting figures and pair/correlator filtering. The inspected gallery pages render correctly. Normal final-run Progress Relay sessions connected and flushed within the wrapper's bounded shutdown; viewer display is not independently confirmed.
+
+
+## Non-Cartan gallery navigation update
+
+The same index now identifies all 128 existing non-Cartan component comparisons: EF, HEF, EFEF and TEF for all 14 core/control pairs, plus root cycles for the eight pairs with N at least 3. Both configurations have 301 × 301 A/B arrays and full PNG/PDF exports. The new section, example links and insertion filter expose these existing results directly. No additional integration or figure rendering was needed. The 15 extension pairs and connected-four-current recipes remain Cartan-only; missing sectors are not inferred. Use the updated gallery archive `gallery_and_reproduction_noncartan.zip`.
