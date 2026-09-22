@@ -1,0 +1,2883 @@
+{
+  "schema": "dense_exact_recipe_coefficients_v1",
+  "alpha_count": 301,
+  "alpha_domain": [
+    -2.0,
+    2.0
+  ],
+  "previous_alpha_domain": [
+    -1.0,
+    2.0
+  ],
+  "alpha_interpolation": false,
+  "law": {
+    "ir": 0.03,
+    "uv": 24.0,
+    "eps": 0.3,
+    "p0": 1.0
+  },
+  "positions": [
+    [
+      [
+        1.3,
+        0.1
+      ],
+      [
+        0.8,
+        0.2
+      ],
+      [
+        0.3,
+        0.05
+      ],
+      [
+        -0.1,
+        0.1
+      ]
+    ],
+    [
+      [
+        1.55,
+        0.3
+      ],
+      [
+        0.91,
+        -0.1
+      ],
+      [
+        0.42,
+        0.12
+      ],
+      [
+        -0.13,
+        -0.07
+      ]
+    ]
+  ],
+  "coefficient_axis": "[position, component, alpha, inverse_width_power]",
+  "degree_count": 5,
+  "reference": "own Gaussian-elementary expectation at identical finite regulator",
+  "pool_law": "canonical independent scalar and ghost frequency pools",
+  "parent_stress": "frozen baseline parent-minus-denominator coset stress",
+  "error_indicator": "max(abs(order32-order24),abs(order40_halfstep-order32)) + 16*machine_epsilon*absolute_term_sum_order32; empirical, not certified",
+  "exact_zero": "absence of a degree from exact rational recipe; no numerical threshold used",
+  "source_sha256": {
+    "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+    "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+    "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+    "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+    "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+    "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+    "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+  },
+  "relay_connected": true,
+  "quadratures": [
+    {
+      "order": 24,
+      "maximum_interval_length": 0.35,
+      "node_counts": [
+        1968,
+        1968
+      ],
+      "distinct_radials": 215,
+      "distinct_products": 522
+    },
+    {
+      "order": 32,
+      "maximum_interval_length": 0.35,
+      "node_counts": [
+        2624,
+        2624
+      ],
+      "distinct_radials": 215,
+      "distinct_products": 522
+    },
+    {
+      "order": 40,
+      "maximum_interval_length": 0.175,
+      "node_counts": [
+        5920,
+        5920
+      ],
+      "distinct_radials": 215,
+      "distinct_products": 522
+    }
+  ],
+  "relay_flush_ok": true,
+  "shutdown_timeout_seconds": 10.0,
+  "wall_seconds": 69.70509709999897,
+  "cpu_seconds": 39.640625,
+  "pairs": [
+    {
+      "pair": "N2_k1",
+      "component_keys": [
+        "HH_0",
+        "HHH_1",
+        "HHHH_2",
+        "connected_HHHH_3",
+        "EF",
+        "HEF",
+        "EFEF",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        10,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N3_k1",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HHH_3",
+        "HHHH_4",
+        "connected_HHHH_5",
+        "mixed_HH_6",
+        "EF",
+        "HEF",
+        "EFEF",
+        "root_cycle",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        14,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N2_k2",
+      "component_keys": [
+        "HH_0",
+        "HHH_1",
+        "HHHH_2",
+        "connected_HHHH_3",
+        "EF",
+        "HEF",
+        "EFEF",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        10,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N2_k3",
+      "component_keys": [
+        "HH_0",
+        "HHH_1",
+        "HHHH_2",
+        "connected_HHHH_3",
+        "EF",
+        "HEF",
+        "EFEF",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        10,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.808368136808555e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441198653129e-12,
+          "max_scaled_error_indicator": 3.407598715605013e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N3_k2",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HHH_3",
+        "HHHH_4",
+        "connected_HHHH_5",
+        "mixed_HH_6",
+        "EF",
+        "HEF",
+        "EFEF",
+        "root_cycle",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        14,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N2_k4",
+      "component_keys": [
+        "HH_0",
+        "HHH_1",
+        "HHHH_2",
+        "connected_HHHH_3",
+        "EF",
+        "HEF",
+        "EFEF",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        10,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N4_k2",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HHH_4",
+        "HHHH_5",
+        "connected_HHHH_6",
+        "mixed_HH_7",
+        "EF",
+        "HEF",
+        "EFEF",
+        "root_cycle",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        15,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_4"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 6.783355249340195e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 9.287434239315125e-12,
+          "exact_zero_bias_components": [
+            "HHH_4"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N2_k5",
+      "component_keys": [
+        "HH_0",
+        "HHH_1",
+        "HHHH_2",
+        "connected_HHHH_3",
+        "EF",
+        "HEF",
+        "EFEF",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        10,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 7.448105792845412e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.807475621299473e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400567309358103e-12,
+          "max_scaled_error_indicator": 3.4077248263099866e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N5_k2",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HH_4",
+        "HHH_5",
+        "HHHH_6",
+        "connected_HHHH_7",
+        "mixed_HH_8",
+        "EF",
+        "HEF",
+        "EFEF",
+        "root_cycle",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        16,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809969567799111e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.487548750088544e-12,
+          "exact_zero_bias_components": [
+            "HHH_5"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 7.903169644648802e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_5"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N3_k3",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HHH_3",
+        "HHHH_4",
+        "connected_HHHH_5",
+        "mixed_HH_6",
+        "EF",
+        "HEF",
+        "EFEF",
+        "root_cycle",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        14,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.811703007264484e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441198653129e-12,
+          "max_scaled_error_indicator": 3.407598715605013e-12,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N2_k6",
+      "component_keys": [
+        "HH_0",
+        "HHH_1",
+        "HHHH_2",
+        "connected_HHHH_3",
+        "EF",
+        "HEF",
+        "EFEF",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        10,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.808368136808555e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441198653129e-12,
+          "max_scaled_error_indicator": 3.407598715605013e-12,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N6_k2",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HH_4",
+        "HH_5",
+        "HHH_6",
+        "HHHH_7",
+        "connected_HHHH_8",
+        "mixed_HH_9",
+        "EF",
+        "HEF",
+        "EFEF",
+        "root_cycle",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        17,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.811356259732499e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 5.755248283866461e-12,
+          "exact_zero_bias_components": [
+            "HHH_6"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 1.671168881241236e-12,
+          "max_scaled_32_40_halfstep_difference": 3.750027155172793e-12,
+          "max_scaled_error_indicator": 3.982679766002478e-12,
+          "exact_zero_bias_components": [
+            "HHH_6"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N3_k4",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HHH_3",
+        "HHHH_4",
+        "connected_HHHH_5",
+        "mixed_HH_6",
+        "EF",
+        "HEF",
+        "EFEF",
+        "root_cycle",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        14,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N4_k3",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HHH_4",
+        "HHHH_5",
+        "connected_HHHH_6",
+        "mixed_HH_7",
+        "EF",
+        "HEF",
+        "EFEF",
+        "root_cycle",
+        "TT",
+        "TH",
+        "TEF"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        15,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441951923696e-12,
+          "max_scaled_error_indicator": 3.4075994688755796e-12,
+          "exact_zero_bias_components": [
+            "HHH_4"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 6.556695948766188e-13,
+          "max_scaled_32_40_halfstep_difference": 3.400441198653129e-12,
+          "max_scaled_error_indicator": 3.407598715605013e-12,
+          "exact_zero_bias_components": [
+            "HHH_4"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N2_k7",
+      "component_keys": [
+        "HH_0",
+        "HHH_1",
+        "HHHH_2",
+        "connected_HHHH_3"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        4,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 6.597829422292448e-13,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810270399671291e-13,
+          "max_scaled_32_40_halfstep_difference": 6.494037971915905e-13,
+          "max_scaled_error_indicator": 7.252372133162201e-13,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N7_k2",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HH_4",
+        "HH_5",
+        "HH_6",
+        "HHH_7",
+        "HHHH_8",
+        "connected_HHHH_9",
+        "mixed_HH_10"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        11,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810270399671291e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496000404106503e-13,
+          "max_scaled_error_indicator": 6.597529120887437e-13,
+          "exact_zero_bias_components": [
+            "HHH_7"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810270399671291e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496000404106503e-13,
+          "max_scaled_error_indicator": 6.597529120887437e-13,
+          "exact_zero_bias_components": [
+            "HHH_7"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N2_k8",
+      "component_keys": [
+        "HH_0",
+        "HHH_1",
+        "HHHH_2",
+        "connected_HHHH_3"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        4,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 6.597829422292448e-13,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 8.0199661722228e-13,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N8_k2",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HH_4",
+        "HH_5",
+        "HH_6",
+        "HH_7",
+        "HHH_8",
+        "HHHH_9",
+        "connected_HHHH_10",
+        "mixed_HH_11"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        12,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 6.597829422292448e-13,
+          "exact_zero_bias_components": [
+            "HHH_8"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 6.597829422292448e-13,
+          "exact_zero_bias_components": [
+            "HHH_8"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N4_k4",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HHH_4",
+        "HHHH_5",
+        "connected_HHHH_6",
+        "mixed_HH_7"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        8,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 6.597829422292448e-13,
+          "exact_zero_bias_components": [
+            "HHH_4"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 6.597829422292448e-13,
+          "exact_zero_bias_components": [
+            "HHH_4"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N3_k5",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HHH_3",
+        "HHHH_4",
+        "connected_HHHH_5",
+        "mixed_HH_6"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        7,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 6.495354553166057e-13,
+          "max_scaled_error_indicator": 6.596883269946991e-13,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810023654164952e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496612865744987e-13,
+          "max_scaled_error_indicator": 6.598141582525921e-13,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N5_k3",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HH_4",
+        "HHH_5",
+        "HHHH_6",
+        "connected_HHHH_7",
+        "mixed_HH_8"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        9,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809969567799111e-13,
+          "max_scaled_32_40_halfstep_difference": 6.495305539040409e-13,
+          "max_scaled_error_indicator": 6.596834255821343e-13,
+          "exact_zero_bias_components": [
+            "HHH_5"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810556355783494e-13,
+          "max_scaled_32_40_halfstep_difference": 6.495905079629858e-13,
+          "max_scaled_error_indicator": 6.597433796410792e-13,
+          "exact_zero_bias_components": [
+            "HHH_5"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N3_k6",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HHH_3",
+        "HHHH_4",
+        "connected_HHHH_5",
+        "mixed_HH_6"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        7,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 6.495354553166057e-13,
+          "max_scaled_error_indicator": 6.596883269946991e-13,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.811703007264484e-13,
+          "max_scaled_32_40_halfstep_difference": 6.498413547047818e-13,
+          "max_scaled_error_indicator": 6.668978903850285e-13,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N6_k3",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HH_4",
+        "HH_5",
+        "HHH_6",
+        "HHHH_7",
+        "connected_HHHH_8",
+        "mixed_HH_9"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        10,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.811356259732499e-13,
+          "max_scaled_32_40_halfstep_difference": 6.49690540322655e-13,
+          "max_scaled_error_indicator": 6.598434120007484e-13,
+          "exact_zero_bias_components": [
+            "HHH_6"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.811703007264484e-13,
+          "max_scaled_32_40_halfstep_difference": 6.498413547047818e-13,
+          "max_scaled_error_indicator": 6.599942263828754e-13,
+          "exact_zero_bias_components": [
+            "HHH_6"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N2_k9",
+      "component_keys": [
+        "HH_0",
+        "HHH_1",
+        "HHHH_2",
+        "connected_HHHH_3"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        4,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 6.597829422292448e-13,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.809959576212047e-13,
+          "max_scaled_32_40_halfstep_difference": 6.497015394029422e-13,
+          "max_scaled_error_indicator": 8.833280757024464e-13,
+          "exact_zero_bias_components": [
+            "HHH_1"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N9_k2",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HH_4",
+        "HH_5",
+        "HH_6",
+        "HH_7",
+        "HH_8",
+        "HHH_9",
+        "HHHH_10",
+        "connected_HHHH_11",
+        "mixed_HH_12"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        13,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809466935475277e-13,
+          "max_scaled_32_40_halfstep_difference": 6.495406737010848e-13,
+          "max_scaled_error_indicator": 6.596935453791783e-13,
+          "exact_zero_bias_components": [
+            "HHH_9"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.809466935475277e-13,
+          "max_scaled_32_40_halfstep_difference": 6.495406737010848e-13,
+          "max_scaled_error_indicator": 6.596935453791783e-13,
+          "exact_zero_bias_components": [
+            "HHH_9"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N4_k6",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HHH_4",
+        "HHHH_5",
+        "connected_HHHH_6",
+        "mixed_HH_7"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        8,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 6.597829422292448e-13,
+          "exact_zero_bias_components": [
+            "HHH_4"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.810556355783494e-13,
+          "max_scaled_32_40_halfstep_difference": 6.495905079629858e-13,
+          "max_scaled_error_indicator": 7.360183962227908e-13,
+          "exact_zero_bias_components": [
+            "HHH_4"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N6_k4",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HH_4",
+        "HH_5",
+        "HHH_6",
+        "HHHH_7",
+        "connected_HHHH_8",
+        "mixed_HH_9"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        10,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.811356259732499e-13,
+          "max_scaled_32_40_halfstep_difference": 6.49690540322655e-13,
+          "max_scaled_error_indicator": 6.598434120007484e-13,
+          "exact_zero_bias_components": [
+            "HHH_6"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.811356259732499e-13,
+          "max_scaled_32_40_halfstep_difference": 6.49690540322655e-13,
+          "max_scaled_error_indicator": 7.028573719272568e-13,
+          "exact_zero_bias_components": [
+            "HHH_6"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N3_k8",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HHH_3",
+        "HHHH_4",
+        "connected_HHHH_5",
+        "mixed_HH_6"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        7,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 6.495354553166057e-13,
+          "max_scaled_error_indicator": 6.596883269946991e-13,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.809483783749105e-13,
+          "max_scaled_32_40_halfstep_difference": 6.495354553166057e-13,
+          "max_scaled_error_indicator": 7.882137325740121e-13,
+          "exact_zero_bias_components": [
+            "HHH_3"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    },
+    {
+      "pair": "N8_k3",
+      "component_keys": [
+        "HH_0",
+        "HH_1",
+        "HH_2",
+        "HH_3",
+        "HH_4",
+        "HH_5",
+        "HH_6",
+        "HH_7",
+        "HHH_8",
+        "HHHH_9",
+        "connected_HHHH_10",
+        "mixed_HH_11"
+      ],
+      "positions": [
+        [
+          [
+            1.3,
+            0.1
+          ],
+          [
+            0.8,
+            0.2
+          ],
+          [
+            0.3,
+            0.05
+          ],
+          [
+            -0.1,
+            0.1
+          ]
+        ],
+        [
+          [
+            1.55,
+            0.3
+          ],
+          [
+            0.91,
+            -0.1
+          ],
+          [
+            0.42,
+            0.12
+          ],
+          [
+            -0.13,
+            -0.07
+          ]
+        ]
+      ],
+      "law": {
+        "ir": 0.03,
+        "uv": 24.0,
+        "eps": 0.3,
+        "p0": 1.0
+      },
+      "alpha_count": 301,
+      "array_shape": [
+        2,
+        12,
+        301,
+        5
+      ],
+      "diagnostics": {
+        "A": {
+          "max_scaled_24_32_difference": 4.810698469698855e-13,
+          "max_scaled_32_40_halfstep_difference": 6.496300705511514e-13,
+          "max_scaled_error_indicator": 6.597829422292448e-13,
+          "exact_zero_bias_components": [
+            "HHH_8"
+          ],
+          "all_numerical_values_finite": true
+        },
+        "B": {
+          "max_scaled_24_32_difference": 4.811134302155929e-13,
+          "max_scaled_32_40_halfstep_difference": 6.497215118615697e-13,
+          "max_scaled_error_indicator": 6.949152583848822e-13,
+          "exact_zero_bias_components": [
+            "HHH_8"
+          ],
+          "all_numerical_values_finite": true
+        }
+      },
+      "source_sha256": {
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\registry.json": "361b9cff3c3e82c88dadc5012384192a7888cbc6085920705cea29451309205e",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\metadata.json": "b31a1a19a3d0b6b1eb628031ad283ac790346df035ac65817c38be03686b8611",
+        "level-rank-metric\\same_theory\\multirank\\algebra\\results\\coefficients.npz": "8acbeca2ab9eba0382d6c1d7485aab67968d0d75c31a320a6c80be9f75bbcc18",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\coefficients.py": "967a86fd95ff2aa726a921b6e9137319ab781913bff9f275918d2d55ba99f38c",
+        "level-rank-metric\\same_theory\\alpha_finite_width\\alpha_law.py": "c823ebd0723af225168cfc9f6271604cc179766dd02ca00afdd0f63de4892414",
+        "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\coefficient_engine.py": "5aab6666c7eb227bb2bcd1421ac244cba479320076a7bd051e4b06c4b18f5d45"
+      }
+    }
+  ],
+  "status": "complete"
+}

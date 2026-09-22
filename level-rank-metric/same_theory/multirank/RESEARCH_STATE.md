@@ -35,3 +35,10 @@ Next interfaces if further research is requested:
 - learning/run_learning.py for corrected literal-response diagnostic schema; do not mix historical covariance fields into new runs.
 
 Publication and final artifact integrity are recorded by Git and the final validation directory. Preserve failed/superseded outputs; do not infer success from incomplete relay state.
+
+
+## Dense width/alpha figure completion — 2026-09-22
+
+The focused requested atlas is complete in width_alpha_atlas/. It evaluates all 29 ordered pairs on 301 distinct alpha nodes and 301 distinct positive integer widths, including all powers of two through 262144. All 797 matched maps use complete finite-width polynomials. The 15 extensions remain Cartan-only. Current/stress readouts, sampling law, finite Gaussian references and frozen source data are unchanged; no broader research campaign was reopened.
+
+Independent checks passed every array, 3,838,352 selected pixels, 6,376 full figure exports and 6,511 local gallery links. Browser filters and embedded previews work. The 31-test focused suite passed. Actual final atlas runs connected to Progress Relay and flushed successfully; this does not resolve the earlier campaign's historical burst failures or confirm viewer display. The report, six featured figures, self-contained gallery, coefficients and reproduction scripts are accompanied by separate complete numerical/figure ZIP downloads. Scientific conclusions and limits are stated in width_alpha_atlas/README.md and COLLABORATOR_SUMMARY.md.

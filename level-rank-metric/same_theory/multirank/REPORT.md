@@ -8,6 +8,8 @@ This is a completed extended investigation with stated unresolved mathematical a
 
 ## Reading guide and quantities used
 
+The requested dense two-dimensional figures are now provided in the [301 × 301 width/alpha atlas](width_alpha_atlas/README.md), with a [self-contained visual gallery](width_alpha_atlas/index.html). This addition evaluates the saved finite-width readouts and does not change the results below.
+
 Detailed derivations, commands and arrays are split into:
 
 - [Conventions](CONVENTION_LEDGER.md) and [baseline hashes](BASELINE_MANIFEST.json).

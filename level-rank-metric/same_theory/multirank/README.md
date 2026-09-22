@@ -4,6 +4,7 @@ Start with the [complete report](REPORT.md) or the [collaborator handoff](COLLAB
 
 The campaign covers all 29 requested pairs, exact finite-width mechanisms, raw covariance and rare tails, finite readout changes, actual neural response and population-mean training, and locality/positivity results. Each report distinguishes proved identities, integrated coefficients, bounded reductions and sampled neural ensembles.
 
+- [301 × 301 width/alpha heatmaps and figure gallery](width_alpha_atlas/README.md)
 - [Conventions and manuscript hash](CONVENTION_LEDGER.md)
 - [Pair registry](algebra/results/registry.json)
 - [Algebra and finite stress lifts](algebra/REPORT.md)
