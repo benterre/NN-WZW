@@ -1,0 +1,1058 @@
+{
+  "law": {
+    "ir": 0.03,
+    "uv": 24.0,
+    "eps": 0.3,
+    "p0": 1.0
+  },
+  "cpu_only": true,
+  "derivative": "Wirtinger d/dz=(d/dx-i*d/dy)/2 at fixed conjugate coordinates",
+  "finite_difference_checks_are_empirical": true,
+  "source_sha256": {
+    "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\derivatives\\verification_math.py": "bebdf6b768182a5e630c6e1be24890b67c57acb6c982ebaf78c8c24f0e498691",
+    "level-rank-metric\\same_theory\\multirank\\width_alpha_atlas\\derivatives\\derivative_recipes.py": "c2c0d4f379fb7cda7b3f5199ff9e0944ae1b9619132cdc9b114579e8c3a4e644",
+    "level-rank-metric\\same_theory\\multirank\\algebra\\results\\recipes.pkl": "f250c768e04fde31107aa699a67ae21669664b5301b4fb31db6d6ad97cda4913"
+  },
+  "relay_connected": true,
+  "radial_checks": [
+    {
+      "factor": [
+        1,
+        0,
+        [
+          1,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        2.2196843451592387e-12,
+        1.4612097162214856e-11
+      ],
+      "exact_zero_wave_derivative": false
+    },
+    {
+      "factor": [
+        2,
+        2,
+        [
+          2,
+          -2,
+          0,
+          0
+        ]
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        3.5056606113195298e-09,
+        2.1902059069242622e-10
+      ],
+      "exact_zero_wave_derivative": false
+    },
+    {
+      "factor": [
+        3,
+        4,
+        [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        2.4945106905320424e-08,
+        1.5867728339642613e-09
+      ],
+      "exact_zero_wave_derivative": false
+    },
+    {
+      "factor": [
+        2,
+        8,
+        [
+          2,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.0552025595623218e-08,
+        6.52276288792525e-10
+      ],
+      "exact_zero_wave_derivative": false
+    },
+    {
+      "factor": [
+        2,
+        12,
+        [
+          1,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.339047242100172e-10,
+        8.412994304348524e-12
+      ],
+      "exact_zero_wave_derivative": false
+    },
+    {
+      "factor": [
+        1,
+        0,
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        6.431098710768743e-13,
+        1.2862197421537486e-12
+      ],
+      "exact_zero_wave_derivative": true
+    },
+    {
+      "factor": [
+        2,
+        4,
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        0.0,
+        0.0
+      ],
+      "exact_zero_wave_derivative": true
+    }
+  ],
+  "field_jet_checks": [
+    {
+      "rank": 2,
+      "level": 3,
+      "observable": "HH",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "exact_equal": true,
+      "radial_products": 7
+    },
+    {
+      "rank": 2,
+      "level": 3,
+      "observable": "HH",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "exact_equal": true,
+      "radial_products": 9
+    },
+    {
+      "rank": 2,
+      "level": 3,
+      "observable": "EF",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "exact_equal": true,
+      "radial_products": 3
+    },
+    {
+      "rank": 2,
+      "level": 3,
+      "observable": "EF",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "exact_equal": true,
+      "radial_products": 3
+    },
+    {
+      "rank": 2,
+      "level": 3,
+      "observable": "TT",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "exact_equal": true,
+      "radial_products": 7
+    },
+    {
+      "rank": 2,
+      "level": 3,
+      "observable": "TT",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "exact_equal": true,
+      "radial_products": 9
+    },
+    {
+      "rank": 3,
+      "level": 2,
+      "observable": "HH",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "exact_equal": true,
+      "radial_products": 7
+    },
+    {
+      "rank": 3,
+      "level": 2,
+      "observable": "HH",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "exact_equal": true,
+      "radial_products": 9
+    },
+    {
+      "rank": 3,
+      "level": 2,
+      "observable": "EF",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "exact_equal": true,
+      "radial_products": 3
+    },
+    {
+      "rank": 3,
+      "level": 2,
+      "observable": "EF",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "exact_equal": true,
+      "radial_products": 3
+    },
+    {
+      "rank": 3,
+      "level": 2,
+      "observable": "TT",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "exact_equal": true,
+      "radial_products": 7
+    },
+    {
+      "rank": 3,
+      "level": 2,
+      "observable": "TT",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "exact_equal": true,
+      "radial_products": 9
+    }
+  ],
+  "full_coefficient_checks": [
+    {
+      "pair": "N2_k3",
+      "representation": "A",
+      "component": "HH_0",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        4.390533154289218e-09,
+        2.8300459814673857e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "A",
+      "component": "HH_0",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.7820404221086186e-09,
+        1.1329903063767483e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "A",
+      "component": "HH_0",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        4.158527741874321e-09,
+        2.598037764891205e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "A",
+      "component": "HH_0",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        2.871429217448369e-09,
+        1.7997453768213897e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "B",
+      "component": "HH_0",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        4.390464027882207e-09,
+        2.8292652367533115e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "B",
+      "component": "HH_0",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.78204066653176e-09,
+        1.1331952047530574e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "B",
+      "component": "HH_0",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        4.158531109552139e-09,
+        2.598040048051319e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "B",
+      "component": "HH_0",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        2.871406795362661e-09,
+        1.7994194877883828e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "A",
+      "component": "TT",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        4.089060201523965e-09,
+        2.5552016849926317e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "A",
+      "component": "TT",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        2.3519753033610252e-09,
+        1.478386403905485e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "A",
+      "component": "TT",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        3.925465281185234e-09,
+        2.4505027711863256e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "A",
+      "component": "TT",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        4.562732522098246e-09,
+        2.8696990676932913e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "B",
+      "component": "TT",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        6.035116565012979e-09,
+        3.7775749961417595e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "B",
+      "component": "TT",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        8.154829966110316e-09,
+        5.100703780094125e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "B",
+      "component": "TT",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.3077511828452164e-08,
+        8.173503360803354e-10
+      ]
+    },
+    {
+      "pair": "N2_k3",
+      "representation": "B",
+      "component": "TT",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.1271868170306683e-07,
+        7.048407287012133e-09
+      ]
+    },
+    {
+      "pair": "N3_k4",
+      "representation": "A",
+      "component": "EF",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.5425572207571827e-10,
+        9.35171497658328e-12
+      ]
+    },
+    {
+      "pair": "N3_k4",
+      "representation": "A",
+      "component": "EF",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        3.3547912024926254e-09,
+        2.0967966697579412e-10
+      ]
+    },
+    {
+      "pair": "N3_k4",
+      "representation": "A",
+      "component": "EF",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        4.4491420442037364e-10,
+        2.7857221335348132e-11
+      ]
+    },
+    {
+      "pair": "N3_k4",
+      "representation": "A",
+      "component": "EF",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.2581380759073993e-08,
+        7.863001501900438e-10
+      ]
+    },
+    {
+      "pair": "N3_k4",
+      "representation": "B",
+      "component": "EF",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.5425572207571827e-10,
+        9.35171497658328e-12
+      ]
+    },
+    {
+      "pair": "N3_k4",
+      "representation": "B",
+      "component": "EF",
+      "derivative_orders": [
+        1,
+        1
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        3.3547912024926254e-09,
+        2.0967966697579412e-10
+      ]
+    },
+    {
+      "pair": "N3_k4",
+      "representation": "B",
+      "component": "EF",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 1,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        4.4491420442037364e-10,
+        2.7857221335348132e-11
+      ]
+    },
+    {
+      "pair": "N3_k4",
+      "representation": "B",
+      "component": "EF",
+      "derivative_orders": [
+        2,
+        2
+      ],
+      "configuration": 2,
+      "all_five_coefficients_checked": true,
+      "alphas": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "steps": [
+        0.0002,
+        0.0001
+      ],
+      "max_scaled_difference": [
+        1.2581380759073993e-08,
+        7.863001501900438e-10
+      ]
+    }
+  ],
+  "bank_checks": [
+    {
+      "pair": "N2_k1",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": true
+    },
+    {
+      "pair": "N3_k1",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": true
+    },
+    {
+      "pair": "N2_k2",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N2_k3",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N3_k2",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N2_k4",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N4_k2",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N2_k5",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N5_k2",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N3_k3",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N2_k6",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N6_k2",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N3_k4",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N4_k3",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N2_k7",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N7_k2",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N2_k8",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N8_k2",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N4_k4",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N3_k5",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N5_k3",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N3_k6",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N6_k3",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N2_k9",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N9_k2",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N4_k6",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N6_k4",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N3_k8",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    },
+    {
+      "pair": "N8_k3",
+      "cartan_k_squared_at_both_orders": true,
+      "endpoint_derivatives_commute": true,
+      "identity_pair_exact": null
+    }
+  ],
+  "relay_flush_ok": true,
+  "shutdown_timeout_seconds": 10.0,
+  "wall_seconds": 28.36687840000377,
+  "status": "passed"
+}

@@ -50,3 +50,7 @@ The final artifact verification passed all 6,376 full exports and 6,511 local ga
 ## Non-Cartan gallery navigation update
 
 The same index now identifies all 128 existing non-Cartan component comparisons: EF, HEF, EFEF and TEF for all 14 core/control pairs, plus root cycles for the eight pairs with N at least 3. Both configurations have 301 × 301 A/B arrays and full PNG/PDF exports. The new section, example links and insertion filter expose these existing results directly. No additional integration or figure rendering was needed. The 15 extension pairs and connected-four-current recipes remain Cartan-only; missing sectors are not inferred. Use the updated gallery archive `gallery_and_reproduction_noncartan.zip`.
+
+## Derivative extension
+
+A further 288 matched maps are now in the same HTML index, all genuinely 301×301. The 29 pairs have first/second Cartan-current and canonical stress descendants at two configurations; 14 core/control pairs additionally have root-current descendants. Exact stress construction extends the 15 larger pairs specifically to TT and these descendants. The earlier 797 maps are unchanged. Details and the current scientific limits are in [the derivative handoff](derivatives/COLLABORATOR_SUMMARY.md) and [report](derivatives/REPORT.md).

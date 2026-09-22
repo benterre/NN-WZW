@@ -184,3 +184,9 @@ See [completion counts](COMPLETION.json), [artifact checks](verification_artifac
 
 
 The non-Cartan navigation update is recorded in [GALLERY_UPDATE.json](GALLERY_UPDATE.json), with [final browser checks](browser_verification_noncartan_v2/results.json). All original arrays and figure manifests are unchanged. The updated link check passed all 6,511 local links; the final navigation adjustment only changes the scroll offset and preserves every embedded preview. Build the current index with `build_gallery.py --release-base https://github.com/benterre/NN-WZW/releases/download/width-alpha-atlas-301-2026-09-22 --gallery-bundle gallery_and_reproduction_noncartan.zip`. Package it with `package_gallery.py --archive-name gallery_and_reproduction_noncartan.zip --output <new-output-directory>`.
+
+## Current and stress derivative extension — 2026-09-22
+
+The same [HTML gallery](index.html#derivative-correlators) now adds 288 matched derivative comparisons, bringing the total to 1,085. Every new A/B panel contains an independently evaluated 301×301 array. All 29 pairs have first- and second-derivative two-point functions of the fixed Cartan current and canonical stress; the 14 original core/control pairs also have the corresponding root-current derivatives. Both original position configurations are included. Derivatives are endpoint Wirtinger derivatives of raw finite-annulus correlators before physical normalization.
+
+The larger pairs now have an exact canonical TT/descendant extension, documented separately; their earlier 797-map bank remains unchanged. Read [the derivative report](derivatives/REPORT.md), [collaborator handoff](derivatives/COLLABORATOR_SUMMARY.md), and [independent array verification](derivatives/verification_arrays/results.json). The earlier Cartan-only scope statements describe the original bank; the new stress coverage does not imply that a complete non-Cartan or higher-point bank was constructed for the larger pairs.
