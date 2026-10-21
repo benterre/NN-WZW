@@ -1,0 +1,308 @@
+{
+  "date": "2026-10-21",
+  "head": "16542bc83c8df88db3ba0ebc66d37f3561cce3d3",
+  "scope": "Historical recovery and arithmetic replay of archived arrays only. No experiment, benchmark timing, training, test suite, remote progress session, or viewer verification was rerun. No legacy GPU module imported.",
+  "geometry_recomputed_from_archived_D": {
+    "A": {
+      "rank": 2,
+      "singular_values": [
+        25.47156576398129,
+        2.168341243118879
+      ],
+      "H_condition_number": 137.9926718982611
+    },
+    "B": {
+      "rank": 8,
+      "singular_values": [
+        67.86939035372104,
+        5.307778179400884,
+        1.2561860897730266,
+        0.6666251593529533,
+        0.1475846897334457,
+        0.07761706387232425,
+        0.03540462530212637,
+        0.0010693931025437457
+      ],
+      "H_condition_number": 4027848610.649791
+    },
+    "A_range_residual_outside_B_frobenius": 6.929889318877467e-15
+  },
+  "timing_means_recomputed_from_archived_runs": {
+    "A": {
+      "n_runs": 3,
+      "mean_seconds": 0.34896543333403923,
+      "min_seconds": 0.3456076000002213,
+      "max_seconds": 0.3516105000016978,
+      "startup_mean_seconds": 1.099546566673477,
+      "phase_means": {
+        "current_construction": 0.00016926666527676085,
+        "denominator_normal_ordering_and_reduction": 2.33335110048453e-07,
+        "wick_compilation_and_fixed_metric": 0.0017937333274555083,
+        "regulator_setup_and_start_matching": 0.058444100000391096,
+        "all_training_work": 0.008321666668052785,
+        "1000_repeated_banks": 0.26741093333112076,
+        "fresh_test_bank": 0.012819200002316697
+      }
+    },
+    "B": {
+      "n_runs": 3,
+      "mean_seconds": 1.087281700000555,
+      "min_seconds": 1.0806898000009824,
+      "max_seconds": 1.0931786000001011,
+      "startup_mean_seconds": 1.8492545333331993,
+      "phase_means": {
+        "current_construction": 0.0015640999966611464,
+        "denominator_normal_ordering_and_reduction": 0.031797566664560385,
+        "wick_compilation_and_fixed_metric": 0.445155733328041,
+        "regulator_setup_and_start_matching": 0.13281890000022636,
+        "all_training_work": 0.015137266668413455,
+        "1000_repeated_banks": 0.39678703333386994,
+        "fresh_test_bank": 0.0640124333294807
+      }
+    },
+    "ratio_B_over_A": 3.1157289408655537
+  },
+  "historical_test_xml_read_not_rerun": {
+    "results/final_tests.xml": [
+      {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "25",
+        "time": "25.158",
+        "timestamp": "2026-09-16T14:27:06.996882+02:00",
+        "hostname": "Monsterre-G16"
+      }
+    ],
+    "finite_annulus/results/tests.xml": [
+      {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "32",
+        "time": "0.785",
+        "timestamp": "2026-09-16T19:23:05.628013+02:00",
+        "hostname": "Monsterre-G16"
+      }
+    ]
+  },
+  "recovered_git_documents": [
+    {
+      "recovered_path": "recovered-results-20261021\\history\\FINAL_CLAIM_LEDGER.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "FINAL_CLAIM_LEDGER.md",
+      "git_blob": "78029a20730582bb53bbac9fb0484476a1de0b73",
+      "sha256": "250fc5f74317f10ecabb0e94093e7ee6f9caf61994d2e254b2dfb7121677578f",
+      "byte_length": 10421
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\SAME_THEORY_ADDENDUM.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "level-rank-metric/same_theory_addendum/ADDENDUM_2026-09-17.md",
+      "git_blob": "7bc079baf44752d9c45fff0f48a0e94018812c34",
+      "sha256": "a3fd780a16d8fccdfbc72f63ff5a9e8904e686bc242be5f4eab60ab76755174d",
+      "byte_length": 4989
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\SAME_THEORY_FINAL_INTERPRETATION.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "level-rank-metric/same_theory_addendum/SAME_THEORY_FINAL_INTERPRETATION.md",
+      "git_blob": "80a8153fa608609e96e9bd30bfd5cacbaff21d93",
+      "sha256": "b667ca5f1549a45eb5654c70dc21e5642b8b85900e3b443c18eb185af5828247",
+      "byte_length": 3123
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\CHARGED_TRAINING_FINAL_INTERPRETATION.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "level-rank-metric/phase2f_charged_training/PHASE2_FINAL_INTERPRETATION.md",
+      "git_blob": "84a0bd5b93e6b9e7acc226a41f3a8441938c0720",
+      "sha256": "75674db82f7cf13e90f9e7ae989e46219511cbfb704ace71d0b09cb9ed1f50d3",
+      "byte_length": 4726
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\CHARGED_COST_ACCOUNTING.csv",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "level-rank-metric/phase2f_charged_training/cost_accounting.csv",
+      "git_blob": "4181241425ecc4a46963213fac212f8b8960a9b5",
+      "sha256": "b8bb334c83bf8dd0271d73c5e1075e3447c51df249517fe25dd54dd176eace92",
+      "byte_length": 452
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\AFFINE_SEWING_HANDOFF.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "COLLABORATOR_AFFINE_SEWING_HANDOFF.md",
+      "git_blob": "9538676087981a6a32d15fa5dd22d6f7fe716a0d",
+      "sha256": "d357c3e33fa13505de982c7ade9884c9850e74f874a7dc5efe837c82c04c1d6d",
+      "byte_length": 6203
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\AFFINE_SEWING_STATUS.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "level-rank-metric/phase2e_affine_sewing/AFFINE_SEWING_STATUS.md",
+      "git_blob": "08a4afdda2649b7901b0dea824c5182215b76be2",
+      "sha256": "3a6c3ddba1b9e99402125dd76f79e3e7763e01d836050ff7fb53f7ebe138c6ae",
+      "byte_length": 5409
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\HARDY_CRITICALITY.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "level-rank-metric/hardy_criticality/HARDY_CRITICALITY.md",
+      "git_blob": "f78da719174063c0aac6b3682c899aa6c9dd1ab0",
+      "sha256": "f55d4c015ec9806b36dfa49dc60bcafb2bf9bf7903723f4685986e12bb7a5478",
+      "byte_length": 11084
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\CAR_HIGHER_CURRENT_CLOSURE.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "level-rank-metric/phase2d/PHASE4_CLOSURE.md",
+      "git_blob": "7a3d1639a6686200dfe329ecfb1c1358cf69222e",
+      "sha256": "4cf5871836a18c62ab0c5a09fecfde4ab62b8acba6bb23b6f92c378373df997b",
+      "byte_length": 5124
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\CAPACITY_AUDIT.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "campaigns/level_rank_capacity_v1/report.md",
+      "git_blob": "4c0b95b44f4f8d0b47f1d1fdff2bf049dbaf40a1",
+      "sha256": "87888a981758b6c818e993d1bd074dff7fce30a2a8806dec2f2adae2fd7ea873",
+      "byte_length": 6035
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\GAUGE_TRANSFER_CONFIRMATION.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "campaigns/level_rank_gauge_transfer_confirmation_v1/report.md",
+      "git_blob": "c2c94bb386b5b6e554616b709583d68efb4d314b",
+      "sha256": "14bb619efcad8ac161d7d2aaa11689fd6e614c4b1cd558122a58995dd88f238b",
+      "byte_length": 11245
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\GAUGE_TRANSFER.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "campaigns/level_rank_gauge_transfer_v1/report.md",
+      "git_blob": "b54c172d58ad469bcb3927c980d7f50905cf13a6",
+      "sha256": "37633cd040d3f00cd5ae80624f8cd5c305ba1257be33ac3a4b4f9dcf51fec48c",
+      "byte_length": 12563
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\ALIGNMENT_ATLAS.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "campaigns/level_rank_alignment_atlas_v1/report.md",
+      "git_blob": "d0b41f58fda65042da3d903874d4c652c8a9ae96",
+      "sha256": "6e82b08ee42de2433eb611c2a98f666a8c5a5539dbbebc006fb4b88027db2d2d",
+      "byte_length": 16704
+    },
+    {
+      "recovered_path": "recovered-results-20261021\\history\\EARLY_BRIDGE_NULL.md",
+      "source_commit": "cbf98f4a2f50329903e19b8ce0662120d00e0279",
+      "original_git_path": "campaigns/level_rank_bridge_learning_v1/report.md",
+      "git_blob": "88be3a9b1e665a15e0727a6cead0dafef1125c3f",
+      "sha256": "5920045f7956eacce879e4512aec83991011e88e9831acfda260efe3d45e8455",
+      "byte_length": 5022
+    }
+  ],
+  "local_sources": [
+    {
+      "path": "level-rank-metric/same_theory/REPORT.md",
+      "sha256": "7121c6ccd240e3db5546c01faa62926798d0cc7773f7f4336af990ff9cc53508",
+      "bytes": 58486
+    },
+    {
+      "path": "level-rank-metric/same_theory/results/response_main/results.json",
+      "sha256": "71e14a111668ce9013b58cd633281dc686afa5c1aac7a5e0d75270c0447bdddc",
+      "bytes": 1761750
+    },
+    {
+      "path": "level-rank-metric/same_theory/results/response_main/arrays.npz",
+      "sha256": "3ce70f09c8b135553885f7f8cc31abac7dd3d06a110bfd690a9e2347a236bebd",
+      "bytes": 7686
+    },
+    {
+      "path": "level-rank-metric/same_theory/results/matched_refined_cost/results.json",
+      "sha256": "159e11238ff541c315bae71437e59b1c8b929180b090566db38b920d473a3829",
+      "bytes": 6003
+    },
+    {
+      "path": "level-rank-metric/same_theory/results/report_figures/summary.json",
+      "sha256": "ca4ddbb65776980b66527a1b288e6ffc0deec5bca495c796d90acd72e3115958",
+      "bytes": 4064
+    },
+    {
+      "path": "level-rank-metric/same_theory/finite_annulus/REPORT.md",
+      "sha256": "c29fa7b2acc4fc18059f8be095650d5539b54cb4c5d6f72a8e7ad63ead08a125",
+      "bytes": 25386
+    },
+    {
+      "path": "level-rank-metric/same_theory/finite_annulus/results/summary.json",
+      "sha256": "b6b9852d66490fbcacb04394d75d6bd053f997dd6f91e3d9367cfab1f8a63e45",
+      "bytes": 7364
+    },
+    {
+      "path": "level-rank-metric/same_theory/alpha_finite_width/REPORT.md",
+      "sha256": "0975a47f3a37d28dbd56dbee3d2ab07f2097a92116f65d55e6bb9df726e9a465",
+      "bytes": 31931
+    },
+    {
+      "path": "level-rank-metric/same_theory/multirank/REPORT.md",
+      "sha256": "67803a2e11dd558388500178fa96a0e30ccf9ed77d1cae2a0badc9f563dc5fee",
+      "bytes": 31673
+    },
+    {
+      "path": "level-rank-metric/same_theory/multirank/learning/REPORT.md",
+      "sha256": "5377a0f70ac4bb174daeefccef90785797f91ff2808be9fa40e2a87920fff378",
+      "bytes": 13339
+    },
+    {
+      "path": "level-rank-metric/ag6_review/REPORT.md",
+      "sha256": "dcae3c669c3dd4aa61797ff3c2703fd365094e27a0a65c7e017db4216e764bd9",
+      "bytes": 39629
+    },
+    {
+      "path": "level-rank-metric/phase2b/PHASE2b_REPORT.md",
+      "sha256": "0123af47f0e57feef40401e86ba014e4dd638b1608b285332cbe42074000e180",
+      "bytes": 32646
+    },
+    {
+      "path": "level-rank-metric/phase2c/PHASE2c_REPORT.md",
+      "sha256": "13d806b91d1b1457306db5eea1aed0018be59eb7a1af0ac5b1ac61d3a575ad2b",
+      "bytes": 19255
+    },
+    {
+      "path": "width-alpha-analysis/README.md",
+      "sha256": "e31c0f860aa2dc556a9ab6629ba1bf9c36a5f033144004ca840cac82926c8b92",
+      "bytes": 20463
+    },
+    {
+      "path": "width-alpha-analysis/RESULTS.md",
+      "sha256": "4c35ef308439101e3a4d6f9f002743e651a833365d4983fa20ada81830859401",
+      "bytes": 17256
+    },
+    {
+      "path": "wakimoto_sign_audit/REPORT.md",
+      "sha256": "33b0bf699f56aa83233ca1ac960deb480c99e5e77bc859e8dd29471c2b3e20a3",
+      "bytes": 10253
+    }
+  ],
+  "fresh_neural_discrepancy_check": {
+    "source": "level-rank-metric\\phase2c\\higher_currents\\results\\neural_followup_main_v1\\results.json",
+    "sha256": "450971c0b6652a6edc9948fa7f61082e6dd72408110488c843a078c7a2fcc1d5",
+    "repeat_gains": [
+      0.0001576671343793365,
+      8.979544442782258e-05,
+      0.0002499692261433993,
+      0.00020551805633454778
+    ],
+    "mean": 0.00017573746532127655,
+    "between_repeat_standard_error": 3.4290190204895195e-05,
+    "conflicting_closure_gain": 0.000279,
+    "conflicting_closure_between_repeat_SE": 1.65e-05
+  },
+  "report_validation": {
+    "bytes": 54517,
+    "lines": 508,
+    "word_count": 6851,
+    "missing_links": [],
+    "report_sha256": "df1a5be0b713d7bbd062fdd975240d619c633422fcc9ea843ba05f7b7c8ef620"
+  }
+}

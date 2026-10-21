@@ -1,0 +1,76 @@
+% Technical appendix passage; see the versioned protocol and local arrays.
+\paragraph{Response protocol and coordinate transport.}
+The response bank consists of thirteen ordered operator patterns at four
+separated configurations, hence $52$ complex or $104$ real coordinates.
+The fixed engineering factors precede $\Omega=I_{104}/104$. This metric
+differs from the manuscript $TT$ diagnostic
+$E_{TT}=\sqrt{\langle |(10/9)(z-w)^4\mu^{TT}-1|^2\rangle}$ on the
+saved ordered disk pairs. No learned whitening or current renormalization
+is used. Each elementary scalar and each ghost pair receives a
+log-covariance gain, with field amplitudes and input derivatives multiplied
+by $e^{\theta_i/2}$; canonical normalization and all readout coefficients
+remain fixed. Full finite-neuron moment differentiation retains repeated
+feature indices. The baseline parameter metric is $M=I$.
+Under $\theta=S\zeta$, use $D_\zeta=D_\theta S$ and
+$M_\zeta=S^TM_\theta S$, transporting the physical box, step cap and
+penalty as well. Resetting the transformed metric to identity changes the
+optimization problem. For loss $\frac12r^T\Omega r$ the gradient is
+$D^T\Omega r$. The nonzero eigenvalues of $H$ are the squares of the
+resolved singular values of $A$.
+
+\paragraph{Precision and accessibility.}
+The response threshold is the maximum of $10^{-9}$,
+$10^{-9}\sigma_{\max}$ and ten times the observed spectral-norm
+Jacobian difference between radial orders $24$ and $40$ after observable
+metric scaling. Alternative relative thresholds, finite differences,
+nearby frozen points, principal angles and both directional containment
+residuals are exported. If $b=\Omega^{1/2}(y_{\rm target}-y_X)$ and
+$A=U\Sigma V^T$ on the resolved range, the accessible target is $UU^Tb$,
+the inaccessible part is $(I-UU^T)b$, and the minimum squared local
+parameter cost of the accessible projection is
+$\|\Sigma^{-1}U^Tb\|^2$. It is not a full-target cost when a perpendicular
+residual remains. Shrinking perturbations and measured kernel drift test
+the local linear approximation rather than assuming a globally frozen
+kernel. The extra $\alpha$ coordinate has separately declared metric one.
+
+\paragraph{Estimation, extrapolation and workload cost.}
+Regulator bias is $y_X(\infty)-y_{\rm ref}$, width correction is
+$y_X(L,\alpha)-y_X(\infty)$ and their sum is the total residual.
+Gaussian covariance independence of $\alpha$ is checked within each
+presentation, not by equating the two regulated Gaussian outputs.
+For independent Cartan estimates in metric $I_2/2$,
+$\operatorname{MSE}=|\mu-\mu_{\rm ref}|^2/2+
+\operatorname{tr}(\Sigma)/(2S)$.
+An exact degree-two Hoeffding decomposition for the joint shared-law
+conditional kernels retains diagonal feature terms. Full-annulus moment
+integration, independent repeats and explicit low-radius contributions
+test variance stability. Its numerical uncertainty is separate from
+whole-network fluctuation and does not provide dense bank covariance.
+With $s_i,g_i,h_i$ the amplitude/angle/phase conditional kernels at radius
+$p_i$, the same-neuron diagonal is
+$q_i=\mathbb E[G_i^2+H_i^2\mid p_i]$, rather than $g_i^2+h_i^2$.
+The unchanged finite mean has the unbiased radius-conditioned estimator
+\[
+ \widehat\mu_{\rm rad}=a\bar s+b\left[\bar g^2+\bar h^2+
+ L^{-2}\sum_i(q_i-g_i^2-h_i^2)\right].
+\]
+A fixed scalar control variate replaces $\bar s$ by its current finite-annulus
+expectation, evaluated numerically with an independent order check. It changes
+the estimator variance, not the readout. Its complete variance is computed
+from the joint shared-radius Hoeffding projections; its numerical integration
+error is separate from literal-network fluctuations. Full-current compiler
+checks include $L=1$, where discarding the diagonal is especially visible.
+The signed control $2y(\epsilon/2)-y(\epsilon)$ costs both evaluations and
+retains their covariance. At fixed finite endpoints its small-$\epsilon$
+reference is the undamped annulus; dominant-error cancellation and removal
+of endpoint bias are not assumed.
+
+Fresh sequential single-thread CPU workers separate construction,
+denominator/affine preprocessing, compilation, radial setup, warm
+population evaluation, Jacobians, optimizer work, fresh positions and
+interpreter startup. Sampling is a distinct alternative workload. Warm
+calls amortize stored graph and coefficient setup; memory and storage are
+reported. Equal feature width and the supplementary Gaussian-amplitude
+budget ($3L$ versus $35L$) are different comparisons. Search cost is
+separate from production cost. No time-to-accuracy is assigned when a
+frozen physical-accuracy gate fails.

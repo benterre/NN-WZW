@@ -1,0 +1,6 @@
+# Current numerical-source SHA-256 identifiers refer to these exact bytes.
+*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Frozen existing sources contain an extra final newline; preserve their hashes.
+spectral.py whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+reciprocal-coset-analysis/figure_studio/__init__.py whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

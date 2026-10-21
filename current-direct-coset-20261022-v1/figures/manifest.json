@@ -1,0 +1,106 @@
+[
+  {
+    "file": "response_spectra",
+    "source_sha256": {
+      "results\\geometry\\results.json": "4544e105f812983a9f4bdf88522ed8277c5aa129e7b2a73eaf11b58d2cb8f6a2"
+    },
+    "renderer_sha256": "eea7fa42bb11e8f2ff8a25803e5d9412418eb562f39629a095c0fc3cb2e52e33",
+    "colors": {
+      "W": "#0072b2",
+      "C": "#d55e00"
+    },
+    "caption": "Left to right: continuum, R3 Gaussian, R3 L=256 alpha=0. Blue W; orange C. Dotted lines are the corresponding rank thresholds; identical axes.",
+    "title_subtitle_legend_panel_letters": false,
+    "method": "fresh study arrays; six saved alpha points joined for readability, no new optimization"
+  },
+  {
+    "file": "alpha_objectives",
+    "source_sha256": {
+      "results\\tt_diagnostic\\results.json": "f97cbc36f535a76d870ef0ccd0c6cb8eed3e473b31410f141dac7792fb83ff1f",
+      "results\\bias\\results.json": "5ca027e05a1dd9af842807a4d9b95ca6b108651ab6d28f96cc8f06d3a8e9743f"
+    },
+    "renderer_sha256": "eea7fa42bb11e8f2ff8a25803e5d9412418eb562f39629a095c0fc3cb2e52e33",
+    "colors": {
+      "W": "#0072b2",
+      "C": "#d55e00"
+    },
+    "caption": "R3 L=256. Blue W; orange C. TT solid circles: 64 primary pairs; dashed squares: reserved 16. Other panels use the distinct 104-real-coordinate metric. Six frozen alpha points only.",
+    "title_subtitle_legend_panel_letters": false,
+    "method": "fresh study arrays; six saved alpha points joined for readability, no new optimization"
+  },
+  {
+    "file": "accessibility",
+    "source_sha256": {
+      "results\\geometry\\arrays.npz": "a745c6a7b45893fe1abac9682bf16ba13df3d65d15ead10d1cecda7c3a9c3b95",
+      "results\\geometry\\results.json": "4544e105f812983a9f4bdf88522ed8277c5aa129e7b2a73eaf11b58d2cb8f6a2"
+    },
+    "renderer_sha256": "eea7fa42bb11e8f2ff8a25803e5d9412418eb562f39629a095c0fc3cb2e52e33",
+    "colors": {
+      "W": "#0072b2",
+      "C": "#d55e00"
+    },
+    "caption": "R3 L=256 alpha=0. Left: unit C response displacement (orange) and its W projection (blue), in the declared observable metric. Right: continuum-target weight in ordered resolved response modes.",
+    "title_subtitle_legend_panel_letters": false,
+    "method": "fresh study arrays; six saved alpha points joined for readability, no new optimization"
+  },
+  {
+    "file": "local_dynamics",
+    "source_sha256": {
+      "results\\calibration\\trajectories.npz": "fa6f27f10f9cb7053eba7a7466232ebcd4aa126b88fa969ba8af88f59953ef55",
+      "results\\calibration\\local_controls.json": "74cf274c79fdf2f4c7ac518ec5968ff22a2b218bdabc38a0ad09cc5c034f65e2"
+    },
+    "renderer_sha256": "eea7fa42bb11e8f2ff8a25803e5d9412418eb562f39629a095c0fc3cb2e52e33",
+    "colors": {
+      "W": "#0072b2",
+      "C": "#d55e00"
+    },
+    "caption": "Centered own-output R3 L=256 tests. Blue W; orange C. Initial tangent parameter amplitudes 0.01 solid, 0.001 dashed, 0.0001 dotted; 40 steps. These are not common-continuum fits.",
+    "title_subtitle_legend_panel_letters": false,
+    "method": "fresh study arrays; six saved alpha points joined for readability, no new optimization"
+  },
+  {
+    "file": "cartan_fluctuations",
+    "source_sha256": {
+      "results\\sampling\\results.json": "db7de408d3d356eead2c9f7bc660697cb545e9cac5a4d8201cfa19d1a2b6b6af",
+      "results\\conditional_noise\\results.json": "31437e3228b775028d35c210310ff24ddea184f98aa82b670651fb68830dfca5"
+    },
+    "renderer_sha256": "eea7fa42bb11e8f2ff8a25803e5d9412418eb562f39629a095c0fc3cb2e52e33",
+    "colors": {
+      "W": "#0072b2",
+      "C": "#d55e00"
+    },
+    "caption": "R3 L=256, normalized Cartan product. Left: empirical SE, raw dashed and amplitude-conditional solid. Right: conditional Hoeffding variance prediction, with spread across four independent one-neuron moment integrations (not a confidence interval). Blue W; orange C.",
+    "title_subtitle_legend_panel_letters": false,
+    "method": "fresh study arrays; six saved alpha points joined for readability, no new optimization"
+  },
+  {
+    "file": "estimator_variance",
+    "source_sha256": {
+      "results\\sampling\\results.json": "db7de408d3d356eead2c9f7bc660697cb545e9cac5a4d8201cfa19d1a2b6b6af",
+      "results\\sampling\\precision_audit.json": "db756f3bd2dd36d78b8fe58cd37636f6253a93e42eedf5ace7cf2144005b0bde",
+      "results\\radial_sampling\\variances.json": "4598bed5e6e80c6731f021a611ea6c034d082fea1fa7336d3796d9f81d47ccde"
+    },
+    "renderer_sha256": "eea7fa42bb11e8f2ff8a25803e5d9412418eb562f39629a095c0fc3cb2e52e33",
+    "colors": {
+      "W": "#0072b2",
+      "C": "#d55e00"
+    },
+    "caption": "Blue W; orange C. Left: R3 L=4096 alpha=0.5, literal-network empirical SE, followed by integrated-variance amplitude-, radius-, and residual-radial estimator SEs. The literal variance is not tail certified. Right: residual-radial SE versus the six frozen alpha points, L=256 solid and L=4096 dashed. Dotted grey is the 0.03 finite-law uncertainty gate. All estimates target each presentation's unchanged finite mean; deterministic integration error is not a network fluctuation.",
+    "title_subtitle_legend_panel_letters": false,
+    "method": "fresh study arrays; six saved alpha points joined for readability, no new optimization"
+  },
+  {
+    "file": "workload_times",
+    "source_sha256": {
+      "results\\benchmark\\results.json": "2de321d3722efe7e802f08457cd2006a1f2a306a663072f5e5685867a800e6b9"
+    },
+    "renderer_sha256": "eea7fa42bb11e8f2ff8a25803e5d9412418eb562f39629a095c0fc3cb2e52e33",
+    "colors": {
+      "W": "#0072b2",
+      "C": "#d55e00"
+    },
+    "caption": "R3 L=256 alpha=0, fresh sequential single-thread CPU workers. Blue W; orange C. Median and observed range of three repeats; exact phase definitions and failed accuracy gates are in the report. Warm phases are already compiled population evaluations.",
+    "title_subtitle_legend_panel_letters": false,
+    "method": "fresh study arrays; six saved alpha points joined for readability, no new optimization"
+  }
+]

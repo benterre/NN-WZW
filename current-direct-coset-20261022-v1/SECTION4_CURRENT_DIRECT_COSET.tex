@@ -1,0 +1,50 @@
+% Current direct/coset reanalysis, Section 4 passage (version 1).
+\paragraph{Presentation-dependent finite approximation.}
+We compare two neural presentations of the tested limiting $SU(2)_3$
+current sector: the direct presentation $W$ and the bosonic
+$SU(6)_1/SU(3)_2$ presentation $C$. The coset stress readout remains the
+explicit parent-minus-denominator affine polynomial, with the same parent
+fields. Current continuum contractions and low-grade regressions agree,
+while fixed-regulator Gaussian correlators and finite-width corrections
+remain presentation dependent. The spectral exponent $\alpha$ preserves
+each Gaussian covariance but changes repeated-feature contributions at
+finite feature width $L$; an optimum for the complex relative-RMS $TT$
+diagnostic is therefore not an optimum for every current bank or estimator.
+
+\paragraph{Local calibration geometry.}
+For a realified observable bank $y_X$, a fixed positive metric $\Omega$,
+and declared parameter metric $M_X$, define
+\[
+ D_X=\partial_\theta y_X,\qquad
+ A_X=\Omega^{1/2}D_XM_X^{-1/2},\qquad H_X=A_XA_X^T.
+\]
+The log-covariance calibration families have two coordinates for $W$ and
+twenty for $C$. Their continuum response ranks on the stated bank are
+two and eight; finite-regulator and finite-width ranks must be checked
+separately. Extra coset directions can enlarge accessible response space
+while introducing very slow modes. Their practical value depends on
+target alignment, inaccessible residuals, conditioning and the declared
+optimizer, as tested by short nonlinear calibration and fresh-position
+validation. These derivatives describe ensemble hyperparameters, not an
+individual-network neural tangent kernel. Neither these covariance gains
+nor $\alpha$ are claimed to be exact conformal moduli.
+
+\paragraph{Accuracy and computation.}
+We separate regulator bias, finite-width correction and estimation error.
+Literal network products, conditional estimates (including the retained
+same-neuron diagonal), residual radial estimation and deterministic
+population integration target the same unchanged finite readout but have
+different fluctuations and costs. Shared spectral variables require their
+cross-covariances to be retained. Workload-resolved timings and frozen
+accuracy gates are reported separately; failure of a gate is not assigned
+a time-to-accuracy. Results concern these presentations, numerical settings
+and tasks, and do not imply a universal complexity ordering.
+
+\paragraph{Representative frozen setting.}
+At R3, $L=256$ and $\alpha=0$, the declared $104$-coordinate bank
+has resolved gain ranks $2$ and $20$ for $W$ and $C$.
+The separately tested spectral direction extends these resolved ranges to ranks $3$ and $21$, respectively,
+without adding neurons. These ranks are local, metric- and precision-qualified;
+Gaussian spectral derivatives vanish. The detailed error and workload tables
+retain failures of the physical-accuracy gates rather than inferring a
+matched-accuracy advantage from runtime alone.
