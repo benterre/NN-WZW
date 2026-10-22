@@ -91,16 +91,25 @@ alternative for the narrow Cartan task.
 
 ## Data policy and provenance
 
-Datasets, network draws, radial/component arrays, compilation caches,
-historical searches, logs and raw driver checkpoints stay local and are ignored
-by Git. The pushed material contains source, frozen configuration, reports,
-small provenance manifests, explicitly labelled executed source snapshots,
-and final PDF/PNG figures. Detailed local
-machine-readable results under `results/` are deliberately not uploaded.
-The report links those files for this workspace and names their regeneration
-commands; an external checkout must regenerate them. Saved TT bank files
-remain local prerequisites, identified by hashes and paths in the protocol.
-They are not copied into Git to circumvent the no-dataset requirement.
+On 22 October 2026, the user requested removal of all generated datasets,
+network draws, radial/component arrays, compilation caches, archives, plots,
+galleries, logs and build products throughout the working directory. These
+were deleted, including this study's `results/` arrays and PDF/PNG exports.
+Source, input protocols/configuration, text reports and provenance hashes
+remain. Linked result paths identify regeneratable outputs, not currently
+retained data. `RESULT_INVENTORY.json` records the original output hashes.
+
+The exact 64+16 TT pairs and grids regenerate in RAM from the frozen campaign
+protocol and its recorded seed. Missing TT readout pickles compile on demand
+from the unchanged current fields/readouts. Both design arrays and shared W/C
+compiled expressions were compared exactly with the saved originals before
+deletion; a small numerical CPU check also passed. The configuration is
+`width-alpha-analysis/reciprocal-coset-analysis/section4_full_exp_sweep_20261019_v1/protocol.json`.
+Use `python cleanup-20261022-v1/verify_regeneration.py` to check regeneration.
+No saved dataset or compiled pickle is a prerequisite for the TT driver.
+The command sequence above regenerates the other experiment outputs before
+their analysis/plotting commands run. It does not rerun automatically merely
+because the output directories are absent.
 
 No older numerical value is an acceptance criterion. The benchmark, sampling,
 and alpha objectives are distinct. Failure of an accuracy gate is a result,

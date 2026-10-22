@@ -2,6 +2,14 @@
 
 Version 1, 22 October 2026. CPU computations; all numerical results below are newly executed unless explicitly labelled imported or historical.
 
+Storage update, 22 October 2026: at the user's request, the generated datasets,
+compiled caches, plots and galleries were subsequently deleted from the working
+directory. The findings below and their original output hashes remain; result
+links name outputs to regenerate, rather than files still on disk. The original
+executed source/report is pinned by commit `9c70ca0`. See
+[the cleanup record](cleanup-20261022-v1/SUMMARY.md) and the updated
+[regeneration instructions](current-direct-coset-20261022-v1/README.md).
+
 The tested limiting SU(2)_3 current/stress sector agrees between W and C. Their current finite ensembles differ in regulator bias, finite-width corrections, calibration response and estimator fluctuations. C supplies additional accessible calibration directions, including very slow modes; extra dimension alone does not predict task performance. Alpha preserves each Gaussian covariance but changes finite-width responses and sampling variance. Measured costs apply to the named implementation and workload, with failed accuracy gates retained.
 
 | Historical finding | Current test and settings | New result | Status | Precise scope |

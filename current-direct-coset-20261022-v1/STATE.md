@@ -1,6 +1,11 @@
 # Current direct/coset study checkpoint
 
-The scoped version-1 rerun is complete. The main report is
+The scoped version-1 rerun is complete. Generated numerical data, caches and
+figure exports were subsequently removed at the user's request on 22 October
+2026. Source, input configuration, reports and provenance hashes remain.
+TT grids and current readouts regenerate without saved arrays or pickles;
+the cleanup verification checks their identity with the original design.
+The main report is
 `../CURRENT_DIRECT_COSET_REANALYSIS.md`. This is the reference neural
 Wakimoto/coset study; it does not resolve the repository's separate
 direct-action research program.
@@ -29,7 +34,9 @@ Viewer display is unconfirmed. All seven PDF/PNG panels were visually
 inspected; captions are external to the graphics.
 
 `protocol.json`, `SOURCE_MANIFEST.json` and `RESULT_INVENTORY.json` bind
-the configurations, source and retained local results. All detailed datasets,
-draws, arrays and caches stay local. Only source, configuration, reports,
-provenance and final figures are selected for publication. No unrelated
+the configurations, original executed source and original result hashes.
+These manifests describe the completed run, before deletion; the original
+source and report are pinned by commit `9c70ca0`. All detailed datasets,
+draws, arrays, caches and generated figures have now been removed. Source,
+configuration, reports and provenance remain. No unrelated
 campaign or existing working-tree change is included in the study commit.

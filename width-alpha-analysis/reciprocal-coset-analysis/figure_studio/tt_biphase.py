@@ -34,9 +34,58 @@ def sha(path):
 @lru_cache(maxsize=1)
 def configuration():
     protocol = json.loads((CAMPAIGN / "protocol.json").read_text())
-    with np.load(CAMPAIGN / "grids.npz", allow_pickle=False) as data:
-        arrays = {key: data[key] for key in ("alpha", "width", "disk_primary", "disk_validation")}
+    if (CAMPAIGN / "grids.npz").exists():
+        with np.load(CAMPAIGN / "grids.npz", allow_pickle=False) as data:
+            arrays = {key: data[key] for key in ("alpha", "width", "disk_primary", "disk_validation")}
+    else:
+        arrays = regenerate_grids(protocol)
     return protocol, arrays
+
+
+def regenerate_grids(protocol):
+    """Reproduce the frozen design in RAM, without retaining a numerical dataset.
+
+    This is the original campaign's seeded design and integer-grid algorithm;
+    cleanup checked every value against the saved arrays before removing them.
+    """
+    from grid_tools import width_grid, alpha_grid
+    widths = {int(v) for v in width_grid(153, 65536) if v >= 4}
+    mandatory = {2**j for j in range(2, 17)}
+    while len(widths) > 150:
+        ordered = sorted(widths)
+        choices = [(np.log(ordered[i+1]/ordered[i-1]), ordered[i])
+                   for i in range(1, len(ordered)-1) if ordered[i] not in mandatory]
+        widths.remove(min(choices)[1])
+    while len(widths) < 150:
+        ordered = np.array(sorted(widths))
+        gaps = np.where(np.diff(ordered)>1, np.log(ordered[1:]/ordered[:-1]), -1)
+        i = int(np.argmax(gaps))
+        widths.add(max(int(ordered[i])+1, min(int(ordered[i+1])-1,
+            round(float(np.sqrt(ordered[i]*ordered[i+1]))))))
+    alphas = alpha_grid(-.25, 1.25, 61)
+    if protocol['version'] == 2:
+        alphas = np.r_[np.arange(-5., -.25, .125),
+                       np.asarray(protocol['previous_alpha']), np.arange(1.375, 5.001, .125)]
+    if protocol['version'] not in (1, 2):
+        raise ValueError('No regeneration recipe for this campaign version')
+    assert len(alphas) == protocol['alpha_count']
+    assert len(widths) == protocol['width_count']
+    rng = np.random.default_rng(protocol['seed'])
+    pairs = np.sqrt(rng.random((80, 2))) * np.exp(2j*np.pi*rng.random((80, 2)))
+    return dict(alpha=alphas, width=np.array(sorted(widths), dtype=np.int64),
+                disk_primary=pairs[:64], disk_validation=pairs[64:])
+
+
+def regenerate_tt(model, mode):
+    """Compile the unchanged current stress readout, without an on-disk cache."""
+    from models import build_models
+    from shared_coefficients import compile_observable
+    current = build_models()[model]
+    expression = compile_observable([current['stress']]*2, current['lambdas'],
+        sharing=mode, ghost_convention='draft',
+        scalar_phases='shared' if mode == 'shared' else 'independent')
+    degree = max((sum(map(len, groups))//2-1 for groups in expression.expression), default=0)
+    return expression, 1., degree
 
 
 @lru_cache(maxsize=4)
@@ -46,6 +95,9 @@ def compiled_tt(mode):
     for model in MODELS:
         spec = next(s for s in protocol["compiled"]
                     if s["model"] == model and s["observable"] == "TT" and s["sharing"] == mode)
+        if not Path(spec['path']).exists():
+            result.append(regenerate_tt(model, mode))
+            continue
         if sha(spec["path"]) != spec["sha256"]:
             raise ValueError("Frozen TT readout cache changed")
         expression, factor = pickle.loads(Path(spec["path"]).read_bytes())
