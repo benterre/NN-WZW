@@ -1,0 +1,91 @@
+--- draft.tex (before)
++++ draft.tex (current)
+@@ -1956,9 +1956,7 @@
+     \label{tab:tt-relative-gaussian}\label{tab:tt-relative-gaussian-main}
+ \end{table}
+ 
+-For this diagnostic, the direct presentation has the smaller relative RMS error for all three profiles. This is a first indication of the effect of level-rank duality on the ability to realise the targetted algebra. We will come back to to this issue when discussing finite-width numerical simulations in the next subsection.
+-
+-Instead of focusing solely on $TT$, one could also include the correlators $TJ^a$ and $J^aJ^a$ in this search. However, at these parameter choices the $TT$ correlator has the largest contribution and minimizing the deviation for all seven correlators leads to the same $\epsilon_B$ result written here.
++For this fixed-bank Gaussian $TT$ diagnostic, the direct presentation has the smaller relative RMS error for all three profiles. The stress-representative mechanism and its finite-width limitations are examined below. The damping choice optimizes only the declared $TT$ objective; a broader observable bank requires its own stated metric and need not select the same parameters.
+ 
+ \paragraph{Fixed parameters for the finite-width comparison.}
+ 
+@@ -2169,58 +2167,7 @@
+ curve does not select a uniquely preferred
+ distribution in the Gaussian limit.
+ 
+-\paragraph{Continuous and discrete presentation choices.}
+-
+-The comparison contains two different choices.
+-Within either presentation, $\alpha$ continuously
+-changes the finite neural ensemble without
+-changing its field content. The coset identification
+-provides a discrete alternative,
+-$X\in\{\mathrm W,\mathrm C\}$, with the same
+-continuum current sector but different elementary
+-fields and composite readouts. The continuum
+-identification fixes neither the preferred
+-spectral distribution nor the relative
+-finite-width errors of these two constructions.
+-
+-For each regulator, the direct presentation has the
+-smaller $TT$ error at all $301\times301$ matched
+-$(L,\alpha)$ grid points and at all $301$ widths
+-after separate minimization over $\alpha$.
+-No reversal, tie, or unresolved comparison is
+-detected with the saved numerical-sensitivity checks.
+-The sampled minimizing exponent for $\mathrm W$ is
+-$\alpha=7/15\simeq0.4667$ throughout these grids.
+-For $\mathrm C$ it varies between $13/30$ and $1/2$
+-for $R^1,R^2$, and between $2/5$ and $1/2$ for $R^3$.
+-These are results for the specified stress correlator,
+-insertion bank, shared-frequency law and parameter
+-range, rather than a universal ordering of the two
+-presentations.
+-
+-The additional choice remains useful even when
+-the direct construction is preferred: it shows
+-that the same continuum target admits distinct
+-finite approximation families whose accuracy
+-must be assessed rather than inferred from their
+-physical equivalence. Unlike varying $\alpha$,
+-switching between $\mathrm W$ and $\mathrm C$
+-also changes the number of elementary fields
+-and the cost of evaluating the readouts.
+-The heatmaps compare equal feature widths, not
+-equal total computational budgets.
+-
+-Together, the discrete presentation choice and
+-the continuous spectral freedom provide ways
+-to adjust finite-width accuracy while keeping
+-the continuum target fixed. The improvement
+-obtained by tuning $\alpha$ does not require a
+-larger neural network, but its preferred value
+-depends on the observable, regulator, and
+-evaluation points. These are properties of the
+-finite neural realization, not additional
+-parameters of the limiting WZW theory.
+-
++\input{coset-stress-section4.tex}
+ 
+ \BS{HERE}
+ \newpage
+@@ -3045,7 +2992,7 @@
+ \BS{CODEX>>>}
+ 
+ % Current continuation of Section 4. The authoritative draft remains read only.
+-\providecommand{\WZWProductionRoot}{C:/Users/benja/Documents/PhD/dCFT-NN/WZW-numerics/width-alpha-analysis/reciprocal-coset-analysis/section4_full_exp_sweep_20261019_v1}
++\providecommand{\WZWProductionRoot}{.}
+ \subsection{Numerical comparison and optimal spectral distributions}
+ \label{sec:expanded_comparison}
+ 
+@@ -4018,6 +3965,8 @@
+ 
+ 
+ %==============================================================================
++\input{coset-stress-appendix.tex}
++
+ \section{Regulated distributions and ordered limits}
+ \label{app:regulated_distributions}
+ %==============================================================================

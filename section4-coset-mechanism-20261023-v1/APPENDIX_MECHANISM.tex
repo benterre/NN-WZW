@@ -1,0 +1,120 @@
+\section{Stress subtraction and the scope of the numerical comparison}
+\label{app:stress_mechanism}
+
+\paragraph{Contractions and leading weights.}
+The current exact polynomials give $T_{\mathrm C}=T_{\mathrm P}-T_{\mathrm D}$
+and the compiled identity \eqref{eq:stress_mechanism_decomposition} over
+rational coefficients. Continuum cross-Wick contractions give
+$N_{\mathrm{RR}}^{(0)}=N_{\mathrm{CR}}^{(0)}=N_{\mathrm{RC}}^{(0)}=9/10$,
+in addition to the references in Table~\ref{tab:tt-relative-gaussian-main}.
+The nonzero polynomial $\Delta=T_{\mathrm C}-T_{\mathrm R}$ has vanishing
+tested continuum contractions with $\mathrm C,\mathrm R,\mathrm P,\mathrm D$
+and itself. This finite collection does not prove a spectrum identification.
+At finite regulator,
+\begin{equation}
+ N_{\mathrm{CC}}-N_{\mathrm{RR}}
+ =N_{\Delta\Delta}+N_{\Delta\mathrm R}+N_{\mathrm R\Delta};
+ \label{eq:stress_mixed_defect}
+\end{equation}
+the first term alone is not the discrepancy.
+
+For a pole-$n$ elementary kernel, the ordered endpoint expansion has weights
+\begin{equation}
+ u(n)=\frac{\Gamma(n+1/2)}{\sqrt\pi\Gamma(n)},\qquad
+ v(n)=\frac{\Gamma(n-1/2)}{\Gamma(3/2)\Gamma(n)}.
+\end{equation}
+Thus $2u(2)=3/2$, $2v(2)=2$, while $u(4)=35/32$, $v(4)=5/8$.
+Contracting the actual polynomials yields
+\begin{equation}
+ N_{XY}=N_{XY}^{(0)}
+ [1-U_{XY}\epsilon_B/r-V_{XY}\epsilon_B r+\cdots],\qquad r=|z-w|,
+ \label{eq:stress_first_order}
+\end{equation}
+with the $V$ term applying to $R^3$. The $R^1$ linear term has only $U$;
+$R^2$ has that same linear term and its additional infrared-notch correction
+starts at higher order. The relative coefficients are
+\begin{center}\small
+\begin{tabular}{lrr}\toprule
+$XY$ & $U_{XY}$ & $V_{XY}$\\\midrule
+$\mathrm{WW}$ & $85/48$ & $35/12$\\
+$\mathrm{PP}$ & $63/16$ & $41/4$\\
+$\mathrm{PD},\mathrm{DP}$ & $189/64$ & $53/16$\\
+$\mathrm{DD}$ & $25/8$ & $73/20$\\
+$\mathrm{CC}$ & $863/144$ & $1391/60$\\\bottomrule
+\end{tabular}
+\end{center}
+They obey the reference-weighted subtraction identities, for example
+$0.9U_{\mathrm C}=2.5U_{\mathrm P}-3.2U_{\mathrm{PD}}+1.6U_{\mathrm{DD}}$.
+These are exact coefficient identities in the stated kernel expansion,
+not exact finite-$\epsilon_B$ formulas or Taylor coefficients of the
+unchanged hard annulus. The production calculation retains both endpoints.
+
+\paragraph{Norms and endpoint controls.}
+The $64$ primary and $16$ reserved pairs are generated from the frozen
+seed and checked against the saved protocol. Complex deviations are
+squared before averaging. Orders $56,80$ test Gaussian quadrature;
+orders $24,40$ and propagated arithmetic indicators test the finite-width
+coefficient evaluation. Numerical sensitivities are not rigorous bounds.
+With $\delta_{\mathrm{PD}}=\delta_{\mathrm{DP}}$ checked numerically,
+\begin{equation}
+ \delta_{\mathrm C}=(\delta_{\mathrm{PP}}-\delta_{\mathrm{DD}})
+                  -2(\delta_{\mathrm{PD}}-\delta_{\mathrm{DD}}).
+\end{equation}
+The second bracket's RMS is an orthogonality defect, distinct from its
+signed contribution. For the four terms $c_k$ in
+\eqref{eq:stress_mechanism_decomposition}, the signed shares
+$s_k=\langle\operatorname{Re}(\overline{\delta_{\mathrm C}}c_k)\rangle/
+\langle|\delta_{\mathrm C}|^2\rangle$ sum to one; they can be negative or
+exceed one and are not variance fractions.
+
+The numerical note explicitly distinguishes
+$r_1=\|\delta_{\rm prod}-\delta_{\rm first}\|/\|\delta_{\rm prod}\|$,
+$r_2=\|\delta_{\rm prod}-\delta_{\rm edge}\|/\|\delta_{\rm prod}\|$ and
+$r_3=\|\delta_{\rm edge}-\delta_{\rm first}\|/\|\delta_{\rm edge}\|$.
+Here the supplementary edge calculation uses $p_+=4000$ at unchanged
+$\epsilon_B,p_-$; all norms use complex bank RMS. Scores $F_i=1-r_i^2$
+are uncentered. They are not interchangeable measures of agreement.
+The separate four-point path $\epsilon_B=f\epsilon_0$, $p_+=4000/f$,
+$f=1,1/2,1/4,1/8$, keeps $p_-$ fixed and $\epsilon_Bp_+$ constant.
+It is a finite-range check, not a joint continuum-limit theorem.
+
+\paragraph{Broader evidence and declared resources.}
+\label{app:stress_comparison_scope}
+The completed current comparison uses thirteen operator patterns at four
+separated configurations: $52$ complex coordinates, realified to $y_X$,
+with fixed engineering factors and $\Omega=I_{104}/104$. Each scalar and
+each ghost pair receives a field gain $e^{\theta_i/2}$, including input
+derivatives; readout coefficients and canonical normalizers remain fixed.
+These are two covariance coordinates in $\mathrm W$ and twenty in
+$\mathrm C$, with baseline metric $M_X=I$. For
+\begin{equation}
+ D_X=\partial_\theta y_X,\qquad
+ A_X=\Omega^{1/2}D_XM_X^{-1/2},\qquad H_X=A_XA_X^T,
+\end{equation}
+the continuum resolved ranks are $2,8$; at $R^3,L=256,\alpha=0$
+they are $2,20$, with resolved-range condition numbers approximately
+$731$ and $7.77\times10^{12}$. The threshold combines $10^{-9}$ absolute
+and relative floors with ten times the order-$24/40$ response difference.
+Target alignment and inaccessible residuals accompany those spectra.
+The finite ranges are not nested, and fitted error reduction need not
+improve fresh positions. These are ensemble-hyperparameter derivatives,
+not an individual-network tangent kernel. Under $\theta=S\zeta$,
+$D_\zeta=D_\theta S$ and $M_\zeta=S^TM_\theta S$ preserve $H$;
+resetting both metrics to identity changes the optimizer.
+
+The same study distinguishes literal network products, conditional
+integration retaining repeated-feature terms, and residual radial
+estimators of the unchanged finite Cartan mean. Shared ghost contributions
+retain covariance, rather than supplying independent-pool averaging.
+Fresh single-thread CPU workers separately measure construction,
+compilation, population evaluation, Jacobians, calibration, fresh positions
+and sampled estimation. Complete deterministic production-task medians
+are $42.4$ and $434$ seconds for the specified workloads; both fail the
+frozen one-percent physical gates. These are not times to matched accuracy.
+Amplitude budgets $3L$ and $35L$ differ even at equal feature width.
+The source and frozen protocol are in
+\texttt{current-direct-coset-20261022-v1}; its report records the completed
+response, calibration, sampling and timing experiments. They are reused
+here, not rerun to support the Gaussian mechanism. The focused reconstruction,
+source hashes, grid margins and commands are recorded separately in
+\texttt{section4-coset-mechanism-20261023-v1/NUMERICAL\_NOTE.md}.
