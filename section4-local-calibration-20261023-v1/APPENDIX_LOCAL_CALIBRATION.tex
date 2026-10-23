@@ -1,0 +1,234 @@
+\subsection{Response geometry, calibration and computational resources}
+\label{app:local_calibration}
+\label{app:stress_comparison_scope}
+\paragraph{Frozen law and provenance.}
+The representative comparison keeps $R^3$,
+$\epsilon_B^\star=0.019802957858766932$, $p_-=0.01$, $p_+=1000$,
+the shared-frequency/shared-scalar-phase law, asymmetric internally
+coupled ghosts, and the same-parent affine readout $T_{\mathrm P}-T_{\mathrm D}$.
+The diagnostic row stress is not substituted. The canonical continuum
+bank, representative finite Jacobians, four canonical-start calibrations,
+original symmetry probes and Cartan integrated covariances were
+regenerated for this subsection. Timings and observed sampling-gate
+outcomes are reused measurements from the completed campaign
+\texttt{current-direct-coset-20261022-v1}, commit \texttt{9c70ca0}.
+The Gaussian mechanism and full $TT$ grids above retain their separate
+reconstruction provenance; they were not regenerated here.
+The scoped protocol, source compatibility checks, commands, compact
+findings and cleanup record are in
+\texttt{section4-local-calibration-20261023-v1}.
+
+\paragraph{Bank, gains and resolution.}
+The thirteen ordered patterns are
+$J^1J^1$, $J^2J^2$, $J^3J^3$, $J^1J^2$, $J^1J^3$,
+$J^1J^2J^3$, $J^2J^1J^3$,
+$J^1J^1J^3J^3$, $J^1J^2J^1J^3$, $J^3J^3J^3J^3$,
+$TT$, $TJ^3$, $TJ^1J^1$. Each is evaluated at the first $m$ positions
+of each frozen configuration for a pattern of length $m$.
+The complex factors are $(z_1-z_2)^2$ for $JJ$,
+$(z_1-z_2)(z_2-z_3)(z_3-z_1)$ for $JJJ$,
+$(z_1-z_2)^2(z_3-z_4)^2$ for $JJJJ$,
+$(z_1-z_2)^4$ for $TT$, $(z_1-z_2)^3$ for $TJ$, and
+$(z_1-z_2)^2(z_1-z_3)^2$ for $TJJ$.
+The protocol exports all positions, factors and indices explicitly.
+Ordering is pattern then configuration, all real coordinates followed
+by all imaginary coordinates. Zero-reference components use absolute
+errors, with no division by a vanishing target.
+All species gains include input derivatives. Normalizers and
+polynomial coefficients remain fixed; the existing compiler retains
+the prescribed full-ensemble Wick-subtraction gain dependence and
+every repeated-neuron term.
+
+For $s_j=s_j(A_X)$ the resolution threshold is
+\begin{equation}
+ \tau_X=\max\left\{10^{-9},10^{-9}s_1,\,
+ 10\left\|(D_{40}-D_{24})/\sqrt{104}\right\|_2\right\}.
+ \label{eq:local_rank_threshold}
+\end{equation}
+Ranks count $s_j>\tau_X$; unresolved singular values are not declared
+exact zeros. Conditioning is evaluated as $(s_1/s_r)^2$, avoiding a
+direct eigensolve of a nearly singular $104$-dimensional kernel.
+\begin{center}\small
+\begin{tabular}{llrrrr}
+\toprule
+Law & $X$ & $r$ & $s_1$ & $s_r$ & $\tau_X$\\\midrule
+Continuum & $\mathrm W$ &2&25.4716&2.16834&$2.55\,10^{-8}$\\
+Continuum & $\mathrm C$ &8&67.8694&0.00106939&$6.79\,10^{-8}$\\
+$R^3,L=256,\alpha=0$ & $\mathrm W$ &2&3698.27&136.783&$3.70\,10^{-6}$\\
+$R^3,L=256,\alpha=0$ & $\mathrm C$ &20&62901.0&0.0225726&$6.29\,10^{-5}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The finite order-difference norms are $3.92\,10^{-10}$ and
+$5.99\,10^{-6}$; the relative threshold controls the final cutoff.
+Alternative absolute/relative floors $10^{-8}$ and $10^{-10}$ give the
+same canonical ranks. Centered differences on both $\mathrm W$ columns
+and the first/last $\mathrm C$ columns at $h=10^{-4}$ have relative
+errors $5.94\,10^{-9}$ and $2.37\,10^{-9}$ at the finite point,
+approximately four times smaller than at $2h$.
+For six frozen nearby points (three directions, norms $0.002,0.01$),
+finite ranks remain $2,20$; continuum ranks are $2,10$ there.
+The canonical continuum coset rank $8$ is therefore point-specific.
+The independent canonical continuum residual RMS is below
+$1.1\,10^{-13}$ in both presentations; alignment with this roundoff
+residual has no physical interpretation.
+
+\paragraph{Containment, target alignment and coordinate controls.}
+For orthonormal resolved bases $U_X$, the directional residuals
+$\|(I-U_CU_C^T)U_W\|_F$ and
+$\|(I-U_WU_W^T)U_C\|_F$ are respectively
+$4.12\,10^{-15},\sqrt6$ in the continuum and
+$0.085399,4.24350$ at the finite point. These unnormalized Frobenius
+norms have different column counts. The finite principal angles in
+the main text establish failure of the reverse containment as well
+as the dimensional obstruction to containing $\mathrm C$ in $\mathrm W$.
+For the finite continuum-target residual
+$b_X=\Omega^{1/2}(y_{\rm target}-y_X(0))$,
+the perpendicular squared fractions are $7.30\,10^{-6}$ for $\mathrm W$
+and $1.05\,10^{-8}$ for $\mathrm C$.
+The first two modes carry $0.999993$ and $0.993388$ of the respective
+target squared norms; little target weight need lie in the slowest
+modes even when the condition number is large.
+The minimum squared parameter norms for the accessible projections,
+$\sum_{j\leq r}|u_j^Tb_X|^2/s_j^2$, are $0.506727$ and $3491.83$.
+They neither attain the perpendicular residual nor establish a feasible
+bounded nonlinear cost for the whole target.
+
+One unit displacement in the finite $\mathrm C$ range is chosen by
+maximizing its projection outside the $\mathrm W$ range.
+Its squared inaccessible fraction is one to roundoff, with minimum
+parameter preimage norm $2.03041$.
+Along that preimage, reducing $\|\theta\|$ from $10^{-3}$ to $10^{-4}$
+to $10^{-5}$ reduces forward linearization relative error
+$3.247\to0.325\to0.0324$; at $10^{-6}$ it is $0.00253$,
+before subtraction roundoff grows. Centered differences at $10^{-4}$
+give $5.64\,10^{-7}$. This verifies a tangent displacement, not global
+unattainability by the other nonlinear family.
+Under $\theta=S\zeta$ with diagonal $S$ geometrically spaced from
+$0.2$ to $5$, transporting $M_\zeta=S^TM_\theta S$ preserves $H$
+to relative error below $1.4\,10^{-16}$.
+Transporting physical bounds, step caps and penalties also preserves
+the forty-step centered-control outputs to machine precision.
+Resetting the coordinate metric to identity instead gives final
+output RMS differences $0.0106$ and $1.53$.
+In these centered controls the response kernel drifts by relative
+Frobenius norms at most $0.00177,0.000700$; final discrepancies from
+the diagnostic frozen-kernel residual recursion are $1.55\,10^{-5}$
+and $6.81\,10^{-4}$ RMS. The actual traces include the penalty, step
+caps and acceptance rule; they are not exact frozen-gradient flows.
+
+\paragraph{Bounded calibration and symmetry.}
+The production loss is
+$\frac12\sum_{i\in{\cal I}_{\rm fit}}(y_i-y_i^{\rm ref})^2/104
++\frac12\,10^{-6}\|\theta\|^2$.
+The original split is retained without renormalizing its metric.
+Twenty-four bounded local least-squares steps use
+$|\theta_i|\leq0.3$, coordinate step cap $0.02$, and actual-loss
+backtracking. Displayed subset RMS instead divides squared residual
+by that subset's coordinate count. The same continuum target is
+used in both presentations; no bias matching, weight search or
+restart selection is performed.
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+$X,L$ & fitted before & fitted after & held before & held after & validation ratio\\\midrule
+$\mathrm W,256$&108.078&59.1819&2621.22&1443.03&0.550524\\
+$\mathrm C,256$&3827.73&1425.21&57758.6&17376.8&0.314062\\
+$\mathrm W,4096$&6.73857&3.71337&165.695&90.9059&0.548923\\
+$\mathrm C,4096$&116.523&63.2760&679.176&840.428&1.43306\\
+\bottomrule
+\end{tabular}
+\end{center}
+Order-$24/40$ sensitivity of final validation RMS vectors is at most
+$2.90\,10^{-6}$, far below the displayed changes.
+Per-family errors and contributions are retained in the compact
+calibration summary. For example, $\mathrm C$ at $4096$ worsens
+validation $JJJJ$ RMS $1879.50\to3485.74$ and $TT$
+$0.29709\to4.86438$; aggregate fitted improvement conceals neither.
+For the original one-current, three-separation Ward probes, the
+maximum relative $TJJ$ residual changes
+$5.45\to4.83$ and $1.13\,10^6\to3.22\,10^5$ at $256$,
+but $1.45\to1.76$ and $8.84\,10^4\to7.75\,10^6$ at $4096$
+($\mathrm W,\mathrm C$ respectively).
+The corresponding maximum scaled $TJJ$ translation defects change
+$0.00135\to0.000548$, $2.34\to1.33$,
+$8.38\,10^{-5}\to3.40\,10^{-5}$, and
+$0.00943\to0.01251$. Translation and Ward tests are different
+residuals and remain diagnostic probes, not full symmetry certification.
+
+\paragraph{Finite moments and estimator uncertainty.}
+As a small check of Appendix~\ref{app:fw_mixed_cumulants}, distinct
+scalar species at the origin, $R^3,\alpha=1/2,L=4096$, have
+connected $\kappa(\phi^A,\phi^A,\phi^B,\phi^B)=3.15578$.
+Keeping common frequencies but assigning independent phases would give
+$2.08949$; the extra shared-phase term is $1.06629$.
+Orders $40,56$ agree at displayed precision. This is an elementary-field
+moment and not a Gaussianity criterion for composite currents.
+
+For the Cartan cell in Figure~\ref{fig:calibration_resources},
+the finite means are $1.50507275-0.000310966i$ and
+$1.95461306-0.00279870i$; the continuum reference is $3/2$.
+The compiled finite readout and conditional mean agree within
+$1.2\,10^{-11}$. In the shared-bank kernel representation
+$a_X S+b_X(\overline G^2+\overline H^2)$,
+$b_C=9b_W$; removing the scalar fluctuation with its finite integrated
+control mean leaves the same centered radial random variable times
+$b_X$. Thus its variance ratio is $81$.
+Angular second moments and repeated-index diagonal terms are retained.
+\begin{center}\small
+\begin{tabular}{lrr}\toprule
+Integrated RMS SE, $S=4096$ & $\mathrm W$ & $\mathrm C$\\\midrule
+Gaussian-amplitude conditional &3.10994&13.0646\\
+Radius conditional &0.123578&0.519455\\
+Residual radial &0.00404147&0.0363732\\\bottomrule
+\end{tabular}
+\end{center}
+Amplitude covariance uses full-annulus log-radius importance integration,
+four independent scrambled Sobol replicates at $2^{16},2^{18}$ points.
+The high-resolution replicate SE ranges are $[3.09830,3.11574]$ and
+$[13.0159,13.0890]$; covariance resolution changes are about $0.57\%$.
+The small difference from the earlier reported $3.11285,13.0768$
+is within that integration sensitivity. Radius/residual moments use
+deterministic orders $24,40,56$; relative covariance changes $40\to56$
+are below $7\,10^{-15}$ here, an order-sensitivity check rather than
+a rigorous error bound. Covariances are for the stated conditional
+estimators, not literal raw networks or all $104$ coordinates.
+The reused observed residual estimates pass both
+$ {\rm SE}\leq0.03$ and observed continuum
+$ {\rm RMS}+1.96\,{\rm SE}\leq0.1$ for $\mathrm W$, and neither for
+$\mathrm C$. The latter is descriptive, not guaranteed heavy-tail
+coverage. Newly integrated population bias plus $1.96\,{\rm SE}$
+is $0.01151,0.39276$; it is not a newly executed sampled gate.
+
+\paragraph{Named workload costs.}
+The three fresh sequential workers per presentation used single-thread
+CPU execution, Python $3.14.3$/NumPy $2.4.3$ on the recorded Intel
+Windows machine, with $53$-bit float and long-double mantissas.
+Observed timing ranges in seconds, in the order
+$\mathrm W;\mathrm C$, are
+$[41.5494,43.4813];[432.571,435.978]$ for the cold task,
+$[0.272909,0.292259];[19.1609,24.7388]$ for $1000$ warm gain banks,
+and $[0.0069953,0.0105263];[0.0096047,0.0133211]$ for $1000$
+canonical contractions. Three observations provide ranges, not
+confidence intervals.
+Cold means empty process-local construction/graph/coefficient caches;
+the OS file cache was not flushed, and affinity, boost and unrelated
+services were not controlled. Warm calls follow three warmups and
+amortize compiled/integrated coefficients; new positions require
+integration again. The cold task includes current construction,
+denominator/affine preprocessing, compilation, radial setup, the
+bounded optimizer and fresh-position evaluation. It excludes
+interpreter/import startup, common reference generation, parameter
+search, separate scientific/symmetry validation, relay lifecycle,
+benchmark-only repeated bank/Jacobian loops and cache-byte serialization.
+The startup/production-IO-inclusive medians are separately
+$44.9333,441.357$ seconds; raw launch-to-exit measurement-worker
+medians $45.904,510.225$ include benchmarking loops and are not the
+same workload. Both cold physical one-percent gates fail in all
+three workers. The final timing summary does not retain raw worker
+memory/cache-size samples after cleanup; they are not reconstructed.
+Equal width compares $3L$ and $35L$ Gaussian amplitudes plus $3L$
+shared radius/angle/phase coordinates in each, and $2$ versus $20$
+calibration coordinates. Sampled Cartan estimation is a separate
+alternative to a deterministic mean, whose measured one-off integral
+was about $0.1$ seconds; it is not an extra sampling-task stage.

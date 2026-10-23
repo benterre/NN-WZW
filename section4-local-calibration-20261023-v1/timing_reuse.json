@@ -1,0 +1,19 @@
+{
+  "provenance": "Reused measurements from CURRENT_DIRECT_COSET_REANALYSIS.md, completed commit 9c70ca0; no new benchmark. Medians/ranges are the reported precision, not reconstructed worker points.",
+  "source_files": ["benchmark_study.py", "ensemble_adapter.py", "pair_gain_adapter.py", "population.py", "calibration_study.py"],
+  "settings": {"regulator":"R3 symmetric", "alpha":0, "L":256, "repeats_per_presentation":3, "math_threads":1},
+  "hardware": "Windows-11-10.0.26300-SP0; Intel64 Family 6 Model 197 Stepping 2, GenuineIntel; 16 logical CPUs; Python 3.14.3; NumPy 2.4.3; float and long-double mantissa 53 bits",
+  "cache_policy": "Fresh sequential processes, empty process-local construction/graph/coefficient caches, three warmups. OS file cache not flushed; affinity/boost/background services not controlled. Warm banks amortize radial integration and compilation.",
+  "workloads": [
+    {"key":"production_task_seconds", "calls":1, "W_seconds":42.3735, "C_seconds":434.247, "W_observed_range":[41.5494,43.4813], "C_observed_range":[432.571,435.978], "reported_C_over_W":10.2481},
+    {"key":"1000_warm_population_banks", "calls":1000, "W_seconds":0.288143, "C_seconds":20.7537, "W_observed_range":[0.272909,0.292259], "C_observed_range":[19.1609,24.7388], "reported_C_over_W":72.0258},
+    {"key":"1000_warm_canonical_width_banks", "calls":1000, "W_seconds":0.0077473, "C_seconds":0.0098724, "W_observed_range":[0.0069953,0.0105263], "C_observed_range":[0.0096047,0.0133211], "reported_C_over_W":1.2743}
+  ],
+  "cold_task_phases":["current construction","denominator affine preprocessing","finite-moment/gain compilation","radial setup/population coefficients","24-step bounded optimizer","fresh-position integration/evaluation"],
+  "cold_task_exclusions":["interpreter/import startup","common continuum reference generation","hyperparameter search","scientific and symmetry validation","relay setup/shutdown","benchmark-only repeated bank/Jacobian loops","cache-byte-count serialization"],
+  "canonical_contraction_scope":"Gain fixed at theta=0; exact inverse-width coefficients collected first; 1000 hot contractions have no remaining gain freedom and do not reintegrate positions.",
+  "gain_bank_scope":"All gain-dependent components retained; each call contracts species gains with integrated components. No new radial integration per warm call.",
+  "gates":{"fresh_full_bank_relative_error":0.01,"W_passes_out_of_3":0,"C_passes_out_of_3":0,"measured_time_to_successful_accuracy":false},
+  "equal_L_basis":{"W_Gaussian_amplitudes_per_neuron":3,"C_Gaussian_amplitudes_per_neuron":35,"shared_frequency_phase_coordinates_per_neuron":3,"W_gain_coordinates":2,"C_gain_coordinates":20},
+  "range_interpretation":"Observed variation in three workers, not confidence intervals; no universal runtime or architecture complexity conclusion. Current reconstruction durations are not substituted as benchmarks."
+}

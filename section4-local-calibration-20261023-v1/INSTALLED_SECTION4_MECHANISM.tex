@@ -1,0 +1,119 @@
+% Included by the actual manuscript draft.tex; scoped replacement of the old
+% Continuous and discrete presentation choices discussion. Figures have axes only.
+\paragraph{Gaussian regulator bias and the stress representative.}
+The unequal Gaussian limits in Table~\ref{tab:tt-relative-gaussian-main}
+can be examined without finite-width mixed moments. Write $T_{\mathrm P}$
+for the $SU(6)_1$ parent stress and $T_{\mathrm D}$ for its embedded
+$SU(3)_2$ denominator stress. Both use the same parent fields, and
+$T_{\mathrm C}=T_{\mathrm P}-T_{\mathrm D}$ retains every affine
+normal-ordering derivative. For
+\begin{align}
+ N_{XY}(z,w)&=(z-w)^4\bE[T_X(z)T_Y(w)],&
+ \delta_{XY}&=N_{XY}-N_{XY}^{(0)},\nonumber\\
+ \delta_{\mathrm C}&=\delta_{\mathrm{PP}}-\delta_{\mathrm{PD}}
+                    -\delta_{\mathrm{DP}}+\delta_{\mathrm{DD}},
+ \label{eq:stress_mechanism_decomposition}
+\end{align}
+the last identity holds already for the compiled rational polynomials.
+Independent continuum contractions give $N_{\mathrm{PP}}^{(0)}=5/2$,
+$N_{\mathrm{PD}}^{(0)}=N_{\mathrm{DP}}^{(0)}=N_{\mathrm{DD}}^{(0)}=8/5$,
+and $N_{\mathrm{CC}}^{(0)}=N_{\mathrm{WW}}^{(0)}=9/10$.
+
+The parent supplies a useful diagnostic of the cancellation. Its scalar
+quadratic, ghost and background-charge contributions to the continuum
+$TT$ amplitude are respectively $5/2$, $15$ and $-15$. The last two
+cancel, but their elementary contractions have different pole orders.
+Radial damping weights a product of two pole-two contractions differently
+from a pole-four contraction. Consequently, the cancellation need not
+survive regulation. The direct readout has the smaller corresponding
+contributions $1/2$, $1$ and $-3/5$. This mechanism concerns the Gaussian
+elementary kernels; shared-frequency higher moments at finite $L$ do
+not explain a discrepancy after $L\to\infty$.
+
+Subtraction reduces the absolute discrepancy but also reduces its
+continuum reference. On the same primary bank define
+\begin{align}
+ A_X&=\bigl\langle|\delta_{XX}|^2\bigr\rangle_s^{1/2},&
+ E_X&=A_X/N_{XX}^{(0)},&
+ \frac{E_{\mathrm C}}{E_{\mathrm P}}
+ &=\frac{2.5}{0.9}\frac{A_{\mathrm C}}{A_{\mathrm P}}.
+ \label{eq:stress_absolute_relative}
+\end{align}
+Figure~\ref{fig:stress_mechanism} shows $A_{\mathrm C}<A_{\mathrm P}$
+but $E_{\mathrm C}>E_{\mathrm P}$ for all three frozen profiles.
+Thus the amplification is relative, rather than an increase of the
+absolute discrepancy. The denominator and cross terms together partially
+cancel the parent discrepancy; the isolated positive $DD$ term must not
+be described as providing that cancellation. Appendix~\ref{app:stress_mechanism}
+separates signed contributions, orthogonality defects and first-order
+kernel approximations.
+
+\begin{figure}[t]
+ \centering
+ \begin{subfigure}[t]{.48\textwidth}
+  \centering\includegraphics[width=\linewidth]{figures/coset-stress/gaussian_absolute.pdf}
+  \caption{Absolute Gaussian RMS $A_X$.}
+ \end{subfigure}\hfill
+ \begin{subfigure}[t]{.48\textwidth}
+  \centering\includegraphics[width=\linewidth]{figures/coset-stress/gaussian_relative.pdf}
+  \caption{Relative Gaussian RMS $E_X$.}
+ \end{subfigure}
+ \caption{Stress subtraction and normalization at the fixed
+ $\Lambda_{B,\eta}^{\star}$ of Table~\ref{tab:tt-relative-gaussian-main},
+ using the same $64$ primary pairs and full complex RMS.
+ Gray dashed squares denote the parent $\mathrm P$, blue circles the direct
+ presentation $\mathrm W$, and vermillion diamonds the coset $\mathrm C$.
+ The parent has reference amplitude $5/2$, whereas $\mathrm W,\mathrm C$
+ have $9/10$; it is a different-theory diagnostic, not a third realization
+ of the target. Both axes show dimensionless RMS, not percentages.
+ Denominator subtraction lowers absolute error while the smaller reference
+ increases relative error. The $16$ reserved pairs are evaluated without
+ retuning; quadrature refinement is a numerical sensitivity check.}
+ \label{fig:stress_mechanism}
+\end{figure}
+
+The stress representative itself matters. The embedded row Sugawara
+readout $T_{\mathrm R}$ has the same tested continuum stress contractions,
+yet $\Delta=T_{\mathrm C}-T_{\mathrm R}$ is a nonzero auxiliary polynomial.
+Its tested continuum contractions vanish, while its regulated mixed
+contractions need not. Its Gaussian $TT$ error is smaller than production
+$\mathrm C$'s here. This is a diagnostic of stress-representative dependence;
+a finite-width advantage or a spectrum identification would require
+separate tests. Production $T_{\mathrm C}$ retains the prescribed readout.
+At fixed finite endpoints, removing damping gives a finite
+hard-cutoff integral; cutoff-dominated growth is not mathematical
+divergence in $\epsilon_B$.
+
+\paragraph{Continuous and discrete presentation choices.}
+Within either presentation, $\alpha$ changes the compensated spectral
+distribution without adding fields or neurons. It changes finite-width
+moments but leaves that presentation's Gaussian covariances, and hence
+its Gaussian regulator bias, unchanged. Switching from $\mathrm W$ to
+$\mathrm C$ is instead a discrete change of elementary fields and
+composite readouts with the same tested limiting physical current sector.
+Neither freedom is an additional conformal modulus.
+
+On the reconstructed $301\times301$ grids, with $\alpha\in[-5,5]$ and
+integer $1\leq L\leq2^{18}$, $\mathrm W$ has smaller $TT$ RMS at every
+matched point for each profile. The order/arithmetic sensitivity checks
+resolve every comparison. Separate minimization on this same alpha grid
+therefore also favors $\mathrm W$ at every sampled width; it is not
+independent evidence. Its sampled minimizer is $7/15$, while that of
+$\mathrm C$ ranges over $[13/30,1/2]$ for $R^1,R^2$ and
+$[2/5,1/2]$ for $R^3$. These rational numbers label grid coordinates,
+not analytical optima. The heatmaps display the narrower alpha window
+specified in their caption.
+
+This ordering concerns the prescribed stress representative, bank,
+spectral law, regulator parameters and equal feature width, rather than
+equal computational budgets or every observable. At the audited
+$L=256,4096$ cells, width corrections dominate the Gaussian discrepancy.
+The total residual retains their complex interference with regulator
+bias, so the Gaussian mechanism neither explains every finite-width
+comparison nor supplies a universal lower bound on its total error.
+Distribution selection, calibration and changing the estimator address
+different objectives.
+
+\input{coset-calibration-section4.tex}
+
+Two neural presentations can reproduce the same limiting physical current theory while having different finite approximation spaces, conditioning, higher-moment fluctuations, and computational costs. Those differences depend on the regulator, width, spectral law, calibration metric, and estimator.

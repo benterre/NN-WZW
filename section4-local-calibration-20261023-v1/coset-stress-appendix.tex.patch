@@ -1,0 +1,47 @@
+--- a/coset-stress-appendix.tex
++++ b/coset-stress-appendix.tex
+@@ -78,43 +78,4 @@
+ $f=1,1/2,1/4,1/8$, keeps $p_-$ fixed and $\epsilon_Bp_+$ constant.
+ It is a finite-range check, not a joint continuum-limit theorem.
+ 
+-\paragraph{Broader evidence and declared resources.}
+-\label{app:stress_comparison_scope}
+-The completed current comparison uses thirteen operator patterns at four
+-separated configurations: $52$ complex coordinates, realified to $y_X$,
+-with fixed engineering factors and $\Omega=I_{104}/104$. Each scalar and
+-each ghost pair receives a field gain $e^{\theta_i/2}$, including input
+-derivatives; readout coefficients and canonical normalizers remain fixed.
+-These are two covariance coordinates in $\mathrm W$ and twenty in
+-$\mathrm C$, with baseline metric $M_X=I$. For
+-\begin{equation}
+- D_X=\partial_\theta y_X,\qquad
+- A_X=\Omega^{1/2}D_XM_X^{-1/2},\qquad H_X=A_XA_X^T,
+-\end{equation}
+-the continuum resolved ranks are $2,8$; at $R^3,L=256,\alpha=0$
+-they are $2,20$, with resolved-range condition numbers approximately
+-$731$ and $7.77\times10^{12}$. The threshold combines $10^{-9}$ absolute
+-and relative floors with ten times the order-$24/40$ response difference.
+-Target alignment and inaccessible residuals accompany those spectra.
+-The finite ranges are not nested, and fitted error reduction need not
+-improve fresh positions. These are ensemble-hyperparameter derivatives,
+-not an individual-network tangent kernel. Under $\theta=S\zeta$,
+-$D_\zeta=D_\theta S$ and $M_\zeta=S^TM_\theta S$ preserve $H$;
+-resetting both metrics to identity changes the optimizer.
+-
+-The same study distinguishes literal network products, conditional
+-integration retaining repeated-feature terms, and residual radial
+-estimators of the unchanged finite Cartan mean. Shared ghost contributions
+-retain covariance, rather than supplying independent-pool averaging.
+-Fresh single-thread CPU workers separately measure construction,
+-compilation, population evaluation, Jacobians, calibration, fresh positions
+-and sampled estimation. Complete deterministic production-task medians
+-are $42.4$ and $434$ seconds for the specified workloads; both fail the
+-frozen one-percent physical gates. These are not times to matched accuracy.
+-Amplitude budgets $3L$ and $35L$ differ even at equal feature width.
+-The source and frozen protocol are in
+-\texttt{current-direct-coset-20261022-v1}; its report records the completed
+-response, calibration, sampling and timing experiments. They are reused
+-here, not rerun to support the Gaussian mechanism. The focused reconstruction,
+-source hashes, grid margins and commands are recorded separately in
+-\texttt{section4-coset-mechanism-20261023-v1/NUMERICAL\_NOTE.md}.
++\input{coset-calibration-appendix.tex}

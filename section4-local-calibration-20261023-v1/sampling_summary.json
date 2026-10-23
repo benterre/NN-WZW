@@ -1,0 +1,256 @@
+{
+  "operating_point": [
+    "symmetric",
+    0.5,
+    4096,
+    4096
+  ],
+  "preflight": [
+    {
+      "name": "W",
+      "target": [
+        1.5050727532848651,
+        -0.00031096621121298913
+      ],
+      "target_check_absolute_difference": 2.684741318176015e-12,
+      "a": [
+        2.4937500000000004,
+        0.25
+      ],
+      "b": [
+        -0.9975,
+        -0.1
+      ],
+      "bias_RMS": 0.0035937115823077674
+    },
+    {
+      "name": "C",
+      "target": [
+        1.954613057463861,
+        -0.002798695900916347
+      ],
+      "target_check_absolute_difference": 1.1052936344165262e-11,
+      "a": [
+        10.47375,
+        1.05
+      ],
+      "b": [
+        -8.977500000000001,
+        -0.9
+      ],
+      "bias_RMS": 0.3214660671948017
+    }
+  ],
+  "estimators": [
+    {
+      "name": "W",
+      "estimator": "amplitude conditional",
+      "mean": [
+        1.5050727532875499,
+        -0.0003109662112129925
+      ],
+      "covariance": [
+        [
+          39581.377476694106,
+          -28.375111292428244
+        ],
+        [
+          -28.375111292428244,
+          39649.510603875875
+        ]
+      ],
+      "integrated_RMS_SE": 3.1099420039042047,
+      "bias_RMS": 0.003593711584202609,
+      "SE_gate": false,
+      "quadrature_or_resolution_covariance_change": 0.00571779960270409,
+      "integration_replicate_SEs": [
+        3.0983035904014598,
+        3.115742791051069,
+        3.1139284267496024,
+        3.111762932067654
+      ],
+      "population_error_plus_1p96_SE": 6.099080039236444,
+      "population_proxy_gate": false,
+      "gate_scope": "population-bias proxy; observed sample gate is separately reused from the completed campaign, not claimed newly executed"
+    },
+    {
+      "name": "W",
+      "estimator": "radius conditional",
+      "mean": [
+        1.5050727532875499,
+        -0.0003109662112129925
+      ],
+      "covariance": [
+        [
+          125.10369145975176,
+          4.467948844426853e-06
+        ],
+        [
+          4.467948844426853e-06,
+          1.4221271271708247e-08
+        ]
+      ],
+      "integrated_RMS_SE": 0.12357769504700868,
+      "bias_RMS": 0.003593711584202609,
+      "SE_gate": false,
+      "quadrature_or_resolution_covariance_change": 1.5993984588325724e-15,
+      "integration_replicate_SEs": [
+        0.12357769504700868
+      ],
+      "population_error_plus_1p96_SE": 0.2458059938763396,
+      "population_proxy_gate": false,
+      "gate_scope": "population-bias proxy; observed sample gate is separately reused from the completed campaign, not claimed newly executed"
+    },
+    {
+      "name": "W",
+      "estimator": "residual radial",
+      "mean": [
+        1.5050727532875499,
+        -0.0003109662112129925
+      ],
+      "covariance": [
+        [
+          0.13380380251447105,
+          4.271936320934983e-06
+        ],
+        [
+          4.271936320934983e-06,
+          1.4221311905870948e-08
+        ]
+      ],
+      "integrated_RMS_SE": 0.0040414692529610755,
+      "bias_RMS": 0.003593711584202609,
+      "SE_gate": true,
+      "quadrature_or_resolution_covariance_change": 6.587021201999238e-15,
+      "integration_replicate_SEs": [
+        0.0040414692529610755
+      ],
+      "population_error_plus_1p96_SE": 0.011514991320006317,
+      "population_proxy_gate": true,
+      "gate_scope": "population-bias proxy; observed sample gate is separately reused from the completed campaign, not claimed newly executed"
+    },
+    {
+      "name": "C",
+      "estimator": "amplitude conditional",
+      "mean": [
+        1.9546130574749139,
+        -0.002798695900916336
+      ],
+      "covariance": [
+        [
+          698549.968452736,
+          -496.61063719083603
+        ],
+        [
+          -496.61063719083603,
+          699697.4246287979
+        ]
+      ],
+      "integrated_RMS_SE": 13.064627672680656,
+      "bias_RMS": 0.32146606720261717,
+      "SE_gate": false,
+      "quadrature_or_resolution_covariance_change": 0.005735394730374174,
+      "integration_replicate_SEs": [
+        13.015928178488666,
+        13.088952133107062,
+        13.081145608238279,
+        13.072358631433655
+      ],
+      "population_error_plus_1p96_SE": 25.928136305656704,
+      "population_proxy_gate": false,
+      "gate_scope": "population-bias proxy; observed sample gate is separately reused from the completed campaign, not claimed newly executed"
+    },
+    {
+      "name": "C",
+      "estimator": "radius conditional",
+      "mean": [
+        1.9546130574749139,
+        -0.002798695900916336
+      ],
+      "covariance": [
+        [
+          2210.4719049861897,
+          0.0003534361154605424
+        ],
+        [
+          0.0003534361154605424,
+          1.1519289273564937e-06
+        ]
+      ],
+      "integrated_RMS_SE": 0.5194545180809873,
+      "bias_RMS": 0.32146606720261717,
+      "SE_gate": false,
+      "quadrature_or_resolution_covariance_change": 4.291949215393513e-15,
+      "integration_replicate_SEs": [
+        0.5194545180809873
+      ],
+      "population_error_plus_1p96_SE": 1.3395969226413524,
+      "population_proxy_gate": false,
+      "gate_scope": "population-bias proxy; observed sample gate is separately reused from the completed campaign, not claimed newly executed"
+    },
+    {
+      "name": "C",
+      "estimator": "residual radial",
+      "mean": [
+        1.9546130574749139,
+        -0.002798695900916336
+      ],
+      "covariance": [
+        [
+          10.838108003672138,
+          0.00034602684199571917
+        ],
+        [
+          0.00034602684199571917,
+          1.151926301901085e-06
+        ]
+      ],
+      "integrated_RMS_SE": 0.03637322327664971,
+      "bias_RMS": 0.32146606720261717,
+      "SE_gate": false,
+      "quadrature_or_resolution_covariance_change": 7.360121178698606e-16,
+      "integration_replicate_SEs": [
+        0.03637322327664971
+      ],
+      "population_error_plus_1p96_SE": 0.39275758482485057,
+      "population_proxy_gate": false,
+      "gate_scope": "population-bias proxy; observed sample gate is separately reused from the completed campaign, not claimed newly executed"
+    }
+  ],
+  "residual_centered_amplitude_ratio": [
+    9.0,
+    -0.0
+  ],
+  "residual_variance_ratio": 81.00000000000016,
+  "mixed_elementary_cumulant": [
+    {
+      "order": 40,
+      "L": 4096,
+      "alpha": 0.5,
+      "origin_shared_scalar_cross_cumulant": 3.1557800895188364,
+      "independent_phase_common_frequency_cumulant": 2.089490161108055,
+      "shared_phase_extra": 1.066289928410781
+    },
+    {
+      "order": 56,
+      "L": 4096,
+      "alpha": 0.5,
+      "origin_shared_scalar_cross_cumulant": 3.155780089518836,
+      "independent_phase_common_frequency_cumulant": 2.089490161108055,
+      "shared_phase_extra": 1.066289928410781
+    }
+  ],
+  "uncertainty": "amplitude: four independent scrambled Sobol integrations at 2^16/2^18; radius/residual: deterministic orders24/40/56",
+  "observed_residual_gates_reused": {
+    "W": [
+      true,
+      true
+    ],
+    "C": [
+      false,
+      false
+    ],
+    "source": "CURRENT_DIRECT_COSET_REANALYSIS.md R3 L4096 alpha0.5 executed repeats"
+  },
+  "raw_network_or_full_bank_covariance_claimed": false
+}

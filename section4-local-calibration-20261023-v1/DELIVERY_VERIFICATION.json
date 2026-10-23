@@ -1,0 +1,178 @@
+{
+  "source_compatibility_all_pass": true,
+  "geometry": {
+    "continuum": {
+      "W": {
+        "rank": 2,
+        "threshold": 2.5471565763981286e-08,
+        "condition_H": 137.99267189826085,
+        "order_difference": 0.0
+      },
+      "C": {
+        "rank": 8,
+        "threshold": 6.786939035372106e-08,
+        "condition_H": 4027848610.651647,
+        "order_difference": 0.0
+      }
+    },
+    "finite": {
+      "W": {
+        "rank": 2,
+        "threshold": 3.6982676091535725e-06,
+        "condition_H": 731.0286355191158,
+        "order_difference": 3.917062132371568e-10
+      },
+      "C": {
+        "rank": 20,
+        "threshold": 6.290101857892429e-05,
+        "condition_H": 7765210962588.977,
+        "order_difference": 5.991359670757709e-06
+      }
+    }
+  },
+  "calibration": [
+    {
+      "name": "W",
+      "L": 256,
+      "loss_monotone": true,
+      "validation_RMS": 2263.9906994907565,
+      "fit_ratio": 0.5475838292328602,
+      "validation_ratio": 0.5505239887320917
+    },
+    {
+      "name": "C",
+      "L": 256,
+      "loss_monotone": true,
+      "validation_RMS": 74148.2284061096,
+      "fit_ratio": 0.37233767833800374,
+      "validation_ratio": 0.31406221321292
+    },
+    {
+      "name": "W",
+      "L": 4096,
+      "loss_monotone": true,
+      "validation_RMS": 142.69642909897095,
+      "fit_ratio": 0.5510620554003186,
+      "validation_ratio": 0.5489233757541752
+    },
+    {
+      "name": "C",
+      "L": 4096,
+      "loss_monotone": true,
+      "validation_RMS": 2053.5572101017087,
+      "fit_ratio": 0.5430329431220503,
+      "validation_ratio": 1.4330606610184538
+    }
+  ],
+  "sampling_same_finite_means": true,
+  "residual_variance_ratio": 81.00000000000016,
+  "continuum_reference_scope": "Independent contractions at the 13-pattern/four-configuration bank; not a proof of complete-theory equivalence",
+  "full_raw_or_104_coordinate_covariance_measured": false,
+  "timings": "reused completed campaign, no new benchmarking",
+  "final_paragraph_exact_once": true,
+  "draft_and_authors_unchanged": true,
+  "mechanism_figures_preserved": true,
+  "full_build": {
+    "pdf": "C:\\Users\\benja\\Documents\\PhD\\dCFT-NN\\WZW-numerics\\section4-local-calibration-20261023-v1\\build\\draft.pdf",
+    "sha256": "c0658b7e21d30401b32d2a9772ee0886e0b122b0a9f6d0b1a751fe4a66f320c0",
+    "pages": 90,
+    "baseline_pages": 85,
+    "warnings": {
+      "duplicate_labels": {
+        "baseline": [
+          "eq:fermionic_frequency_prior",
+          "eq:fw_regulator_choices",
+          "sec:fw_regulators"
+        ],
+        "current": [
+          "eq:fermionic_frequency_prior",
+          "eq:fw_regulator_choices",
+          "sec:fw_regulators"
+        ],
+        "introduced": []
+      },
+      "undefined_references": {
+        "baseline": [
+          "",
+          "app:bosonic-stress-correlators",
+          "eq:fw_simple_embedding",
+          "sec:fw_optimality",
+          "tab:fw_reciprocal_bank"
+        ],
+        "current": [
+          "",
+          "app:bosonic-stress-correlators",
+          "eq:fw_simple_embedding",
+          "sec:fw_optimality",
+          "tab:fw_reciprocal_bank"
+        ],
+        "introduced": []
+      },
+      "undefined_citations": {
+        "baseline": [
+          "Bogatskiy:2020",
+          "Cohen:2016",
+          "Dehmamy:2021",
+          "Ferko:2026luj",
+          "Finzi:2020",
+          "Frank:2025zuk",
+          "Gepner:1986wi",
+          "Giveon:1994fu",
+          "Harvey:2026iqd",
+          "Kac:1990gs",
+          "Kondor:2018",
+          "Lin:2024LieNeurons",
+          "Seiberg:1994rs"
+        ],
+        "current": [
+          "Bogatskiy:2020",
+          "Cohen:2016",
+          "Dehmamy:2021",
+          "Ferko:2026luj",
+          "Finzi:2020",
+          "Frank:2025zuk",
+          "Gepner:1986wi",
+          "Giveon:1994fu",
+          "Harvey:2026iqd",
+          "Kac:1990gs",
+          "Kondor:2018",
+          "Lin:2024LieNeurons",
+          "Seiberg:1994rs"
+        ],
+        "introduced": []
+      }
+    },
+    "overfull_dimensions_unchanged": [
+      "5.30606",
+      "22.86719",
+      "9.16809"
+    ],
+    "new_labels_resolved": [
+      "sec:local_calibration_dependence",
+      "app:local_calibration",
+      "fig:local_calibration",
+      "fig:calibration_resources",
+      "eq:local_rank_threshold",
+      "eq:local_calibration_response",
+      "eq:cartan_bias_variance"
+    ],
+    "log_sha256": "f47975e22138749330c573f35d100eaa5389ce79ddc5b5670a63474c35a43d68"
+  },
+  "visual_inspection": {
+    "completed": true,
+    "PDF_pages": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "scope": "Two new two-panel figures, affected main/appendix text, preserved stress panel and exact final synthesis at final print size"
+  },
+  "data_scope": "Audit executed before raw-array/trajectory/compiled-cache deletion; rerun reproduction before this audit after cleanup."
+}
