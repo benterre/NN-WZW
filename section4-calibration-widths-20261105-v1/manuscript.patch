@@ -1,0 +1,223 @@
+--- a/draft.tex
++++ b/draft.tex
+@@ -1664,7 +1664,7 @@
+ 
+ \paragraph{Bounded calibration.}
+ 
+-The four reported fits start from $\theta=0$ and use the same continuum target. The loss is
++The extension performs fourteen new fits, at $L=10^j$, $j=0,\ldots,6$, for both presentations. Every fit starts independently from $\theta=0$ and uses the same continuum target; no fitted amplitudes are carried between widths. The loss is
+ \begin{align}
+     \mathcal L_X^{\mathrm{fit}}(\theta)
+     =
+@@ -1675,11 +1675,11 @@
+     \frac{10^{-6}}2\|\theta\|^2.
+     \label{eq:local_calibration_loss}
+ \end{align}
+-Its data term retains the denominator $104$, whereas the displayed fitted RMS uses $40$. Twenty-four bounded local least-squares steps use $|\theta_i|\leq0.3$, coordinate step limits of $0.02$, and acceptance based on the actual loss.
+-
+-Although the implementation evaluates the full original vector, the held coordinates are excluded from the loss, gradient, step acceptance, and stopping test. The fresh-position validation values are used only after fitting. Neither set is used to select initial amplitudes or fitting parameters for these four runs.
+-
+-The fitted RMS decreases for both presentations at $L=256$ and $L=4096$. The held and fresh-position errors also decrease in three of the four cases. The exception is $\mathrm C$ at $L=4096$, for which
++Its data term retains the denominator $104$, whereas the displayed fitted RMS uses $40$. The budget allows up to twenty-four bounded local least-squares steps, with $|\theta_i|\leq0.3$, coordinate step limits of $0.02$, the original gradient stopping tolerance, and acceptance based on the actual loss.
++
++Although the implementation evaluates the full original vector, the held coordinates are excluded from the loss, gradient, step acceptance, and stopping test. The fresh-position validation values are used only after fitting. Neither set is used to select initial amplitudes or fitting parameters for these fourteen new runs.
++
++Fitted, held, and fresh-position RMS all decrease at the seven new widths, but their after/before ratios are not monotone in $L$. The two original widths are retained in Figure~\ref{fig:local_calibration}. They show why improvement at the sampled decades does not imply improvement at every width: the earlier $\mathrm C$ fit at $L=4096$ has
+ \begin{align}
+     \frac{R_{\mathrm C,F}^{\mathrm{after}}}
+          {R_{\mathrm C,F}^{\mathrm{before}}}
+@@ -1694,9 +1694,11 @@
+     &\simeq1.433061.
+     \label{eq:local_calibration_coset_ratios}
+ \end{align}
+-Thus a lower fitting error accompanies deterioration both on the held original coordinates and at the fresh positions.
+-
+-Aggregate improvement also need not improve every observable. At $L=256$, the fresh-position $JJ$ RMS for $\mathrm W$ increases from $0.0294$ to $0.206$, despite a lower aggregate validation error. The extra calibration freedom can therefore reduce selected discrepancies without improving the whole current sector.
++Thus a lower fitting error can accompany deterioration both on the held original coordinates and at fresh positions. This earlier point lies between the new $L=10^3$ and $10^4$ evaluations.
++
++At $L=10^5$, the direct fitted and validation ratios are $0.9764$ and $0.9754$, giving little improvement. At $L=10^6$, the fitted ratios are similar, $0.4586$ for $\mathrm W$ and $0.4702$ for $\mathrm C$, but the validation ratios are $0.9211$ and $0.2579$. A larger relative reduction does not by itself give a smaller absolute error: the final validation RMS values there are $2.10865$ and $2.45236$, respectively. The direct presentation has smaller absolute validation RMS at all seven new widths in this comparison. These observations concern the fixed law, observable metric and bounded routine, not a universal ordering or a continuum-accuracy certification.
++
++Earlier checks also show that aggregate improvement need not improve every observable. At $L=256$, the fresh-position $JJ$ RMS for $\mathrm W$ increases from $0.0294$ to $0.206$, despite a lower aggregate validation error. The extra calibration freedom can therefore reduce selected discrepancies without improving the whole current sector.
+ 
+ \begin{figure}[t]
+     \centering
+@@ -1714,7 +1716,7 @@
+         \caption{Fitted and fresh-position error ratios.}
+     \end{subfigure}
+     \caption{
+-    Local response and calibration at $R^3$, $\epsilon_B^\star$, and $\alpha=0$. Blue circles denote $\mathrm W$ and vermillion diamonds denote $\mathrm C$. Left: response singular values at $L=256$. Dotted lines show the numerical rank thresholds $3.70\times10^{-6}$ and $6.29\times10^{-5}$, including integration sensitivity. Right: filled solid curves show $R_{X,F}^{\mathrm{after}}/R_{X,F}^{\mathrm{before}}$ on the $40$ fitted coordinates. Hollow dashed curves show $R_{X,V}^{\mathrm{after}}/R_{X,V}^{\mathrm{before}}$ on the $104$ fresh-position validation coordinates. The held-coordinate ratios are not plotted. The gray reference is one. Ratios use each presentation's own initial error; the complete values are given in Table~\ref{tab:app_local_calibration_results}. These errors concern the coordinate-rescaled correlation vector, not percentages or disk-pair $TT$ errors.
++    Local response and calibration at $R^3$, $\epsilon_B^\star$, and $\alpha=0$. Blue circles denote $\mathrm W$ and vermillion diamonds denote $\mathrm C$. Left: the unchanged response spectrum at $L=256$, with the original numerical rank thresholds. Right: widths are logarithmic; filled solid curves show fitted $F_{40}$ RMS after/before and hollow dashed curves show fresh-position $V_{104}$ RMS after/before. The seven new widths $L=10^j$, $j=0,\ldots,6$, each use independent zero starts. The earlier $L=256,4096$ fits are retained as compatible reused points, not rerun fits. The held-coordinate ratios are not plotted. The gray dotted reference is one. Lines join evaluated points. Ratios use each presentation's own initial error; complete $F,H,V$ values and provenance are given in Table~\ref{tab:app_local_calibration_results}. These are engineering-scaled RMS values, not percentages or disk-pair $TT$ errors.
+     }
+     \label{fig:local_calibration}
+ \end{figure}
+@@ -1900,7 +1902,7 @@
+         \caption{Calibration error ratios.}
+     \end{subfigure}
+     \caption{
+-    Local response and calibration at $R^3$, $\epsilon_B^\star$, and $\alpha=0$. Blue circles denote $\mathrm W$ and vermillion diamonds denote $\mathrm C$. Left: response singular values at $L=256$. Dotted lines show the numerical rank thresholds $3.70\times10^{-6}$ and $6.29\times10^{-5}$, including integration sensitivity. Right: filled solid curves give fitted RMS after/before; hollow dashed curves give the four-configuration validation RMS ratios at $L=256,4096$. The gray reference is one. Ratios use each presentation's own initial error. Absolute values and the separate held-coordinate results are given in Appendix~\ref{app:local_calibration}. These are errors of the coordinate-rescaled correlation vector, not percentages or disk-pair $TT$ errors.
++    Local response and calibration at $R^3$, $\epsilon_B^\star$, and $\alpha=0$. Blue circles denote $\mathrm W$ and vermillion diamonds denote $\mathrm C$. Left: the unchanged response spectrum at $L=256$, with the original numerical rank thresholds. Right: widths are logarithmic; filled solid curves show fitted $F_{40}$ RMS after/before and hollow dashed curves show fresh-position $V_{104}$ RMS after/before. The seven new widths $L=10^j$, $j=0,\ldots,6$, each use independent zero starts. The earlier $L=256,4096$ fits are retained as compatible reused points, not rerun fits. The held-coordinate ratios are not plotted. The gray dotted reference is one. Lines join evaluated points. Ratios use each presentation's own initial error; complete $F,H,V$ values and provenance are given in Table~\ref{tab:app_local_calibration_results}. These are engineering-scaled RMS values, not percentages or disk-pair $TT$ errors.
+     }
+     \label{fig:local_calibration}
+ \end{figure}
+@@ -4168,7 +4170,7 @@
+ \label{app:local_bounded_calibration}
+ %------------------------------------------------------------------------------
+ 
+-The four reported fits start from $\theta=0$, with the same continuum target for both presentations. Their loss is
++The fourteen new fits at $L=10^j$, $j=0,\ldots,6$, start independently from $\theta=0$, with the same continuum target for both presentations. The four earlier fits at $L=256,4096$ are also retained in the table. The unchanged loss is
+ \begin{align}
+     \mathcal L_X^{\mathrm{fit}}(\theta)
+     =
+@@ -4181,57 +4183,84 @@
+ \end{align}
+ The data term is $40R_{X,F}^2/(2\cdot104)$. It therefore differs from one half of the displayed fitted RMS squared. No renormalization of the restricted observable metric is performed.
+ 
+-Each fit uses twenty-four bounded local least-squares steps, with $|\theta_i|\leq0.3$ and coordinate step limit $|\Delta\theta_i|\leq0.02$. Backtracking accepts a step according to the actual loss. The starting amplitudes, bounds, step limits, penalty, and iteration budget are fixed.
++Each fit allows up to twenty-four bounded local least-squares steps, with $|\theta_i|\leq0.3$ and coordinate step limit $|\Delta\theta_i|\leq0.02$. Backtracking accepts a step according to the actual loss. The starting amplitudes, bounds, step limits, penalty, and iteration budget are fixed.
+ 
+ The evaluator computes the full original correlation vector and Jacobian, but the mask excludes $H$ from the loss, gradient, bounded solve, step acceptance, and stopping test. The validation vector is not passed to the fitting routine. Its values enter only the subsequent reporting.
+ 
+-There is no selection among initial amplitudes using held or validation errors for these four runs. Separate matched-start controls in the older campaign used the complete original vector, including $H$, when choosing initial amplitudes. Those controls are not the canonical-start results reported in Table~\ref{tab:app_local_calibration_results}.
+-
+-\begin{table}[t]
+-    \centering
+-    \small
+-    \setlength{\tabcolsep}{4pt}
+-    \begin{tabular}{lrlrrr}
+-        \toprule
+-        $X$ & $L$ & Evaluation set
+-        & Before RMS & After RMS & After/before \\
+-        \midrule
+-        $\mathrm W$ & 256 & Fitted $F_{40}$
+-        & 108.078268 & 59.181912 & 0.547584 \\
+-        & & Held $H_{64}$
+-        & 2621.216115 & 1443.034762 & 0.550521 \\
+-        & & Fresh $V_{104}$
+-        & 4112.428788 & 2263.990699 & 0.550524 \\
+-        \midrule
+-        $\mathrm C$ & 256 & Fitted $F_{40}$
+-        & 3827.734508 & 1425.209780 & 0.372338 \\
+-        & & Held $H_{64}$
+-        & 57758.573714 & 17376.838413 & 0.300853 \\
+-        & & Fresh $V_{104}$
+-        & 236094.077182 & 74148.228406 & 0.314062 \\
+-        \midrule
+-        $\mathrm W$ & 4096 & Fitted $F_{40}$
+-        & 6.738574 & 3.713373 & 0.551062 \\
+-        & & Held $H_{64}$
+-        & 165.695067 & 90.905904 & 0.548634 \\
+-        & & Fresh $V_{104}$
+-        & 259.956918 & 142.696429 & 0.548923 \\
+-        \midrule
+-        $\mathrm C$ & 4096 & Fitted $F_{40}$
+-        & 116.523370 & 63.276028 & 0.543033 \\
+-        & & Held $H_{64}$
+-        & 679.176117 & 840.428277 & 1.237423 \\
+-        & & Fresh $V_{104}$
+-        & 1432.986939 & 2053.557210 & 1.433061 \\
+-        \bottomrule
+-    \end{tabular}
+-    \caption{
+-    Calibration errors at $R^3$, $\epsilon_B^\star$, and $\alpha=0$, starting from $\theta=0$. The subscripts give the number of real coordinates used in each RMS. Fitted and held values use the original configurations, whereas validation uses the fresh configurations. Ratios are calculated from retained unrounded summaries and rounded for display. Figure~\ref{fig:local_calibration} shows the fitted and fresh-position ratios, not the held-coordinate ratios.
+-    }
+-    \label{tab:app_local_calibration_results}
++There is no selection among initial amplitudes using held or validation errors for these canonical-start runs. Separate matched-start controls in the older campaign used the complete original vector, including $H$, when choosing initial amplitudes. Those controls are not the canonical-start results reported in Table~\ref{tab:app_local_calibration_results}.
++
++\begin{table}[p]
++ \centering\footnotesize
++ \renewcommand{\arraystretch}{0.85}\setlength{\tabcolsep}{5pt}
++ \begin{tabular}{lrlrrr}
++ \toprule
++ $X$ & $L$ & Set & Before RMS & After RMS & After/before\\
++ \midrule
++$\mathrm W$ & $1$ & $F_{40}$ & $67571.9$ & $26908.1$ & 0.398214\\
++ &  & $H_{64}$ & $1.84447\times10^{6}$ & $7.71250\times10^{5}$ & 0.418142\\
++ &  & $V_{104}$ & $3.81662\times10^{6}$ & $1.80605\times10^{6}$ & 0.473206\\
++$\mathrm W$ & $10$ & $F_{40}$ & $2931.64$ & $1562.63$ & 0.533021\\
++ &  & $H_{64}$ & $48081.5$ & $29285.8$ & 0.609086\\
++ &  & $V_{104}$ & $79875.4$ & $47991$ & 0.600824\\
++$\mathrm W$ & $100$ & $F_{40}$ & $277.588$ & $151.767$ & 0.546734\\
++ &  & $H_{64}$ & $6582.78$ & $3642.52$ & 0.553340\\
++ &  & $V_{104}$ & $10330.8$ & $5716.18$ & 0.553317\\
++$\mathrm W$ & $256$ & $F_{40}$ & $108.078$ & $59.1819$ & 0.547584\\
++ &  & $H_{64}$ & $2621.22$ & $1443.03$ & 0.550521\\
++ &  & $V_{104}$ & $4112.43$ & $2263.99$ & 0.550524\\
++$\mathrm W$ & $1000$ & $F_{40}$ & $27.623$ & $15.1413$ & 0.548143\\
++ &  & $H_{64}$ & $677.128$ & $371.842$ & 0.549146\\
++ &  & $V_{104}$ & $1062.3$ & $583.408$ & 0.549194\\
++$\mathrm W$ & $4096$ & $F_{40}$ & $6.73857$ & $3.71337$ & 0.551062\\
++ &  & $H_{64}$ & $165.695$ & $90.9059$ & 0.548634\\
++ &  & $V_{104}$ & $259.957$ & $142.696$ & 0.548923\\
++$\mathrm W$ & $10000$ & $F_{40}$ & $2.75812$ & $1.56058$ & 0.565812\\
++ &  & $H_{64}$ & $67.8955$ & $37.2628$ & 0.548825\\
++ &  & $V_{104}$ & $106.535$ & $58.5826$ & 0.549890\\
++$\mathrm W$ & $100000$ & $F_{40}$ & $0.277569$ & $0.271014$ & 0.976385\\
++ &  & $H_{64}$ & $6.82753$ & $6.61201$ & 0.968435\\
++ &  & $V_{104}$ & $10.8364$ & $10.5698$ & 0.975399\\
++$\mathrm W$ & $1000000$ & $F_{40}$ & $0.0586106$ & $0.0268786$ & 0.458596\\
++ &  & $H_{64}$ & $1.04758$ & $0.98285$ & 0.938208\\
++ &  & $V_{104}$ & $2.28936$ & $2.10865$ & 0.921068\\
++$\mathrm C$ & $1$ & $F_{40}$ & $9.52928\times10^{10}$ & $2.18776\times10^{10}$ & 0.229583\\
++ &  & $H_{64}$ & $2.30367\times10^{13}$ & $4.81812\times10^{12}$ & 0.209150\\
++ &  & $V_{104}$ & $5.99296\times10^{13}$ & $1.27150\times10^{13}$ & 0.212165\\
++$\mathrm C$ & $10$ & $F_{40}$ & $5.99363\times10^{7}$ & $1.74109\times10^{7}$ & 0.290490\\
++ &  & $H_{64}$ & $6.80226\times10^{8}$ & $1.89689\times10^{8}$ & 0.278861\\
++ &  & $V_{104}$ & $1.19220\times10^{9}$ & $3.80336\times10^{8}$ & 0.319022\\
++$\mathrm C$ & $100$ & $F_{40}$ & $57165.5$ & $17139.3$ & 0.299819\\
++ &  & $H_{64}$ & $1.17232\times10^{6}$ & $3.94111\times10^{5}$ & 0.336180\\
++ &  & $V_{104}$ & $3.39887\times10^{6}$ & $1.13908\times10^{6}$ & 0.335134\\
++$\mathrm C$ & $256$ & $F_{40}$ & $3827.73$ & $1425.21$ & 0.372338\\
++ &  & $H_{64}$ & $57758.6$ & $17376.8$ & 0.300853\\
++ &  & $V_{104}$ & $2.36094\times10^{5}$ & $74148.2$ & 0.314062\\
++$\mathrm C$ & $1000$ & $F_{40}$ & $480.399$ & $261.86$ & 0.545088\\
++ &  & $H_{64}$ & $4642.91$ & $1879.18$ & 0.404741\\
++ &  & $V_{104}$ & $14528$ & $5064.13$ & 0.348576\\
++$\mathrm C$ & $4096$ & $F_{40}$ & $116.523$ & $63.276$ & 0.543033\\
++ &  & $H_{64}$ & $679.176$ & $840.428$ & 1.237423\\
++ &  & $V_{104}$ & $1432.99$ & $2053.56$ & 1.433061\\
++$\mathrm C$ & $10000$ & $F_{40}$ & $47.6964$ & $26.0357$ & 0.545864\\
++ &  & $H_{64}$ & $236.52$ & $160.662$ & 0.679275\\
++ &  & $V_{104}$ & $433.349$ & $324.27$ & 0.748289\\
++$\mathrm C$ & $100000$ & $F_{40}$ & $4.75701$ & $2.60884$ & 0.548420\\
++ &  & $H_{64}$ & $22.0758$ & $13.8775$ & 0.628629\\
++ &  & $V_{104}$ & $37.3191$ & $23.7821$ & 0.637262\\
++$\mathrm C$ & $1000000$ & $F_{40}$ & $0.549793$ & $0.258519$ & 0.470212\\
++ &  & $H_{64}$ & $5.41738$ & $1.48797$ & 0.274665\\
++ &  & $V_{104}$ & $9.50771$ & $2.45236$ & 0.257934\\
++ \bottomrule
++ \end{tabular}
++ \caption{
++Calibration at $R^3$, $\epsilon_B^\star$, $\alpha=0$. New widths $L=10^j$, $j=0,\ldots,6$, use independent zero starts and the frozen protocol.
++Rows at $256,4096$ reuse earlier fits, checked at their saved gains.
++Subscripts give RMS denominators: $F,H$ use original coordinates and $V$ the frozen fresh positions; the loss retains denominator $104$.
++Each endpoint uses the same gains across all three sets. New values were verified from residuals; ratios use unrounded summaries.}
++ \label{tab:app_local_calibration_results}
+ \end{table}
+ 
+-Fitted RMS decreases in every case. Held and fresh-position RMS also decrease in three cases, but both increase for $\mathrm C$ at $L=4096$. The held increase is approximately $23.7\%$, while the fresh-position increase is approximately $43.3\%$. The difference reflects their distinct observable entries and insertion points.
++All fourteen new fits reduce $F,H,V$ RMS. The ratios vary non-monotonically with width. In the retained earlier $\mathrm C$ fit at $L=4096$, held and fresh-position RMS still increase by approximately $23.7\%$ and $43.3\%$. This isolated failure between sampled decades is not removed by the extension. At $L=10^5,10^6$, $\mathrm W$ reaches the original gradient stopping tolerance after seven and five iterations; the other twelve new fits use the full twenty-four-iteration budget. No stopping rule was changed.
+ 
+ The aggregate error does not describe every observable equally well. For $\mathrm C$ at $L=4096$, the fresh-position $JJJJ$ RMS increases from $1879.50$ to $3485.74$, and the $TT$ RMS from $0.29709$ to $4.86438$. For $\mathrm W$ at $L=256$, the fresh-position $JJ$ RMS increases from $0.0294$ to $0.206$, despite the lower aggregate validation error.
+ 
+@@ -4444,9 +4473,9 @@
+ \end{align}
+ and the validation RMS through the retained squared contributions of each observable family.
+ 
+-The original residual arrays had been removed during an earlier cleanup. The endpoint RMS values in Table~\ref{tab:app_local_calibration_results} are therefore retained numerical results, not new residual-level recomputations. Checks performed before that cleanup record agreement of the final validation values; the later consistency checks use scalar summaries and do not replace an independent evaluation of the missing residual vectors.
+-
+-The final parameter vectors, protocol, and scalar summaries remain available. No training, integration, or parameter selection was repeated during the reporting check. Its clarification changes the definitions and presentation of the error summaries, not the fitted parameters or the reported conclusions.
++The earlier reporting audit used retained scalar summaries after the original arrays were deleted. For the present width extension, the same finite-width evaluator and integrated coefficients were regenerated without changing the numerical law. All $84$ new endpoint RMS values and $42$ new ratios were checked directly against saved residual vectors before cleanup, with relative agreement within $4.5\times10^{-16}$. At fixed fitted gains, changing quadrature order from $24$ to $40$ changes the new ratios by at most $1.71\times10^{-10}$. This is an integration-sensitivity check, not a bound on all numerical error. The four reused fits were checked at their saved gains, without rerunning their optimization.
++
++The new frozen protocol, scalar summaries, residual-verification records, plot source and cleanup manifest are in \texttt{section4-calibration-widths-20261105-v1}. The original reporting check did not rerun training; the present extension newly executes only the fourteen requested fits. The validation configurations and all experimental settings are unchanged. The older pasted appendix versions retain their two-width records.
+ 
+ \BS{PASTED}
+ 
+@@ -6005,7 +6034,7 @@
+ 
+ Each fit uses twenty-four bounded local least-squares steps, with $|\theta_i|\leq0.3$ and coordinate step limit $|\Delta\theta_i|\leq0.02$. Backtracking accepts a step according to the actual loss. There is no matching of initial biases, search over observable weights, or selection among restarted fits.
+ 
+-The fitted and held-coordinate errors from the original split are given in Table~\ref{tab:app_local_fit_held}. The four-configuration validation evaluation is reported separately in Table~\ref{tab:app_local_validation}. Its before/after ratios are those shown in Figure~\ref{fig:local_calibration}.
++Tables~\ref{tab:app_local_fit_held} and \ref{tab:app_local_validation} retain the earlier $L=256,4096$ results. The seven-width extension and all three error sets are reported in Table~\ref{tab:app_local_calibration_results}; its fitted and fresh-position ratios extend Figure~\ref{fig:local_calibration}.
+ 
+ \BS{Confirm the exact coordinate subsets and position sets associated with ``held'' and ``validation'' in the saved protocol. The supplied summaries give different absolute errors for these two outputs. The tables keep both records separate and do not assume that their position sets are disjoint.}
+ 

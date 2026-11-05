@@ -1,0 +1,2956 @@
+[
+  {
+    "name": "W",
+    "L": 1,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.026737899985164404,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 67571.86256522071,
+        "after": 26908.06546908207,
+        "ratio": 0.39821405608155713,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 1844469.2534947095,
+        "after": 771250.4731302414,
+        "ratio": 0.4181422225764706,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 3816623.16870301,
+        "after": 1806049.0987316663,
+        "ratio": 0.4732060302787005,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 1.5029200308212693,
+        "full_metric_squared_contribution": 0.8687571611706945,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 805.0180957298287,
+        "full_metric_squared_contribution": 99700.63606961226,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 1911746.0838847538,
+        "full_metric_squared_contribution": 843409174442.0057,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 1.9928360178085525,
+        "full_metric_squared_contribution": 0.3054919533750038,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.4244094634160814,
+        "full_metric_squared_contribution": 0.01385564558747124,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 4034233.9837795123,
+        "full_metric_squared_contribution": 1251926448913.963,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 1.0106445614175836,
+        "full_metric_squared_contribution": 0.392847088278054,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 417.51043920039893,
+        "full_metric_squared_contribution": 26817.68720635539,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 982133.350354963,
+        "full_metric_squared_contribution": 222596750279.8764,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.7285973827398823,
+        "full_metric_squared_contribution": 0.0408349343181082,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.10454799660762791,
+        "full_metric_squared_contribution": 0.0008407910457437368,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 1366923.7199242082,
+        "full_metric_squared_contribution": 143729265853.18735,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 1.4848950255322921,
+        "full_metric_squared_contribution": 0.8480435526348258,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 1134.5082937237244,
+        "full_metric_squared_contribution": 198016.77977352563,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 6436233.65992901,
+        "full_metric_squared_contribution": 9559639321200.73,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 1.9460511373799325,
+        "full_metric_squared_contribution": 0.29131654071521,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.45871271572946076,
+        "full_metric_squared_contribution": 0.016185950428607467,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 8067877.51546868,
+        "full_metric_squared_contribution": 5006972892661.931,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 1.0014003608632631,
+        "full_metric_squared_contribution": 0.38569333951425916,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 583.7762505501777,
+        "full_metric_squared_contribution": 52429.955493295965,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 3412268.987864146,
+        "full_metric_squared_contribution": 2686979918201.4004,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.7026925092893467,
+        "full_metric_squared_contribution": 0.03798282789318143,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.12233819865668068,
+        "full_metric_squared_contribution": 0.0011512796038893438,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 2733648.4582275525,
+        "full_metric_squared_contribution": 574833376397.6827,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 139239228.32469368,
+    "initial_loss": 878068578.9486687,
+    "loss_monotone": true,
+    "active_bounds": 2,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 2.491724444553256e-07,
+        "after_RMS_change": 1.1248266673646867e-07,
+        "ratio_change": 1.9623191960249642e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 1.6868580132722855e-06,
+        "after_RMS_change": 6.350455805659294e-07,
+        "ratio_change": 3.813616089587413e-14,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 1.7150305211544037e-06,
+        "after_RMS_change": 5.983747541904449e-07,
+        "ratio_change": 5.5844218138645374e-14,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "C",
+    "L": 1,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.7956094999972265,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 95292842247.56306,
+        "after": 21877638169.15301,
+        "ratio": 0.2295832263279196,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 23036686426941.504,
+        "after": 4818117470048.336,
+        "ratio": 0.2091497614176632,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 59929553983992.055,
+        "after": 12714960159507.096,
+        "ratio": 0.2121651057657366,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 10811.89700718492,
+        "full_metric_squared_contribution": 44960429.57460547,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 463264966.6657565,
+        "full_metric_squared_contribution": 3.3017604513819156e+16,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 9460919948841.479,
+        "full_metric_squared_contribution": 2.065592452578153e+25,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 1114208688.7467968,
+        "full_metric_squared_contribution": 9.549700015991205e+16,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 3.8196851707447332,
+        "full_metric_squared_contribution": 1.1223072925851711,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 63063696017510.06,
+        "full_metric_squared_contribution": 3.059253657991473e+26,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 4648.196662002859,
+        "full_metric_squared_contribution": 8309897.003328661,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 101325973.953648,
+        "full_metric_squared_contribution": 1579531230408516.0,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 2107014510845.1184,
+        "full_metric_squared_contribution": 1.0245023420565905e+24,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 206189115.15891173,
+        "full_metric_squared_contribution": 3270303939231922.0,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.9409319694686515,
+        "full_metric_squared_contribution": 0.06810407470524274,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 13130038472409.574,
+        "full_metric_squared_contribution": 1.3261377714381199e+25,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 10271.841409733037,
+        "full_metric_squared_contribution": 40581048.441040926,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 1109005738.1540852,
+        "full_metric_squared_contribution": 1.8921441957825962e+17,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 55403009594843.414,
+        "full_metric_squared_contribution": 7.083446474229948e+26,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 866284421.2823187,
+        "full_metric_squared_contribution": 5.772682296588015e+16,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 4.1284144415651465,
+        "full_metric_squared_contribution": 1.311061984717205,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 193601880955877.22,
+        "full_metric_squared_contribution": 2.8832067930502814e+27,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 4421.975140818033,
+        "full_metric_squared_contribution": 7520716.979235639,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 242554603.75934452,
+        "full_metric_squared_contribution": 9051190123823482.0,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 12432839921874.17,
+        "full_metric_squared_contribution": 3.5671271197603406e+25,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 165064963.14067382,
+        "full_metric_squared_contribution": 2095880158202462.2,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 1.101043787910126,
+        "full_metric_squared_contribution": 0.09325364791503683,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 40472042553327.2,
+        "full_metric_squared_contribution": 1.2599894064910217e+26,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 9.204443305007324e+19,
+    "initial_loss": 1.746293419926721e+21,
+    "loss_monotone": true,
+    "active_bounds": 20,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 195.75791931152344,
+        "after_RMS_change": 28.740875244140625,
+        "ratio_change": 1.7002177443714572e-10,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 1396.10546875,
+        "after_RMS_change": 231.4873046875,
+        "ratio_change": 2.626593387233811e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 309.1796875,
+        "after_RMS_change": 57.86328125,
+        "ratio_change": 1.2903567103705882e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "W",
+    "L": 10,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.0251845000020694,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 2931.6422224991593,
+        "after": 1562.6269693624045,
+        "ratio": 0.5330210342073393,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 48081.501837155025,
+        "after": 29285.753629515784,
+        "ratio": 0.6090856672635211,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 79875.35124997271,
+        "after": 47990.995931494625,
+        "ratio": 0.6008235980246913,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.1716140955537524,
+        "full_metric_squared_contribution": 0.011327460689512485,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 68.59341588609398,
+        "full_metric_squared_contribution": 723.8548773727154,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 17927.808977431756,
+        "full_metric_squared_contribution": 74170692.63029599,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.1478676653561677,
+        "full_metric_squared_contribution": 0.001681911265991046,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.018533742048517626,
+        "full_metric_squared_contribution": 2.6423045716999262e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 132564.66636120545,
+        "full_metric_squared_contribution": 1351799289.8044398,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.2828349491508829,
+        "full_metric_squared_contribution": 0.030767541715839446,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 38.187367776294266,
+        "full_metric_squared_contribution": 224.35000887414733,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 9593.861840103385,
+        "full_metric_squared_contribution": 21240504.23238275,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.28454638756948797,
+        "full_metric_squared_contribution": 0.006228203590680405,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.12160947733885721,
+        "full_metric_squared_contribution": 0.001137604998356156,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 81223.90330653683,
+        "full_metric_squared_contribution": 507486343.7192034,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.16969114447790873,
+        "full_metric_squared_contribution": 0.01107503250547019,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 93.8374507111058,
+        "full_metric_squared_contribution": 1354.6872547629557,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 64956.6169081381,
+        "full_metric_squared_contribution": 973698941.5732181,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.14367667884979318,
+        "full_metric_squared_contribution": 0.0015879221573312776,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.022051498048136792,
+        "full_metric_squared_contribution": 3.740527432053699e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 265109.08836445695,
+        "full_metric_squared_contribution": 5406371441.033342,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.28205363828261,
+        "full_metric_squared_contribution": 0.030597790334022084,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 52.03545512073802,
+        "full_metric_squared_contribution": 416.56747532651394,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 34425.85661125407,
+        "full_metric_squared_contribution": 273493754.63506746,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.2866718817959602,
+        "full_metric_squared_contribution": 0.006321597524033614,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.119152437639086,
+        "full_metric_squared_contribution": 0.001092100261179714,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 162435.6480281663,
+        "full_metric_squared_contribution": 2029641519.2561793,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 469577.5087267697,
+    "initial_loss": 1652793.4847576558,
+    "loss_monotone": true,
+    "active_bounds": 2,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 6.166374078020453e-10,
+        "after_RMS_change": 5.51608536625281e-10,
+        "ratio_change": 7.605027718682322e-14,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 1.5279510989785194e-10,
+        "after_RMS_change": 4.547473508864641e-10,
+        "ratio_change": 7.549516567451064e-15,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 2.1827872842550278e-10,
+        "after_RMS_change": 3.055902197957039e-10,
+        "ratio_change": 5.440092820663267e-15,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "C",
+    "L": 10,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.8839077000156976,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 59936330.31952542,
+        "after": 17410924.78977469,
+        "ratio": 0.29049033694514903,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 680226489.0965241,
+        "after": 189688628.91662693,
+        "ratio": 0.2788609852118095,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 1192195479.5401492,
+        "after": 380336183.7702509,
+        "ratio": 0.31902166238455565,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 85.0602747265803,
+        "full_metric_squared_contribution": 2782.788590985122,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 720353.3960056149,
+        "full_metric_squared_contribution": 79832156174.89574,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 381280875.68927765,
+        "full_metric_squared_contribution": 3.354810142301132e+16,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 56424.87619648716,
+        "full_metric_squared_contribution": 244905127.214531,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.16680367843665855,
+        "full_metric_squared_contribution": 0.0021402667030769383,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 1812043065.357042,
+        "full_metric_squared_contribution": 2.5257692851604195e+17,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 38.77949225379647,
+        "full_metric_squared_contribution": 578.4034690239463,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 192768.9283754606,
+        "full_metric_squared_contribution": 5716901499.542069,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 74717157.16400465,
+        "full_metric_squared_contribution": 1288304671077824.0,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 12394.192613953173,
+        "full_metric_squared_contribution": 11816616.196290107,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 1.0944852960497145,
+        "full_metric_squared_contribution": 0.09214600486684855,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 522132046.358945,
+        "full_metric_squared_contribution": 2.0970913371921504e+16,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 81.00122376447784,
+        "full_metric_squared_contribution": 2523.537788978081,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 1577045.8485796987,
+        "full_metric_squared_contribution": 382626709003.4557,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 2386222195.4756823,
+        "full_metric_squared_contribution": 1.3140130075801807e+18,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 46495.25570130092,
+        "full_metric_squared_contribution": 166292984.8253351,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.19846348243323056,
+        "full_metric_squared_contribution": 0.003029827219963479,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 1181150593.1997588,
+        "full_metric_squared_contribution": 1.0731667106278018e+17,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 36.94427902951415,
+        "full_metric_squared_contribution": 524.9537511579226,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 421898.1718626562,
+        "full_metric_squared_contribution": 27384318064.777138,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 472426683.6564123,
+        "full_metric_squared_contribution": 5.150468571475288e+16,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 10197.61763290981,
+        "full_metric_squared_contribution": 7999338.875925622,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 1.072371938751774,
+        "full_metric_squared_contribution": 0.08846012115555683,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 1100437047.0463154,
+        "full_metric_squared_contribution": 9.31508995778473e+16,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 58296211929844.375,
+    "initial_loss": 690839171571396.8,
+    "loss_monotone": true,
+    "active_bounds": 20,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 0.0017425939440727234,
+        "after_RMS_change": 0.0003295019268989563,
+        "ratio_change": 2.9482527530433345e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 0.00590825080871582,
+        "after_RMS_change": 0.0011864006519317627,
+        "ratio_change": 4.1662229222083624e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 0.022654056549072266,
+        "after_RMS_change": 0.003904104232788086,
+        "ratio_change": 2.787325925623918e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "W",
+    "L": 100,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.026723099988885224,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 277.58759678879323,
+        "after": 151.766547577014,
+        "ratio": 0.5467338934905218,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 6582.780935868863,
+        "after": 3642.5184241896127,
+        "ratio": 0.5533403677983454,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 10330.75072667224,
+        "after": 5716.183012158372,
+        "ratio": 0.5533172915885154,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.03861000462421657,
+        "full_metric_squared_contribution": 0.0005733586373392406,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 6.842990325018396,
+        "full_metric_squared_contribution": 7.204079475122364,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 400.89169796288064,
+        "full_metric_squared_contribution": 37087.881575898806,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.036869162505592266,
+        "full_metric_squared_contribution": 0.00010456424183567467,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.023816591742208362,
+        "full_metric_squared_contribution": 4.363308017038674e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 18616.312122535524,
+        "full_metric_squared_contribution": 26659005.926435627,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.21113758583065326,
+        "full_metric_squared_contribution": 0.017145800057844798,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 3.831480656196914,
+        "full_metric_squared_contribution": 2.258499079817098,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 216.9852113317106,
+        "full_metric_squared_contribution": 10865.211216153946,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.38569331012911595,
+        "full_metric_squared_contribution": 0.011443025344488801,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.14372534833225886,
+        "full_metric_squared_contribution": 0.0015889981348637806,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 10301.330578653113,
+        "full_metric_squared_contribution": 8162877.822361053,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.038247797767752216,
+        "full_metric_squared_contribution": 0.0005626515515703351,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 9.30889761266458,
+        "full_metric_squared_contribution": 13.331626886626509,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 672.3929534831587,
+        "full_metric_squared_contribution": 104333.60397549349,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.03664663820641619,
+        "full_metric_squared_contribution": 0.00010330585321784332,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.022427191691339717,
+        "full_metric_squared_contribution": 3.869068670462287e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 37229.8378632558,
+        "full_metric_squared_contribution": 106620063.64033195,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.21104628331760208,
+        "full_metric_squared_contribution": 0.01713097450083599,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 5.151631393607431,
+        "full_metric_squared_contribution": 4.082970156246407,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 345.1729098949883,
+        "full_metric_squared_contribution": 27494.84716739393,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.38555424295131124,
+        "full_metric_squared_contribution": 0.011434774942904517,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.1429979235670229,
+        "full_metric_squared_contribution": 0.0015729543188061636,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 20601.316474603074,
+        "full_metric_squared_contribution": 32647249.268211707,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 4429.439416137318,
+    "initial_loss": 14818.244979034167,
+    "loss_monotone": true,
+    "active_bounds": 2,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 1.497255652793683e-10,
+        "after_RMS_change": 8.279243957076687e-11,
+        "ratio_change": 3.3306690738754696e-15,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 2.1736923372372985e-10,
+        "after_RMS_change": 1.2096279533579946e-10,
+        "ratio_change": 1.1102230246251565e-16,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 1.4551915228366852e-10,
+        "after_RMS_change": 8.094502845779061e-11,
+        "ratio_change": 1.1102230246251565e-16,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "C",
+    "L": 100,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.8440329000004567,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 57165.541949664614,
+        "after": 17139.296847149646,
+        "ratio": 0.2998186715738851,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 1172321.3052479355,
+        "after": 394111.44912409154,
+        "ratio": 0.33618040323914483,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 3398872.3308118363,
+        "after": 1139078.8247988147,
+        "ratio": 0.3351343369013041,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.15385761604365925,
+        "full_metric_squared_contribution": 0.009104679236399259,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 25130.93313015069,
+        "full_metric_squared_contribution": 97163661.537247,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 580224.6473660943,
+        "full_metric_squared_contribution": 77690917248.71732,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 7.489165265531222,
+        "full_metric_squared_contribution": 4.314430490341488,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.21434932567987564,
+        "full_metric_squared_contribution": 0.0035342794938013383,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 3162244.8333341014,
+        "full_metric_squared_contribution": 769214798919.0938,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.4730171739322425,
+        "full_metric_squared_contribution": 0.08605586416724822,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 10284.271336101512,
+        "full_metric_squared_contribution": 16271728.75608603,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 186405.5901293565,
+        "full_metric_squared_contribution": 8018548622.647766,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 2.5353646448792166,
+        "full_metric_squared_contribution": 0.49446722173103974,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 1.2935281349903291,
+        "full_metric_squared_contribution": 0.1287088489239661,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 1067523.6707212324,
+        "full_metric_squared_contribution": 87662060580.77957,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.14219863675290315,
+        "full_metric_squared_contribution": 0.007777097036301578,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 55093.403308347544,
+        "full_metric_squared_contribution": 466966628.9378831,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 3484863.352550559,
+        "full_metric_squared_contribution": 2802524442911.52,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 4.722924906628997,
+        "full_metric_squared_contribution": 1.7158476672043474,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.20184472522205754,
+        "full_metric_squared_contribution": 0.0031339456230744553,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 10664963.302844005,
+        "full_metric_squared_contribution": 8749341711616.103,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.46806044423343557,
+        "full_metric_squared_contribution": 0.08426176132923119,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 22556.296749165514,
+        "full_metric_squared_contribution": 78274849.69790997,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 1136085.5518339765,
+        "full_metric_squared_contribution": 297851626404.441,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 1.6719791586336756,
+        "full_metric_squared_contribution": 0.21503956206964417,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 1.2869813121032065,
+        "full_metric_squared_contribution": 0.12740929982329935,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 3604777.2028318583,
+        "full_metric_squared_contribution": 999570667850.4827,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 56491441.61821513,
+    "initial_loss": 628442151.2305511,
+    "loss_monotone": true,
+    "active_bounds": 20,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 3.756787918973714e-06,
+        "after_RMS_change": 1.6406738723162562e-06,
+        "ratio_change": 8.996969835806112e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 1.5917932614684105e-05,
+        "after_RMS_change": 8.15920066088438e-06,
+        "ratio_change": 2.3951951533263127e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 2.7763191610574722e-05,
+        "after_RMS_change": 1.0904856026172638e-05,
+        "ratio_change": 4.709010958947601e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "W",
+    "L": 1000,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.02430109999841079,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 27.622976627488484,
+        "after": 15.141340284821851,
+        "ratio": 0.5481429640625418,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 677.1283613188328,
+        "after": 371.8424647941757,
+        "ratio": 0.5491461974358063,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 1062.299016504029,
+        "after": 583.4081989704184,
+        "ratio": 0.5491939556626764,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.025384571917043415,
+        "full_metric_squared_contribution": 0.0002478371120813651,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.6670518458007874,
+        "full_metric_squared_contribution": 0.06845510230557497,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 35.899771631835186,
+        "full_metric_squared_contribution": 297.4139084349041,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.05525630685033836,
+        "full_metric_squared_contribution": 0.00023486611128759624,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.027778054008986593,
+        "full_metric_squared_contribution": 5.935540650201356e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 1915.194613618859,
+        "full_metric_squared_contribution": 282151.5698488224,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.2040212460928316,
+        "full_metric_squared_contribution": 0.016009488022027597,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.5135817890865477,
+        "full_metric_squared_contribution": 0.04057942370482142,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 20.055735987158403,
+        "full_metric_squared_contribution": 92.82289522767707,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.39581108130742987,
+        "full_metric_squared_contribution": 0.012051262468135147,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.1459404308512589,
+        "full_metric_squared_contribution": 0.001638354565927006,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 1051.7001657615788,
+        "full_metric_squared_contribution": 85082.5568202256,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.02514898076669981,
+        "full_metric_squared_contribution": 0.00024325816677070653,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.8924749291049201,
+        "full_metric_squared_contribution": 0.12254023062782034,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 10.062073082115404,
+        "full_metric_squared_contribution": 23.36430339457647,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.054648392640609104,
+        "full_metric_squared_contribution": 0.0002297266783232446,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.026734774243951875,
+        "full_metric_squared_contribution": 5.498062722115943e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 3830.1337144047425,
+        "full_metric_squared_contribution": 1128455.713093836,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.20399086450562184,
+        "full_metric_squared_contribution": 0.01600472030836576,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.5820304369218453,
+        "full_metric_squared_contribution": 0.05211683530822064,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 8.534676947888961,
+        "full_metric_squared_contribution": 16.809394754960124,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.3954434396491399,
+        "full_metric_squared_contribution": 0.012028885689349459,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.14538499502473143,
+        "full_metric_squared_contribution": 0.0016259074444877836,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 2103.455980264965,
+        "full_metric_squared_contribution": 340348.23545480357,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 44.08849732476328,
+    "initial_loss": 146.73631495437985,
+    "loss_monotone": true,
+    "active_bounds": 2,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 1.525179982309055e-11,
+        "after_RMS_change": 8.79296635503124e-12,
+        "ratio_change": 1.5654144647214707e-14,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 3.0809133022557944e-11,
+        "after_RMS_change": 1.688249540165998e-11,
+        "ratio_change": 0.0,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 1.546140993013978e-11,
+        "after_RMS_change": 8.526512829121202e-12,
+        "ratio_change": 1.1102230246251565e-16,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "C",
+    "L": 1000,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      0.3,
+      0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.8432703000144102,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 480.3993163244382,
+        "after": 261.8596898952361,
+        "ratio": 0.545087557365275,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 4642.91325200493,
+        "after": 1879.178900139054,
+        "ratio": 0.4047413333272113,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 14528.024106226205,
+        "after": 5064.127641729932,
+        "ratio": 0.34857648945940445,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.1405004299044779,
+        "full_metric_squared_contribution": 0.007592450308978121,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 2615.7562304002927,
+        "full_metric_squared_contribution": 1052643.1779812227,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 4891.66599932275,
+        "full_metric_squared_contribution": 5521937.595906978,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.2958258038684043,
+        "full_metric_squared_contribution": 0.006731762018029817,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.250002486080879,
+        "full_metric_squared_contribution": 0.004807787926663084,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 9388.158228934268,
+        "full_metric_squared_contribution": 6779808.840885093,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.7228486625030885,
+        "full_metric_squared_contribution": 0.20096545726250153,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 1064.3496842376665,
+        "full_metric_squared_contribution": 174283.11543643387,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 1483.965109913661,
+        "full_metric_squared_contribution": 508189.0263325532,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.10081197019513785,
+        "full_metric_squared_contribution": 0.0007817733334327204,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.5184809114064085,
+        "full_metric_squared_contribution": 0.020678650422524626,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 4440.857851952644,
+        "full_metric_squared_contribution": 1517016.8047114962,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.13380988724896656,
+        "full_metric_squared_contribution": 0.006886571509838902,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 5739.046828228513,
+        "full_metric_squared_contribution": 5067178.2302461155,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 26364.11432350357,
+        "full_metric_squared_contribution": 160399967.09140754,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.2880901990221321,
+        "full_metric_squared_contribution": 0.0063843048286624385,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.2406129681955678,
+        "full_metric_squared_contribution": 0.004453430804913948,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 24346.507104557164,
+        "full_metric_squared_contribution": 45596339.09171173,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.7278395690988382,
+        "full_metric_squared_contribution": 0.2037501685946087,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 2335.8626821300363,
+        "full_metric_squared_contribution": 839423.7645796502,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 8007.398210099469,
+        "full_metric_squared_contribution": 14796559.86810096,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.11295740441526322,
+        "full_metric_squared_contribution": 0.0009814904009410254,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.5256627236549689,
+        "full_metric_squared_contribution": 0.021255484541566172,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 11407.114616319517,
+        "full_metric_squared_contribution": 10009404.913065415,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 13186.634076290238,
+    "initial_loss": 44381.44290865147,
+    "loss_monotone": true,
+    "active_bounds": 20,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 3.6448568607738707e-09,
+        "after_RMS_change": 1.0419398677186109e-10,
+        "ratio_change": 4.352518345740464e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 2.3449229047400877e-07,
+        "after_RMS_change": 1.3917269825469702e-07,
+        "ratio_change": 9.533651645909913e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 2.8891736292280257e-07,
+        "after_RMS_change": 8.822098607197404e-08,
+        "ratio_change": 8.596456879672587e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "W",
+    "L": 10000,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.02187289998983033,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 2.7581198279205137,
+        "after": 1.56057824580087,
+        "ratio": 0.5658123443380155,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 67.89553574585656,
+        "after": 37.262792402416125,
+        "ratio": 0.5488253681640645,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 106.53517971145692,
+        "after": 58.58257920954189,
+        "ratio": 0.5498895235189795,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.024067363805025423,
+        "full_metric_squared_contribution": 0.00022278384635517228,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.06294606090875418,
+        "full_metric_squared_contribution": 0.0006095702436813218,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 3.862019146976104,
+        "full_metric_squared_contribution": 3.4419673596023155,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.05709725590051606,
+        "full_metric_squared_contribution": 0.00025077666395146285,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.028175866991674087,
+        "full_metric_squared_contribution": 6.106765236403919e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 192.02006631705657,
+        "full_metric_squared_contribution": 2836.2850668005244,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.20331035424527402,
+        "full_metric_squared_contribution": 0.0158981154397457,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.3504800181857878,
+        "full_metric_squared_contribution": 0.0188978835611554,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 4.471401883464421,
+        "full_metric_squared_contribution": 4.613869570026731,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.39682288050183256,
+        "full_metric_squared_contribution": 0.012112953729982437,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.14616196818152422,
+        "full_metric_squared_contribution": 0.001643332380207454,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 105.16506605900094,
+        "full_metric_squared_contribution": 850.745470707233,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.023842334534002363,
+        "full_metric_squared_contribution": 0.00021863727539664683,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.06397562293361264,
+        "full_metric_squared_contribution": 0.000629673896883659,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 4.308992383447948,
+        "full_metric_squared_contribution": 4.2847881601413285,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.05644934552372042,
+        "full_metric_squared_contribution": 0.000245117585388952,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.027166635022628862,
+        "full_metric_squared_contribution": 5.677123526559425e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 384.04552010315086,
+        "full_metric_squared_contribution": 11345.458577792284,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.20328595087676563,
+        "full_metric_squared_contribution": 0.01589429916302722,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.3527293547651156,
+        "full_metric_squared_contribution": 0.019141230417386884,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 9.881311092780278,
+        "full_metric_squared_contribution": 22.532378979762125,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.396432366265059,
+        "full_metric_squared_contribution": 0.012089124694039534,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.14562372281093747,
+        "full_metric_squared_contribution": 0.0016312514342551351,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 210.52645172385846,
+        "full_metric_squared_contribution": 3409.3374519567783,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 0.46834710178210026,
+    "initial_loss": 1.462927881763132,
+    "loss_monotone": true,
+    "active_bounds": 2,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 1.7692514120426495e-12,
+        "after_RMS_change": 1.9912960169676808e-12,
+        "ratio_change": 3.590461261637756e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 1.0970779840135947e-11,
+        "after_RMS_change": 5.5635496210015845e-12,
+        "ratio_change": 6.661338147750939e-15,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 2.7569058147491887e-12,
+        "after_RMS_change": 1.5489831639570184e-12,
+        "ratio_change": 3.3306690738754696e-16,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "C",
+    "L": 10000,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "theta": [
+      0.3,
+      0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      0.3,
+      0.3,
+      -0.3,
+      0.3,
+      0.3,
+      0.2435030747839646,
+      0.3,
+      -0.3,
+      0.3,
+      -0.02242072824390648,
+      -0.06815050782746017,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.824337199999718,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 47.696382519033165,
+        "after": 26.03572315618778,
+        "ratio": 0.5458636856956242,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 236.5197810312501,
+        "after": 160.66196406679668,
+        "ratio": 0.679274956903369,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 433.34914484824634,
+        "after": 324.27023350644833,
+        "ratio": 0.7482886198379458,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.12225526032114802,
+        "full_metric_squared_contribution": 0.005748595644689104,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 263.1907939807008,
+        "full_metric_squared_contribution": 10656.829851721795,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 168.97472885266768,
+        "full_metric_squared_contribution": 6589.028997884437,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.3065585731826798,
+        "full_metric_squared_contribution": 0.007229089137830806,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.2535828029250666,
+        "full_metric_squared_contribution": 0.004946479841487166,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 484.4700001244168,
+        "full_metric_squared_contribution": 18054.70623235019,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 1.4677233767511548,
+        "full_metric_squared_contribution": 0.8285430425622357,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 205.1721610019401,
+        "full_metric_squared_contribution": 6476.24856157016,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 156.97734718784758,
+        "full_metric_squared_contribution": 5686.589430030932,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 1.073479173065254,
+        "full_metric_squared_contribution": 0.08864288730806626,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 2.015432847593812,
+        "full_metric_squared_contribution": 0.3124591971661618,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 227.49626086216884,
+        "full_metric_squared_contribution": 3981.1191312513834,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.11641562949294741,
+        "full_metric_squared_contribution": 0.0052125379962458486,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 577.4845873236744,
+        "full_metric_squared_contribution": 51305.91516867609,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 471.6286818250765,
+        "full_metric_squared_contribution": 51330.83388924444,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.2988167378481951,
+        "full_metric_squared_contribution": 0.006868572524479767,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.24449971520365943,
+        "full_metric_squared_contribution": 0.004598470056513122,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 1052.1460463460708,
+        "full_metric_squared_contribution": 85154.71560320527,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 1.4740959244204046,
+        "full_metric_squared_contribution": 0.8357533824587876,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 450.4026528888708,
+        "full_metric_squared_contribution": 31209.62303528195,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 459.8603157585028,
+        "full_metric_squared_contribution": 48801.117694502274,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 1.0840418516242019,
+        "full_metric_squared_contribution": 0.09039590277483292,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 2.0244757301480933,
+        "full_metric_squared_contribution": 0.315269383227589,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 571.6726584929171,
+        "full_metric_squared_contribution": 25139.20218987381,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 130.35747777138445,
+    "initial_loss": 437.4894048849871,
+    "loss_monotone": true,
+    "active_bounds": 17,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 9.120526556216646e-11,
+        "after_RMS_change": 6.199485369506874e-11,
+        "ratio_change": 2.560174294785611e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 1.5911894024611684e-09,
+        "after_RMS_change": 1.4528893643728225e-09,
+        "ratio_change": 1.5729639812889218e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 7.644302968401462e-10,
+        "after_RMS_change": 7.266294232977089e-10,
+        "ratio_change": 3.568256801145253e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "W",
+    "L": 100000,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0
+    ],
+    "theta": [
+      -0.04009560496667611,
+      -0.019471796066682277
+    ],
+    "seconds": 0.0077019000018481165,
+    "forward_jacobian_calls": 15,
+    "status": "gradient_tolerance",
+    "iterations": 7,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 0.27756859740156725,
+        "after": 0.27101373018581454,
+        "ratio": 0.9763846945327551,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 6.827527318163337,
+        "after": 6.612013191336493,
+        "ratio": 0.9684345273502589,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 10.836390948337229,
+        "after": 10.569802194113315,
+        "ratio": 0.9753987507930563,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.023935728994359643,
+        "full_metric_squared_contribution": 0.00022035350865054959,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.04306926891138822,
+        "full_metric_squared_contribution": 0.00028537875762484185,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 1.3809625482046681,
+        "full_metric_squared_contribution": 0.4400902060485992,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.05728136518428547,
+        "full_metric_squared_contribution": 0.00025239652287503635,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.028215662353963868,
+        "full_metric_squared_contribution": 6.124027708253032e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 19.1722307360661,
+        "full_metric_squared_contribution": 28.27495626130444,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.04163109233632377,
+        "full_metric_squared_contribution": 0.0006665953265828906,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.11231535651020443,
+        "full_metric_squared_contribution": 0.0019407291243098953,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 2.1096183169546885,
+        "full_metric_squared_contribution": 1.027036025360938,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.09172420848331517,
+        "full_metric_squared_contribution": 0.000647179263222359,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.02638937465474689,
+        "full_metric_squared_contribution": 5.356916112835366e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 18.350000448826645,
+        "full_metric_squared_contribution": 25.901732036302935,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.023711722077883392,
+        "full_metric_squared_contribution": 0.00021624837073030105,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.052469022338776844,
+        "full_metric_squared_contribution": 0.0004235382007980098,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 4.2368961944845305,
+        "full_metric_squared_contribution": 4.142605237577883,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.056629445842547046,
+        "full_metric_squared_contribution": 0.00024668416434107455,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.02720983018560668,
+        "full_metric_squared_contribution": 5.6951912209965595e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 38.37563890835862,
+        "full_metric_squared_contribution": 113.28382012497906,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.041674239493027676,
+        "full_metric_squared_contribution": 0.0006679777835854722,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.10577841149031508,
+        "full_metric_squared_contribution": 0.0017213957442176033,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 5.840737276929087,
+        "full_metric_squared_contribution": 7.872510447255924,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.09110956648953113,
+        "full_metric_squared_contribution": 0.000638534854300792,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.025420356001357575,
+        "full_metric_squared_contribution": 4.970726917198123e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 36.742165078790336,
+        "full_metric_squared_contribution": 103.84513035977541,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 0.014124701368256016,
+    "initial_loss": 0.014816216589129487,
+    "loss_monotone": true,
+    "active_bounds": 0,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 1.2821965711395933e-12,
+        "after_RMS_change": 1.718791775573436e-12,
+        "ratio_change": 1.6820989046095747e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 8.193445921733655e-12,
+        "after_RMS_change": 7.150724457005708e-12,
+        "ratio_change": 1.149080830487037e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 1.9593215938584763e-12,
+        "after_RMS_change": 2.049915792667889e-12,
+        "ratio_change": 1.27675647831893e-14,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "C",
+    "L": 100000,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "theta": [
+      0.3,
+      0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.12360386811890942,
+      0.08645945100839483,
+      -0.3,
+      -0.3,
+      0.13767957348272925,
+      -0.3,
+      -0.21642602311451578,
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "seconds": 0.8310724999755621,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 4.757008047464078,
+        "after": 2.6088378521266695,
+        "ratio": 0.5484198946262914,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 22.075780690418018,
+        "after": 13.877483384107533,
+        "ratio": 0.6286293372234418,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 37.31911435872378,
+        "after": 23.782063372770875,
+        "ratio": 0.6372622657700219,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.12215154098006435,
+        "full_metric_squared_contribution": 0.005738845755309362,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 26.346791930047107,
+        "full_metric_squared_contribution": 106.79283769310699,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 18.224416548945822,
+        "full_metric_squared_contribution": 76.6452365883439,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.30768702858574165,
+        "full_metric_squared_contribution": 0.0072824082738402315,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.2539409611856747,
+        "full_metric_squared_contribution": 0.0049604624436849504,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 40.335315104467035,
+        "full_metric_squared_contribution": 125.14904958281896,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.04477380112742739,
+        "full_metric_squared_contribution": 0.0007710358720763149,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 18.212642464146192,
+        "full_metric_squared_contribution": 51.03082238874171,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 10.828859859196989,
+        "full_metric_squared_contribution": 27.060970580798728,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.08345400313542851,
+        "full_metric_squared_contribution": 0.0005357362030252394,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.10626608941659958,
+        "full_metric_squared_contribution": 0.0008686524430689799,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 23.65343413080071,
+        "full_metric_squared_contribution": 43.03730355231754,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.11634076111535399,
+        "full_metric_squared_contribution": 0.005205835652653794,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 57.79500771458593,
+        "full_metric_squared_contribution": 513.8866025736995,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 40.93684543434472,
+        "full_metric_squared_contribution": 386.72891864202217,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.2999032403681246,
+        "full_metric_squared_contribution": 0.006918611814100085,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.24488847167045982,
+        "full_metric_squared_contribution": 0.004613104889007201,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 79.9818260029648,
+        "full_metric_squared_contribution": 492.08403775142574,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.04167699230921395,
+        "full_metric_squared_contribution": 0.0006680660338239532,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 39.954666770290636,
+        "full_metric_squared_contribution": 245.59621488076417,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 25.412719391029228,
+        "full_metric_squared_contribution": 149.0322246570445,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.08811535218612411,
+        "full_metric_squared_contribution": 0.0005972550223757451,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.09912433381476513,
+        "full_metric_squared_contribution": 0.0007558179657093068,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 47.142645329526964,
+        "full_metric_squared_contribution": 170.9560775896593,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 1.3088536370993085,
+    "initial_loss": 4.351754916084233,
+    "loss_monotone": true,
+    "active_bounds": 16,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 1.6078693931831367e-11,
+        "after_RMS_change": 1.0435652342266621e-11,
+        "ratio_change": 3.4006131244268545e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 2.0805757117159374e-10,
+        "after_RMS_change": 1.2670930971125927e-10,
+        "ratio_change": 1.8485213360008856e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 9.208633855450898e-12,
+        "after_RMS_change": 7.183587058534613e-12,
+        "ratio_change": 3.530509218307998e-14,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "W",
+    "L": 1000000,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0
+    ],
+    "theta": [
+      0.035050080042900444,
+      0.03606668920522364
+    ],
+    "seconds": 0.005237100005615503,
+    "forward_jacobian_calls": 11,
+    "status": "gradient_tolerance",
+    "iterations": 5,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 0.05861057619784573,
+        "after": 0.0268786049447591,
+        "ratio": 0.458596497226503,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 1.0475819195382012,
+        "after": 0.9828501357140836,
+        "ratio": 0.9382083800638208,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 2.2893569217060827,
+        "after": 2.1086532542026,
+        "ratio": 0.9210679358075726,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.023922566425841375,
+        "full_metric_squared_contribution": 0.00022011122476876655,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.045433286514195155,
+        "full_metric_squared_contribution": 0.0003175666959201458,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 1.3208041688290857,
+        "full_metric_squared_contribution": 0.4025823813222212,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.05729977625132196,
+        "full_metric_squared_contribution": 0.0002525587968039662,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.028219642028631937,
+        "full_metric_squared_contribution": 6.125755355570233e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 1.884664065727749,
+        "full_metric_squared_contribution": 0.2732275877419576,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.005431291345459931,
+        "full_metric_squared_contribution": 1.1345740645872287e-05,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.01618580672163385,
+        "full_metric_squared_contribution": 4.030466757385963e-05,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 1.0745803840985892,
+        "full_metric_squared_contribution": 0.2664745388975703,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.002644727548878051,
+        "full_metric_squared_contribution": 5.380449082918849e-07,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.005058301040006571,
+        "full_metric_squared_contribution": 1.9681853393331973e-06,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 2.065597823690743,
+        "full_metric_squared_contribution": 0.328207259171995,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.023698661385862685,
+        "full_metric_squared_contribution": 0.00021601021210837659,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.05829236989188632,
+        "full_metric_squared_contribution": 0.0005227692904019222,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 4.230344264960722,
+        "full_metric_squared_contribution": 4.129802907712169,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.0566474559229596,
+        "full_metric_squared_contribution": 0.00024684109711874233,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.027214149791155072,
+        "full_metric_squared_contribution": 5.696999606580198e-05,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 3.799213736620241,
+        "full_metric_squared_contribution": 1.1103096166556876,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.004375648745836514,
+        "full_metric_squared_contribution": 7.363962287284872e-06,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 0.013873708048910196,
+        "full_metric_squared_contribution": 2.9612273080983933e-05,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 3.6852216612020268,
+        "full_metric_squared_contribution": 3.134044313582913,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.0025921311586321843,
+        "full_metric_squared_contribution": 5.16857226427064e-07,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.003868565825384767,
+        "full_metric_squared_contribution": 1.151215503487302e-06,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 4.1304191859164465,
+        "full_metric_squared_contribution": 1.3123355885682062,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 0.00013893576538332686,
+    "initial_loss": 0.0006606153158160542,
+    "loss_monotone": true,
+    "active_bounds": 0,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 4.6841766576655175e-12,
+        "after_RMS_change": 3.867808850976928e-13,
+        "ratio_change": 3.005201643091482e-11,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 5.977440764581843e-13,
+        "after_RMS_change": 3.4549030303310246e-12,
+        "ratio_change": 2.7626789744772395e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 3.5993430458347575e-12,
+        "after_RMS_change": 3.5984548674150574e-12,
+        "ratio_change": 1.2367884494324244e-13,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  },
+  {
+    "name": "C",
+    "L": 1000000,
+    "alpha": 0.0,
+    "regulator": "R3",
+    "initial_theta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "theta": [
+      0.3,
+      0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      0.11365793896219277,
+      -0.2803948730754991,
+      -0.2577608680660635,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.1555634025523809,
+      0.0010522626194685199,
+      0.05198989793839208,
+      -0.3,
+      -0.07968454910927163,
+      -0.08882807000923658,
+      -0.3,
+      -0.2996875
+    ],
+    "seconds": 0.9146179000090342,
+    "forward_jacobian_calls": 55,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104",
+    "metrics": {
+      "F": {
+        "before": 0.5497933614829876,
+        "after": 0.2585194971756521,
+        "ratio": 0.47021211110722283,
+        "real_coordinates": 40
+      },
+      "H": {
+        "before": 5.417383647718739,
+        "after": 1.4879680693783734,
+        "ratio": 0.27466544113133967,
+        "real_coordinates": 64
+      },
+      "V": {
+        "before": 9.507713277944397,
+        "after": 2.452361248005927,
+        "ratio": 0.2579338665686116,
+        "real_coordinates": 104
+      }
+    },
+    "families_before": {
+      "JJ": {
+        "absolute_RMS": 0.12216483777303108,
+        "full_metric_squared_contribution": 0.0057400952261965395,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 2.747731512951528,
+        "full_metric_squared_contribution": 1.1615428411179836,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 8.283673940300552,
+        "full_metric_squared_contribution": 15.835212449818718,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.3078004003715045,
+        "full_metric_squared_contribution": 0.007287775882219885,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.25397677825768805,
+        "full_metric_squared_contribution": 0.004961861838011912,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 3.8863920393774345,
+        "full_metric_squared_contribution": 1.1618494679797153,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "families_after": {
+      "JJ": {
+        "absolute_RMS": 0.035327219517039696,
+        "full_metric_squared_contribution": 0.00048000478415581176,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 1.4364828331836832,
+        "full_metric_squared_contribution": 0.3174589123125263,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 1.4257586220671852,
+        "full_metric_squared_contribution": 0.46910484193821195,
+        "target_RMS": 10.990135101822432
+      },
+      "TT": {
+        "absolute_RMS": 0.018181945597577166,
+        "full_metric_squared_contribution": 2.542947274717352e-05,
+        "target_RMS": 0.6363961030678927
+      },
+      "TJ": {
+        "absolute_RMS": 0.09271804253797138,
+        "full_metric_squared_contribution": 0.000661279647082544,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 2.7939322414842453,
+        "full_metric_squared_contribution": 0.6004659515388602,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_before": {
+      "JJ": {
+        "absolute_RMS": 0.11635610933008932,
+        "full_metric_squared_contribution": 0.0052072092993983455,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 5.878609349421739,
+        "full_metric_squared_contribution": 5.316622751247489,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 18.68168855914951,
+        "full_metric_squared_contribution": 80.53972786639793,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.3000124050424894,
+        "full_metric_squared_contribution": 0.006923649475336825,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.24492734812039543,
+        "full_metric_squared_contribution": 0.004614569681329953,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 7.668487757275427,
+        "full_metric_squared_contribution": 4.523515729498701,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "validation_families_after": {
+      "JJ": {
+        "absolute_RMS": 0.031508242092840956,
+        "full_metric_squared_contribution": 0.0003818343537619517,
+        "target_RMS": 0.8215838362577491
+      },
+      "JJJ": {
+        "absolute_RMS": 3.124810515981304,
+        "full_metric_squared_contribution": 1.502221655505745,
+        "target_RMS": 1.0606601717798214
+      },
+      "JJJJ": {
+        "absolute_RMS": 3.0467484840638126,
+        "full_metric_squared_contribution": 2.1421560750334936,
+        "target_RMS": 24.860877587226273
+      },
+      "TT": {
+        "absolute_RMS": 0.022732852192672275,
+        "full_metric_squared_contribution": 3.975250529337574e-05,
+        "target_RMS": 0.6363961030678926
+      },
+      "TJ": {
+        "absolute_RMS": 0.08546156678411396,
+        "full_metric_squared_contribution": 0.0005618214920919671,
+        "target_RMS": 0.0
+      },
+      "TJJ": {
+        "absolute_RMS": 5.549170133794823,
+        "full_metric_squared_contribution": 2.368714551830805,
+        "target_RMS": 1.0606601717798214
+      }
+    },
+    "final_loss": 0.012853010702984674,
+    "initial_loss": 0.05812937314053137,
+    "loss_monotone": true,
+    "active_bounds": 11,
+    "width_warm_start": false,
+    "radial_order_sensitivity": {
+      "F": {
+        "before_RMS_change": 4.1891268232063794e-11,
+        "after_RMS_change": 2.874311899603299e-12,
+        "ratio_change": 3.059963393781118e-11,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "H": {
+        "before_RMS_change": 3.328448627826219e-11,
+        "after_RMS_change": 5.7100768557916126e-11,
+        "ratio_change": 8.852751864907304e-12,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      },
+      "V": {
+        "before_RMS_change": 1.0128786698260228e-11,
+        "after_RMS_change": 1.6688872506165353e-12,
+        "ratio_change": 9.9253938401489e-14,
+        "scope": "fixed fitted gains at orders24/40, no low-order refit"
+      }
+    }
+  }
+]
