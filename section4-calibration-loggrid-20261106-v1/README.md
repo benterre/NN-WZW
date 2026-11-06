@@ -9,7 +9,7 @@ Use the project's `.venv` from the repository root, on CPU:
 .\.venv\Scripts\python.exe section4-calibration-loggrid-20261106-v1/run_grid.py fit
 .\.venv\Scripts\python.exe section4-calibration-loggrid-20261106-v1/verify_results.py
 .\.venv\Scripts\python.exe section4-calibration-loggrid-20261106-v1/summarize.py
-.\.venv\Scripts\python.exe section4-calibration-loggrid-20261106-v1/plot_grid.py
+.\.venv\Scripts\python.exe section4-calibration-loggrid-20261106-v1/plot_grid.py --legend-right
 ~~~
 
 The exact grid is `unique(rint(geomspace(1,1000000,301)).astype(int64))`:
@@ -25,6 +25,13 @@ ALL_WIDTH_VALUES.md is a text rendering of all 1530 summaries. The two appendix
 tables are compact summaries of this new set alone. The line-only vector PDF
 and PNG are in figures/. The original response-spectrum PDF is reused without
 modification from section4-local-calibration-20261023-v1.
+
+The later user-requested figure-only revision adds a right-hand legend for
+W/C colors and fitted/validation line styles. `--legend-right` reproduces it
+from saved summaries, without any numerical experiment or manuscript-source
+edit. Omitting that flag reproduces the earlier panel without a legend.
+LEGEND_PLOT_VERIFICATION.json and LEGEND_REVISION.json record this revision;
+the original campaign verification and installation records remain historical.
 
 The drivers use the installed local Progress Relay wheel through the existing
 project helper, one reporter at entry and parent-owned progress tasks. Keep
