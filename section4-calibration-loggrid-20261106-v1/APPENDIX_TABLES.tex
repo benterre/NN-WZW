@@ -1,0 +1,41 @@
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrr}
+\toprule
+$X$ & Set & $\min\rho$ & $L_{\min}$ & $\max\rho$ & $L_{\max}$ & Improved & Worsened\\
+\midrule
+$\mathrm W$ & $F$ & 0.398214 & 1 & 0.994654 & 144544 & 255 & 0\\
+$\mathrm W$ & $H$ & 0.418142 & 1 & 1.049563 & 263027 & 220 & 35\\
+$\mathrm W$ & $V$ & 0.473206 & 1 & 1.040337 & 218776 & 226 & 29\\
+$\mathrm C$ & $F$ & 0.229583 & 1 & 0.548762 & 21878 & 255 & 0\\
+$\mathrm C$ & $H$ & 0.170406 & 7 & 1.365613 & 2188 & 225 & 30\\
+$\mathrm C$ & $V$ & 0.152453 & 7 & 1.554804 & 2188 & 220 & 35\\
+\bottomrule\end{tabular}
+\caption{Calibration on the new set of $255$ distinct integer widths only: the rounded unique values of $10^{j/50}$, $j=0,\ldots,300$.
+Each presentation is newly fitted independently from $\theta=0$ at every width, with fixed $R^3$, $\epsilon_B^\star$, $\alpha=0$ and unchanged protocol.
+Here $\rho=R^{\rm after}/R^{\rm before}$. Improved/worsened counts use deviations from one exceeding $10^{-9}$ plus ten times the order-$24/40$ ratio change; other cases are unresolved at this reporting tolerance.
+$F,H,V$ retain their $40,64,104$ real-coordinate RMS definitions. No earlier fit values or additional width anchors enter the curves or this table.}
+\label{tab:app_local_calibration_results}
+\end{table}
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrlrrr}
+\toprule
+$X$ & $L$ & Set & Before RMS & After RMS & After/before\\
+\midrule
+$\mathrm W$ & 1 & $F$ & $67571.9$ & $26908.1$ & 0.398214\\
+$\mathrm W$ & 1 & $H$ & $1.8445\times10^{6}$ & $7.7125\times10^{5}$ & 0.418142\\
+$\mathrm W$ & 1 & $V$ & $3.8166\times10^{6}$ & $1.8060\times10^{6}$ & 0.473206\\
+$\mathrm W$ & 1000000 & $F$ & $0.0586106$ & $0.0268786$ & 0.458596\\
+$\mathrm W$ & 1000000 & $H$ & $1.04758$ & $0.98285$ & 0.938208\\
+$\mathrm W$ & 1000000 & $V$ & $2.28936$ & $2.10865$ & 0.921068\\
+$\mathrm C$ & 1 & $F$ & $9.5293\times10^{10}$ & $2.1878\times10^{10}$ & 0.229583\\
+$\mathrm C$ & 1 & $H$ & $2.3037\times10^{13}$ & $4.8181\times10^{12}$ & 0.209150\\
+$\mathrm C$ & 1 & $V$ & $5.9930\times10^{13}$ & $1.2715\times10^{13}$ & 0.212165\\
+$\mathrm C$ & 1000000 & $F$ & $0.549793$ & $0.258519$ & 0.470212\\
+$\mathrm C$ & 1000000 & $H$ & $5.41738$ & $1.48797$ & 0.274665\\
+$\mathrm C$ & 1000000 & $V$ & $9.50771$ & $2.45236$ & 0.257934\\
+\bottomrule\end{tabular}
+\caption{Endpoint RMS values from the new log-grid calculations. All interior-width before/after values and ratios are retained in the machine-readable result records. Ratios use unrounded values. These are engineering-scaled correlation errors, not percentages or disk-pair relative $TT$ errors.}
+\label{tab:calibration_loggrid_endpoints}
+\end{table}
