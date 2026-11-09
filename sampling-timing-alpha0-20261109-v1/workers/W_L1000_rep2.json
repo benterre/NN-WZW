@@ -1,0 +1,83 @@
+{
+  "name": "W",
+  "L": 1000,
+  "rep": 2,
+  "alpha": 0.0,
+  "epsilon_B": 0.019802957858766932,
+  "regulator": "R3",
+  "phase_seconds": {
+    "current_construction": 0.0001778000732883811,
+    "denominator_affine_preprocessing": 1.00000761449337e-07,
+    "finite_moment_and_gain_compilation": 0.6320292999735102,
+    "radial_setup_and_population_coefficients": 11.746930500026792,
+    "all_optimizer_work": 0.016760900034569204,
+    "warmup_changing_parameters": 0.0004582999972626567,
+    "changing_parameters_1000_calls": 0.14697559992782772,
+    "canonical_output_coefficient_collection": 0.00048619997687637806,
+    "fixed_parameters_1000_calls": 0.004878500010818243,
+    "fresh_position_integration_and_evaluation": 12.156837200047448
+  },
+  "full_calculation_seconds": 24.55273580015637,
+  "changing_parameters_seconds": 0.14697559992782772,
+  "fixed_parameters_seconds": 0.004878500010818243,
+  "production_task_phases": [
+    "current_construction",
+    "denominator_affine_preprocessing",
+    "finite_moment_and_gain_compilation",
+    "radial_setup_and_population_coefficients",
+    "all_optimizer_work",
+    "fresh_position_integration_and_evaluation"
+  ],
+  "worker_elapsed_excluding_startup_seconds": 24.71683639998082,
+  "worker_CPU_seconds": 24.328125,
+  "fitted_theta": [
+    -0.3,
+    -0.3
+  ],
+  "fit": {
+    "seconds": 0.01674530003219843,
+    "forward_jacobian_calls": 49,
+    "status": "iteration_budget",
+    "iterations": 24,
+    "prior_penalty": 1e-06,
+    "loss_convention": "0.5 residual^T Omega residual + 0.5 lambda theta^T theta; Omega restricted I/104"
+  },
+  "final_original_RMS": 291.84833388933725,
+  "final_fresh_RMS": 583.4081989704184,
+  "fresh_relative_error": 48.75630672174277,
+  "gate_relative_error": 0.01,
+  "gate_pass": false,
+  "canonical_coefficient_crosscheck": 2.3735776577100995e-16,
+  "compiled_cache_serialized_bytes": 228900,
+  "integrated_component_bytes": 10944,
+  "canonical_coefficient_bytes": 4160,
+  "canonical_polynomial_degree": 4,
+  "graph_nodes": 2123,
+  "gain_signature_counts": [
+    4,
+    4,
+    2,
+    4,
+    1,
+    5,
+    5,
+    7,
+    1,
+    3,
+    4,
+    3,
+    7
+  ],
+  "calibration_parameters": 2,
+  "Gaussian_output_amplitudes": 3000,
+  "shared_frequency_phase_coordinates": 3000,
+  "RSS_bytes": 96534528,
+  "peak_working_set_bytes": 217759744,
+  "thread_counts": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "source_sha256": "a2857fe55c9cc3162ee5c78e00a8de9ee5408c4eb7cdb6ac6c63092660fd8320",
+  "new_measurement": true
+}
