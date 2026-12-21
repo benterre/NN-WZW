@@ -1,0 +1,84 @@
+{
+  "campaign_id": "level_rank_gauge_transfer_confirmation_v1",
+  "base_commit": "5d025dc",
+  "pairs": [
+    {
+      "label": "SU(5)_2 -> SU(2)_5",
+      "target_NK": [
+        2,
+        5
+      ],
+      "source_NK": [
+        5,
+        2
+      ]
+    },
+    {
+      "label": "SU(4)_3 -> SU(3)_4",
+      "target_NK": [
+        3,
+        4
+      ],
+      "source_NK": [
+        4,
+        3
+      ]
+    }
+  ],
+  "declared_before_training": {
+    "n_gauges_by_Q": {
+      "3": 36,
+      "5": 20
+    },
+    "split_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "init_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "train_fraction": 0.7,
+    "selection_interval": 25,
+    "effect_and_equivalence_margin": 0.02,
+    "features": "full_local",
+    "methods": [
+      "CERTIFIED",
+      "BLIND_IDENTITY",
+      "GREEDY_MSTAR",
+      "WRONG_RANDOM"
+    ]
+  },
+  "model": {
+    "encoder_width": 24,
+    "head_width": 32,
+    "epochs": 500,
+    "learning_rate": 0.02,
+    "optimizer": "Adam (frozen)",
+    "symmetric_triple_map": true,
+    "learned_adapter": false,
+    "no_hyperparameter_search": true,
+    "provenance": "run_level_rank_triple_learning_v1"
+  },
+  "gauge_ensemble_source": "campaigns/level_rank_gauge_transfer_v1/gauge_trials.json",
+  "artifact_sha256": {
+    "SU(5)_2 -> SU(2)_5": {
+      "atlas/alignment_complexity.csv": "684d4384a9f36f7dd77c852e4060dd0faa668f5478bc572a4caac0cb83a048c3",
+      "gauge/gauge_trials.json": "c2c1e64fb870e43e9223f5584144f793a9ce184fe63f97ac0fe40a382321d183",
+      "gauge/pair_learnability.json": "1d441ba1ebec9bb49eae46688a1755160e537b0b9541dbff3d12b0a73300ee50",
+      "gauge/hypothesis_tests.json": "030457d308a357044a3186581b7d8a7d5275ea5104a2e04ad36ad51f4b9d8045"
+    },
+    "SU(4)_3 -> SU(3)_4": {
+      "atlas/alignment_complexity.csv": "684d4384a9f36f7dd77c852e4060dd0faa668f5478bc572a4caac0cb83a048c3",
+      "gauge/gauge_trials.json": "c2c1e64fb870e43e9223f5584144f793a9ce184fe63f97ac0fe40a382321d183",
+      "gauge/pair_learnability.json": "1d441ba1ebec9bb49eae46688a1755160e537b0b9541dbff3d12b0a73300ee50",
+      "gauge/hypothesis_tests.json": "030457d308a357044a3186581b7d8a7d5275ea5104a2e04ad36ad51f4b9d8045"
+    }
+  }
+}

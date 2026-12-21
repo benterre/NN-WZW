@@ -1,0 +1,164 @@
+[
+  {
+    "claim_anchor": "tab:charged_projector_fits / eq:charged_projector_gap_closure",
+    "original_files": [
+      "original/cbf98f4/level-rank-metric/phase2f_charged_training/training_summary.json",
+      "original/cbf98f4/level-rank-metric/phase2f_charged_training/direct_grassmann.csv",
+      "original/cbf98f4/level-rank-metric/phase2f_charged_training/o9_training.csv",
+      "original/cbf98f4/level-rank-metric/phase2f_charged_training/oracle_bounds.csv"
+    ],
+    "generating_functions": [
+      "scripts/run_phase2f_charged_training.py:main,train,evaluate,loss_fn",
+      "nnwzw/affine/compression.py:CompressedTask,stiefel"
+    ],
+    "corrected_results": [
+      "corrected/compression_reconciled.json",
+      "corrected/compression_checks.json"
+    ],
+    "keys": "configuration=su2_3_m8+6 and su2_3_m10+6; chosen seeds in result rows",
+    "status": "original optimized scalar evidence; fresh Hardy evaluation only"
+  },
+  {
+    "claim_anchor": "compression failed starts / parameter counts / norm distances",
+    "original_files": [
+      "original/cbf98f4/level-rank-metric/phase2f_charged_training/o9_training.csv",
+      "original/cbf98f4/level-rank-metric/phase2f_charged_training/cost_accounting.csv",
+      "original/cbf98f4/level-rank-metric/phase2f_charged_training/subspace_angles.csv",
+      "original/cbf98f4/level-rank-metric/phase2f_charged_training/random_grassmann.csv",
+      "original/cbf98f4/level-rank-metric/phase2f_charged_training/o9_geometry_assisted.csv"
+    ],
+    "generating_functions": [
+      "run_phase2f_charged_training:O9Network,DirectGrassmann,main"
+    ],
+    "corrected_results": [
+      "corrected/compression_reconciled.json",
+      "corrected/flag_geometry_check.json"
+    ],
+    "keys": "side,m,seed; distances use first m_minus columns",
+    "status": "saved records preserved; actual sea flag independently demonstrated"
+  },
+  {
+    "claim_anchor": "grading 432,13/476,1/476",
+    "original_files": [
+      "original/cbf98f4/level-rank-metric/hardy_criticality/hardy_criticality_evidence.json",
+      "original/cbf98f4/scripts/reproduce_hardy_criticality.py"
+    ],
+    "generating_functions": [
+      "reproduce_hardy_criticality:main,build"
+    ],
+    "corrected_results": [
+      "REMEDIATION_REPORT.md",
+      "manuscript/SECTION5_REVISED.tex"
+    ],
+    "keys": "configurations su2_3/su3_2 m6+6,m8+6; step1e-3,negative1e-9",
+    "status": "directional evidence retained; PSD/strict minimum withdrawn; full scan not rerun"
+  },
+  {
+    "claim_anchor": "eq:transfer_fusion_dataset_target / counts / eq:transfer_full_local_features / eq:transfer_symmetric_triple_map",
+    "original_files": [
+      "original/nnwzw_experiments/experiments/run_sun_cominimal_level_rank_closure.py",
+      "original/nnwzw_experiments/experiments/run_sun_level_rank_audit.py",
+      "original/cbf98f4/nnwzw/interface/level_rank_features.py",
+      "original/cbf98f4/campaigns/level_rank_learning_interface_v1/left_features.npz",
+      "original/cbf98f4/campaigns/level_rank_learning_interface_v1/right_features.npz",
+      "original/cbf98f4/scripts/run_level_rank_triple_learning_v1.py"
+    ],
+    "generating_functions": [
+      "_load_theory,_orbit_multiplicity",
+      "A.exact_tensor,A.side_features",
+      "full_local,quadratic_casimir,dynkin_index",
+      "T.MLP.fwd,T.triple_map,C.mlp_rows"
+    ],
+    "corrected_results": [
+      "corrected/fusion_data_checks.json",
+      "corrected/saved_feature_checks.json",
+      "corrected/predictor_collision_checks.json",
+      "new_grouped/trained_model_symmetry_checks.json"
+    ],
+    "keys": "pair,sides; exact ordering in fusion_arrays_* and representatives_*",
+    "status": "recomputed exact tensors, array identity and symmetry checked"
+  },
+  {
+    "claim_anchor": "tab:finite_level_rank_capacity / tab:finite_semantic_alignment",
+    "original_files": [
+      "original/cbf98f4/campaigns/level_rank_alignment_atlas_v1/alignment_complexity.csv",
+      "original/cbf98f4/campaigns/level_rank_alignment_atlas_v1/random_calibration_curves.csv"
+    ],
+    "generating_functions": [
+      "G.load_pair,G.analyse,G.greedy_cols",
+      "A.min_hitting_set,A.random_curve"
+    ],
+    "corrected_results": [
+      "corrected/alignment_checks.json",
+      "corrected/random_alignment_curves.json"
+    ],
+    "keys": "pair, exact true-specific minimum witness and rejection counts",
+    "status": "all numbers reproduced; true-specific quantifiers and privileged query-design access corrected"
+  },
+  {
+    "claim_anchor": "tab:finite_gauge_transfer / original effects and constants",
+    "original_files": [
+      "original/cbf98f4/campaigns/level_rank_gauge_transfer_confirmation_v1/mlp_results.csv",
+      "original/cbf98f4/campaigns/level_rank_gauge_transfer_confirmation_v1/paired_effects.csv",
+      "original/cbf98f4/campaigns/level_rank_gauge_transfer_v1/gauge_trials.json",
+      "original/cbf98f4/campaigns/level_rank_gauge_transfer_v1/pair_learnability.json"
+    ],
+    "generating_functions": [
+      "C.run,C.fit,C.paired",
+      "G.ridge_cache,G.analyse,G.survivors_from"
+    ],
+    "corrected_results": [
+      "corrected/original_score_means.json",
+      "corrected/original_clustered_effects.json",
+      "corrected/confirmation_per_split_initialization.json",
+      "corrected/original_model_reuse.json",
+      "corrected/gauge_mappings_and_masks.json",
+      "corrected/matched_mask_constants.json"
+    ],
+    "keys": "pair,method,gauge,split_seed,init_seed; actual selected epoch and concrete maps",
+    "status": "saved per-cell scores reconcile; corrected uncertainty and identical-mask constants; old checkpoints absent"
+  },
+  {
+    "claim_anchor": "tab:finite_semantic_unseen_transfer",
+    "original_files": [
+      "original/oct23/frozen_gauge_threeway.py",
+      "original/oct23/frozen_gauge_threeway_summary.json",
+      "original/oct23/verification_manifest.json"
+    ],
+    "generating_functions": [
+      "frozen_gauge_threeway.py top-level driver; C.fit,C.predict_units"
+    ],
+    "corrected_results": [
+      "corrected/partition_assertions.json",
+      "corrected/original_score_means.json",
+      "corrected/original_clustered_effects.json"
+    ],
+    "keys": "results[0/1],by_split_effect; 5 splits one initialization; no raw CSV recovered",
+    "status": "historical numbers preserved; unseen-input interpretation withdrawn"
+  },
+  {
+    "claim_anchor": "tab:finite_grouped_transfer_correction",
+    "original_files": [
+      "new_grouped/initial_loader_verification_run/prospective_protocol.json",
+      "new_grouped/prospective_protocol.json"
+    ],
+    "generating_functions": [
+      "scripts/run_grouped_correction.py",
+      "scripts/score_grouped.py",
+      "scripts/verify_grouped_execution.py"
+    ],
+    "corrected_results": [
+      "new_grouped/summary.json",
+      "new_grouped/per_split_scores.json",
+      "new_grouped/scored_cells.json",
+      "new_grouped/predictions.json",
+      "new_grouped/model_manifest.json",
+      "new_grouped/access_log.json",
+      "new_grouped/scorer_access_log.json",
+      "new_grouped/partition_checks.json",
+      "new_grouped/access_hardening_comparison.json"
+    ],
+    "keys": "pair,split_seed,gauge,model_id; exact checkpoints and SHA256s",
+    "status": "new correction executed; no reliable positive generalization claim"
+  }
+]

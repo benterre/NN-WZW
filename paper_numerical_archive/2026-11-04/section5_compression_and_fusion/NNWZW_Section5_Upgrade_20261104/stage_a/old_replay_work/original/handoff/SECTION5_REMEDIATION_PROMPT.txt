@@ -1,0 +1,253 @@
+NNWZW — SECTION 5 EXPERIMENT REMEDIATION
+4 November 2026
+
+ROLE AND OBJECTIVE
+
+You are the code session that developed the manuscript's Section 5 mode-compression and fusion-transfer experiments. Resume from the actual experimental repository, data and saved results. Remediate the Section 5 findings from the November 4 whole-manuscript audit, including the affected claims in the Abstract, Introduction and Discussion.
+
+This is an execution request: recover the evidence, check the implementation, repair demonstrable problems, recompute the necessary quantities, and return source-backed manuscript patches. An inventory of concerns alone is not completion. A valid outcome may narrow or withdraw a claim; obtaining a positive transfer or compression result is not an acceptance condition.
+
+1. AUTHORITY, SCOPE AND BASELINE
+
+The handoff contains:
+- CANONICAL_DRAFT_20261104.tex: the exact uploaded manuscript.
+- SECTION5_BASELINE.tex: an extract for convenience; the full draft governs.
+- NNWZW_Full_Manuscript_Audit_20261104.md: the review findings.
+- Verification_Record.json: limited checks performed by the manuscript reviewer.
+- README.md and SHA256SUMS.
+
+The canonical draft has 2,959 lines and SHA256:
+2b5e542c2e650aa00b748e60a80e7fa8b0a897dad09501ce2094ec0c4bfd7219
+
+Section 5 occupies lines 1488–1706 in that snapshot. Use equation/table labels as stable anchors. If your working manuscript differs, preserve it and supply a separately identified rebase; do not claim a patch applies to unverified bytes.
+
+Your scope is audit items A6, B1–B11, the Section-5-dependent parts of A12/C4, and associated notation, label and claim corrections. Section 4 experiments, the denominator stress construction, and the Appendix D proof campaign are outside this assignment. Read their definitions only where needed to identify compression observables and their mathematical scope.
+
+Treat review findings as claims to adjudicate, not conclusions to reproduce. Actual code, arrays, checkpoints, split records and execution logs determine what was done. The current manuscript governs editorial integration. Earlier narrative summaries do not override either.
+
+First record the repository path, branch, commit, dirty-file status, environment and artifact hashes. Do not reset the repository, discard collaborators' changes, overwrite raw results or delete failed runs. Work in a separate remediation directory/branch as appropriate.
+
+Keep three records distinct:
+(a) original saved experiments;
+(b) corrected analyses of those same results;
+(c) newly executed corrective experiments.
+Retain provenance for every changed table entry.
+
+2. RECOVER THE EXPERIMENTS AND THEIR PROVENANCE
+
+Locate the original compression evaluators, projector implementations, fusion generators, feature builders, training scripts, checkpoints, split/label-permutation manifests, selection rules and table-generation scripts.
+
+Build a compact evidence index connecting every Section 5 numerical claim to its actual files, generating functions, configuration and result row. Include failed initializations and negative controls, not just selected successful runs.
+
+The manuscript reports the following values; use them as reconciliation anchors, never as expected values to force:
+
+- Compression, m=14: Hardy/direct/O9/proxy losses
+  0.6881 / 0.3278 / 0.4372 / 0.1123.
+- Compression, m=16:
+  0.5114 / 0.3098 / 0.2972 / 0.2973.
+- Calibration-excluded transfer:
+  SU(5)_2 -> SU(2)_5: Certified/Blind/Greedy/Wrong
+  0.2641 / 0.4345 / 0.2641 / 0.4952.
+  SU(4)_3 -> SU(3)_4:
+  0.3422 / 0.4816 / 0.3444 / 0.4852.
+- Separate held-out ordered-triple experiment:
+  0.3049 / 0.4397 and 0.3283 / 0.4989
+  for Certified/Blind, respectively.
+
+Recover unrounded values and explain discrepancies beyond reported rounding. Identify what the first experiment's five split seeds and five initialization seeds actually mean, and separately identify the five splits with one initialization each in the later experiment.
+
+If an artifact is absent, search the relevant local history and archives available to this session, record what was searched, and continue independent tasks. A reconstruction executed now must be labelled as new; it cannot establish that an old split, threshold or run had a particular property.
+
+3. FUSION DATA, FEATURE CONVENTIONS AND TARGET SYMMETRY
+
+Anchors:
+eq:transfer_fusion_dataset_target
+eq:transfer_full_local_features
+eq:transfer_symmetric_triple_map
+
+Recover the modular/fusion data provenance, integrable-weight ordering, simple-current orbits, orbit sizes, dual-orbit map, and exact averaging convention. Check the implementation against the displayed target:
+
+F_X(a,b;c) =
+  [1/(|[a]| |[b]|)] sum_{lambda in [a], mu in [b], nu in [c]}
+  N_{lambda mu}^{nu}.
+
+Do not silently replace this by a fully symmetric three-point tensor. The independently rounded primary fusion coefficients and the subsequently averaged orbit targets are different objects; document their respective checks and tolerances.
+
+Check the reported target counts: 27 ordered orbit triples with 13 zeros and 14 ones; 125 ordered triples with counts 72, 52 and 1 at values 0, 1 and 2. Verify rather than assume these counts.
+
+Recover preprocessing, feature scaling, representative expansion and loss weighting. State whether fitting weights every primary-representative tuple equally or every orbit triple equally, and how predictions are averaged for scoring. Document any learned preprocessing statistics and which partition supplied them.
+
+Check the actual Casimir/index feature implementation. The displayed formula gives 3/2 for the SU(2) fundamental, twice the 3/4 convention associated with tr(t^a t^b)=delta^{ab}/2; the displayed conformal-weight denominator compensates for that factor. Verify against code and saved inputs. If this was the actual convention, document it and preserve the inputs. If the manuscript formula differs from the implementation, correct the manuscript to the executed convention. Do not silently rescale completed experiments.
+
+Verify the symmetry of the actual predictor, including shared versus separate encoders and any slot-dependent processing. The displayed Phi is fully permutation-invariant. If the implementation matches it, show a small exact or tolerance-controlled check on all six input permutations. Check that the five-orbit raw output-index target lacks that symmetry.
+
+As a bounded diagnostic, compute the best constant-on-permutation-class squared-error and absolute-error fits using the appropriate scoring weights. These are oracle approximation floors for the symmetry restriction, not trained baselines. Keep the dual-adjusted symmetric-target experiment separate if one already exists.
+
+4. AUDIT PARTITIONS AND SOURCE-TO-TARGET INFORMATION FLOW
+
+Anchors:
+eq:transfer_symmetric_triple_map
+tab:finite_gauge_transfer
+tab:finite_semantic_unseen_transfer
+
+This check has priority over any new training.
+
+For every saved split and both experiments, report:
+- ordered orbit triples in fitting, checkpoint selection, calibration and evaluation;
+- the corresponding primary representatives;
+- canonical unordered multiset keys {a,b,c}, with multiplicity;
+- source counterparts under the true level-rank correspondence;
+- the mapping actually used by each experimental arm;
+- which model/checkpoint and label permutation produced each prediction.
+
+For a fully symmetric predictor, permutations of a primary triple are identical inputs to its symmetric feature map. There are 10 possible unordered multisets for three labels and 35 for five labels. These counts do not prove overlap in any particular split: inspect the actual manifests.
+
+Test and report ordinary tuple overlap and symmetry-equivalent overlap across partitions. Check any additional exact collisions induced by preprocessing when relevant. Carry out these checks in canonical orbit labels before arbitrary label permutations obscure identity.
+
+Trace information access separately for:
+source fitting, source checkpoint selection, teacher prediction generation,
+alignment/query selection, target fitting, target checkpoint selection,
+and final scoring.
+
+In particular, establish:
+- whether the teacher was fitted on exact source labels corresponding to target test triples or their symmetry equivalents;
+- whether target checkpoint selection used teacher predictions or true target labels;
+- the exact integer counts and rounding rule behind “60/20/20”;
+- whether true target values entered preprocessing, eligibility decisions, correspondence selection or tuning;
+- which claimed zero-target-label statements concern observed fusion coefficients, and which exact algebraic information was separately supplied.
+
+Access to the exact level-rank map is declared side information. Do not describe it as absence of all target-theory information. Distinguish generating a full ground-truth table for evaluation from allowing training or adaptive choices to read it.
+
+Return explicit partition assertions and access logs. Do not infer absence of leakage solely from text saying “test excluded.”
+
+5. CONDITIONAL CORRECTIVE GENERALIZATION EXPERIMENT
+
+First determine whether the saved protocol supports the intended generalization claim. Overlap between architecture-equivalent groups does not erase the original scores, but those scores cannot establish performance on entirely unseen predictor inputs.
+
+If the claimed clean generalization result is unsupported, execute one bounded corrective grouped-split experiment, provided the required source artifacts and existing local resource limits permit it. A new evaluation using original models cannot repair training leakage; retrain when necessary.
+
+For this corrective run:
+- Keep the raw orbit-fusion target, primary features, preprocessing rules and predictor architecture fixed to the verified original setup.
+- Restrict to the two originally reported directions and primary Certified-versus-Blind comparison.
+- Use five fixed split seeds and one initialization per split, with the verified original optimizer, epoch budget and checkpoint schedule.
+- Group all permutations and primary representatives of each orbit multiset before partitioning. Transport groups consistently across theories through the true correspondence. Freeze the true partitions independently of the deliberately incorrect alignment.
+- Give exact integer group and ordered-triple counts; do not promise exact 60/20/20 proportions when group sizes prevent them.
+- Exclude test groups and their true source counterparts from all labelled fitting and checkpoint selection. Target fitting/selection must use permitted teacher predictions, never exact target fusion labels.
+- Freeze preprocessing, query rules, seeds, partitions, scoring masks and checkpoint criteria before exposing test scores. Keep test-label access isolated to the scorer.
+- Preserve the prescribed relabeling set where feasible. Reuse models only when the training problems are genuinely identical; document that equivalence. Label permutations are not new independent training trials.
+- Report every prescribed split, including poor or negative effects. Do not search for favorable seeds or select the best test result.
+
+Keep model-target symmetry mismatch visible. Do not simultaneously alter the architecture or substitute a symmetric target and then attribute the difference solely to the split repair.
+
+If the corrective run cannot be executed within existing constraints, still finish the static checks, reanalysis and manuscript correction. Mark the stronger result unverified and give the precise remaining executable command and missing requirement. Do not report generated predictions or successful tests that were not run.
+
+6. ELIGIBILITY, IDENTICAL-MASK BASELINES AND UNCERTAINTY
+
+Recover the original source-prediction eligibility threshold, metric, aggregation, all four pairs' scores, and evidence of when selection occurred. Do not invent a “predeclared” threshold after inspecting results. If chronology cannot be established, remove or qualify that wording.
+
+For every compared arm, use the same scored triples and weights for a matched run/permutation. Recompute constant baselines on exactly the calibration-excluded and test masks used for the corresponding table.
+
+Distinguish:
+(a) a constant fitted from permitted training information;
+(b) a fixed constant chosen in advance;
+(c) the optimal constant calculated using evaluation labels, which is an oracle descriptive floor.
+The current full-table constants cannot silently stand in for identical-mask baselines.
+
+Recover the original confidence-interval procedure and its sampling unit. Recompute paired effects from saved per-run predictions/scores. Identify dependencies arising from shared source teachers, repeated split seeds, initialization seeds and reused models across label permutations.
+
+Average or cluster relabelings at the appropriate model/run unit; do not treat all permutations as independent fits. Choose and document an uncertainty method justified by the actual nested or crossed design. State what randomness it describes and its limitations with few independent splits. Report per-split effects as well as aggregates.
+
+Check every interval and “statistically indistinguishable” claim. Failure to reject a difference does not establish equivalence. Retain an equivalence claim only with a defined paired equivalence analysis and its margin, confidence level and uncertainty unit; otherwise use descriptive similarity of the reported means.
+
+Reconcile the 0.02 practical threshold, any claimed prespecification, and the separate 10% O9 improvement criterion. Changed uncertainty estimates must propagate to dependent manuscript claims, not just the table footnotes.
+
+7. EXACT ALIGNMENT ENUMERATION AND QUERY BUDGETS
+
+Anchors:
+tab:finite_level_rank_capacity
+tab:finite_semantic_alignment
+tab:finite_gauge_transfer
+
+Reproduce the algebraic counts and all four alignment enumerations from the actual orbit-fusion tensors. Verify Q_sem, automorphism groups and inequivalent bijection counts; define the group action and success modulo automorphisms.
+
+Define the quantifiers in m_*:
+Is it a fixed query set separating all classes, an adaptive worst-case query count, an average query count, or a true-alignment-specific identification count?
+
+Recover the exact procedure and provide finite witnesses for the reported minimum and exclusion of smaller sets. Define the random-95% experiment completely: candidate query pool, replacement convention, distribution over true alignments, adaptive/nonadaptive sampling, stopping rule, and how the 95% probability is evaluated.
+
+Verify the reported Greedy method separately. An exhaustive optimal separating set is not automatically a greedy strategy. State its objective, tie rule, permitted information, actual queries and recovery rate. It must not use unqueried target answers to choose a favorable query set.
+
+If a method label or budget claim is wrong, correct it rather than preserve the name at the expense of the protocol. Keep query selection separate from evaluation, and ensure all methods use the same exclusion mask in a given comparison.
+
+Keep both the algebraic-count and alignment tables in the main text.
+
+8. MAKE THE COMPRESSION EXPERIMENT REPRODUCIBLE
+
+Anchors:
+eq:compression_observable_objective
+eq:charged_projector_gap_closure
+tab:charged_projector_fits
+
+Recover and document the actual numerical problem, not a generic description of Grassmannian optimization:
+- reference one-particle mode/channel basis, cutoff M and polarization;
+- retained ranks, meanings of m_- and m_+, and admissible block structure;
+- descendant depth D and its relation to N_max;
+- external representations, channels, cross-ratio/insertion points, observable weights, normalizations and fit/evaluation partitions;
+- the finite sewing/Gram prescription, including any null thresholds or regularization and how it relates to the bilinear sewing versus Hermitian Fock conventions;
+- definitions and denominators of both affine residuals reported as 1.
+
+Specify the Hardy, random, direct, O9 and guided-O9 constructions, including the network dimensions/activations, map to an isometry/projector, real or complex parameter conventions, initialization, optimization rule, constraints, stopping rules, seeds and compute budgets. Reconcile the reported trainable parameter counts and unsuccessful initializations.
+
+Define the proxy precisely: its feasible space and rank, what “all available nodes” means, and whether it fits the same training data or the full evaluation set. A full-target reference fit may be useful, but it is not an untouched-test comparator or a proven optimum.
+
+Check the projector-distance implementation. An operator-norm distance between orthogonal projectors cannot be 3.35. Identify the actual norm/normalization from code; do not assume Frobenius norm.
+
+Recompute losses and eta_gap from unrounded records. Harmonize eta_gap throughout and state what happens if its denominator vanishes or changes sign. Preserve the warning that the proxy does not establish a global lower bound.
+
+Use small independent linear-algebra tests for retained CAR, projector/isometry identities and the displayed commutator defect. Treat the affine central-term diagnostic separately: finite-matrix commutator leakage alone does not establish its value.
+
+Do not rerun optimization until a desired advantage appears. Reproduce saved evaluations first. Any replacement optimization must be justified by a specific defect and versioned separately.
+
+9. RESOLVE THE GRADING-SHELL DIAGNOSTIC
+
+Define h, the U(1)_h action, complete and partial shells, the tangent-space metric, and the meaning of stationarity in this objective.
+
+Recover what “432 tested directions,” “13/476” and “1/476” count: sampled directional curvatures, basis directions or a complete Hessian spectrum. Supply the curvature formula, differentiation method, step/tolerance and original configurations. Reconcile the printed minima.
+
+Do not promote nonnegative sampled or basis-direction curvatures to a positive-semidefinite Hessian claim. Distinguish symmetry-forced stationarity at complete shells from numerical observations at partial shells. Retain the result at its supported scope.
+
+10. MANUSCRIPT REPAIR AND CROSS-SECTION CLAIMS
+
+Produce minimal, evidence-based edits, not a general stylistic rewrite.
+
+Group Section 5 into coherent mode-compression and fusion-label-transfer subsections. Keep the existing algebraic and alignment tables in the main text. Preserve equation/table labels and necessary clarifications, remove the duplicate tab:charged_projector_fits label, harmonize eta_gap, define D=N_max where appropriate, and define every norm and data partition actually used.
+
+Replace implementation shorthand with definitions: O9 must name a specified architecture; “campaign loss,” “all nodes,” “certified capacity floor” and unexplained “semantic” terminology should not substitute for methods.
+
+Correct the feature-normalization explanation from verified code. Separate original calibration-excluded scores, original held-out ordered-triple scores, and any new grouped-split results. Do not overwrite one table with another while retaining its old caption.
+
+Provide a small consequential patch to Abstract/Introduction/Discussion wherever Section 5 findings change claims about unseen inputs, no target-label use, equivalence, calibration savings or approximation efficiency. Preserve the Introduction's reader summaries and contribution structure.
+
+Keep the scope distinctions:
+- compression concerns limiting CAR/Fock or explicitly identified affine/KZ observables;
+- fusion transfer uses algebraic data, not Fourier-network field samples;
+- exact retained CAR does not imply affine closure;
+- finite-grade numerical checks do not prove all-grade neural conformal blocks;
+- information/calibration advantages are not measured end-to-end runtime savings.
+
+11. EXECUTION DISCIPLINE AND DELIVERABLES
+
+Use existing results before recomputing. Execute static audits, exact enumerations, rescoring, uncertainty corrections and necessary small tests locally. The single conditional grouped-split experiment above is the bounded new training authorization; no architecture search, extra theory pairs, arbitrary restarts, cloud allocation or unrelated campaign is requested. Respect tighter existing resource limits. Record CPU/wall time and actual fit/evaluation counts. Do not launch detached jobs.
+
+Before a new corrective run, save a short prospective protocol containing its frozen choices. This is a new preregistration, not evidence that the original experiment was preregistered.
+
+Return a source-only package with:
+1. REMEDIATION_REPORT.md: each issue, evidence, action, result, limitations, and original-versus-corrected numerical differences.
+2. An evidence index and SHA256 manifest connecting source/configurations/checkpoints to result rows; do not bundle large checkpoints unnecessarily.
+3. Executable audit/reanalysis scripts, exact commands, environment information, logs and machine-readable checks/results. Include per-split/per-initialization scores and the model-reuse mapping, rather than only aggregate means.
+4. A complete revised Section 5 fragment, a unified patch against the named manuscript baseline, and a separate narrow patch for affected summary/discussion claims. Add a methods supplement only for details that genuinely need it.
+5. Reproduced tables with their derivation paths and unrounded values, plus separate results for any newly run correction.
+
+An issue is closed only when supported by the recovered evidence, corrected computation, or an explicit narrowing/withdrawal of the unsupported claim. Mark unavailable or unexecuted checks openly. Do not report a blanket PASS merely because the new prose reads better.
+
+Begin by freezing the source identities and locating the saved partitions. Then complete the checks and remediation above; do not stop after producing a plan.

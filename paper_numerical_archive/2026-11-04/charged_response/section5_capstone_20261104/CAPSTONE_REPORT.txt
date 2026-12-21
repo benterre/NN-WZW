@@ -1,0 +1,164 @@
+LEARNING FROM DUALITY — EXECUTED CAPSTONE RESEARCH
+4 November 2026
+
+SCIENTIFIC CHANGE
+
+The previous comparison learned a fixed fusion table and compared a supplied map
+with the same map computed from public metadata. Its principal contrast was
+therefore information-equivalent. The new capstone learns something genuinely
+unknown: the preparation of a charged probe/state in the two certified physical
+block spaces. The exact duality relates its two descriptions; it does not supply
+the observations needed to infer the preparation.
+
+This work is within the manuscript's limiting fermionic operator-completion
+framework. It is a controlled synthetic preparation experiment with declared
+Gaussian observation noise, not a newly proved identification of finite-width
+neural charged correlators with WZW blocks. That distinction is explicit in the
+candidate manuscript and all reported conclusions.
+The preparations are block-space covectors. No implementation of every sampled
+covector by a local finite-neural charged probe has been shown; the earlier
+probe-realizability obstruction remains open. This is a material scope limit,
+not a problem solved by the new regression experiment.
+
+1. THE PREPARATION CONTRACT
+
+At x0=1/2, take an unknown source covector ell(s). The nondegenerate certified
+pairing P0=f(x0)P defines the paired target vector d(s)=P0^-1ell(s). Public KZ
+fundamental matrices propagate the two theories. Source measurements are
+ell(s)^T U_A(x)v; target measurements are w^T U_B(x)P0^-1ell(s).
+
+An exact solver determines U_A,U_B,P0. It cannot determine the actual unknown
+preparation coefficients. This avoids pretending that known physics is unknown
+or forbidding a comparator from using an available Young-transpose algorithm.
+The pairing, both KZ systems, preparation family and prior are public to every
+method. This is a declared paired-preparation experiment; it does not assert
+that independently chosen probes obey the same relationship automatically.
+
+The perfect-pairing construction is consistent with the rank-level-duality
+framework already used in the manuscript. External primary references inspected
+for design were Pauly's sewing treatment (https://arxiv.org/abs/1204.1186), the
+physics-informed inference formulation (https://arxiv.org/abs/1711.10561), and
+nonlinear multifidelity learning (https://arxiv.org/abs/1903.00104). The new
+simulation and the proposed manuscript claims come from executed project code,
+not from borrowing those papers' results. The Gaussian update identity below is
+a standard inference identity specialized to this duality task, not a claimed
+new general theorem of statistics.
+
+2. ANALYTICAL INFORMATION GATE
+
+For positive-definite Gaussian prior/noise covariances, conditioning on source
+data adds H_s^T R_s^-1 H_s to target posterior precision. The corresponding target
+risk reduction is positive semidefinite and is strictly positive precisely when
+the source information overlaps the held-out target response. The executable
+design verifies the actual KZ pairing, solver refinement and passive nonorthogonal
+basis covariance, including the transformed prior. Known metadata determines
+response operators; preparation-dependent data determines the unknown state.
+
+A separately frozen simulation used1000independentGaussianpreparations, with
+eight noise repetitions nested inside each preparation, in both directions.
+At one target scalar observation and four additional source observations,
+the exact expected MSEs are:
+  SU2->SU3: target-only2.457164; source+duality0.00399193.
+  SU3->SU2: target-only2.534985; source+duality0.00413463.
+The simulated risks agree with the analytic expectations and paired preparation-
+cluster intervals exclude zero for the positive effect in those cells. Every
+budget and both directions remain in state_confirmation/RESULTS.json.
+
+Those four source observations are additional information, not free resources.
+A postconfirmation audit allowed the target-only method to optimize both readout
+and location from public operators. At five total scalar observations its risk
+was lower than the frozen fixed-source allocation, in both directions. This
+stronger comparator is preserved in SUPPLEMENTARY_SENSOR_AUDIT.json. Consequently
+the claim is incremental target-information transfer conditional on source data,
+not universal total-acquisition superiority.
+
+3. ACTUAL NEURAL LEARNING, BOTH DIRECTIONS
+
+The preparation family has fourteen unknown Gaussian coefficients in a public
+seven-feature Fourier family for the two components of ell(s). The exact prior,
+frequencies and noise are specified, so a Gaussian-prior estimator is a powerful
+and mandatory comparator. A tanh32/tanh32/linear2 neural readout learns ell(s)
+through source observations. Physics supplies its target output layer.
+
+One disclosed forward development family preceded five frozen forward families.
+The reverse extension was frozen separately after forward outcomes were known,
+with unchanged settings and five new family/noise seeds. There was no seed or
+architecture search after final scoring. Each primary learner uses48sourcefit+
+16sourcevalidation scalar observations. Both are charged:64source,0target.
+Equal-total native-target comparators instead use64targetobservations. A joint
+Gaussian comparator uses128totalobservations and is not an equal-total arm.
+
+MEAN HELD-OUT TARGET RRMS, ALL FIVE FAMILIES PER DIRECTION
+                                  SU2->SU3       SU3->SU2
+source neural + exact duality      0.02751390     0.02618160
+source Gaussian + exact duality    0.01363331     0.01489360
+native-target neural, equal total  0.01034776     0.00942727
+native-target Gaussian,equal total 0.00622808     0.00715347
+wrong bridge,source neural         0.85929954     1.22513815
+unshared zero-target prior mean    1.00000000     1.00000000
+
+All ten transferred neural learners pass the frozen10%RRMScriterion. Forward
+range2.49--3.28%; reverse range1.15--6.47%, including the less accurate reverse
+family. The network learns the unknown preparation map, not the supplied KZ
+cross-ratio propagator. The primary test has201heldout(s,x)pairs; a supplementary
+saved-state Cartesian test covers201controls x161crossratios, with means2.26%/
+2.34%. This is a supplementary robustness check, not a replacement gate.
+
+Twenty-two neural fits were executed:2development and20confirmation, including
+the ten native-target comparator fits. All selected weights, observations,
+truth, histories and public designs are saved. Independent NumPy forward replay
+of all20confirmation states agrees within8.88e-16. Independently reassembled
+Gaussian coefficients agree exactly. Frozen identities remain unchanged.
+
+The positive claim is now nonvacuous: learned source measurements inform an
+unknown target preparation through duality. The exact Gaussian method is more
+accurate, and native-target acquisition gives better accuracy at equal total
+observation count. No neural-specific, total-acquisition, runtime, or automatic
+finite-width-NNFT claim is inferred.
+
+4. PHYSICAL COMPRESSION: CORRECTNESS REPAIRED, LEARNING RESULT NEUTRAL
+
+The physical branch implements a null-safe alternative. First construct actual
+reference affine descendant states and their physical Riesz coupling vectors;
+then apply a linear particle/hole excitation-Fock contraction. This preserves
+genuine null states and handles the occupied sea. It avoids rebuilding
+descendants from compressed current symbols and inverting a different Gram form.
+
+At grades0..2 on both sides, Fock and affine Grams agree within2.84e-14,
+uncompressed sewing within3.61e-16, and compressed null residuals are at most
+4.37e-15. Independent phase/CAR and basis/gauge checks pass. These are finite-grade
+checks, not an all-grade theorem. Ordinary electron-wedge projection would
+annihilate the tested20electronstates in12modes; excitation-Fock compression is
+essential. The tested resources are36ambientelectronmodes,1107referencewindow
+states, and360compressedstates with6hole+6particlequasiparticlemodes.
+
+An essential algebraic representer baseline exactly reproduces fixed-coupling
+sewing with arbitrary per-grade physical projectors of rank<=4/<=9. Therefore
+unrestricted fixed-observable projector fitting would be a poor learning test.
+The small source-to-target pilot instead uses one shared flavour-preserving
+radial map, three starts and64Adamsteps. Its separately declared shorter-domain
+reference passes5%max-node accuracy. Source-selected maps are sealed before
+target evaluation. The outcome is neutral: both source-trained and target-trained
+maps return Hardy-level errors, about5.94%source/10.24%target. No positive adaptive
+transfer result is invented. General polarized maps and held-out physical probes
+are now a feasible follow-up, with the correct mathematical construction.
+
+5. MANUSCRIPT INTEGRATION AND REMAINING LIMITS
+
+The candidate Section5 retains original algebraic counts, historical controls,
+and scoped compression results, adds the physical null-safe construction and
+the prepared-state capstone, and corrects the64/32/65nodecounts. Separate edits
+update the Abstract, contributions, both reader summaries and Discussion. The
+unrelated analytical outlook remains byte-preserved. The patch composes exactly
+against the identified submitted upgraded manuscript; its Section5 syntax harness
+passes with no overfull boxes. The original manuscript and source releases were
+not overwritten. Full manuscript graphics remain missing, so no full manuscript
+build is claimed.
+
+The capstone candidate is stronger than the old label-matching experiment and
+is backed by actual neural training, an information calculation and physical
+correctness probes. It remains a small controlled prepared-state benchmark.
+Independent scientific reproduction and author review should precede adoption
+as the paper's final experiment. Native finite-width charged-field identification,
+neural superiority, physical compression speedup and general data-efficiency
+claims remain open. The candidate text states those limits directly.

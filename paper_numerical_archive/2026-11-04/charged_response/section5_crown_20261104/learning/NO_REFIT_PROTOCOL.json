@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-04T15:01:48.849597+00:00",
+  "status": "Prospective no-refit prepared-target challenge; prior learner outcomes and new public basis-accuracy outcomes known",
+  "source": "Ten previously frozen grade2/epsilon.02/L131072 source-only neural states; no new fitting or selection",
+  "source_cost": "48 real fitting+16 real validation source observations per family; unknown target preparation observations zero",
+  "primary_target": "eps0.001_L2097152",
+  "primary_basis_selection": "Chosen after public physical basis diagnostics, before prepared-target scores",
+  "all_target_cases": [
+    "eps0.02_L131072",
+    "eps0.02_L2097152",
+    "eps0.02_L33554432",
+    "eps0.02_L2500000",
+    "eps0.005_L131072",
+    "eps0.005_L2097152",
+    "eps0.005_L33554432",
+    "eps0.005_L40000000",
+    "eps0.002_L131072",
+    "eps0.002_L2097152",
+    "eps0.002_L33554432",
+    "eps0.002_L250000000",
+    "eps0.001_L131072",
+    "eps0.001_L2097152",
+    "eps0.001_L33554432",
+    "eps0.001_L1000000000",
+    "eps0.0005_L131072",
+    "eps0.0005_L2097152",
+    "eps0.0005_L33554432",
+    "eps0.0005_L4000000000"
+  ],
+  "test": "Cartesian 201 preparation controls x29 strictly unseen geometry nodes x2 target outputs",
+  "primary_gates": [
+    "native RRMS<1% for all ten families",
+    "full KZ RRMS<1% for all ten families"
+  ],
+  "baselines": [
+    "exact source Fourier least-squares",
+    "frozen previous equal-total target-trained model",
+    "wrong pairing"
+  ],
+  "scope": "New grade3 actual charged probe-pair expectations; supplied physical basis operators and paired preparation map, not pure fixed-ket experiment",
+  "dependencies": {
+    "continuum/GRADE3_RESPONSES.npz": "20c37496102034266f06057096b6dad45e8077e112d2e1241e8b0d82417c2536",
+    "learning/no_refit_grade3.py": "2d358d587caf318b11f40f4c89485f2a4532bbecc9d57fc61107f4a97a0d3df0"
+  }
+}

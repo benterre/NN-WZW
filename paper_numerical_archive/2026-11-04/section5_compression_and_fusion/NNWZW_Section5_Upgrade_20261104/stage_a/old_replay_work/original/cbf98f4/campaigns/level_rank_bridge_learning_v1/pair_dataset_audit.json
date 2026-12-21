@@ -1,0 +1,32 @@
+{
+  "expected_local_pairs": {
+    "left": 9,
+    "right": 16
+  },
+  "sides": {
+    "left": {
+      "examples": 225,
+      "semantic_units": 25,
+      "local_pairs_per_unit": [
+        9
+      ],
+      "feature_dims": {
+        "minimal_local": 3,
+        "full_local": 7
+      }
+    },
+    "right": {
+      "examples": 400,
+      "semantic_units": 25,
+      "local_pairs_per_unit": [
+        16
+      ],
+      "feature_dims": {
+        "minimal_local": 4,
+        "full_local": 8
+      }
+    }
+  },
+  "matches_expected": true,
+  "standardisation": "fit on training rows only, per split, per side, per feature set"
+}

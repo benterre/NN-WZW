@@ -1,0 +1,2578 @@
+{
+  "status": "DEVELOPMENT FEASIBILITY ONLY; not confirmatory publication evidence",
+  "interpretation": "Unknown linked GL(2) boundary/probe frames; full KZ and exact pairing public. No neural model trained. This validates a possible data-bearing state-calibration task, not extra information in a supplied label map.",
+  "protocol": {
+    "seeds": [
+      71300,
+      71301,
+      71302,
+      71303,
+      71304,
+      71305,
+      71306,
+      71307,
+      71308,
+      71309,
+      71310,
+      71311,
+      71312,
+      71313,
+      71314,
+      71315,
+      71316,
+      71317,
+      71318,
+      71319
+    ],
+    "source_budgets": [
+      1,
+      4,
+      16
+    ],
+    "target_budgets": [
+      0,
+      1,
+      4,
+      16
+    ],
+    "noise": "independent Gaussian 2% RMS per matrix entry",
+    "observation_unit": "complete 2x2 matrix snapshot; four scalar observations",
+    "test_domain": [
+      0.1,
+      0.9
+    ],
+    "training_domain": [
+      0.13,
+      0.87
+    ],
+    "n_test_nodes": 161
+  },
+  "pairing_residual": 4.799494135454552e-13,
+  "reconstruction_max": 1.7630341631047486e-12,
+  "summary": [
+    {
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "means": {
+        "target_only_KZ_RRMS": 0.3678255369441958,
+        "duality_plugin_RRMS": 0.025851086027008845,
+        "joint_KZ_duality_RRMS": 0.025851086027008845
+      },
+      "fraction_joint_better_than_target_only": 1.0
+    },
+    {
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "means": {
+        "target_only_KZ_RRMS": 0.02805874866279433,
+        "duality_plugin_RRMS": 0.025851086027008845,
+        "joint_KZ_duality_RRMS": 0.014919770967174034
+      },
+      "fraction_joint_better_than_target_only": 0.85
+    },
+    {
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "means": {
+        "target_only_KZ_RRMS": 0.00918315677395756,
+        "duality_plugin_RRMS": 0.025851086027008845,
+        "joint_KZ_duality_RRMS": 0.007363778440853348
+      },
+      "fraction_joint_better_than_target_only": 0.85
+    },
+    {
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "means": {
+        "target_only_KZ_RRMS": 0.005217162492488011,
+        "duality_plugin_RRMS": 0.025851086027008845,
+        "joint_KZ_duality_RRMS": 0.004932430363179271
+      },
+      "fraction_joint_better_than_target_only": 0.6
+    },
+    {
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "means": {
+        "target_only_KZ_RRMS": 0.3678255369441958,
+        "duality_plugin_RRMS": 0.010895849860224283,
+        "joint_KZ_duality_RRMS": 0.010895849860224283
+      },
+      "fraction_joint_better_than_target_only": 1.0
+    },
+    {
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "means": {
+        "target_only_KZ_RRMS": 0.02805874866279433,
+        "duality_plugin_RRMS": 0.010895849860224283,
+        "joint_KZ_duality_RRMS": 0.009218900631495346
+      },
+      "fraction_joint_better_than_target_only": 1.0
+    },
+    {
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "means": {
+        "target_only_KZ_RRMS": 0.00918315677395756,
+        "duality_plugin_RRMS": 0.010895849860224283,
+        "joint_KZ_duality_RRMS": 0.005337024553758799
+      },
+      "fraction_joint_better_than_target_only": 0.85
+    },
+    {
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "means": {
+        "target_only_KZ_RRMS": 0.005217162492488011,
+        "duality_plugin_RRMS": 0.010895849860224283,
+        "joint_KZ_duality_RRMS": 0.004142004067920866
+      },
+      "fraction_joint_better_than_target_only": 0.8
+    },
+    {
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "means": {
+        "target_only_KZ_RRMS": 0.3678255369441958,
+        "duality_plugin_RRMS": 0.006011680258186183,
+        "joint_KZ_duality_RRMS": 0.006011680258186183
+      },
+      "fraction_joint_better_than_target_only": 1.0
+    },
+    {
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "means": {
+        "target_only_KZ_RRMS": 0.02805874866279433,
+        "duality_plugin_RRMS": 0.006011680258186183,
+        "joint_KZ_duality_RRMS": 0.005563899380916141
+      },
+      "fraction_joint_better_than_target_only": 1.0
+    },
+    {
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "means": {
+        "target_only_KZ_RRMS": 0.00918315677395756,
+        "duality_plugin_RRMS": 0.006011680258186183,
+        "joint_KZ_duality_RRMS": 0.003806118174765438
+      },
+      "fraction_joint_better_than_target_only": 1.0
+    },
+    {
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "means": {
+        "target_only_KZ_RRMS": 0.005217162492488011,
+        "duality_plugin_RRMS": 0.006011680258186183,
+        "joint_KZ_duality_RRMS": 0.0033743382512154965
+      },
+      "fraction_joint_better_than_target_only": 0.9
+    }
+  ],
+  "rows": [
+    {
+      "seed": 0,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.15143565970941408,
+      "duality_plugin_RRMS": 0.02387618249947233,
+      "joint_KZ_duality_RRMS": 0.02387618249947233,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.038219706544710096,
+      "duality_plugin_RRMS": 0.02387618249947233,
+      "joint_KZ_duality_RRMS": 0.011170858991361549,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.008357511042902705,
+      "duality_plugin_RRMS": 0.02387618249947233,
+      "joint_KZ_duality_RRMS": 0.0069648798095735855,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.005290721492863084,
+      "duality_plugin_RRMS": 0.02387618249947233,
+      "joint_KZ_duality_RRMS": 0.0054943098182233426,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.15143565970941408,
+      "duality_plugin_RRMS": 0.0035706467066492146,
+      "joint_KZ_duality_RRMS": 0.0035706467066492146,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.038219706544710096,
+      "duality_plugin_RRMS": 0.0035706467066492146,
+      "joint_KZ_duality_RRMS": 0.005653591046338588,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.008357511042902705,
+      "duality_plugin_RRMS": 0.0035706467066492146,
+      "joint_KZ_duality_RRMS": 0.0056395467504113785,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.005290721492863084,
+      "duality_plugin_RRMS": 0.0035706467066492146,
+      "joint_KZ_duality_RRMS": 0.0037605224520494617,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.15143565970941408,
+      "duality_plugin_RRMS": 0.002085614879283635,
+      "joint_KZ_duality_RRMS": 0.002085614879283635,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.038219706544710096,
+      "duality_plugin_RRMS": 0.002085614879283635,
+      "joint_KZ_duality_RRMS": 0.0028661684722828588,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.008357511042902705,
+      "duality_plugin_RRMS": 0.002085614879283635,
+      "joint_KZ_duality_RRMS": 0.003508074269248652,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 0,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.321957167577042,
+      "target_only_KZ_RRMS": 0.005290721492863084,
+      "duality_plugin_RRMS": 0.002085614879283635,
+      "joint_KZ_duality_RRMS": 0.0031011663387700925,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.3259808055838374,
+      "duality_plugin_RRMS": 0.02373878497939614,
+      "joint_KZ_duality_RRMS": 0.02373878497939614,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.025922397726846312,
+      "duality_plugin_RRMS": 0.02373878497939614,
+      "joint_KZ_duality_RRMS": 0.009746259650847446,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.013596060859239159,
+      "duality_plugin_RRMS": 0.02373878497939614,
+      "joint_KZ_duality_RRMS": 0.010602458391240304,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.008521090932398664,
+      "duality_plugin_RRMS": 0.02373878497939614,
+      "joint_KZ_duality_RRMS": 0.007878370335261585,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.3259808055838374,
+      "duality_plugin_RRMS": 0.018740787111083176,
+      "joint_KZ_duality_RRMS": 0.018740787111083176,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.025922397726846312,
+      "duality_plugin_RRMS": 0.018740787111083176,
+      "joint_KZ_duality_RRMS": 0.01010264776874523,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.013596060859239159,
+      "duality_plugin_RRMS": 0.018740787111083176,
+      "joint_KZ_duality_RRMS": 0.005194412796742718,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.008521090932398664,
+      "duality_plugin_RRMS": 0.018740787111083176,
+      "joint_KZ_duality_RRMS": 0.00568732153530925,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.3259808055838374,
+      "duality_plugin_RRMS": 0.009127542412273402,
+      "joint_KZ_duality_RRMS": 0.009127542412273402,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.025922397726846312,
+      "duality_plugin_RRMS": 0.009127542412273402,
+      "joint_KZ_duality_RRMS": 0.0071599809563371196,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.013596060859239159,
+      "duality_plugin_RRMS": 0.009127542412273402,
+      "joint_KZ_duality_RRMS": 0.003080320062548713,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 1,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.9861879524568433,
+      "target_only_KZ_RRMS": 0.008521090932398664,
+      "duality_plugin_RRMS": 0.009127542412273402,
+      "joint_KZ_duality_RRMS": 0.004508411266130789,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.3175939831939723,
+      "duality_plugin_RRMS": 0.009633593306419693,
+      "joint_KZ_duality_RRMS": 0.009633593306419693,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.045115437558151415,
+      "duality_plugin_RRMS": 0.009633593306419693,
+      "joint_KZ_duality_RRMS": 0.016253419604188864,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.007315746445638187,
+      "duality_plugin_RRMS": 0.009633593306419693,
+      "joint_KZ_duality_RRMS": 0.006660118490890258,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.002893577582742967,
+      "duality_plugin_RRMS": 0.009633593306419693,
+      "joint_KZ_duality_RRMS": 0.002562007773546697,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.3175939831939723,
+      "duality_plugin_RRMS": 0.010486447182169328,
+      "joint_KZ_duality_RRMS": 0.010486447182169328,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.045115437558151415,
+      "duality_plugin_RRMS": 0.010486447182169328,
+      "joint_KZ_duality_RRMS": 0.01091067230431763,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.007315746445638187,
+      "duality_plugin_RRMS": 0.010486447182169328,
+      "joint_KZ_duality_RRMS": 0.00823582236331031,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.002893577582742967,
+      "duality_plugin_RRMS": 0.010486447182169328,
+      "joint_KZ_duality_RRMS": 0.002970098519830329,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.3175939831939723,
+      "duality_plugin_RRMS": 0.004746020903540665,
+      "joint_KZ_duality_RRMS": 0.004746020903540665,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.045115437558151415,
+      "duality_plugin_RRMS": 0.004746020903540665,
+      "joint_KZ_duality_RRMS": 0.0051464808518572784,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.007315746445638187,
+      "duality_plugin_RRMS": 0.004746020903540665,
+      "joint_KZ_duality_RRMS": 0.005127316859581026,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 2,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.3067995348930395,
+      "target_only_KZ_RRMS": 0.002893577582742967,
+      "duality_plugin_RRMS": 0.004746020903540665,
+      "joint_KZ_duality_RRMS": 0.0018242701900823119,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.39673246885268876,
+      "duality_plugin_RRMS": 0.02633380064969913,
+      "joint_KZ_duality_RRMS": 0.02633380064969913,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.014652355175834037,
+      "duality_plugin_RRMS": 0.02633380064969913,
+      "joint_KZ_duality_RRMS": 0.01679119827468879,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.006313867189167945,
+      "duality_plugin_RRMS": 0.02633380064969913,
+      "joint_KZ_duality_RRMS": 0.004806881764423834,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.007210918642421956,
+      "duality_plugin_RRMS": 0.02633380064969913,
+      "joint_KZ_duality_RRMS": 0.00579746002726328,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.39673246885268876,
+      "duality_plugin_RRMS": 0.011692037024092558,
+      "joint_KZ_duality_RRMS": 0.011692037024092558,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.014652355175834037,
+      "duality_plugin_RRMS": 0.011692037024092558,
+      "joint_KZ_duality_RRMS": 0.011787274497334051,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.006313867189167945,
+      "duality_plugin_RRMS": 0.011692037024092558,
+      "joint_KZ_duality_RRMS": 0.0038110233601635142,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.007210918642421956,
+      "duality_plugin_RRMS": 0.011692037024092558,
+      "joint_KZ_duality_RRMS": 0.0044018113447778584,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.39673246885268876,
+      "duality_plugin_RRMS": 0.011884931570515324,
+      "joint_KZ_duality_RRMS": 0.011884931570515324,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.014652355175834037,
+      "duality_plugin_RRMS": 0.011884931570515324,
+      "joint_KZ_duality_RRMS": 0.011626290272826809,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.006313867189167945,
+      "duality_plugin_RRMS": 0.011884931570515324,
+      "joint_KZ_duality_RRMS": 0.004438381636476802,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 3,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 2.210949483384899,
+      "target_only_KZ_RRMS": 0.007210918642421956,
+      "duality_plugin_RRMS": 0.011884931570515324,
+      "joint_KZ_duality_RRMS": 0.0043692170076916085,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.34306768661860176,
+      "duality_plugin_RRMS": 0.05975890012307172,
+      "joint_KZ_duality_RRMS": 0.05975890012307172,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.04278716206360587,
+      "duality_plugin_RRMS": 0.05975890012307172,
+      "joint_KZ_duality_RRMS": 0.01410840394770987,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.012195758020844681,
+      "duality_plugin_RRMS": 0.05975890012307172,
+      "joint_KZ_duality_RRMS": 0.00937038388054882,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.007674979438417639,
+      "duality_plugin_RRMS": 0.05975890012307172,
+      "joint_KZ_duality_RRMS": 0.006529863983611395,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.34306768661860176,
+      "duality_plugin_RRMS": 0.01731631816080228,
+      "joint_KZ_duality_RRMS": 0.01731631816080228,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.04278716206360587,
+      "duality_plugin_RRMS": 0.01731631816080228,
+      "joint_KZ_duality_RRMS": 0.011858674360113028,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.012195758020844681,
+      "duality_plugin_RRMS": 0.01731631816080228,
+      "joint_KZ_duality_RRMS": 0.009015266172221781,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.007674979438417639,
+      "duality_plugin_RRMS": 0.01731631816080228,
+      "joint_KZ_duality_RRMS": 0.0058260673979104605,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.34306768661860176,
+      "duality_plugin_RRMS": 0.00807358685684194,
+      "joint_KZ_duality_RRMS": 0.00807358685684194,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.04278716206360587,
+      "duality_plugin_RRMS": 0.00807358685684194,
+      "joint_KZ_duality_RRMS": 0.007622218068181785,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.012195758020844681,
+      "duality_plugin_RRMS": 0.00807358685684194,
+      "joint_KZ_duality_RRMS": 0.005630305917850828,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 4,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.98430494886004,
+      "target_only_KZ_RRMS": 0.007674979438417639,
+      "duality_plugin_RRMS": 0.00807358685684194,
+      "joint_KZ_duality_RRMS": 0.003118373286507342,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.5003552201397797,
+      "duality_plugin_RRMS": 0.037355007023374194,
+      "joint_KZ_duality_RRMS": 0.037355007023374194,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.019910705098525137,
+      "duality_plugin_RRMS": 0.037355007023374194,
+      "joint_KZ_duality_RRMS": 0.026020067523525148,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.011077116019413547,
+      "duality_plugin_RRMS": 0.037355007023374194,
+      "joint_KZ_duality_RRMS": 0.014248014839085204,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.0034345885551152994,
+      "duality_plugin_RRMS": 0.037355007023374194,
+      "joint_KZ_duality_RRMS": 0.005040933253356903,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.5003552201397797,
+      "duality_plugin_RRMS": 0.013707655582341645,
+      "joint_KZ_duality_RRMS": 0.013707655582341645,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.019910705098525137,
+      "duality_plugin_RRMS": 0.013707655582341645,
+      "joint_KZ_duality_RRMS": 0.014072565027568089,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.011077116019413547,
+      "duality_plugin_RRMS": 0.013707655582341645,
+      "joint_KZ_duality_RRMS": 0.01154766034787704,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.0034345885551152994,
+      "duality_plugin_RRMS": 0.013707655582341645,
+      "joint_KZ_duality_RRMS": 0.005464892377841899,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.5003552201397797,
+      "duality_plugin_RRMS": 0.002661947297008238,
+      "joint_KZ_duality_RRMS": 0.002661947297008238,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.019910705098525137,
+      "duality_plugin_RRMS": 0.002661947297008238,
+      "joint_KZ_duality_RRMS": 0.0026943179600984715,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.011077116019413547,
+      "duality_plugin_RRMS": 0.002661947297008238,
+      "joint_KZ_duality_RRMS": 0.004514229791408691,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 5,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.042631122715399,
+      "target_only_KZ_RRMS": 0.0034345885551152994,
+      "duality_plugin_RRMS": 0.002661947297008238,
+      "joint_KZ_duality_RRMS": 0.0028766228462716393,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.5433287659212707,
+      "duality_plugin_RRMS": 0.026995758120291095,
+      "joint_KZ_duality_RRMS": 0.026995758120291095,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.017541336275707493,
+      "duality_plugin_RRMS": 0.026995758120291095,
+      "joint_KZ_duality_RRMS": 0.012137296926421206,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.007356497954775746,
+      "duality_plugin_RRMS": 0.026995758120291095,
+      "joint_KZ_duality_RRMS": 0.004581581261540334,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.006029232575024676,
+      "duality_plugin_RRMS": 0.026995758120291095,
+      "joint_KZ_duality_RRMS": 0.005323789586138956,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.5433287659212707,
+      "duality_plugin_RRMS": 0.01063679938181065,
+      "joint_KZ_duality_RRMS": 0.01063679938181065,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.017541336275707493,
+      "duality_plugin_RRMS": 0.01063679938181065,
+      "joint_KZ_duality_RRMS": 0.00786980117037339,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.007356497954775746,
+      "duality_plugin_RRMS": 0.01063679938181065,
+      "joint_KZ_duality_RRMS": 0.005164315876588561,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.006029232575024676,
+      "duality_plugin_RRMS": 0.01063679938181065,
+      "joint_KZ_duality_RRMS": 0.005537308337647046,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.5433287659212707,
+      "duality_plugin_RRMS": 0.005612517053114312,
+      "joint_KZ_duality_RRMS": 0.005612517053114312,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.017541336275707493,
+      "duality_plugin_RRMS": 0.005612517053114312,
+      "joint_KZ_duality_RRMS": 0.004213695033537418,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.007356497954775746,
+      "duality_plugin_RRMS": 0.005612517053114312,
+      "joint_KZ_duality_RRMS": 0.0031086481933834706,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 6,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 3.037837568438083,
+      "target_only_KZ_RRMS": 0.006029232575024676,
+      "duality_plugin_RRMS": 0.005612517053114312,
+      "joint_KZ_duality_RRMS": 0.0044219974562047255,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.5218091137022628,
+      "duality_plugin_RRMS": 0.022138106782857797,
+      "joint_KZ_duality_RRMS": 0.022138106782857797,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.023726607607794475,
+      "duality_plugin_RRMS": 0.022138106782857797,
+      "joint_KZ_duality_RRMS": 0.007575884435313582,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.011009984222688193,
+      "duality_plugin_RRMS": 0.022138106782857797,
+      "joint_KZ_duality_RRMS": 0.008792898992110661,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.00330264804351569,
+      "duality_plugin_RRMS": 0.022138106782857797,
+      "joint_KZ_duality_RRMS": 0.0038127733041110837,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.5218091137022628,
+      "duality_plugin_RRMS": 0.0169602096857321,
+      "joint_KZ_duality_RRMS": 0.0169602096857321,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.023726607607794475,
+      "duality_plugin_RRMS": 0.0169602096857321,
+      "joint_KZ_duality_RRMS": 0.011986940011292465,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.011009984222688193,
+      "duality_plugin_RRMS": 0.0169602096857321,
+      "joint_KZ_duality_RRMS": 0.0052285399061567876,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.00330264804351569,
+      "duality_plugin_RRMS": 0.0169602096857321,
+      "joint_KZ_duality_RRMS": 0.0031733808865021217,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.5218091137022628,
+      "duality_plugin_RRMS": 0.015420983793884485,
+      "joint_KZ_duality_RRMS": 0.015420983793884485,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.023726607607794475,
+      "duality_plugin_RRMS": 0.015420983793884485,
+      "joint_KZ_duality_RRMS": 0.01027036591618007,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.011009984222688193,
+      "duality_plugin_RRMS": 0.015420983793884485,
+      "joint_KZ_duality_RRMS": 0.0022020436367860647,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 7,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 2.811530983647268,
+      "target_only_KZ_RRMS": 0.00330264804351569,
+      "duality_plugin_RRMS": 0.015420983793884485,
+      "joint_KZ_duality_RRMS": 0.0028592440892153408,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.5950804924793569,
+      "duality_plugin_RRMS": 0.022510136589026116,
+      "joint_KZ_duality_RRMS": 0.022510136589026116,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.04066152886079285,
+      "duality_plugin_RRMS": 0.022510136589026116,
+      "joint_KZ_duality_RRMS": 0.025291126889058033,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.012235922098172652,
+      "duality_plugin_RRMS": 0.022510136589026116,
+      "joint_KZ_duality_RRMS": 0.005340671949806802,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.00588367817480957,
+      "duality_plugin_RRMS": 0.022510136589026116,
+      "joint_KZ_duality_RRMS": 0.005038873042925796,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.5950804924793569,
+      "duality_plugin_RRMS": 0.004219745080538331,
+      "joint_KZ_duality_RRMS": 0.004219745080538331,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.04066152886079285,
+      "duality_plugin_RRMS": 0.004219745080538331,
+      "joint_KZ_duality_RRMS": 0.008452026346393898,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.012235922098172652,
+      "duality_plugin_RRMS": 0.004219745080538331,
+      "joint_KZ_duality_RRMS": 0.004153429534708228,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.00588367817480957,
+      "duality_plugin_RRMS": 0.004219745080538331,
+      "joint_KZ_duality_RRMS": 0.004455059933743987,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.5950804924793569,
+      "duality_plugin_RRMS": 0.00624491467247306,
+      "joint_KZ_duality_RRMS": 0.00624491467247306,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.04066152886079285,
+      "duality_plugin_RRMS": 0.00624491467247306,
+      "joint_KZ_duality_RRMS": 0.008418120507689034,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.012235922098172652,
+      "duality_plugin_RRMS": 0.00624491467247306,
+      "joint_KZ_duality_RRMS": 0.0029815626287117373,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 8,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.8991065264870695,
+      "target_only_KZ_RRMS": 0.00588367817480957,
+      "duality_plugin_RRMS": 0.00624491467247306,
+      "joint_KZ_duality_RRMS": 0.0038022294183719554,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.31392595273164237,
+      "duality_plugin_RRMS": 0.016912540308009254,
+      "joint_KZ_duality_RRMS": 0.016912540308009254,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.03788277358300579,
+      "duality_plugin_RRMS": 0.016912540308009254,
+      "joint_KZ_duality_RRMS": 0.009426651816689752,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.009953920164209339,
+      "duality_plugin_RRMS": 0.016912540308009254,
+      "joint_KZ_duality_RRMS": 0.006166603999469683,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.0053395791452065374,
+      "duality_plugin_RRMS": 0.016912540308009254,
+      "joint_KZ_duality_RRMS": 0.004180107753548459,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.31392595273164237,
+      "duality_plugin_RRMS": 0.0070591084953553545,
+      "joint_KZ_duality_RRMS": 0.0070591084953553545,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.03788277358300579,
+      "duality_plugin_RRMS": 0.0070591084953553545,
+      "joint_KZ_duality_RRMS": 0.005977809398525964,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.009953920164209339,
+      "duality_plugin_RRMS": 0.0070591084953553545,
+      "joint_KZ_duality_RRMS": 0.0028200886506496016,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.0053395791452065374,
+      "duality_plugin_RRMS": 0.0070591084953553545,
+      "joint_KZ_duality_RRMS": 0.0037056846102247313,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.31392595273164237,
+      "duality_plugin_RRMS": 0.004880600700257899,
+      "joint_KZ_duality_RRMS": 0.004880600700257899,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.03788277358300579,
+      "duality_plugin_RRMS": 0.004880600700257899,
+      "joint_KZ_duality_RRMS": 0.0038860245346447305,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.009953920164209339,
+      "duality_plugin_RRMS": 0.004880600700257899,
+      "joint_KZ_duality_RRMS": 0.0021243718812899086,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 9,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2193775315482582,
+      "target_only_KZ_RRMS": 0.0053395791452065374,
+      "duality_plugin_RRMS": 0.004880600700257899,
+      "joint_KZ_duality_RRMS": 0.0036877084578598035,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.5103582866549695,
+      "duality_plugin_RRMS": 0.026267305012055455,
+      "joint_KZ_duality_RRMS": 0.026267305012055455,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.026794381919480564,
+      "duality_plugin_RRMS": 0.026267305012055455,
+      "joint_KZ_duality_RRMS": 0.014237249554158253,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.011855514485055776,
+      "duality_plugin_RRMS": 0.026267305012055455,
+      "joint_KZ_duality_RRMS": 0.005989962669149365,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.004392021979659791,
+      "duality_plugin_RRMS": 0.026267305012055455,
+      "joint_KZ_duality_RRMS": 0.003876628570696631,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.5103582866549695,
+      "duality_plugin_RRMS": 0.01790764851613889,
+      "joint_KZ_duality_RRMS": 0.01790764851613889,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.026794381919480564,
+      "duality_plugin_RRMS": 0.01790764851613889,
+      "joint_KZ_duality_RRMS": 0.012333394312725,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.011855514485055776,
+      "duality_plugin_RRMS": 0.01790764851613889,
+      "joint_KZ_duality_RRMS": 0.004630565494951009,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.004392021979659791,
+      "duality_plugin_RRMS": 0.01790764851613889,
+      "joint_KZ_duality_RRMS": 0.003891391058191148,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.5103582866549695,
+      "duality_plugin_RRMS": 0.0042161309998622306,
+      "joint_KZ_duality_RRMS": 0.0042161309998622306,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.026794381919480564,
+      "duality_plugin_RRMS": 0.0042161309998622306,
+      "joint_KZ_duality_RRMS": 0.004352267095002377,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.011855514485055776,
+      "duality_plugin_RRMS": 0.0042161309998622306,
+      "joint_KZ_duality_RRMS": 0.00316203452097252,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 10,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 2.6442360039221984,
+      "target_only_KZ_RRMS": 0.004392021979659791,
+      "duality_plugin_RRMS": 0.0042161309998622306,
+      "joint_KZ_duality_RRMS": 0.0026297637926944893,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.14696595135868554,
+      "duality_plugin_RRMS": 0.0255179835993715,
+      "joint_KZ_duality_RRMS": 0.0255179835993715,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.023666681443211938,
+      "duality_plugin_RRMS": 0.0255179835993715,
+      "joint_KZ_duality_RRMS": 0.014315518011717519,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.01213522885883163,
+      "duality_plugin_RRMS": 0.0255179835993715,
+      "joint_KZ_duality_RRMS": 0.010197861984595514,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.005323203878590193,
+      "duality_plugin_RRMS": 0.0255179835993715,
+      "joint_KZ_duality_RRMS": 0.005641044309637838,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.14696595135868554,
+      "duality_plugin_RRMS": 0.011023378943032144,
+      "joint_KZ_duality_RRMS": 0.011023378943032144,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.023666681443211938,
+      "duality_plugin_RRMS": 0.011023378943032144,
+      "joint_KZ_duality_RRMS": 0.006524597142090024,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.01213522885883163,
+      "duality_plugin_RRMS": 0.011023378943032144,
+      "joint_KZ_duality_RRMS": 0.002450997926487169,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.005323203878590193,
+      "duality_plugin_RRMS": 0.011023378943032144,
+      "joint_KZ_duality_RRMS": 0.003992060738200477,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.14696595135868554,
+      "duality_plugin_RRMS": 0.002330845521915693,
+      "joint_KZ_duality_RRMS": 0.002330845521915693,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.023666681443211938,
+      "duality_plugin_RRMS": 0.002330845521915693,
+      "joint_KZ_duality_RRMS": 0.0016831208210052989,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.01213522885883163,
+      "duality_plugin_RRMS": 0.002330845521915693,
+      "joint_KZ_duality_RRMS": 0.002414628908544742,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 11,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2542421011519411,
+      "target_only_KZ_RRMS": 0.005323203878590193,
+      "duality_plugin_RRMS": 0.002330845521915693,
+      "joint_KZ_duality_RRMS": 0.0032675432644790107,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.3341835768913008,
+      "duality_plugin_RRMS": 0.03634960654259355,
+      "joint_KZ_duality_RRMS": 0.03634960654259355,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.015436687362916516,
+      "duality_plugin_RRMS": 0.03634960654259355,
+      "joint_KZ_duality_RRMS": 0.024488370721839896,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.003482400609480175,
+      "duality_plugin_RRMS": 0.03634960654259355,
+      "joint_KZ_duality_RRMS": 0.006413746469329006,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.003963778689298526,
+      "duality_plugin_RRMS": 0.03634960654259355,
+      "joint_KZ_duality_RRMS": 0.00392105788713542,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.3341835768913008,
+      "duality_plugin_RRMS": 0.005976031593815595,
+      "joint_KZ_duality_RRMS": 0.005976031593815595,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.015436687362916516,
+      "duality_plugin_RRMS": 0.005976031593815595,
+      "joint_KZ_duality_RRMS": 0.00531459051581955,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.003482400609480175,
+      "duality_plugin_RRMS": 0.005976031593815595,
+      "joint_KZ_duality_RRMS": 0.002055490243850779,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.003963778689298526,
+      "duality_plugin_RRMS": 0.005976031593815595,
+      "joint_KZ_duality_RRMS": 0.002911782093837948,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.3341835768913008,
+      "duality_plugin_RRMS": 0.005981672381417408,
+      "joint_KZ_duality_RRMS": 0.005981672381417408,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.015436687362916516,
+      "duality_plugin_RRMS": 0.005981672381417408,
+      "joint_KZ_duality_RRMS": 0.005392997484461633,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.003482400609480175,
+      "duality_plugin_RRMS": 0.005981672381417408,
+      "joint_KZ_duality_RRMS": 0.0023958571947703985,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 12,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.83580186276613,
+      "target_only_KZ_RRMS": 0.003963778689298526,
+      "duality_plugin_RRMS": 0.005981672381417408,
+      "joint_KZ_duality_RRMS": 0.0037932844926372774,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.22713961835090463,
+      "duality_plugin_RRMS": 0.024934468234332315,
+      "joint_KZ_duality_RRMS": 0.024934468234332315,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.030602666529735055,
+      "duality_plugin_RRMS": 0.024934468234332315,
+      "joint_KZ_duality_RRMS": 0.011070302629807318,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.008269767825059525,
+      "duality_plugin_RRMS": 0.024934468234332315,
+      "joint_KZ_duality_RRMS": 0.005868050295200209,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.007694419582443433,
+      "duality_plugin_RRMS": 0.024934468234332315,
+      "joint_KZ_duality_RRMS": 0.006166999458752241,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.22713961835090463,
+      "duality_plugin_RRMS": 0.011734996451430346,
+      "joint_KZ_duality_RRMS": 0.011734996451430346,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.030602666529735055,
+      "duality_plugin_RRMS": 0.011734996451430346,
+      "joint_KZ_duality_RRMS": 0.011865420914171868,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.008269767825059525,
+      "duality_plugin_RRMS": 0.011734996451430346,
+      "joint_KZ_duality_RRMS": 0.0035646696036706056,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.007694419582443433,
+      "duality_plugin_RRMS": 0.011734996451430346,
+      "joint_KZ_duality_RRMS": 0.004734433781243328,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.22713961835090463,
+      "duality_plugin_RRMS": 0.0020980241679961504,
+      "joint_KZ_duality_RRMS": 0.0020980241679961504,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.030602666529735055,
+      "duality_plugin_RRMS": 0.0020980241679961504,
+      "joint_KZ_duality_RRMS": 0.0024483395684148424,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.008269767825059525,
+      "duality_plugin_RRMS": 0.0020980241679961504,
+      "joint_KZ_duality_RRMS": 0.0030821720468500323,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 13,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.6355816930285483,
+      "target_only_KZ_RRMS": 0.007694419582443433,
+      "duality_plugin_RRMS": 0.0020980241679961504,
+      "joint_KZ_duality_RRMS": 0.002274255707322295,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.1803706755233218,
+      "duality_plugin_RRMS": 0.022159438859752224,
+      "joint_KZ_duality_RRMS": 0.022159438859752224,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.04152168078484165,
+      "duality_plugin_RRMS": 0.022159438859752224,
+      "joint_KZ_duality_RRMS": 0.017827300129315455,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.009500791750498056,
+      "duality_plugin_RRMS": 0.022159438859752224,
+      "joint_KZ_duality_RRMS": 0.0077960020284706805,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.0031362606980335694,
+      "duality_plugin_RRMS": 0.022159438859752224,
+      "joint_KZ_duality_RRMS": 0.0025096851140074044,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.1803706755233218,
+      "duality_plugin_RRMS": 0.013181779886207497,
+      "joint_KZ_duality_RRMS": 0.013181779886207497,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.04152168078484165,
+      "duality_plugin_RRMS": 0.013181779886207497,
+      "joint_KZ_duality_RRMS": 0.011166364867736409,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.009500791750498056,
+      "duality_plugin_RRMS": 0.013181779886207497,
+      "joint_KZ_duality_RRMS": 0.007409460578430893,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.0031362606980335694,
+      "duality_plugin_RRMS": 0.013181779886207497,
+      "joint_KZ_duality_RRMS": 0.002131232133824684,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.1803706755233218,
+      "duality_plugin_RRMS": 0.0085524447969309,
+      "joint_KZ_duality_RRMS": 0.0085524447969309,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.04152168078484165,
+      "duality_plugin_RRMS": 0.0085524447969309,
+      "joint_KZ_duality_RRMS": 0.007838592379897728,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.009500791750498056,
+      "duality_plugin_RRMS": 0.0085524447969309,
+      "joint_KZ_duality_RRMS": 0.007029178925818634,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 14,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2638805544527287,
+      "target_only_KZ_RRMS": 0.0031362606980335694,
+      "duality_plugin_RRMS": 0.0085524447969309,
+      "joint_KZ_duality_RRMS": 0.003521913262862938,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.3835322437299777,
+      "duality_plugin_RRMS": 0.022214644154270942,
+      "joint_KZ_duality_RRMS": 0.022214644154270942,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.0185377225574815,
+      "duality_plugin_RRMS": 0.022214644154270942,
+      "joint_KZ_duality_RRMS": 0.015527323120850653,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.006833201230833832,
+      "duality_plugin_RRMS": 0.022214644154270942,
+      "joint_KZ_duality_RRMS": 0.00491204636149038,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.001549804839270385,
+      "duality_plugin_RRMS": 0.022214644154270942,
+      "joint_KZ_duality_RRMS": 0.0022049157186599536,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.3835322437299777,
+      "duality_plugin_RRMS": 0.00719836010178334,
+      "joint_KZ_duality_RRMS": 0.00719836010178334,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.0185377225574815,
+      "duality_plugin_RRMS": 0.00719836010178334,
+      "joint_KZ_duality_RRMS": 0.008417452867490936,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.006833201230833832,
+      "duality_plugin_RRMS": 0.00719836010178334,
+      "joint_KZ_duality_RRMS": 0.00446273539567058,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.001549804839270385,
+      "duality_plugin_RRMS": 0.00719836010178334,
+      "joint_KZ_duality_RRMS": 0.002622162510528304,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.3835322437299777,
+      "duality_plugin_RRMS": 0.008609489236144791,
+      "joint_KZ_duality_RRMS": 0.008609489236144791,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.0185377225574815,
+      "duality_plugin_RRMS": 0.008609489236144791,
+      "joint_KZ_duality_RRMS": 0.009386832044435293,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.006833201230833832,
+      "duality_plugin_RRMS": 0.008609489236144791,
+      "joint_KZ_duality_RRMS": 0.006803932365337082,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 15,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 2.0501434910298926,
+      "target_only_KZ_RRMS": 0.001549804839270385,
+      "duality_plugin_RRMS": 0.008609489236144791,
+      "joint_KZ_duality_RRMS": 0.0032834998254723706,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.5849307647412244,
+      "duality_plugin_RRMS": 0.03386896436249544,
+      "joint_KZ_duality_RRMS": 0.03386896436249544,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.024341086912155627,
+      "duality_plugin_RRMS": 0.03386896436249544,
+      "joint_KZ_duality_RRMS": 0.015824126928323176,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.007336568489248101,
+      "duality_plugin_RRMS": 0.03386896436249544,
+      "joint_KZ_duality_RRMS": 0.007086719397087539,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.002661641634495759,
+      "duality_plugin_RRMS": 0.03386896436249544,
+      "joint_KZ_duality_RRMS": 0.0031496854808311745,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.5849307647412244,
+      "duality_plugin_RRMS": 0.011571590575476886,
+      "joint_KZ_duality_RRMS": 0.011571590575476886,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.024341086912155627,
+      "duality_plugin_RRMS": 0.011571590575476886,
+      "joint_KZ_duality_RRMS": 0.011830057180148762,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.007336568489248101,
+      "duality_plugin_RRMS": 0.011571590575476886,
+      "joint_KZ_duality_RRMS": 0.007049172505186717,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.002661641634495759,
+      "duality_plugin_RRMS": 0.011571590575476886,
+      "joint_KZ_duality_RRMS": 0.0018877864511707356,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.5849307647412244,
+      "duality_plugin_RRMS": 0.005960776084359579,
+      "joint_KZ_duality_RRMS": 0.005960776084359579,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.024341086912155627,
+      "duality_plugin_RRMS": 0.005960776084359579,
+      "joint_KZ_duality_RRMS": 0.0036891652676419554,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.007336568489248101,
+      "duality_plugin_RRMS": 0.005960776084359579,
+      "joint_KZ_duality_RRMS": 0.005385157011269006,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 16,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 2.505183566316639,
+      "target_only_KZ_RRMS": 0.002661641634495759,
+      "duality_plugin_RRMS": 0.005960776084359579,
+      "joint_KZ_duality_RRMS": 0.0025159474953597703,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.1799689829939199,
+      "duality_plugin_RRMS": 0.020856617676883297,
+      "joint_KZ_duality_RRMS": 0.020856617676883297,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.021140607171805565,
+      "duality_plugin_RRMS": 0.020856617676883297,
+      "joint_KZ_duality_RRMS": 0.019009061141340922,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.009772912310348181,
+      "duality_plugin_RRMS": 0.020856617676883297,
+      "joint_KZ_duality_RRMS": 0.009680120094423662,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.006477118229615895,
+      "duality_plugin_RRMS": 0.020856617676883297,
+      "joint_KZ_duality_RRMS": 0.00700286433843775,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.1799689829939199,
+      "duality_plugin_RRMS": 0.008979915653261972,
+      "joint_KZ_duality_RRMS": 0.008979915653261972,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.021140607171805565,
+      "duality_plugin_RRMS": 0.008979915653261972,
+      "joint_KZ_duality_RRMS": 0.005715355834881701,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.009772912310348181,
+      "duality_plugin_RRMS": 0.008979915653261972,
+      "joint_KZ_duality_RRMS": 0.006132354765606474,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.006477118229615895,
+      "duality_plugin_RRMS": 0.008979915653261972,
+      "joint_KZ_duality_RRMS": 0.005146586243489285,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.1799689829939199,
+      "duality_plugin_RRMS": 0.005256664801843223,
+      "joint_KZ_duality_RRMS": 0.005256664801843223,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.021140607171805565,
+      "duality_plugin_RRMS": 0.005256664801843223,
+      "joint_KZ_duality_RRMS": 0.005429810476988146,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.009772912310348181,
+      "duality_plugin_RRMS": 0.005256664801843223,
+      "joint_KZ_duality_RRMS": 0.002878000687343791,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 17,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.2926318657736184,
+      "target_only_KZ_RRMS": 0.006477118229615895,
+      "duality_plugin_RRMS": 0.005256664801843223,
+      "joint_KZ_duality_RRMS": 0.0027481399508913007,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.47009828329033826,
+      "duality_plugin_RRMS": 0.021452948458005928,
+      "joint_KZ_duality_RRMS": 0.021452948458005928,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.02692653411323687,
+      "duality_plugin_RRMS": 0.021452948458005928,
+      "joint_KZ_duality_RRMS": 0.003952380297961824,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.004959817069664506,
+      "duality_plugin_RRMS": 0.021452948458005928,
+      "joint_KZ_duality_RRMS": 0.005656602840580451,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.004494550546279661,
+      "duality_plugin_RRMS": 0.021452948458005928,
+      "joint_KZ_duality_RRMS": 0.0045226831895242865,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.47009828329033826,
+      "duality_plugin_RRMS": 0.010302157332922609,
+      "joint_KZ_duality_RRMS": 0.010302157332922609,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.02692653411323687,
+      "duality_plugin_RRMS": 0.010302157332922609,
+      "joint_KZ_duality_RRMS": 0.0057816823998801566,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.004959817069664506,
+      "duality_plugin_RRMS": 0.010302157332922609,
+      "joint_KZ_duality_RRMS": 0.006334346572855435,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.004494550546279661,
+      "duality_plugin_RRMS": 0.010302157332922609,
+      "joint_KZ_duality_RRMS": 0.004587587163541803,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.47009828329033826,
+      "duality_plugin_RRMS": 0.004611011453777999,
+      "joint_KZ_duality_RRMS": 0.004611011453777999,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.02692653411323687,
+      "duality_plugin_RRMS": 0.004611011453777999,
+      "joint_KZ_duality_RRMS": 0.004004157088832257,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.004959817069664506,
+      "duality_plugin_RRMS": 0.004611011453777999,
+      "joint_KZ_duality_RRMS": 0.003410661326842885,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 18,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.301808277447001,
+      "target_only_KZ_RRMS": 0.004494550546279661,
+      "duality_plugin_RRMS": 0.004611011453777999,
+      "joint_KZ_duality_RRMS": 0.003611147939121656,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 0,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.3296522064164476,
+      "duality_plugin_RRMS": 0.014146933258798835,
+      "joint_KZ_duality_RRMS": 0.014146933258798835,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 1,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.025786913966047827,
+      "duality_plugin_RRMS": 0.014146933258798835,
+      "joint_KZ_duality_RRMS": 0.013622618748361435,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 4,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.010104548833079294,
+      "duality_plugin_RRMS": 0.014146933258798835,
+      "joint_KZ_duality_RRMS": 0.006139963298050684,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 1,
+      "n_target_snapshots": 16,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.009069435189556923,
+      "duality_plugin_RRMS": 0.014146933258798835,
+      "joint_KZ_duality_RRMS": 0.007994554317915235,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 0,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.3296522064164476,
+      "duality_plugin_RRMS": 0.00565138373984172,
+      "joint_KZ_duality_RRMS": 0.00565138373984172,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 1,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.025786913966047827,
+      "duality_plugin_RRMS": 0.00565138373984172,
+      "joint_KZ_duality_RRMS": 0.006757094663960144,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 4,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.010104548833079294,
+      "duality_plugin_RRMS": 0.00565138373984172,
+      "joint_KZ_duality_RRMS": 0.0018405922296363903,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 4,
+      "n_target_snapshots": 16,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.009069435189556923,
+      "duality_plugin_RRMS": 0.00565138373984172,
+      "joint_KZ_duality_RRMS": 0.005952911788552481,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 0,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.3296522064164476,
+      "duality_plugin_RRMS": 0.0018778855802827372,
+      "joint_KZ_duality_RRMS": 0.0018778855802827372,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 1,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.025786913966047827,
+      "duality_plugin_RRMS": 0.0018778855802827372,
+      "joint_KZ_duality_RRMS": 0.003149042818007727,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 4,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.010104548833079294,
+      "duality_plugin_RRMS": 0.0018778855802827372,
+      "joint_KZ_duality_RRMS": 0.002845485630273791,
+      "target_oracle_RRMS": 0.0
+    },
+    {
+      "seed": 19,
+      "n_source_snapshots": 16,
+      "n_target_snapshots": 16,
+      "source_condition": 1.5726942875482686,
+      "target_only_KZ_RRMS": 0.009069435189556923,
+      "duality_plugin_RRMS": 0.0018778855802827372,
+      "joint_KZ_duality_RRMS": 0.00527202893636322,
+      "target_oracle_RRMS": 0.0
+    }
+  ],
+  "source_metadata_sha256": "834d08e5f8684dcd1d0ccc378d9959e68ba365a31d7b50e20d20072152e781ce",
+  "wall_seconds": 0.29490416700718924
+}

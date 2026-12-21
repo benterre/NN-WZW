@@ -1,0 +1,61 @@
+{
+  "patch_checks": [
+    {
+      "patch_order": [
+        "SECTION5_AND_METHODS.patch"
+      ],
+      "baseline_sha256": "2b5e542c2e650aa00b748e60a80e7fa8b0a897dad09501ce2094ec0c4bfd7219",
+      "byte_composition_matches": true
+    },
+    {
+      "patch_order": [
+        "COMBINED.patch"
+      ],
+      "baseline_sha256": "2b5e542c2e650aa00b748e60a80e7fa8b0a897dad09501ce2094ec0c4bfd7219",
+      "byte_composition_matches": true
+    },
+    {
+      "patch_order": [
+        "DEPENDENT_CLAIMS.patch",
+        "SECTION5_AND_METHODS.patch"
+      ],
+      "baseline_sha256": "2b5e542c2e650aa00b748e60a80e7fa8b0a897dad09501ce2094ec0c4bfd7219",
+      "byte_composition_matches": true
+    },
+    {
+      "patch_order": [
+        "SECTION5_AND_METHODS.patch",
+        "DEPENDENT_CLAIMS.patch"
+      ],
+      "baseline_sha256": "2b5e542c2e650aa00b748e60a80e7fa8b0a897dad09501ce2094ec0c4bfd7219",
+      "byte_composition_matches": true
+    },
+    {
+      "patch_order": [
+        "REBASE_FROM_UNAPPROVED_CANDIDATE.patch"
+      ],
+      "baseline_sha256": "d8e7187afad80bd138d20042034eac9877f9bc668f9cec93a9ddcbd35969666a",
+      "byte_composition_matches": true
+    }
+  ],
+  "all_original_Section5_labels_retained": true,
+  "duplicate_charged_label_removed": true,
+  "preexisting_duplicate_labels_remaining": {
+    "fig:fw_tt_W_R1": 2,
+    "fig:fw_tt_C_R1": 2
+  },
+  "both_active_reader_summaries_checked": true,
+  "contribution_structure_preserved": true,
+  "unrelated_final_outlook_byte_preserved": true,
+  "full_manuscript_attempt_returncode": 1,
+  "full_manuscript_errors": [
+    "! Package pdftex.def Error: File `figures/finite_width/tt_W_R1.pdf' not found.",
+    "!  ==> Fatal error occurred, no output PDF file produced!"
+  ],
+  "asset_inventory": "stage_a/manuscript_asset_inventory.json",
+  "full_build_claim": "NOT_COMPLETED; no missing figure placeholders substituted",
+  "syntax_harness_returncode": 0,
+  "syntax_errors": [],
+  "overfull_boxes": [],
+  "independent_figure_bibliography_build": false
+}

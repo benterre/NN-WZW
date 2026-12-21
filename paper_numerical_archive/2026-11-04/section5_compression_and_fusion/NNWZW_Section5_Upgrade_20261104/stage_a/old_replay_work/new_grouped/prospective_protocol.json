@@ -1,0 +1,49 @@
+{
+  "frozen_at_utc": "2026-11-04T09:41:14.407091+00:00",
+  "status": "NEW prospective protocol; no claim about original preregistration",
+  "scope": "two original directions; Certified and Blind only; raw output-index orbit target; unchanged full_local features without scaling; unchanged shared encoder 24, tanh head32 and scalar; Adam 500 epochs lr0.02, beta0.9/0.999 eps1e-8, representative-row MSE; select minimum representative validation MAE every25 epochs, strict < tie rule",
+  "split_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "init_seed": 0,
+  "partition": "sorted unordered orbit multisets shuffled by numpy default_rng(1000+ss); round(.6*groups) fitting, round(.2*groups) selection, remainder test; all permutations and primary representatives together; source partition theta(target partition)",
+  "group_counts": {
+    "Q3": [
+      6,
+      2,
+      2
+    ],
+    "Q5": [
+      21,
+      7,
+      7
+    ]
+  },
+  "model_seeds": "teacher7000+100*ss; student90000+100*ss",
+  "gauges": "original all36 Q3 and archived first20 Q5, source/target labels pulled back to original concrete permutations; one student per unique concrete permutation within split; no independent-trial interpretation for gauges",
+  "query_rule": "zero target queries for both arms; no alignment selection, no new eligibility/tuning",
+  "scorer": "separate process after all predictions saved; equal ordered-triple weights on identical test masks; per-split gauge averages; paired split t interval df4 conditional on fixed gauge set; no equivalence claim",
+  "constants": "source-fitting-label median permitted; fixed zero/one descriptive; evaluation-label optimal median explicitly oracle",
+  "resource_limits": "local foreground one BLAS/OMP thread, no restarts/architecture search/extra pairs; exactly five splits one init; no detached job",
+  "runner_sha256": "d73dac410d4f440e4574bccba58326648f306b9bc68aa5500627b879e7b46a95",
+  "partition_file_sha256": "9b6371aaddfb55d57ada485262e76f1c489c36e74861c62d4481cf1f5db6d6f1",
+  "dependencies_sha256": {
+    "scripts/common.py": "c2e5877f9e4ba6e6cfbaee323537647d4bcff01b133578fed774b311e5f2bb6e",
+    "original/cbf98f4/scripts/run_gauge_confirmation_v1.py": "87d7e7b7207fa707f102f4dd4f9936a9474df5f7fea261451add762ca94e13ea",
+    "original/cbf98f4/scripts/run_level_rank_triple_learning_v1.py": "c9ef9daacf04594e681524f55faad1134a09164cdacafa6f9d531b372ef0a7eb"
+  },
+  "access_isolation_amendment": {
+    "time_utc": "2026-11-04T09:47:23.144543+00:00",
+    "initial_run_protocol_sha256": "9a72728021b0ce2805c219ba4635456fb19ef945954395607dae4c4683f5c5bf",
+    "reason": "Shared G.load_pair verified full target tensor. Fitting/selection had no target coefficients; replace loader by target-metadata-only input and source-only fusion construction. Reexecute identical deterministic training problems, no design change or new random trial. Initial test results already known; this amendment is not represented as a new pre-result preregistration.",
+    "public_metadata_sha256": {
+      "public_metadata_q3.json": "2569b02220d67baef910b679f4ed858ffe6295d00cc9aff6403246a029069b0e",
+      "public_metadata_q5.json": "2f2ac7297653c0e07ec5bbdd9cd1cdf52059c5727c4e2c86644016ebb5c3ef3a"
+    },
+    "unchanged": "seeds, groups, masks, features, architecture, optimizer, epochs, checkpoint criterion, gauge set, scoring"
+  }
+}

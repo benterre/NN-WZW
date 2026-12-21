@@ -1,0 +1,49 @@
+family,pair_or_configuration,arm,metric,value,derivation
+original_calibration_excluded,SU(4)_3 -> SU(3)_4,CERTIFIED,MAE,0.34215280405905224,mlp_results.csv target_mae; identical-mask within gauge
+original_calibration_excluded,SU(4)_3 -> SU(3)_4,BLIND_IDENTITY,MAE,0.48158305753269226,mlp_results.csv target_mae; identical-mask within gauge
+original_calibration_excluded,SU(4)_3 -> SU(3)_4,GREEDY_MSTAR,MAE,0.3444310425188494,mlp_results.csv target_mae; identical-mask within gauge
+original_calibration_excluded,SU(4)_3 -> SU(3)_4,WRONG_RANDOM,MAE,0.48515986594618155,mlp_results.csv target_mae; identical-mask within gauge
+original_calibration_excluded,SU(5)_2 -> SU(2)_5,CERTIFIED,MAE,0.26413098531627,mlp_results.csv target_mae; identical-mask within gauge
+original_calibration_excluded,SU(5)_2 -> SU(2)_5,BLIND_IDENTITY,MAE,0.4344857747587827,mlp_results.csv target_mae; identical-mask within gauge
+original_calibration_excluded,SU(5)_2 -> SU(2)_5,GREEDY_MSTAR,MAE,0.26413098531627,mlp_results.csv target_mae; identical-mask within gauge
+original_calibration_excluded,SU(5)_2 -> SU(2)_5,WRONG_RANDOM,MAE,0.4951913870485614,mlp_results.csv target_mae; identical-mask within gauge
+original_ordered_heldout,SU(5)_2 -> SU(2)_5,CERTIFIED,MAE,0.304903619055338,saved Oct23 summary; not newly generated predictions
+original_ordered_heldout,SU(5)_2 -> SU(2)_5,BLIND_IDENTITY,MAE,0.43970277474745173,saved Oct23 summary; not newly generated predictions
+original_ordered_heldout,SU(4)_3 -> SU(3)_4,CERTIFIED,MAE,0.3283215452759827,saved Oct23 summary; not newly generated predictions
+original_ordered_heldout,SU(4)_3 -> SU(3)_4,BLIND_IDENTITY,MAE,0.4988996093053221,saved Oct23 summary; not newly generated predictions
+original_compression_reanalysis,su2_3_m10+6,hardy_heldout,RRMS,0.5114255985041182,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m10+6,direct_heldout,RRMS,0.30977480900915133,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m10+6,o9_heldout,RRMS,0.29719473786539197,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m10+6,oracle_heldout,RRMS,0.2973333815445064,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m10+6,eta_direct_recomputed,eta_gap,0.9418875303300166,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m10+6,eta_o9_recomputed,eta_gap,1.0006475886002926,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m6+6,hardy_heldout,RRMS,0.15426461263552038,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m6+6,direct_heldout,RRMS,0.15426461263552038,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m6+6,o9_heldout,RRMS,0.15426461263552038,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m6+6,oracle_heldout,RRMS,0.15426461263552038,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m6+6,eta_direct_recomputed,eta_gap,,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m6+6,eta_o9_recomputed,eta_gap,,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m8+6,hardy_heldout,RRMS,0.6880699331932404,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m8+6,direct_heldout,RRMS,0.3277702538716774,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m8+6,o9_heldout,RRMS,0.437190403676546,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m8+6,oracle_heldout,RRMS,0.11229955039414716,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m8+6,eta_direct_recomputed,eta_gap,0.6257697340560923,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su2_3_m8+6,eta_o9_recomputed,eta_gap,0.4357284379530776,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m6+6,hardy_heldout,RRMS,0.48857618912187517,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m6+6,direct_heldout,RRMS,0.4884594823412098,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m6+6,o9_heldout,RRMS,0.48857618912187517,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m6+6,oracle_heldout,RRMS,0.4884633480403763,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m6+6,eta_direct_recomputed,eta_gap,1.0342579060316093,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m6+6,eta_o9_recomputed,eta_gap,0.0,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m8+6,hardy_heldout,RRMS,0.6538402238381865,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m8+6,direct_heldout,RRMS,0.6416705959711183,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m8+6,o9_heldout,RRMS,0.6538472658667698,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m8+6,oracle_heldout,RRMS,0.6216025856556877,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m8+6,eta_direct_recomputed,eta_gap,0.3774975014663099,scripts/check_compression.py; original training_summary.json and selected seed CSV
+original_compression_reanalysis,su3_2_m8+6,eta_o9_recomputed,eta_gap,-0.00021844120662296257,scripts/check_compression.py; original training_summary.json and selected seed CSV
+new_grouped,SU(5)_2 -> SU(2)_5,certified_mae,MAE,0.5985276585210376,scripts/score_grouped.py -> new_grouped/scored_cells.json -> per_split_scores.json -> summary.json
+new_grouped,SU(5)_2 -> SU(2)_5,blind_mae,MAE,0.6138217409801963,scripts/score_grouped.py -> new_grouped/scored_cells.json -> per_split_scores.json -> summary.json
+new_grouped,SU(5)_2 -> SU(2)_5,paired_mean,paired_MAE_effect,0.015294082459158708,scripts/score_grouped.py -> new_grouped/scored_cells.json -> per_split_scores.json -> summary.json
+new_grouped,SU(4)_3 -> SU(3)_4,certified_mae,MAE,0.46557824725652647,scripts/score_grouped.py -> new_grouped/scored_cells.json -> per_split_scores.json -> summary.json
+new_grouped,SU(4)_3 -> SU(3)_4,blind_mae,MAE,0.4989256750946579,scripts/score_grouped.py -> new_grouped/scored_cells.json -> per_split_scores.json -> summary.json
+new_grouped,SU(4)_3 -> SU(3)_4,paired_mean,paired_MAE_effect,0.03334742783813144,scripts/score_grouped.py -> new_grouped/scored_cells.json -> per_split_scores.json -> summary.json

@@ -1,0 +1,48 @@
+test_category,N,k,description,computed_value,target_value,abs_error,status,notes
+affine_data_dim_algebra,2,0,"dim(sl(N,C)) basis count == N^2-1",3,3,0,PASS,"N-only check, independent of k"
+affine_data_jacobi,2,0,"max |[[X,Y],Z]+cyc.| over sl(N,C) basis triples",0,0,0,PASS,"N-only check, independent of k"
+affine_data_root_normalization,2,0,max ||root||^2 - 2| over positive roots (incl. highest root),0,0,0,PASS,"N-only check, independent of k"
+affine_data_cartan_matrix,2,0,computed A_{N-1} Cartan matrix vs standard tridiagonal form,0,0,0,PASS,"N-only check, independent of k"
+affine_data_dual_coxeter,2,0,"h^v = (rho, theta) + 1 computed from root system vs N",2,2,0,PASS,"N-only check, independent of k"
+affine_data_dim_algebra,3,0,"dim(sl(N,C)) basis count == N^2-1",8,8,0,PASS,"N-only check, independent of k"
+affine_data_jacobi,3,0,"max |[[X,Y],Z]+cyc.| over sl(N,C) basis triples",0,0,0,PASS,"N-only check, independent of k"
+affine_data_root_normalization,3,0,max ||root||^2 - 2| over positive roots (incl. highest root),0,0,0,PASS,"N-only check, independent of k"
+affine_data_cartan_matrix,3,0,computed A_{N-1} Cartan matrix vs standard tridiagonal form,0,0,0,PASS,"N-only check, independent of k"
+affine_data_dual_coxeter,3,0,"h^v = (rho, theta) + 1 computed from root system vs N",3,3,0,PASS,"N-only check, independent of k"
+affine_data_dim_algebra,4,0,"dim(sl(N,C)) basis count == N^2-1",15,15,0,PASS,"N-only check, independent of k"
+affine_data_jacobi,4,0,"max |[[X,Y],Z]+cyc.| over sl(N,C) basis triples",0,0,0,PASS,"N-only check, independent of k"
+affine_data_root_normalization,4,0,max ||root||^2 - 2| over positive roots (incl. highest root),0,0,0,PASS,"N-only check, independent of k"
+affine_data_cartan_matrix,4,0,computed A_{N-1} Cartan matrix vs standard tridiagonal form,0,0,0,PASS,"N-only check, independent of k"
+affine_data_dual_coxeter,4,0,"h^v = (rho, theta) + 1 computed from root system vs N",4,4,0,PASS,"N-only check, independent of k"
+affine_data_dim_algebra,5,0,"dim(sl(N,C)) basis count == N^2-1",24,24,0,PASS,"N-only check, independent of k"
+affine_data_jacobi,5,0,"max |[[X,Y],Z]+cyc.| over sl(N,C) basis triples",0,0,0,PASS,"N-only check, independent of k"
+affine_data_root_normalization,5,0,max ||root||^2 - 2| over positive roots (incl. highest root),0,0,0,PASS,"N-only check, independent of k"
+affine_data_cartan_matrix,5,0,computed A_{N-1} Cartan matrix vs standard tridiagonal form,0,0,0,PASS,"N-only check, independent of k"
+affine_data_dual_coxeter,5,0,"h^v = (rho, theta) + 1 computed from root system vs N",5,5,0,PASS,"N-only check, independent of k"
+central_charge_sugawara_cross_check,3,1,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],2,2,0,PASS,c(SU(3)_1) = 2
+integrable_weight_count,3,1,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",3,3,0,PASS,integrable weights of su(3)_1 = 3
+central_charge_sugawara_cross_check,3,2,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],3.2,3.2,0,PASS,c(SU(3)_2) = 3.2
+integrable_weight_count,3,2,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",6,6,0,PASS,integrable weights of su(3)_2 = 6
+central_charge_sugawara_cross_check,3,3,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],4,4,0,PASS,c(SU(3)_3) = 4
+integrable_weight_count,3,3,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",10,10,0,PASS,integrable weights of su(3)_3 = 10
+central_charge_sugawara_cross_check,4,1,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],3,3,0,PASS,c(SU(4)_1) = 3
+integrable_weight_count,4,1,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",4,4,0,PASS,integrable weights of su(4)_1 = 4
+central_charge_sugawara_cross_check,4,2,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],5,5,0,PASS,c(SU(4)_2) = 5
+integrable_weight_count,4,2,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",10,10,0,PASS,integrable weights of su(4)_2 = 10
+central_charge_sugawara_cross_check,5,1,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],4,4,0,PASS,c(SU(5)_1) = 4
+integrable_weight_count,5,1,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",5,5,0,PASS,integrable weights of su(5)_1 = 5
+central_charge_sugawara_cross_check,2,3,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],1.8,1.8,0,PASS,c(SU(2)_3) = 1.8
+integrable_weight_count,2,3,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",4,4,0,PASS,integrable weights of su(2)_3 = 4
+central_charge_sugawara_cross_check,2,4,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],2,2,0,PASS,c(SU(2)_4) = 2
+integrable_weight_count,2,4,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",5,5,0,PASS,integrable weights of su(2)_4 = 5
+central_charge_sugawara_cross_check,5,2,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],6.85714285714,6.85714285714,0,PASS,c(SU(5)_2) = 6.857142857
+integrable_weight_count,5,2,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",15,15,0,PASS,integrable weights of su(5)_2 = 15
+central_charge_sugawara_cross_check,2,5,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],2.14285714286,2.14285714286,0,PASS,c(SU(2)_5) = 2.142857143
+integrable_weight_count,2,5,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",6,6,0,PASS,integrable weights of su(2)_5 = 6
+central_charge_sugawara_cross_check,4,3,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],6.42857142857,6.42857142857,0,PASS,c(SU(4)_3) = 6.428571429
+integrable_weight_count,4,3,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",20,20,0,PASS,integrable weights of su(4)_3 = 20
+central_charge_sugawara_cross_check,3,4,k*dim(g)/(k+h^v) [root-derived] vs k(N^2-1)/(k+N) [closed form],4.57142857143,4.57142857143,0,PASS,c(SU(3)_4) = 4.571428571
+integrable_weight_count,3,4,"binomial(k+N-1,N-1) vs #partitions in (N-1)x k box",15,15,0,PASS,integrable weights of su(3)_4 = 15
+fusion_verlinde_su2,2,3,Verlinde fusion N^c_ab for su(2)_k vs truncated tensor-product rule,5.55111512313e-16,0,5.55111512313e-16,PASS,"integrality_ok=True, nonneg_ok=True"
+fusion_verlinde_su2,2,4,Verlinde fusion N^c_ab for su(2)_k vs truncated tensor-product rule,8.32667268469e-16,0,8.32667268469e-16,PASS,"integrality_ok=True, nonneg_ok=True"
+fusion_verlinde_su2,2,5,Verlinde fusion N^c_ab for su(2)_k vs truncated tensor-product rule,2.27595720048e-15,0,2.27595720048e-15,PASS,"integrality_ok=True, nonneg_ok=True"

@@ -1,0 +1,480 @@
+{
+  "campaign_id": "level_rank_gauge_transfer_v1",
+  "runtime_seconds": 11.66635799407959,
+  "pairs": {
+    "SU(2)_3 <-> SU(3)_2": {
+      "Q": 2,
+      "alignment_classes": 2,
+      "m_star": 1,
+      "atlas_95pct_scale": 2,
+      "gauges": 4,
+      "gauge_mode": "full_enumeration",
+      "gauge_universe": 4,
+      "certified_pseudo_mae": 0.0,
+      "blind_identity_pseudo_mae": 0.375,
+      "wrong_random_pseudo_mae": 0.75,
+      "greedy_identified_at_m_star": 1.0,
+      "random_first_m_at_95pct": 2,
+      "learnability": "PAIR_NOT_LEARNABLE",
+      "neural": {
+        "skipped": "PAIR_NOT_LEARNABLE"
+      },
+      "distortion_controlled": {
+        "learnable_pair": false,
+        "bands": {
+          "LOW": {
+            "class": "[1, 0]",
+            "d1": 0.75,
+            "student_mae": 0.5705820777929882
+          },
+          "MEDIAN": {
+            "class": "[1, 0]",
+            "d1": 0.75,
+            "student_mae": 0.5705820777929882
+          },
+          "HIGH": {
+            "class": "[1, 0]",
+            "d1": 0.75,
+            "student_mae": 0.5705820777929882
+          }
+        },
+        "theta_student_mae": 0.3749442844488561,
+        "identical_d1_groups": {},
+        "max_spread_at_identical_d1": 0.0,
+        "d1_band_ordering_holds": true
+      }
+    },
+    "SU(2)_4 <-> SU(4)_2": {
+      "Q": 3,
+      "alignment_classes": 6,
+      "m_star": 1,
+      "atlas_95pct_scale": 7,
+      "gauges": 36,
+      "gauge_mode": "full_enumeration",
+      "gauge_universe": 36,
+      "certified_pseudo_mae": 0.0,
+      "blind_identity_pseudo_mae": 0.5679012345679012,
+      "wrong_random_pseudo_mae": 0.6851851851851851,
+      "greedy_identified_at_m_star": 1.0,
+      "random_first_m_at_95pct": 8,
+      "learnability": "PAIR_NOT_LEARNABLE",
+      "neural": {
+        "skipped": "PAIR_NOT_LEARNABLE"
+      },
+      "distortion_controlled": {
+        "learnable_pair": false,
+        "bands": {
+          "LOW": {
+            "class": "[2, 1, 0]",
+            "d1": 0.4444444444444444,
+            "student_mae": 0.6398268890826745
+          },
+          "MEDIAN": {
+            "class": "[1, 2, 0]",
+            "d1": 0.7407407407407407,
+            "student_mae": 0.6353812974760509
+          },
+          "HIGH": {
+            "class": "[1, 0, 2]",
+            "d1": 0.9629629629629629,
+            "student_mae": 0.6157339162096791
+          }
+        },
+        "theta_student_mae": 0.5928027253522037,
+        "identical_d1_groups": {
+          "20/27": {
+            "n_classes": 2,
+            "student_mae": [
+              0.6353812974760509,
+              0.6234327524034142
+            ],
+            "spread": 0.011948545072636652
+          }
+        },
+        "max_spread_at_identical_d1": 0.011948545072636652,
+        "d1_band_ordering_holds": false
+      }
+    },
+    "SU(2)_5 <-> SU(5)_2": {
+      "Q": 3,
+      "alignment_classes": 6,
+      "m_star": 2,
+      "atlas_95pct_scale": 21,
+      "gauges": 36,
+      "gauge_mode": "full_enumeration",
+      "gauge_universe": 36,
+      "certified_pseudo_mae": 0.0,
+      "blind_identity_pseudo_mae": 0.345679012345679,
+      "wrong_random_pseudo_mae": 0.3909465020576132,
+      "greedy_identified_at_m_star": 1.0,
+      "random_first_m_at_95pct": 22,
+      "learnability": "LEARNABLE",
+      "neural": {
+        "n_gauges": 36,
+        "certified_mae": 0.3868501925338814,
+        "blind_identity_mae": 0.5002666281700926,
+        "mean_difference": 0.11341643563621114,
+        "bootstrap_ci95": [
+          0.08653529469412975,
+          0.13954613430192858
+        ],
+        "threshold": 0.02,
+        "material": true,
+        "other_methods": {
+          "CERTIFIED": 0.3868501925338814,
+          "BLIND_IDENTITY": 0.5002666281700926,
+          "GREEDY_0": 0.5002666281700926,
+          "GREEDY_2": 0.3868501925338814,
+          "WRONG_RANDOM": 0.5207747994504018
+        }
+      },
+      "distortion_controlled": {
+        "learnable_pair": true,
+        "bands": {
+          "LOW": {
+            "class": "[0, 2, 1]",
+            "d1": 0.07407407407407407,
+            "student_mae": 0.40934935806729233
+          },
+          "MEDIAN": {
+            "class": "[1, 0, 2]",
+            "d1": 0.5185185185185185,
+            "student_mae": 0.48584517538026945
+          },
+          "HIGH": {
+            "class": "[2, 0, 1]",
+            "d1": 0.5185185185185185,
+            "student_mae": 0.5609588318027037
+          }
+        },
+        "theta_student_mae": 0.3868501925338815,
+        "identical_d1_groups": {
+          "14/27": {
+            "n_classes": 3,
+            "student_mae": [
+              0.48584517538026945,
+              0.5522286822730791,
+              0.5609588318027037
+            ],
+            "spread": 0.07511365642243423
+          }
+        },
+        "max_spread_at_identical_d1": 0.07511365642243423,
+        "d1_band_ordering_holds": true
+      }
+    },
+    "SU(3)_4 <-> SU(4)_3": {
+      "Q": 5,
+      "alignment_classes": 60,
+      "m_star": 3,
+      "atlas_95pct_scale": 17,
+      "gauges": 200,
+      "gauge_mode": "deterministic_random_sample",
+      "gauge_universe": 14400,
+      "certified_pseudo_mae": 0.0,
+      "blind_identity_pseudo_mae": 0.47104,
+      "wrong_random_pseudo_mae": 0.4821600000000001,
+      "greedy_identified_at_m_star": 1.0,
+      "random_first_m_at_95pct": 16,
+      "learnability": "LEARNABLE",
+      "neural": {
+        "n_gauges": 40,
+        "certified_mae": 0.38352978250884184,
+        "blind_identity_mae": 0.4837753644897404,
+        "mean_difference": 0.10024558198089846,
+        "bootstrap_ci95": [
+          0.07869126500701255,
+          0.12298813838911331
+        ],
+        "threshold": 0.02,
+        "material": true,
+        "other_methods": {
+          "CERTIFIED": 0.38352978250884184,
+          "BLIND_IDENTITY": 0.4837753644897404,
+          "GREEDY_0": 0.4837753644897404,
+          "GREEDY_3": 0.38352978250884184,
+          "WRONG_RANDOM": 0.4948071586426656
+        }
+      },
+      "distortion_controlled": {
+        "learnable_pair": true,
+        "bands": {
+          "LOW": {
+            "class": "[0, 1, 2, 3, 4]",
+            "d1": 0.208,
+            "student_mae": 0.3883327017562675
+          },
+          "MEDIAN": {
+            "class": "[4, 1, 2, 0, 3]",
+            "d1": 0.544,
+            "student_mae": 0.5746690747740226
+          },
+          "HIGH": {
+            "class": "[2, 1, 0, 4, 3]",
+            "d1": 0.608,
+            "student_mae": 0.5080608922172105
+          }
+        },
+        "theta_student_mae": 0.38352978250884184,
+        "identical_d1_groups": {
+          "26/125": {
+            "n_classes": 2,
+            "student_mae": [
+              0.3883327017562675,
+              0.38845538574645155
+            ],
+            "spread": 0.00012268399018405818
+          },
+          "8/25": {
+            "n_classes": 6,
+            "student_mae": [
+              0.42253039636961587,
+              0.42299527984946117,
+              0.4145387690765315,
+              0.40672675809329323,
+              0.41472330972932453,
+              0.4071388221134935
+            ],
+            "spread": 0.016268521756167942
+          },
+          "46/125": {
+            "n_classes": 2,
+            "student_mae": [
+              0.4324077403355413,
+              0.4326280417758032
+            ],
+            "spread": 0.00022030144026191634
+          },
+          "54/125": {
+            "n_classes": 2,
+            "student_mae": [
+              0.43995559444944454,
+              0.44056459126261205
+            ],
+            "spread": 0.0006089968131675061
+          },
+          "56/125": {
+            "n_classes": 2,
+            "student_mae": [
+              0.4495832372681946,
+              0.45043870229819954
+            ],
+            "spread": 0.0008554650300049427
+          },
+          "58/125": {
+            "n_classes": 4,
+            "student_mae": [
+              0.4733457967147253,
+              0.4730992454892794,
+              0.47742565207356974,
+              0.4780364737641737
+            ],
+            "spread": 0.00493722827489429
+          },
+          "64/125": {
+            "n_classes": 2,
+            "student_mae": [
+              0.6126207327439646,
+              0.6128923438946459
+            ],
+            "spread": 0.0002716111506813057
+          },
+          "66/125": {
+            "n_classes": 4,
+            "student_mae": [
+              0.47960365729524507,
+              0.47234857619117393,
+              0.48046052458642163,
+              0.47342760918653265
+            ],
+            "spread": 0.008111948395247703
+          },
+          "68/125": {
+            "n_classes": 10,
+            "student_mae": [
+              0.5869540986317152,
+              0.5874210265661939,
+              0.5746690747740226,
+              0.574928478731804,
+              0.454122255151018,
+              0.5411256071483528,
+              0.45472966804460035,
+              0.5408758593891976,
+              0.52505629996806,
+              0.5256701315480565
+            ],
+            "spread": 0.13329877141517588
+          },
+          "14/25": {
+            "n_classes": 10,
+            "student_mae": [
+              0.4882022148720015,
+              0.5215933684608242,
+              0.48928434722887326,
+              0.5218185892137279,
+              0.5256850154210626,
+              0.5267626238016998,
+              0.5593512268480272,
+              0.5595748175391162,
+              0.550550510173565,
+              0.5514074531499986
+            ],
+            "spread": 0.0713726026671147
+          },
+          "72/125": {
+            "n_classes": 6,
+            "student_mae": [
+              0.5491987295071452,
+              0.5496641150677006,
+              0.5494714248802532,
+              0.5499447016684031,
+              0.5409128018467775,
+              0.5415295955095639
+            ],
+            "spread": 0.009031899821625666
+          },
+          "74/125": {
+            "n_classes": 2,
+            "student_mae": [
+              0.568721911892321,
+              0.5485678452393328
+            ],
+            "spread": 0.020154066652988245
+          },
+          "76/125": {
+            "n_classes": 4,
+            "student_mae": [
+              0.49585992637012477,
+              0.4963315235056228,
+              0.5074486923634035,
+              0.5080608922172105
+            ],
+            "spread": 0.012200965847085743
+          }
+        },
+        "max_spread_at_identical_d1": 0.13329877141517588,
+        "d1_band_ordering_holds": false
+      }
+    }
+  },
+  "hypotheses": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS"
+  },
+  "controls": {
+    "1_transformed_theta_intertwines_every_relabelled_tensor": {
+      "SU(2)_3 <-> SU(3)_2": true,
+      "SU(2)_4 <-> SU(4)_2": true,
+      "SU(2)_5 <-> SU(5)_2": true,
+      "SU(3)_4 <-> SU(4)_3": true
+    },
+    "2_transformed_theta_equals_sigmaR_theta_sigmaL_inverse": {
+      "SU(2)_3 <-> SU(3)_2": true,
+      "SU(2)_4 <-> SU(4)_2": true,
+      "SU(2)_5 <-> SU(5)_2": true,
+      "SU(3)_4 <-> SU(4)_3": true
+    },
+    "3_atlas_invariants_unchanged_under_every_gauge": {
+      "SU(2)_3 <-> SU(3)_2": true,
+      "SU(2)_4 <-> SU(4)_2": true,
+      "SU(2)_5 <-> SU(5)_2": true,
+      "SU(3)_4 <-> SU(4)_3": true
+    },
+    "4_blind_identity_not_secretly_theta": {
+      "SU(2)_3 <-> SU(3)_2": {
+        "coincidence_rate": 0.5,
+        "expected_if_uniform": 0.5,
+        "pass": true
+      },
+      "SU(2)_4 <-> SU(4)_2": {
+        "coincidence_rate": 0.16666666666666666,
+        "expected_if_uniform": 0.16666666666666666,
+        "pass": true
+      },
+      "SU(2)_5 <-> SU(5)_2": {
+        "coincidence_rate": 0.16666666666666666,
+        "expected_if_uniform": 0.16666666666666666,
+        "pass": true
+      },
+      "SU(3)_4 <-> SU(4)_3": {
+        "coincidence_rate": 0.02,
+        "expected_if_uniform": 0.016666666666666666,
+        "pass": true
+      }
+    },
+    "5_wrong_random_excludes_theta_class": {
+      "SU(2)_3 <-> SU(3)_2": true,
+      "SU(2)_4 <-> SU(4)_2": true,
+      "SU(2)_5 <-> SU(5)_2": true,
+      "SU(3)_4 <-> SU(4)_3": true
+    },
+    "6_calibration_never_reads_target_evaluation_labels": {
+      "oracle_reads_within_budget": {
+        "SU(2)_3 <-> SU(3)_2": true,
+        "SU(2)_4 <-> SU(4)_2": true,
+        "SU(2)_5 <-> SU(5)_2": true,
+        "SU(3)_4 <-> SU(4)_3": true
+      },
+      "zero_read_methods": [
+        "BLIND_IDENTITY",
+        "CERTIFIED",
+        "GREEDY_0",
+        "RANDOM_0",
+        "WRONG_RANDOM"
+      ],
+      "certified_reads_zero": true,
+      "selection_rule": "lexicographically smallest surviving class; no error is consulted"
+    },
+    "7_survivor_counts_reproduce_the_atlas_after_relabelling": {
+      "SU(2)_3 <-> SU(3)_2": true,
+      "SU(2)_4 <-> SU(4)_2": true,
+      "SU(2)_5 <-> SU(5)_2": true,
+      "SU(3)_4 <-> SU(4)_3": true
+    },
+    "8_exact_transport_agrees_with_tensor_distortion": true,
+    "9_learnability_gate_is_pair_specific": {
+      "verdicts": {
+        "SU(2)_3 <-> SU(3)_2": "PAIR_NOT_LEARNABLE",
+        "SU(2)_4 <-> SU(4)_2": "PAIR_NOT_LEARNABLE",
+        "SU(2)_5 <-> SU(5)_2": "LEARNABLE",
+        "SU(3)_4 <-> SU(4)_3": "LEARNABLE"
+      },
+      "pass": true
+    },
+    "10_skipped_neural_pairs_present_in_exact_results": {
+      "exact_pairs": [
+        "SU(2)_3 <-> SU(3)_2",
+        "SU(2)_4 <-> SU(4)_2",
+        "SU(2)_5 <-> SU(5)_2",
+        "SU(3)_4 <-> SU(4)_3"
+      ],
+      "neural_pairs": [
+        "SU(2)_5 <-> SU(5)_2",
+        "SU(3)_4 <-> SU(4)_3"
+      ],
+      "pass": true
+    },
+    "11_neural_gauge_lookup_verified_explicitly": {
+      "note": "beyond the ten required: the cached original-class lookup used for gauge-averaged neural transfer is re-derived by running the whole pipeline in relabelled coordinates",
+      "SU(2)_5 <-> SU(5)_2": true,
+      "SU(3)_4 <-> SU(4)_3": true,
+      "pass": true
+    },
+    "all_controls_pass": true
+  },
+  "no_duality_claimed": true,
+  "identity_not_used_as_privileged_baseline": true,
+  "progress_log": [
+    "  SU(2)_3 <-> SU(3)_2: 4 gauges (full_enumeration, universe 4); source 0.3760 vs const 0.3750 -> PAIR_NOT_LEARNABLE",
+    "    covariance failures 0; invariance failures 0; blind-identity TV from uniform 0.0000",
+    "  SU(2)_4 <-> SU(4)_2: 36 gauges (full_enumeration, universe 36); source 0.5921 vs const 0.5185 -> PAIR_NOT_LEARNABLE",
+    "    covariance failures 0; invariance failures 0; blind-identity TV from uniform 0.0000",
+    "  SU(2)_5 <-> SU(5)_2: 36 gauges (full_enumeration, universe 36); source 0.3870 vs const 0.4815 -> LEARNABLE",
+    "    covariance failures 0; invariance failures 0; blind-identity TV from uniform 0.0000",
+    "  SU(3)_4 <-> SU(4)_3: 200 gauges (deterministic_random_sample, universe 14400); source 0.3821 vs const 0.4320 -> LEARNABLE",
+    "    covariance failures 0; invariance failures 0; blind-identity TV from uniform 0.2317"
+  ]
+}

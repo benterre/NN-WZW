@@ -1,0 +1,183 @@
+LEARNING FROM DUALITY: CONTROLLED CHARGED PREPARATIONS
+4 November 2026
+
+WHAT THIS EXTENSION ACHIEVES
+
+The capstone now combines actual charged neural observables, compatible physical
+grade refinement, controlled width/regulator limits, and two distinct learning
+tests. The new work preserves the earlier releases. It does not infer an exact
+finite-cutoff WZW theory or remove the explicit affine Ward/sewing input.
+
+1. Physical precision and transfer without refitting
+
+Complete charge-two CAR excitation windows contain 5,379 states at grade three
+and 21,777 at grade four. Independent affine Grams, physical null vectors,
+Riesz sewing and KZ Frobenius coefficients were checked before neural mode
+substitution. Maximum sewing/KZ coefficient discrepancy is 2.3e-15. Lower-grade
+polynomials from the independent grade-four construction match grade three to
+2.8e-17. This is physical state refinement, not separately fitted KZ targets.
+
+Every finite-width expectation retains all repeated-frequency collision terms.
+Through grades 2/3/4 there are 8/17/35 distinct determinant monomials, of maximum
+degrees 6/8/10. Angular selection is exact; radial Bessel integrals use refined
+quadrature. Refinement agreement is numerical validation, not interval arithmetic.
+
+At epsilon=.001, L=2,097,152, alpha=.5, p_-=epsilon^2,
+p_+=(log32-3logepsilon)/epsilon, outerR=1, innerS=.5:
+
+                        SU(2)_3 RRMS     SU(3)_2 RRMS
+grade 2 actual/KZ        0.5456%          0.8077%
+grade 3 actual/KZ        0.2174%          0.3186%
+grade 4 actual/KZ        0.1176%          0.1526%
+
+Grade-four maximum sampled-node errors are 0.2344% and 0.3360%. Each grade uses
+its own fixed physical CAR normalizer, never an empirical or KZ-fitted inverse.
+The domain is the prior 34-node grid in [.1,.4]. These are full ensemble means,
+not guarantees for a single network bank or suprema over the continuous interval.
+All 27 grade-two and 20 grade-three ladder cases, including failures, remain.
+
+Ten existing source networks, fitted at the OLD grade/regulator/width, were then
+tested without refitting. The test crosses 201 controls with ALL 29 strictly
+unseen geometry nodes (5,829 output vectors per family), rather than cycling
+one geometry per control. All 200 family/regime cells remain in the release.
+The primary target cell was chosen by public physical basis diagnostics before
+prepared-target scoring; those basis outcomes were known and disclosed.
+
+Mean error                    SU(2)->SU(3)        SU(3)->SU(2)
+grade3 native target          0.3223%              0.3459%
+grade3 full KZ                0.4664%              0.4003%
+grade4 full KZ, supplement    0.3627%              0.3670%
+
+All ten primary native AND KZ family RRMS values are below 1%. This is not a
+uniform prediction bound: the worst single native output-vector relative error
+is 4.1389%. No extra fitting or unknown target-preparation observations were
+used. Original cost is 48 real fitting + 16 validation source observations per
+family. Public source and target basis operators are separate computation costs.
+Exact source Fourier least-squares remains essentially perfect; the previous
+target-trained comparator is also competitive. No neural or total-cost advantage
+is claimed. The grade-four check is explicitly supplementary to frozen grade three.
+
+2. A genuinely pure charged preparation family
+
+The previous invariant contraction generally has bra/ket tensor rank four or
+nine. The new alternative uses ONE fixed, unit-norm coherent charged ket and
+TWO linearly independent coherent charged bras. Their linear combination with
+unknown ell(s) is itself one charged bra polynomial. Target preparations use
+one fixed bra and two incoming charged kets. All are actual finite polynomials
+of the original neural angular fields, with net charges +/-2. Variable probes
+are generally unnormalized; the tested quantities are Berezin matrix elements,
+not probabilities of unit-normalized quantum preparations.
+
+Per channel and grade, a fixed nonzero physical Riesz vector is normalized in
+the reference CAR form. Multiplying it by the physical Ward/sewing coefficient
+constructs the dual bra component. Coherent sums across grades and channels
+give the desired CAR matrix elements; arbitrary unknown two-component weights
+therefore constitute a realizable preparation family. This encodes known
+physical Ward data in the readout. It does not learn those couplings or assert
+that a pure local primary field has been recovered automatically.
+
+Actual elementary inner fields are evaluated at S(x)=x, with weight-1/2
+dilation factors. The charge-two grade-n free energy is n+1; a known channel
+spectator/external factor leaves the stated channel exponent. The Bessel pairing
+itself changes with x. Hence this is actual radial field evaluation, rather
+than reweighting coefficients measured on fixed circles. Finite fields are not
+asserted to transform exactly as conformal primaries.
+
+Cross-grade coherence is present in conditional frequency-bank outputs. It
+vanishes in the original isotropic ensemble mean. A seven-global-rotation
+Rao-Blackwell estimator implements the grade-three projection per bank; each
+summand remains a pure charged matrix element. Both the raw conditional and
+symmetry-averaged bank outputs are retained, distinctly named. The primary
+full-frequency means are computed with all collision partitions, not by
+averaging the four supplementary banks or Gaussianizing the mean kernel.
+
+The mean two-geometry maps have rank two, with condition numbers 5.89--6.02.
+Actual fixed pure-state polynomials and direct compound-determinant checks
+are included. Their grade-three native/full-KZ physical errors are about 2%
+at the separate epsilon=.02,L=524288 law. Supplementary three-node convergence
+tests retain the finite-regulator floor and the failure of monotonic absolute
+KZ error in width; they are not continuous-domain or primary learning gates.
+
+3. Fresh nonlinear learning and explicit noise
+
+Five fresh preparation maps per direction are generated by unknown 12-unit tanh
+teachers. They are outside the prior public linear Fourier family. The learners
+retain the same 1-32tanh-32tanh-2 architecture, Adam.01, 2,000 steps and source-only
+validation every25 steps. Two scalar source geometries per control give 48 real
+fit + 16 real validation observations; zero unknown target observations enter
+source fitting or selection. All test controls cross all 30 interior geometries.
+
+An optional independent Gaussian instrument noise has sd=1% of the public
+operator RMS. This is an explicit observation model, NOT frequency-bank
+Monte Carlo error or a consequence of the Berezin functional.
+
+Mean native target RRMS       forward              reverse
+no added noise               1.3450%               2.4899%
+1% instrument noise           2.6506%               3.4629%
+
+All 20 prescribed aggregate 10% gates pass; worst family 7.3119%. There are 40
+new selected neural states (20 source,20 equal-count target comparators).
+Source kernel ridge is much stronger without noise (0.0291%/0.0344%). At 1%
+noise its means are 3.0191%/3.7708%; five families do not establish population
+superiority. Direct target-trained networks are stronger in this study, using
+64 target observations instead of 64 source observations. All baselines remain.
+There is no claim of a total acquisition saving, model advantage or speedup.
+
+4. Controlled limits and a hard finite-cutoff boundary
+
+For each fixed mode set and finite grade, the original-law one-feature Bessel
+moments have r-factor bounds C_r Z^(r-1), including conjugate products. Exact
+collision sums therefore converge when Z/L tends to zero and the first moments
+approach CAR. On the original exponential regulator path this gives the
+SUFFICIENT condition L epsilon^(2alpha)->infinity for 0<alpha<1. The same
+argument controls finite-family frequency variance. Constants depend on grade,
+modes and radii: no uniform-in-grade exchange of limits or typical-bank guarantee
+is being smuggled into ensemble-mean accuracy.
+
+Specified compatible affine-primary Ward/intertwiner data identify physical
+sewing with the KZ Frobenius coefficients. This is additional input beyond CAR.
+For the two systems, R0 has spectral gap2/5 and the residue norms give coefficient
+majorants beta=2/3,8/9. The explicit negative-binomial/geometric tail, together
+with the reference-normalization perturbation, yields locally uniform controlled
+angular approximation sequences on compact subsets of 0<|x|<1. One may choose
+grade first, then regulator and width to meet a tolerance. No all-grade finite-L
+identity, unqualified joint limit, or canonical bare-point probe follows.
+
+There is a rigorous obstruction for fixed finite bare-point polynomials and
+finitely many point derivatives at compact frequency support, with coefficients
+independent of the moving point. Their parameter expectations are bounded real
+analytic functions on the whole plane. Holomorphy on any open region would
+extend globally, and Liouville would force a constant. Nonconstant exact chiral
+blocks cannot occur in this class at finite cutoff. Coordinate-dependent
+singular factors, angular/contour readouts and regulator limits are outside
+these hypotheses. General nonholomorphic spectator extraction is not excluded.
+
+5. The shared-bank pairing and reproducibility
+
+The previously unevaluated E[f A_L^T P B_L] has now been computed through degree12
+at the original regulator, with the SAME bank on both sides. At L131072 its
+RRMS defect is 5.2486%, versus 5.3731% for the product of means. Single-bank
+joint-response RMS fluctuation atx0 is 3.6325% of the mean norm. These three
+quantities are different and remain so in all reporting. Low-width defects are
+enormous and retained. They do not invalidate accurate prediction of a defined
+native observable; they do prevent calling that observable an exact block.
+
+Independent multivariate generating-function and distinguished-slot recursions
+agree through all degree12 pairing/covariance exponents. Direct 50,000-pool
+frequency Monte Carlo checks agree within0.69estimated standard errors. An
+initial MC VERIFIER omitted the elementary S^(1-k) radial factor. This was
+caught, corrected, and its superseded diagnostic retained. Production moments,
+physical coefficients and frozen learning inputs were unchanged.
+
+Independent NumPy replays verify all ten prior source states, all200 no-refit
+scores, all40 fresh pure-learning states, source validation selection and the
+kernel-ridge baseline. Portable actual grade-three Fock regeneration also
+passes with historical paths blocked; its harmless channel phase ambiguity is
+compared through invariant polynomials, not falsely identical raw state bytes.
+
+The new manuscript candidate integrates the construction, controlled precision,
+both learning tests, and a technical appendix with the limit proof/tail/no-go.
+Abstract, affected Section3 boundaries, discussion and appendix interface are
+updated. Both patches reproduce the candidate byte-for-byte. Section5 plus the
+technical appendix pass LaTeX syntax without overfull boxes. The original missing
+graphics/bibliography assets still prevent claiming a full manuscript build.

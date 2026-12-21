@@ -1,0 +1,229 @@
+{
+  "status": "PASS exactcombinatorial extraction, notpolynomialfit",
+  "variables": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "records": [
+    {
+      "side": "su2_3",
+      "channel": "j=0",
+      "grade": 0,
+      "monomials": 1,
+      "total_degrees": [
+        2
+      ],
+      "angular_balanced_monomials": 1
+    },
+    {
+      "side": "su2_3",
+      "channel": "j=0",
+      "grade": 1,
+      "monomials": 2,
+      "total_degrees": [
+        2,
+        4
+      ],
+      "angular_balanced_monomials": 2
+    },
+    {
+      "side": "su2_3",
+      "channel": "j=0",
+      "grade": 2,
+      "monomials": 5,
+      "total_degrees": [
+        2,
+        4,
+        6
+      ],
+      "angular_balanced_monomials": 5
+    },
+    {
+      "side": "su2_3",
+      "channel": "j=1",
+      "grade": 0,
+      "monomials": 1,
+      "total_degrees": [
+        2
+      ],
+      "angular_balanced_monomials": 1
+    },
+    {
+      "side": "su2_3",
+      "channel": "j=1",
+      "grade": 1,
+      "monomials": 2,
+      "total_degrees": [
+        2,
+        4
+      ],
+      "angular_balanced_monomials": 2
+    },
+    {
+      "side": "su2_3",
+      "channel": "j=1",
+      "grade": 2,
+      "monomials": 5,
+      "total_degrees": [
+        2,
+        4,
+        6
+      ],
+      "angular_balanced_monomials": 5
+    },
+    {
+      "side": "su3_2",
+      "channel": "3bar",
+      "grade": 0,
+      "monomials": 1,
+      "total_degrees": [
+        2
+      ],
+      "angular_balanced_monomials": 1
+    },
+    {
+      "side": "su3_2",
+      "channel": "3bar",
+      "grade": 1,
+      "monomials": 2,
+      "total_degrees": [
+        2,
+        4
+      ],
+      "angular_balanced_monomials": 2
+    },
+    {
+      "side": "su3_2",
+      "channel": "3bar",
+      "grade": 2,
+      "monomials": 5,
+      "total_degrees": [
+        2,
+        4,
+        6
+      ],
+      "angular_balanced_monomials": 5
+    },
+    {
+      "side": "su3_2",
+      "channel": "6",
+      "grade": 0,
+      "monomials": 1,
+      "total_degrees": [
+        2
+      ],
+      "angular_balanced_monomials": 1
+    },
+    {
+      "side": "su3_2",
+      "channel": "6",
+      "grade": 1,
+      "monomials": 2,
+      "total_degrees": [
+        2,
+        4
+      ],
+      "angular_balanced_monomials": 2
+    },
+    {
+      "side": "su3_2",
+      "channel": "6",
+      "grade": 2,
+      "monomials": 5,
+      "total_degrees": [
+        2,
+        4,
+        6
+      ],
+      "angular_balanced_monomials": 5
+    }
+  ],
+  "verification": {
+    "su2_3": {
+      "channel_order": [
+        "j=0",
+        "j=1"
+      ],
+      "checks": [
+        {
+          "trial": 0,
+          "max_absolute": 9.155133597044475e-16,
+          "scale": 3.155091015367369
+        },
+        {
+          "trial": 1,
+          "max_absolute": 8.95090418262362e-16,
+          "scale": 3.0972730460279125
+        },
+        {
+          "trial": 2,
+          "max_absolute": 1.047382306668854e-15,
+          "scale": 5.834875530885778
+        },
+        {
+          "trial": 3,
+          "max_absolute": 2.220446049250313e-15,
+          "scale": 8.053690382038361
+        },
+        {
+          "trial": 4,
+          "max_absolute": 4.577566798522237e-16,
+          "scale": 2.118519599507904
+        }
+      ]
+    },
+    "su3_2": {
+      "channel_order": [
+        "3bar",
+        "6"
+      ],
+      "checks": [
+        {
+          "trial": 0,
+          "max_absolute": 1.487709209519727e-15,
+          "scale": 5.72399386480139
+        },
+        {
+          "trial": 1,
+          "max_absolute": 3.179194921382489e-15,
+          "scale": 9.841052936388667
+        },
+        {
+          "trial": 2,
+          "max_absolute": 2.2259280555512065e-16,
+          "scale": 1.305236406552502
+        },
+        {
+          "trial": 3,
+          "max_absolute": 9.09180472805593e-16,
+          "scale": 4.750817775990533
+        },
+        {
+          "trial": 4,
+          "max_absolute": 1.6011864169946886e-15,
+          "scale": 7.697366745200764
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 0.35103170794900507,
+  "readout_source_sha256": "a95094f6557f96caec0d8fd798efa3e447efaa15885f97a7633b2b4a931b85b0"
+}

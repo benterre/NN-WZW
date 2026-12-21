@@ -1,0 +1,34 @@
+{
+  "campaign_id": "level_rank_gauge_transfer_v1",
+  "base_commit": "1eb521e",
+  "atlas_campaign": "campaigns/level_rank_alignment_atlas_v1",
+  "gauge_group": "S_Q x S_Q acting independently on the two semantic sectors",
+  "gauge_seed": 20260809,
+  "full_enumeration_limit": 1296,
+  "trials_when_sampled": 200,
+  "neural_gauge_trials": 40,
+  "effect_threshold_mae": 0.02,
+  "ridge_settings": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fractions": [
+      40,
+      60,
+      80,
+      100
+    ],
+    "features": "full_local",
+    "no_mlp": true,
+    "row_order": "by primary index, so gauges do not reshuffle splits"
+  },
+  "random_calibration": {
+    "min_pooled_draws_per_budget": 2000,
+    "min_repeats_per_gauge": 25
+  },
+  "identity_is_not_a_privileged_baseline": true
+}

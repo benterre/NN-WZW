@@ -1,0 +1,30 @@
+{
+  "status": "PASS actual D3 Fock/Riesz rebuild with Jupyter and prior capstone reads forbidden by Python audit hook",
+  "rows": [
+    {
+      "side": "su2_3",
+      "common_primary_phase_by_channel": {
+        "0": 1,
+        "1": 1
+      },
+      "max_charged_vector_difference_after_common_primary_phase": 0,
+      "max_CAR_readout_difference": 0
+    },
+    {
+      "side": "su3_2",
+      "common_primary_phase_by_channel": {
+        "0": 1,
+        "1": -1
+      },
+      "max_charged_vector_difference_after_common_primary_phase": 6.38378239159465e-16,
+      "max_CAR_readout_difference": 1.3322676295501878e-15
+    }
+  ],
+  "neural_readout_polynomial_max_difference": 8.881784197001252e-16,
+  "tolerance": 1e-12,
+  "existing_builder_preserved": true,
+  "original_output_bytes_preserved": true,
+  "portable_entry": "build_physical_portable.py 3 --output <new_directory>",
+  "source_dependencies": "unchanged local copies of original setup scripts and preserved finite_neural/inputs/vendor/nnwzw; local paths configuration only",
+  "gauge_note": "Numerical intertwiner/SVD setup can flip an entire primary multiplet. One common phase applies to both bra and ket and all grades within each channel. Physical CAR and actual finite-neural readout polynomials are invariant."
+}

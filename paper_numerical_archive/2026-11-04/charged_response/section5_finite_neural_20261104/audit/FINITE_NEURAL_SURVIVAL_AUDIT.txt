@@ -1,0 +1,206 @@
+FINITE-NEURAL PREPARATION AND LEARNING-SURVIVAL AUDIT
+4 November 2026
+
+1. THE DISTINCTION THAT GOVERNS THE CLAIM
+
+There are three different questions:
+
+A. Can actual finite-Fourier/Berezin charged polynomials realize at least two
+   independent observable preparation directions? Yes: the explicit subgroup-
+   invariant charge-six family under construction, and independently the angular
+   charge-two seed probes below, give such a route.
+
+B. Can a learned source preparation predict paired column-channel finite-neural
+   readouts through the common-parent row/column channel correspondence? This
+   has an exact algebraic finite-L forward relation if derived from the same
+   projectors and independently checked readout definitions. It is a meaningful
+   survival test for an unknown preparation function when actual native source
+   observations are needed, all source resources are charged, and held-out
+   frequency/preparation realizations are used.
+
+C. Does every realized finite-neural preparation give the same two-dimensional
+   homogeneous KZ covector used in the prior capstone? This is a separate gate.
+   Full rank of a finite amplitude map alone does not establish it. An invertible
+   two-by-two calibration at x0 cannot establish the whole x-dependent statement.
+
+Only A+B should be claimed unless C is independently established. Exact native
+channel transport is a statement about the common parent and its row/column
+representation branching; it is not an exact affine/KZ duality of finite-width
+field theories. The manuscript already derives finite-width current/ward defects.
+
+2. WHY A RICH CHARGE-SIX BACKGROUND NEEDS A WARD TEST
+
+The constructor B_mu(h,g) uses the two physical subgroup projectors on Lambda²E
+and the epsilon/Hodge map for the other four channels. At h=g both probes collapse
+to the full SU6 singlet, consistent with the rank-one obstruction. For separated
+h,g the probes respect SU2xSU3 global symmetry but generally are nonlocal/excited
+backgrounds. They need not be affine-primary or an affine vacuum. Four external
+insertions can then acquire additional spectator-point functions and extra Ward
+terms. Neither global invariance nor rank-two response identifies individual WZW
+blocks.
+
+The independent identification implementation has an actual row/column transpose
+map: source E2x3 becomes target E3x2, the symmetric-row/antisymmetric-column sector
+is paired with its transpose, and the Hodge orientation contributes a fixed sign.
+It reports beta_target=-swap(beta_source), with independent source/target
+determinant contraction. This is the right level of algebraic evidence for B;
+compare the entire tensor/readout, not an arbitrarily relabelled scalar.
+
+3. AN INDEPENDENT ACTUAL ANGULAR-PROBE AUDIT
+
+angular_seed_audit.py implements the manuscript's original angular Bessel
+readout directly, with alpha=.5, original radial rescaling R^n, and no conditional
+whitening or inverse empirical covariance. At outer R=1.4 and inner S=.6, the
+actual empirical pairing of modes r=+1/2 and r=-1/2 is
+
+  kappa_L = (2 Z R / L) sum_j J1(2 p_j R) J0(2 p_j S).
+
+This is evaluated independently from the complex even/odd Fourier coefficients.
+The two agree within 2.38e-16 in the tested widths. For charge-two ket ordering
+tildepsi_I tildepsi_J and the reversed dual bra ordering psi_J psi_I, the direct
+four-Grassmann Pfaffian is kappa_L² times the identity on Lambda²E.
+
+The exact row-swap projectors have ranks9 and6. Projecting one fixed channel seed
+into both sectors and normalizing only its fixed channel tensors gives an
+orthonormal two-probe family. Its empirical two-by-two response is kappa_L² I.
+It has rank2 at every tested L=1,2,8,32,128,512 for the declared independent pools.
+This is an actual finite-neural charge-balanced probe, not imposed finite CAR.
+It is a seed/two-point (or charged incoming-pair) coupling measurement, not a
+complete four-point block.
+
+For this observable the exact frequency average is
+  E[kappa_L²] = mu² + Var(single-feature contribution)/L.
+
+Replacing it by mu² would incorrectly Gaussianize the full finite-width
+ensemble. At the declared regulator the collision term is .144189 atL8,
+.0360473 atL32, .00901183 atL128, and .00225296 atL512. Two thousand independent
+frequency pools per width agree with these means within their simulation
+standard errors. The effect is structural, not fitted to observed target labels.
+
+Separate elementary regulator checks give mean cross-radius pairings .820708,
+.929985 and .978439 on progressively relaxed annuli. These check only the
+elementary regulator path; they do not prove an all-grade composite limit or
+allow width/regulator limits to be interchanged.
+
+All exact formulas, actual arrays and random identities are in
+ANGULAR_SEED_AUDIT.json. The audit uses original neural features, not a Hardy
+kernel substituted for them.
+
+4. THE FIXED-GRADE ROUTE IS THE CLEANEST BRIDGE TO THE PRIOR CAPSTONE
+
+Explicit physical Fock seed/descendant polynomials can be reinterpreted as fixed
+polynomial readouts of the actual neural angular modes. Their coefficients may
+come from the reference construction; that does not impose CAR on the finite-L
+variables. Compute their actual finite-L pairings from the empirical cross-radius
+covariance and its determinants/Pfaffians, then average frequencies.
+
+At finite L, a CAR-simplified reference polynomial is an explicitly chosen
+readout. It must not be silently equated with the same word of finite-neural
+current operators: the simplification used continuum algebra. Mixed charged
+polynomials need the declared conditional Wick-order subtractions; the same
+sampled frequencies/regulator must be used throughout each subtraction.
+
+At fixed grade and regulator, a bounded annulus gives law-of-large-numbers
+control of the finite covariance entries and polynomial couplings. Then regulator
+removal must recover the prescribed radially ordered Cauchy mode pairing. The
+original AppendixD supplies fixed-grade concentration bounds; there is no
+uniform-in-grade statement. A grade0/1/2 identity is meaningful but must retain
+that scope.
+
+Two seed sectors give a sufficiently rich incoming preparation space. To call
+the learned coordinates block-space covectors, additionally show that the actual
+outgoing charged probe's fixed-grade three-point couplings are the Ward-propagated
+couplings associated with those seed coefficients, with null decoupling and
+spectator conventions matched. Otherwise report native charged-mode preparation
+learning and keep the KZ identification gap open.
+
+5. RECOMMENDED LEARNING-SURVIVAL CONTRACT
+
+Primary task:
+- The preparation is an actual polynomial probe B_beta(s), where beta(s) is an
+  unknown two-component function in a declared physically realized probe basis.
+- Generate source observations by conditional Berezin contraction of the actual
+  Fourier outputs followed by the declared frequency averaging. Do not generate
+  the source labels from KZ or from the fitted preparation coefficients alone.
+- Generate target truth with an independently coded column-channel contractor,
+  not by applying the proposed source-to-target map to source labels.
+- Give every method all public field parameters, projector maps, response
+  operators, and preparation-family prior. Only actual preparation coefficients
+  or source observations remain unknown. A public exact forward design is a
+  legitimate strong baseline, not forbidden information.
+- A neural model may learn beta(s) through native source readouts. Its target
+  output layer must be derived from the independent native channel map. Keep the
+  old KZ output layer only for a separately established limiting/fixed-grade task.
+
+Splits and resources:
+- Freeze disjoint preparation-family seeds, source fitting/validation frequency
+  pools, and final target evaluation pools. Frequency pools reused across probes
+  are shared Monte Carlo randomness, not independent scientific data.
+- Charge all source fit/validation observations, all target observations, and all
+  frequency evaluations. Distinguish one complex component from two real scalar
+  observations. Do not compare a conditional single-network-sample observable
+  with an ensemble-averaged target under the same cost label.
+- Use widths such as8,32,128,512 at a fixed declared annulus first. Report all
+  widths and rank/conditioning failures; never reject frequency pools because
+  the empirical response is small. Regulator changes form a separate experiment.
+- Distinct widths of one shared prefix pool are correlated controls. Do not
+  treat them as independent repetitions. Keep preparation-family units explicit.
+
+Mandatory comparators:
+- Public-feature Gaussian/linear estimator or pointwise response inversion plus
+  a fixed interpolation/kernel model, using identical source observations.
+- Matched source neural model with the correct native bridge.
+- Correct-bridge source plug-in; an independently trained target-only model with
+  equal total acquisition; and target-only access at the same target budget.
+- A norm-preserving incorrect channel bridge with the same input/output scales.
+- An actual local h=g probe, whose rank collapses, as the architectural negative
+  control. Its failure is not evidence against the richer construction.
+- Conditional empirical contractions versus Wick-of-averaged-kernel predictions,
+  so finite-width collision effects are measured rather than removed secretly.
+
+Required gates:
+P0 actual feature/Pfaffian and projector invariance identities.
+P1 two-dimensional native preparation rank with adequate declared conditioning.
+P2 independent native row/column target prediction identity, including all Hodge
+   signs and passive basis transformations.
+P3 source-only learned preparation generalizes to held-out native target pools
+   and preparation controls, with every resource charged.
+P4 higher-grade/Ward/KZ identification, if any KZ-block realization is claimed.
+
+P0--P3 can establish a genuine finite-neural charged-readout transfer result even
+when P4 remains open. They must not be described as closing P4 by terminology.
+Neural superiority, total acquisition savings, affine closure and speedup require
+their own evidence and should not be acceptance requirements for basic survival.
+
+6. INDEPENDENT AUDIT OF THE EXACT CHARGE-SIX ENSEMBLE CALCULATION
+
+The construction agent's ensemble_exact.py was inspected independently after
+this protocol audit was written. It correctly avoids an empirical Monte Carlo
+fit or Wick factorization of the averaged kernel. Six empirical kernel factors
+have203setpartitions. A partition with b blocks has weight(L)_b/L^6 and one
+single-feature joint moment for each block.
+
+For alpha=.5, write a one-feature kernel as
+  g_delta=2Z exp(i phi) sin(2p Re(exp(i phi)delta)).
+For r factors, sine expansion and angular integration give
+  E product g_delta = Z^(r-1) integral exp(-epsilon p)
+      sum_sigma (product sigma) J_r(2p|sum sigma delta|)
+      exp(-i r arg(sum sigma delta)) dp.
+This is exactly the implemented expression. The phase at a zero summed
+displacement is irrelevant because J_r(0)=0 for r>0. For r=1 it reduces to the
+regulated Cauchy/Bessel kernel. The falling-factorial weights are also correct:
+the203partitions are unlabelled, and(L)_b counts distinct-feature assignments.
+
+The fast readout contraction's restriction to diagonal A=C probe terms is
+justified for the frozen external readouts, whose six channel indices are all
+distinct. A nonzero determinant requires the six negative indices to match that
+set, hence A plus complement(C) contains all six exactly once, forcing A=C.
+This argument must not be reused for arbitrary external polarizations without
+checking the full sparse determinant contractor.
+
+The source calculation additionally checks first- and sixth-order moments by
+independent angular/radial quadrature, and checks radial quadrature refinement.
+No mathematical error was found in this exact ensemble formula. It establishes
+genuine finite-width, frequency-averaged charged response data without applying
+KZ or conditionally normalizing the empirical features. Its rank result is an
+observable-controllability result and remains distinct from P4.

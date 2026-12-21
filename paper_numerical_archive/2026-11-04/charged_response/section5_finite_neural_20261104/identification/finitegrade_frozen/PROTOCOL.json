@@ -1,0 +1,34 @@
+{
+  "status": "FROZEN before fresh neural bank outcomes; exploratory development known",
+  "utc": "2026-11-04T14:03:10.670041+00:00",
+  "widths": [
+    32768,
+    131072
+  ],
+  "seeds": [
+    930221,
+    930222,
+    930223,
+    930224
+  ],
+  "epsilon": 0.02,
+  "lower": 0.001,
+  "upper": 400.0,
+  "R": 1.0,
+  "S": 0.5,
+  "grade": 2,
+  "x0": 0.2,
+  "domain": [
+    0.1,
+    0.4
+  ],
+  "evaluation": "30fixednodes .105..395 plus .1,.2,.25,.4",
+  "normalization": "right multiply by inverse exactCAR finitegradeFrobeniusmatrix atx0; no empirical/neural normalization",
+  "preparation": "source outgoing invariantcovector ell; target incoming stateP0^-1ell; each is a fixedlinearcombination of charged Riesz polynomials",
+  "physical_scope": "grade-diagonal angularneural sewing readout, notbarepointfourpointfunction orallgradetheorem",
+  "source_hashes": {
+    "identification/finitegrade_neural_response.py": "1d7b17ed69def098616fec140db9100edb20b897bd77d0ecc0d41295df4fe9b8",
+    "identification/neural_mode_substitution.py": "a95094f6557f96caec0d8fd798efa3e447efaa15885f97a7633b2b4a931b85b0",
+    "construction/finite_probe.py": "ba5ae32edb93c43045010adccdea2c975f11d1cd0ed413b067fd1590ee2756e1"
+  }
+}

@@ -1,0 +1,172 @@
+CAPSTONE DESIGN AUDIT: LEARNING AN UNKNOWN PAIRED PREPARATION
+4 November 2026. Exploratory design, not a preregistered positive claim.
+
+Why the former gate was uninformative
+------------------------------------
+The old E-vs-S comparison asked an exact map to outperform an algorithm that
+already computes that same map by duality. That compares two implementations
+of the treatment. It cannot estimate the benefit of incorporating duality.
+This does not mean one should hide metadata. Instead compare algorithms that
+do and do not encode the physical relation with the same public metadata and
+observed data, while retaining the exact algebraic implementation as a serious
+duality-aware baseline.
+
+Recommended primary task
+------------------------
+Let U_A(x), U_B(x) be the independently certified KZ fundamental transports,
+normalized to identity at x0=1/2. All residues, ranks, labels, and the perfect
+pairing are public. The frozen code certifies
+
+  f(x) U_A(x)^T P U_B(x) = f(x0) P,
+  f(x) = x^(1/6) (1-x)^(1/3).
+
+Define P0=f(x0)P, including a declared normalization of the pairing line.
+Choose an unknown outgoing source probe covector ell in V_A(x0)^*. Prepare the
+target initial vector d=P0^-1 ell, using this perfect pairing. Source scalar
+observations are
+
+  y_s(x,v) = ell^T U_A(x) v + noise;
+
+target scalar observations/predictions are
+
+  y_t(x,w) = w^T U_B(x) P0^-1 ell + noise.
+
+This is an explicitly pairing-defined preparation experiment. It does not say
+that arbitrary independently chosen probes have that relation. Unknown ell is
+state/preparation information not fixed by public KZ metadata. A direct KZ
+solver computes response operators, but cannot supply the unknown preparation.
+This removes the old metadata-determines-everything defect without hiding the
+law or inventing unknown dynamics. It uses the outgoing dual-probe role already
+present in Section 3's bilinear sewing construction.
+
+The finite-state version learns two physical coefficients. A neural family
+version lets ell=ell(s) depend on a preparation control s, learns that function
+from source scalar data at training controls, and evaluates target responses
+at held-out controls and cross ratios. The family's unknown law/parameters must
+be separated from public KZ transport. Do not provide learners the hidden
+generating function. Splitting only x at the same completely identified state
+is a response-operator test, not generalization to new preparation states.
+
+Positive theorem available before numerical training
+----------------------------------------------------
+In the linear Gaussian state task, ell~N(0,Sigma), independent source/target
+noise with covariances R_s,R_t, and design matrices H_s,H_t, the exact posterior
+covariance with and without duality-identified source observations is
+
+  C_t  = (Sigma^-1 + H_t^T R_t^-1 H_t)^-1,
+  C_st = (Sigma^-1 + H_t^T R_t^-1 H_t
+                      + H_s^T R_s^-1 H_s)^-1.
+
+For a fixed held-out target response matrix H_*, the integrated squared Bayes
+prediction risk is tr(H_* C H_*^T)/n_*. Therefore C_st <= C_t in Loewner order,
+and correct source information cannot increase Bayes risk. By Woodbury,
+
+  C_t-C_st = C_t H_s^T (R_s+H_s C_t H_s^T)^-1 H_s C_t.
+
+Risk is strictly reduced exactly when H_* C_t H_s^T is nonzero. This gives an
+observable overlap/conditioning certificate for when duality helps, rather
+than a seed-dependent narrative. It extends to a discretized Gaussian random
+preparation family by stacking ell(s) and using the family covariance matrix.
+For an unknown family kernel, tuning must use development controls only; an
+oracle known-kernel result is a theoretical comparator, not learned discovery.
+
+The gain uses additional source observations. Report source/target counts and
+costs separately and include equal-total-observation comparisons. A reduction
+in marginal target measurements is not automatically a reduction in total data
+or runtime. The exact posterior/GLS implementation is the required strong
+baseline and lower achievable risk reference for the stated Gaussian model.
+No neural-specific claim is justified merely by matching it.
+
+Executed actual-KZ fixture
+-------------------------
+paired_covector.py independently integrates the public reduced connections with
+DOP853, checks the pairing invariant and refinement, and computes exact risk.
+All code/data are separate from the immutable campaign evidence.
+
+Known inputs: full KZ/P; unknown ell~N(0,I); independent scalar noise sigma=.05.
+Four source sensors use v=e0 and x=.16,.28,.62,.78. Both direction design
+matrices have rank2. Target sensors use w=e0 at the fixed prefix nodes
+.2,.4,.6,.8,.12,.32,.68,.88. Test covers both components at79 nodes in(.1,.9).
+
+At one target observation plus four source observations:
+  A->B: target-only risk2.4571640; duality risk0.00399193.
+  B->A: target-only risk2.5349851; duality risk0.00413463.
+These are exact controlled Bayes expectations, not noisy empirical fits.
+Wrong pairing produces risks10.4967 and9.15638 respectively.
+Pairing invariant error5.18e-13; transport refinement difference9.41e-13;
+passive nonorthogonal basis-change predictive-risk difference5.05e-15.
+
+The basis-covariance fixture transforms both prior and sensors: for source
+change R_A and target change R_B,
+  P0'=R_A^T P0 R_B; ell'=R_A^T ell;
+  Sigma'=R_A^T Sigma R_A;
+  d'=R_B^-1 d; v'=R_A^-1 v; w'=R_B^T w.
+An isotropic prior cannot be silently reset after a nonorthogonal basis change.
+
+Development -> confirmation matrix recommendation
+------------------------------------------------
+Development: assess the scalar-probe identifiability/conditioning and choose
+one preparation family architecture and one optimizer schedule using distinct
+control seeds only. The analytic Gaussian fixture itself can be an exact
+finite mathematical proposition and does not require p-values.
+
+Confirmation: both directions; source budgets0,2,4 scalar sensors per training
+control; target budgets0,1,2,4,8; independent noise sigma0,.01,.05; target
+preparation controls disjoint from source training/validation controls; fixed
+cross-ratio training/validation/final blocks. A small primary matrix may use
+sigma=.05 and target budgets0,1,4, reserving the rest for separately named
+robustness. Freeze all controls, noise draws, and random families before new
+scores. Report per-independent-family/noise trial, not correlated x nodes.
+
+Matched comparisons:
+1. Source-trained neural latent preparation ell(s), target readout through exact
+   P0 and U_B (duality-encoded). This is neural learning of a preparation family,
+   not neural derivation of blocks.
+2. Same network and target data, no source-linked physical relation (duality
+   ablation). Giving source raw outputs to an unstructured multitask net is a
+   further strong generic-transfer comparator with equal data and parameters.
+3. Exact-linear/Bayesian or GP posterior using the same known operators and
+   observations. This is duality-aware and may be best; that does not refute
+   benefit of duality, only neural-specific added value.
+4. Target-only KZ-aware state/family inference (same-side physics baseline).
+5. Equal-total-cost target-only data allocation; source-only prior/no-data
+   baseline; wrong/shuffled pairing; shuffled source-to-target preparation IDs.
+6. Noise-free exact-state recovery and high-precision KZ reference as software/
+   physics checks, not free unknown-state predictors.
+
+Primary gates: genuine source observability; unknown preparation not leaked;
+pairing/basis covariance; lower held-out physical response risk versus no-duality
+and target-only baselines at matched marginal target budget; honest total-cost
+comparison; method gap to exact posterior. Neural improvement beyond the exact
+posterior is not the goal. A nontrivial neural family generalization result is
+more capstone-worthy than only a two-parameter state fit, but both have distinct
+and defensible scientific scope.
+
+Position in the paper
+---------------------
+This can establish that duality converts observations of an unknown source
+probe preparation into target response information and predict when/how much
+it helps from an information matrix. It uses the NNFT operator completion and
+its certified charged-block geometry. It does not prove that finite-neural
+charged readouts directly equal individual WZW conformal blocks; that remains
+the separate problem identified in Section 3. Fixed physical response operators
+should remain public. Any speedup versus exact ODE integration needs its own
+honest amortized benchmark and should not be presumed in this tiny2x2 problem.
+
+Primary-source context (not evidence of this project's new result)
+---------------------------------------------------------------
+Christian Pauly, Strange duality revisited, arXiv:1204.1186, proves rank-level
+duality via sewing and conformal-embedding branching. This supports the
+mathematical perfect-pairing setting, not a machine-learning claim:
+https://arxiv.org/abs/1204.1186
+
+Raissi, Perdikaris, Karniadakis, Physics Informed Deep Learning Part I,
+arXiv:1711.10561, introduces supervised neural inference constrained by public
+differential equations. It motivates the KZ-aware baseline:
+https://arxiv.org/abs/1711.10561
+
+Meng and Karniadakis, A composite neural network that learns from multi-fidelity
+data, arXiv:1903.00104, studies learned correlations between fidelities and
+physics constraints. It motivates the generic multitask/source-transfer
+comparator, not an assumption that the present NN must win:
+https://arxiv.org/abs/1903.00104

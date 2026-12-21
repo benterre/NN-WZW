@@ -1,0 +1,138 @@
+\paragraph{Controlled physical accuracy.}
+The reference descendant states were constructed in complete charge-two Fock
+windows of dimensions $5379$ at grade three and $21777$ at grade four. Physical
+Grams, null descent and Riesz sewing were checked before substituting the neural
+modes. The new coefficients agree with independent KZ recursion to
+$2.3\times10^{-15}$; compatible lower-grade coefficients agree across the
+independent grade-three and grade-four constructions. These are actual charged
+polynomials, not coefficients supplied from the KZ target.
+
+Their two-stage expectations retain every shared-frequency collision. A degree
+$r$ monomial has the exact partition weights $(L)_{|\pi|}/L^r$, followed by
+angular selection and refined radial quadrature. The numbers of distinct
+monomials through grades two, three and four are $8$, $17$ and $35$, with maximum
+degrees $6$, $8$ and $10$. Neither a Gaussian contraction at the mean pairing
+nor a measured neural covariance inverse is used.
+
+At $\alpha=1/2$, fix $\epsilon_F=0.001$, $L=2^{21}$,
+$p_-=\epsilon_F^2$, $p_+=(\log32-3\log\epsilon_F)/\epsilon_F$,
+outer radius $1$ and inner radius $1/2$. Each truncation uses its own fixed CAR
+reference normalization at $x_0=0.2$. On the unchanged $34$ sampled points in
+$[0.1,0.4]$, the actual response errors are:
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{RRMS versus full KZ (\%)}
+ & \multicolumn{2}{c}{maximum sampled-node error (\%)}\\
+grade & $SU(2)_3$ & $SU(3)_2$ & $SU(2)_3$ & $SU(3)_2$\\
+\midrule
+two & 0.546 & 0.808 & @@D2MAXA@@ & @@D2MAXB@@\\
+three & 0.217 & 0.319 & 0.529 & 0.775\\
+four & 0.118 & 0.153 & 0.234 & 0.336\\
+\bottomrule
+\end{tabular}
+\end{center}
+All regulator/width ladder cases, including failures, remain in the release.
+These are ensemble-mean and sampled-domain results. Quadrature refinement is
+numerical validation, not an outward-rounded interval proof or a concentration
+bound for one random network. Increasing width at the old fixed regulator
+does not remove its physical bias.
+
+\paragraph{Learning survives refinement without refitting.}
+The ten previously selected source networks were frozen before the new
+prepared-target challenge. Each had used $48$ real source fitting and $16$
+source validation observations at grade two, $\epsilon_F=0.02$, $L=131072$.
+The target challenge crosses all $201$ preparation controls with all $29$
+strictly unseen geometry nodes, rather than cycling one geometry per control.
+All $200$ family/parameter cells are retained. The primary grade-three target
+cell was chosen from public physical basis diagnostics before prepared-target
+scoring; no fit or model selection used these targets.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+mean Cartesian test RRMS (\%) & $SU(2)_3\to SU(3)_2$ & reverse\\
+\midrule
+grade-three native target & 0.322 & 0.346\\
+grade-three full KZ reference & 0.466 & 0.400\\
+grade-four full KZ, supplementary & 0.363 & 0.367\\
+\bottomrule
+\end{tabular}
+\end{center}
+All ten primary family RRMS values are below $1\%$ for both native and KZ
+targets. This is not a uniform prediction bound: the worst single native
+test-vector relative error is $4.14\%$. The exact source estimator remains
+essentially perfect for the original public Fourier preparation family;
+no neural superiority follows. Target basis-response computations and the
+continuum preparation pairing are public, separately charged inputs. Zero
+measurements of unknown target preparations does not mean zero target physics
+computation.
+
+\paragraph{A pure charged preparation family with actual radial evaluation.}
+The invariant-tensor contraction above generally has bra/ket rank four or nine.
+An alternative construction realizes two preparation directions using one fixed
+charged ket and two coherent charged bras; the target has one fixed bra and
+two incoming kets. At each channel and grade choose a nonzero physical Riesz
+vector $k_{\lambda n}$ and its reference unit normalization. If
+$c_{i\lambda n}$ is the corresponding physical sewing coefficient, the bra
+component $c_{i\lambda n}k_{\lambda n}$ has the required CAR matrix element
+against this unit ket. Coherent sums realize $\ell_1B_1+\ell_2B_2$ as a single
+charged bra polynomial. The variable probes are generally unnormalized;
+the tested quantities are their Berezin matrix elements. This encodes the specified Ward data in the probe;
+it does not infer the primary couplings from neural measurements.
+
+Here the elementary inner neural fields are evaluated at the actual radius
+$S(x)=x$, with their weight-$1/2$ dilation factors. A grade-$n$ charge-two
+monomial contributes free energy $n+1$; the known channel spectator/external
+factor leaves $x^{\alpha_\lambda+n}$. Crucially its actual finite-neural
+pairing also depends on $x$ through Bessel features. This is distinct from
+reweighting coefficients measured at one fixed pair of radii.
+Cross-grade terms are retained in the raw conditional observable. Isotropy of
+the original frequency law makes their ensemble means zero; a seven-rotation
+symmetry average implements the grade-three projection per bank. Full ensemble
+expectations use all collision terms, not an average of a few banks.
+
+At grade three, $L=524288$, $\epsilon_F=0.02$, $p\in[0.001,400]$, the pure
+two-geometry preparation maps have rank two and condition numbers about six.
+A separate prospective study uses five fresh nonlinear tanh preparation maps
+per direction, outside the earlier public linear Fourier family. Each source
+learner receives $48+16$ real observations at $x=0.1,0.4$; target testing is
+Cartesian in unseen controls and interior geometries. An optional independent
+Gaussian instrument noise has standard deviation $1\%$ of the public operator
+RMS; it is not an estimate of frequency-sampling noise.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+pure-family mean native RRMS (\%) & $SU(2)_3\to SU(3)_2$ & reverse\\
+\midrule
+no added noise & 1.35 & 2.49\\
+$1\%$ instrument noise & 2.65 & 3.46\\
+\bottomrule
+\end{tabular}
+\end{center}
+All twenty prescribed family/direction/noise gates pass the fixed $10\%$
+aggregate criterion; the worst family is below $7.32\%$. These pure radial probes
+have a separate roughly $2\%$ physical KZ bias at this regulator. Source kernel
+ridge is substantially stronger without noise, and equal-count direct target
+training is stronger in this study. Thus the result is realizable transfer of
+unknown preparation information, with no general advantage in total cost.
+
+\paragraph{The limit and its boundary.}
+For a fixed finite mode set and fixed grade, the original-law Bessel moments
+give a sufficient joint limit $L\epsilon_F^{2\alpha}\to\infty$ for
+$0<\alpha<1$, together with the stated radial cutoff removal. The same argument
+controls conjugate products and sampling variance. With specified compatible
+affine Ward/intertwiner data, the limiting physical sewing coefficients obey
+the KZ recurrence. Its explicit tail bound gives a locally uniform sequence of
+finite charged angular approximations on compact subsets of $0<|x|<1$.
+Appendix~\ref{app:crown_controlled_preparations} supplies the assumptions and
+error decomposition; it does not exchange an unbounded-grade limit with a
+fixed width/regulator limit.
+
+The finite-regulator bare-point question has a sharper boundary. Fixed finite
+polynomials in point fields and finitely many derivatives, with compact
+frequency support and point-independent coefficients, have bounded
+real-analytic expectations on the plane. Holomorphy on an open set would make
+them bounded entire functions and hence constants. Exact nonconstant chiral
+blocks therefore require leaving this bare-point class or taking the controlled
+limit. The angular constructions do so explicitly, using the original
+parameter-law family with the stated regulator choices.

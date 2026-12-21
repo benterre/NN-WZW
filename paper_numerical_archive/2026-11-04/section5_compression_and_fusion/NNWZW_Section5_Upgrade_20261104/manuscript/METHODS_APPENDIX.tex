@@ -1,0 +1,39 @@
+\section{Methods for the finite-resource experiments}
+\label{app:s5_upgrade_methods}
+
+The S5-T2 group universes are sorted unordered multisets, including multiplicities. The calibration pool is selected without fusion responses: the all-distinct multiset for $Q=3$, and seven groups from a fixed permutation with seed $440211+Q$ for $Q=5$. Partition permutations use \texttt{default\_rng}$(52100+s)$, $s=0,\ldots,29$. Teacher selection groups are carved from target fitting groups, keeping all true target selection/test/calibration counterparts out of labelled source fitting and selection. Teacher and student initialization seeds are $710000+100s+i$ and $910000+100s+i$, $i=0,\ldots,4$. Primary features are centered/scaled over distinct primaries occurring in fitting groups; scale below $10^{-12}$ is set to one. The encoder is averaged over orbit representatives before the triple head. Each ordered triple in a multiset of size $n_g$ has fitting weight $1/(|\mathcal G|n_g)$, giving equal group weight.
+
+The non-neural source predictor averages $32$ fixed cosine random features over each orbit (seed $4152026$), uses the same input-pair sum/product and distinguished output map, and fits a Gaussian-kernel ridge model. The kernel scale is the median positive mean-square fitting-feature distance and the ridge is $0.01$ with the same group weights. It receives no target coefficients. The source median minimizes the corresponding weighted source fitting absolute loss. These are permitted fitted baselines, unlike an evaluation-label median oracle.
+
+All numerical initialization, relabeling, partition and query identities are in the release. The primary uncertainty calculation averages relabelings and initializations within partition, then uses $10000$ paired partition resamples (seed $609401$) and a simultaneous maximum-deviation bound for the prespecified contrasts and risks. It describes the frozen partition mechanism on fixed tensors, not new independent semantic or physical data. Group out-of-fold errors and all reuse counts are given separately. An identical E/S selected state is an algebraic/software identity; it does not require or establish statistical equivalence of two independently trained methods.
+
+For real S5-C2 coordinates, the common flag chart has $m_-m_++m(48-m)$ parameters: every skew block between sea, particle and unused coordinates is represented. The quotient of the compact orthogonal group with its normal metric admits horizontal minimizing geodesics, giving the common exponential image; the coordinates are nonunique and can have cut-locus singularities. D and N have exactly the same image because N's unconstrained output bias can emit any D coordinate. Their parameter metrics and optimization trajectories can differ. Both use prescribed generator Frobenius norm $0.2$, with seed $9200+i$; random flags use Haar QR with seed $55200+i$.
+
+If a reduced basis changes from $L$ to $LR$, its reference metric and compressed Gram transform by congruence, and both covectors by $R^T$. Whitening with the transformed reference metric makes the declared soft inverse covariant. This is tested for nonorthogonal changes, in addition to within-block flag gauge rotations. A separate complex-symmetric fixture uses transpose-bilinear sewing and detects replacing it by a conjugate-Hermitian contraction. In the actual real family these distinctions are fixed by the supplied Ward conventions; raw complex components are checked before taking real arrays.
+
+Reference null vectors can acquire nonzero compressed state norms and overlaps, so the fixed lift is part of the Galerkin functional. Raw primary norm, reduced spectra, null overlaps, lift sensitivity and affine residuals are retained; no Q-dependent rank cut or fitted output/channel adapter removes difficult directions. The structure diagnostic uses a worst max-entry relative mixed-mode commutator defect, skipping denominators below $10^{-12}$. The separate central check compares the polarized Schwinger trace with $-Kp\operatorname{tr}(t^at^b)$ and reports nonzero reference denominators and skipped cases. Exact full retained-Fock CAR is distinguished from the finite numerical excitation window.
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lrrr}\toprule
+condition & reference/KZ & D/KZ mean & N/KZ mean\\\midrule
+$SU(2)_3$ $(6,6)$ & 0.1627 & 0.1765 & 0.1896 \\
+$SU(2)_3$ $(8,6)$ & 0.1627 & 0.2206 & 0.2464 \\
+$SU(2)_3$ $(10,6)$ & 0.1627 & 0.2577 & 0.2519 \\
+$SU(3)_2$ $(6,6)$ & 0.2953 & 0.1945 & 0.2050 \\
+$SU(3)_2$ $(8,6)$ & 0.2953 & 0.2599 & 0.2650 \\
+\bottomrule\end{tabular}
+\caption{Total final-block RRMS against independent KZ series, separate from compression error against the finite Galerkin reference. The low-grade reference is not an accurate physical block near the right endpoint.}
+\label{tab:s5c2_physical_errors}
+\end{table}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lrr}\toprule
+$Q$ & E/S ordered-triple MAE & kernel ordered-triple MAE\\\midrule
+3 & 0.7622 & 0.5974 \\
+5 & 0.4446 & 0.4932 \\
+\bottomrule\end{tabular}
+\caption{Secondary equal-ordered-triple scoring on the same S5-T2 cases. These values have a different estimand from equal-multiset-group MAE.}
+\label{tab:s5t2_ordered_errors}
+\end{table}
+
+Every selected model/frame, optimizer state for compression, prediction, query prefix and failure is retained with hashes. Clean-process self-replay reconstructs neural outputs independently with NumPy, compression frames with SciPy, reduced contractions independently, and errors with separate metric code. This is self-reproduction; independent collaborator reproduction remains pending. Compression wall and CPU timings cover setup, tuning, all starts, selection, final evaluation and replay; selected artifact sizes are retained. Transfer worker wall times are retained, but training CPU and per-fit peak memory were not collected. No transfer efficiency claim is made. A reduced rank or parameter count alone is not a speedup; the same polynomial caching convention is used for reference and compressed queries.

@@ -1,0 +1,219 @@
+%==============================================================================
+\section{Finite-resource geometry, compression and transfer}
+\label{sec:finite_resource_geometry}
+%==============================================================================
+
+The preceding sections construct the limiting fermionic current sectors and study the effects of finite neural width and regulators. We now consider two problems after the continuum limit: approximating CAR/Fock observables by retaining a finite set of operator modes, and using exact level--rank information to transfer predictions of fusion coefficients between paired theories. The resources are different: $L$ counts neural Fourier features, $m$ counts retained operator modes, and the transfer experiment counts observed target fusion values. Both studies use the limiting algebraic constructions as their reference.
+
+\subsection{Compression}
+\label{sec:finite_mode_compression}
+
+%\paragraph{Fermion mode geometry.} 
+We first consider a controlled reduction of the angular modes constructed from the neural fields. Let $\mathcal H_{\mathrm{ref}}^{(M)}$ denote the finite reference space of channel and angular modes selected from the limiting CAR/Fock realization. Its positive Hermitian one-particle inner product uses the Neveu--Schwarz polarization and adjoint chosen in Section~\ref{sec:explicit-fermionic-WZW}; it is not simply the unpolarized antisymmetric neural two-point pairing. The reference cutoff $M$ selects the available modes and is distinct from the finite neural feature width $L$. An $m$-dimensional compressed subspace is specified by an isometry
+\begin{align}
+    Q:\mathbb C^m\longrightarrow\mathcal H_{\mathrm{ref}}^{(M)},    \qquad Q^\dagger Q=\mathbf 1_m, \qquad P_Q=QQ^\dagger.
+    \label{eq:finite_resource_isometry}
+\end{align}
+Two isometries $Q$ and $QU$, with $U\in U(m)$, describe the same subspace.  Thus, when the objective is invariant under a change of basis among the retained modes, the space of compression choices is the complex Grassmannian $\mathrm{Gr}(m,\mathcal H_{\mathrm{ref}}^{(M)})$.  This is the geometry of an optimized mode subspace; it should not be confused with the Grassmann-valued coefficients used in the original neural parameter ensemble. Moreover, the Hermitian metric used for $Q^\dagger Q$ is distinct from the complex-bilinear contravariant form entering the chiral descendant sewing in \eqref{eq:architecture_four_point_series}. Any comparison of the two requires the corresponding radial-adjoint and dual-module conventions.
+
+An isometry preserves the retained CAR. For $b_\mu=a(Qe_\mu)$ and $b_\mu^\dagger=a^\dagger(Qe_\mu)$,
+\begin{align}
+    \{b_\mu,b_\nu^\dagger\} &=\langle Qe_\mu,Qe_\nu\rangle\mathbf 1  =\delta_{\mu\nu}\mathbf 1, &\{b_\mu,b_\nu\}&=0.
+    \label{eq:compressed_car}
+\end{align}
+The exterior-power map $\Lambda^\bullet Q$ embeds the reduced fermionic Fock space isometrically into the reference model. This preserves the retained fermionic algebra, not the full affine current algebra, and makes no assertion of CAR operators at finite neural width.
+
+For one-particle current matrices $A,B$, compression gives $A_Q=Q^\dagger A Q$ and $B_Q=Q^\dagger BQ$. Their commutator differs from the compressed reference commutator by
+\begin{align}
+    [A_Q,B_Q]-Q^\dagger[A,B]Q={}&-Q^\dagger A(\mathbf 1-P_Q)BQ+Q^\dagger B(\mathbf 1-P_Q)AQ.    \label{eq:compressed_commutator_defect}
+\end{align}
+The defect measures excursions outside the retained subspace. For Hermitian $A,B$, set $\delta_Q(A)=\|(\mathbf1-P_Q)AQ\|_{\mathrm{op}}$. Then
+\begin{align}
+    \bigl\|[A_Q,B_Q]-Q^\dagger[A,B]Q\bigr\|_{\mathrm{op}} \leq 2\delta_Q(A)\delta_Q(B).
+    \label{eq:compressed_commutator_bound}
+\end{align}
+The defect vanishes if the retained subspace is invariant under the relevant matrices and their adjoints; a finite angular-mode cutoff need not have this property. Moreover, the affine central term arises from infinite-mode normal ordering and cannot be inferred from finite-matrix commutators. Exact retained CAR therefore do not imply affine closure.
+
+\paragraph{Observable-dependent compression geometry}
+\label{sec:observable_dependent_compression}
+
+An adapted mode subspace need not approximate all observables equally: zero-mode actions probe horizontal representation data, whereas descendant propagation needs additional angular modes. This is distinct from optimizing a finite neural frequency prior, which controls the ensemble statistics before the CAR/Fock limit.
+
+For an observable bank $\mathcal O=\{\mathcal O_a\}$ and nonnegative weights $w_a$, define
+\begin{align}
+    \mathcal E_{X,\mathcal O}(P_Q) =\sum_a w_a\, \bigl|\mathcal F_{X,a}^{(m,M)}(P_Q) -\mathcal F_{X,a}^{\mathrm{ref}}\bigr|^2, \qquad w_a\geq0,
+    \label{eq:compression_observable_objective}
+\end{align}
+where $X$ specifies the row or column current presentation, $\mathcal F_{X,a}^{(m,M)}$ is the corresponding compressed observable, and the reference quantity is evaluated in the stated limiting model.  The functional form of the objective is not unique, and level--rank correspondence between the selected row and column sectors does not identify the minimizers of their separately defined finite-rank objectives. For conformal-block observables, the reference is the declared limiting affine/KZ block or operator-sewn quantity; the comparison does not establish the still-conditional equality with finite-neural charged sewings from Section~\ref{sec:architecture_four_point_transport}. 
+
+%A meaningful comparison also requires a resource convention.  We distinguish the neural feature count $L$, the regulator data $\Lambda$, the reference angular cutoff $M$, the retained rank $m$, and the descendant cutoff $D$ (the maximal sewing grade, denoted $N_{\max}$ in Section~\ref{sec:architecture_four_point_transport}).  When the bosonic Wakimoto and fermionic implementations are compared, the number of parameter pools and composite-readout operations must also be included.  Fixing only a nominal width can conceal substantial differences in arithmetic cost.  The same applies to compression: the number of retained one-particle modes does not by itself fix the cost of forming a current matrix, assembling a Gram matrix, or solving the resulting finite sewing problem.\BR{Streamlining}
+
+We distinguish the neural width $L$, regulator $\Lambda$, reference mode cutoff $M$, retained rank $m$ and sewing depth $D$. Equal widths or ranks do not imply equal computational costs, since the constructions require different elementary fields, composite readouts and operator-sewing calculations.
+
+
+\paragraph{Duality as information for transfer}
+\label{sec:duality_transfer}
+
+For the transfer experiment, the objects to be matched are labels of integrable WZW sectors grouped into simple-current orbits together with their fusion coefficients. Kac-Peterson modular matrices and the Verlinde formula determine the fusion data independently of the finite neural ensemble. Level-rank duality supplies a correspondence between these orbit labels, allowing predictions learned on one theory to be assigned to labels of the other.
+
+For the $SU(2)_3\leftrightarrow SU(3)_2$ example, the shared six-channel architecture already pairs the two charge-two sectors as in \eqref{eq:charge_two_architecture_decomposition}. Extending this grade-zero pairing to integrable sectors requires the usual Young-diagram transposition and simple-current identifications. It supplies a correspondence between specified semantic labels without being an isometry of neural parameter spaces.
+
+The transfer experiments compare a certified correspondence with an alignment inferred from target observations or a blind baseline. They evaluate both the calibration requirement and, in a separate untouched-test protocol, prediction on unseen semantic triples.
+
+\subsection{Mode-compression and fusion-transfer experiments}
+\label{sec:finite_resource_experiments}
+
+\paragraph{Protocol.}
+
+The mode-compression experiment approximates selected charged conformal-block observables in the limiting CAR/Fock construction. An isometry $Q$ retains $m$ one-particle modes, and its exterior powers determine the corresponding many-fermion calculations. We compare a grading-adapted Hardy truncation, random subspaces, direct optimization over the Grassmannian, and a neural-network parameterization of orthogonal projectors (identified as O9 in the experimental code). We also report a reference fit obtained by applying the same optimizer over all available nodes, called the proxy. This reference fit is an achievable comparison value rather than a certified global optimum. Every comparison uses the stated mode rank, reference cutoff, descendant depth and observables.
+
+\paragraph{Fusion data and primary feature vectors.}
+The semantic-learning dataset is constructed from integrable WZW representation theory. Its examples are algebraic primary triples with fusion targets. For $X=SU(N)_K$, let $\mathscr Q_X$ be the set of simple-current orbits of integrable weights, and write $[a]$ for the orbit indexed by $a$. The scalar prediction target is the orbit-averaged fusion multiplicity
+\begin{align}
+ \mathsf F_X(a,b;c) &=\frac{1}{|[a]|\,|[b]|}\sum_{\lambda\in[a]}\sum_{\mu\in[b]}\sum_{\nu\in[c]}N_{\lambda\mu}^{\ \nu},\qquad (a,b,c)\in\mathscr Q_X^3.
+ \label{eq:transfer_fusion_dataset_target}
+\end{align}
+The fusion coefficients come from independently supplied modular data through the Verlinde formula; numerical outputs are checked against integers before the orbit table is used. The three-orbit $SU(2)_5\leftrightarrow SU(5)_2$ interface has $27$ ordered semantic triples (target multiplicities $13,14$ for values $0,1$), while the five-orbit $SU(3)_4\leftrightarrow SU(4)_3$ interface has $125$ (target multiplicities $72,52,1$ for values $0,1,2$).
+
+For each ordered triple $(a,b,c)$ of orbit labels (called a semantic triple below), the training table contains every choice of primary representatives from those three orbits. All of these representative triples receive the same fusion target from \eqref{eq:transfer_fusion_dataset_target}. The input for an individual primary of highest weight $\lambda=(\lambda_1,\ldots,\lambda_{N-1})$ is the fixed  feature vector
+\begin{align}
+ x_{N,K}(\lambda)&=\bigl(\lambda_1,\ldots,\lambda_{N-1},\lambda_0,   \dim V_\lambda,C_2(\lambda),h_\lambda,I_\lambda\bigr),\quad \lambda_0=K-\sum_{i=1}^{N-1}\lambda_i, \label{eq:transfer_full_local_features}\\
+ C_2(\lambda) &=\sum_{i,j=1}^{N-1}\lambda_i(A_{N-1}^{-1})_{ij}   (\lambda_j+2),\qquad h_\lambda=\frac{C_2(\lambda)}{2(K+N)},\qquad I_\lambda=\frac{\dim V_\lambda\, C_2(\lambda)}{N^2-1}. \nonumber
+\end{align}
+The dimension is $N+4$; representation dimensions use the Weyl formula. Each vector is computed from the highest weight of an individual primary without consulting the table of fusion targets. The dataset is expanded over primary representatives during fitting, but predictions are averaged within each semantic triple before scoring.
+
+\paragraph{Predictor architecture and transfer protocol.}
+
+For each WZW theory $X$, a learned map $e_i=\tanh(W_Xx_i+b_X)$ converts a primary's input vector into $24$ numbers. The three encoded vectors enter the symmetric feature map
+\begin{align}
+ \Phi(e_1,e_2,e_3)=\bigl(&e_1+e_2+e_3,\; e_1\circledast e_2+e_1\circledast e_3+e_2\circledast e_3,\; e_1\circledast e_2\circledast e_3\bigr).
+ \label{eq:transfer_symmetric_triple_map}
+\end{align}
+Here $\circledast$ denotes componentwise Hadamard multiplication, $(u\circledast v)_a = u_av_a$. A width-$32$ hidden layer and scalar output complete the predictor. All comparisons use the same MLP design and training settings: Adam optimization of squared error for $500$ epochs at learning rate $0.02$, with model selection every $25$ epochs using validation MAE. Semantic triples, not their primary representatives, are divided between fitting and validation: $19/8$ for the three-orbit interface and $88/37$ for the five-orbit interface. Five split seeds and five initialization seeds are used. First, a predictor is trained using exact fusion coefficients of the source WZW theory. Its predictions are then matched to target-theory orbit triples using a proposed label correspondence and serve as training values for the target predictor. The target predictor receives no exact target fusion coefficients in this step. To test dependence on arbitrary label choices, we independently permute source and target orbit labels (called label gauges in the experimental records). We use all $36$ pairs of source and target permutations in the three-orbit case and a predetermined set of $20$ paired relabelings in the five-orbit case, applying identical partitions and relabelings to every method. Only the method that infers the correspondence from target data observes exact target fusion values, using $m_*$ such observations per permutation.    
+
+The symmetric model is a restricted predictor class: the raw output-index fusion target $\mathsf F_X(a,b;c)$ is not fully permutation-symmetric for the five-orbit interface. Its symmetric three-point counterpart would involve the dual orbit in the third slot, but that was not the target used in this frozen run. The reported target errors average over all semantic triples except the $m_*$ calibration triples, namely $25/27$ and $122/125$ units. Thus the original benchmark is calibration-excluded evaluation, which includes fitting and validation units. It measures the value of a certified alignment supplied as side information. The separate untouched-test experiment below evaluates generalization to unseen semantic triples; neither experiment measures feature-computation savings.
+
+\subsubsection{Experimental results}
+\label{sec:finite_resource_experimental_results}
+
+\paragraph{Finite-mode approximation of charged blocks.}
+
+In the reported compressed-current calculation, the normalized residuals for the Lie-algebra structure constants and the affine central term are both $1$. The retained modes obey the CAR, while these residuals show the failure of affine closure for the tested projection. We therefore optimize the accuracy of selected observables of the reference WZW theory.
+
+In the asymmetric charged-block truncations, optimization on the Grassmannian improves over generic random projectors, whose reported losses range from $15.7$ to $62.4$ on the campaign's loss scale. Define the Hardy-to-proxy gap-closure score by
+\begin{align}
+    \eta=\frac{\mathcal E_{\mathrm{Hardy}}-\mathcal E}{\mathcal E_{\mathrm{Hardy}}-\mathcal E_{\mathrm{proxy}}}.
+    \label{eq:charged_projector_gap_closure}
+\end{align}
+It measures the fraction of this particular reference gap closed by a method, not an affine residual or the raw observable loss; because the proxy is not an optimum certificate, $\eta_{\mathrm{gap}}>1$ is possible. Table~\ref{tab:charged_projector_fits} reports both the losses and the fitting scores. O9 fits useful subspaces but does not establish an advantage over direct optimization. At rank $m=16$, its loss is close to that of the proxy despite a substantially different projector (reported distances $\|P_{\mathrm{O9}}-P_{\mathrm{proxy}}\|=3.35$ and $\|P_{\mathrm{direct}}-P_{\mathrm{proxy}}\|=0.65$); similar losses do not imply similar subspaces.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{crrrrrr}
+\toprule
+retained rank $m$ & Hardy loss & direct loss & O9 loss & proxy loss & direct $\eta_{\mathrm{gap}}$ & O9 $\eta_{\mathrm{gap}}$  \\
+\midrule
+14 & 0.6881 & 0.3278 & 0.4372 & 0.1123 & 0.626 & 0.436 \\
+16 & 0.5114 & 0.3098 & 0.2972 & 0.2973 & 0.942 & 1.001 \\
+\bottomrule
+\end{tabular}
+\caption{Held-out $SU(2)_3$ charged-block losses and Hardy-to-proxy gap-closure scores $\eta_{\mathrm{gap}}$ at the tested asymmetric ranks $(m_-,m_+)=(8,6)$ and $(10,6)$. Scores were computed from campaign precision before rounding the displayed losses; the optimized full-target proxy is not a certified lower bound. These values refer to the stated observable bank and reference truncation, not the affine residual or computational cost.}
+ \label{tab:charged_projector_fits}
+\label{tab:charged_projector_fits}
+\end{table}
+
+O9 uses $14\,544$--$17\,184$ trainable parameters versus $576$--$768$ for direct Grassmannian optimization, without meeting the prespecified $10\%$ improvement threshold. Some O9 initializations give much larger evaluation losses, $46.4$ and $16.6$, and the tested variant with additional geometric guidance performs worse than O9 alone. The evidence supports observable-adapted subspaces. The tested neural projector parameterization offers no consistent improvement over direct optimization.
+
+For a differentiable $U(1)_h$-invariant objective, projectors retaining complete grading eigenspaces have no nonzero invariant off-diagonal tangent directions; invariance forces stationarity. The complete-shell scans show no negative direction among $432$ tested, with minimum curvatures $2.44\times10^{-3}$ and $2.71\times10^{-2}$. Partial-shell cases have $13/476$ and $1/476$ negative directions, with minima $-2.41\times10^{-1}$ and $-4.88\times10^{-4}$. The symmetry argument applies only to complete shells; stationary partial-shell cases observed numerically are not thereby explained.
+
+\paragraph{Compression in the paired WZW theories.}
+
+For the paired $SU(2)_3\leftrightarrow SU(3)_2$ sectors, separate finite-rank objectives behave differently despite the conformal-block correspondence; the paired blocks are not equal functions. The $SU(2)_3$ loss decreases from $0.6881$ to $0.3278$ (full-target optimized proxy $0.1123$), while $SU(3)_2$ improves from $0.6538$ to $0.6417$ (proxy $0.6216$). The first remains farther from its proxy; for the second, the tested proxy itself improves on the Hardy loss by only $0.0322$. Neither proxy is a certified capacity floor. These results concern two ranks per side, one loss, and grades $D=3$ and $D=2$, not a universal level--rank ordering.
+
+\paragraph{Algebraic counts and fusion-label correspondence.}
+
+The four-pair comparison counts elementary fermionic channels $2NK$, current components, multiplications in local bilinear readouts, and integrable WZW sectors (Table~\ref{tab:finite_level_rank_capacity}). Exchanging $N$ and $K$ preserves the first count while changing the other three. The table reports algebraic counts rather than whole-network execution times.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+level--rank pair & channels $2NK$ & currents & bilinear mult. & integrable sectors \\
+\midrule
+$SU(2)_3\leftrightarrow SU(3)_2$ & 12 & $3/8$ & $12/18$ & $4/6$ \\
+$SU(2)_4\leftrightarrow SU(4)_2$ & 16 & $3/15$ & $16/32$ & $5/10$ \\
+$SU(2)_5\leftrightarrow SU(5)_2$ & 20 & $3/24$ & $20/50$ & $6/15$ \\
+$SU(3)_4\leftrightarrow SU(4)_3$ & 24 & $8/15$ & $36/48$ & $15/20$ \\
+\bottomrule
+\end{tabular}
+\caption{Algebraic channel, current and local readout counts. The channels column counts $2NK$ real (Majorana) fermionic channels; the currents column gives the traceless components $(N^2-1)/(K^2-1)$. Slash-separated entries refer to the two sides in order. Bilinear multiplications count the unprojected local tensorized readouts $N^2K/K^2N$ per regulator mode, not total training or inference costs. The last column counts integrable sectors of the respective WZW theories.}
+\label{tab:finite_level_rank_capacity}
+\end{table}
+
+After grouping integrable representations by their simple-current orbits, the fusion table determines which bijections between the source and target orbit labels preserve its entries. The level--rank correspondence supplies such a bijection, unique up to automorphisms of the fusion table. Table~\ref{tab:finite_semantic_alignment} counts the inequivalent choices and gives the minimum number of exact target fusion entries required to identify the correspondence.  We determine the minimum $m_*$ by enumerating sets of target fusion entries that distinguish all inequivalent alignments, and verify that every smaller set fails.  The random-$95\%$ column reports the number of randomly selected target fusion entries needed to reach the stated $95\%$ probability of exact identification in this finite enumeration.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+level--rank pair & $Q_{\rm sem}$ & classes & $|\mathrm{Aut}(\mathsf F)|$ & $m_*$ & random $95\%$ \\
+\midrule
+$SU(2)_3\leftrightarrow SU(3)_2$ & 2 & 2 & 1 & 1 & 2 \\
+$SU(2)_4\leftrightarrow SU(4)_2$ & 3 & 6 & 1 & 1 & 7 \\
+$SU(2)_5\leftrightarrow SU(5)_2$ & 3 & 6 & 1 & 2 & 21 \\
+$SU(3)_4\leftrightarrow SU(4)_3$ & 5 & 60 & 2 & 3 & 17 \\
+\bottomrule
+\end{tabular}
+\caption{Orbit-label correspondences and the number of target fusion values needed to identify them. Here $Q_{\rm sem}$ is the number of simple-current orbits, $\mathsf F$ is the orbit-fusion tensor, and classes counts label bijections modulo automorphisms that preserve $\mathsf F$. The value $m_*$ is the exact minimum number of target fusion entries required to identify a class. The last column reports the separately computed $95\%$ success threshold for randomly observed target entries. The table covers four level--rank pairs with $Q_{\rm sem}\le5$.}
+\label{tab:finite_semantic_alignment}
+\end{table}
+
+
+\paragraph{Transfer under independent relabelings.}
+
+The first transfer test fixes the MLP architecture, algebraic input vectors, data partitions and orbit-label permutations across all methods. It compares \textsc{Certified}, which uses the exact level--rank correspondence without observing target fusion coefficients; \textsc{Blind}, which matches independently permuted labels by their numerical indices; \textsc{Greedy}$_{m_*}$, which infers the match from exactly $m_*$ target fusion values; and \textsc{Wrong}, which uses an inequivalent correspondence. Triples observed by the calibrated method are excluded from scoring. Two of the four WZW pairs meet the source-prediction accuracy criterion fixed before transfer testing.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrc}
+\toprule
+transfer direction & certified & blind & greedy $m_*$ & wrong & calibration counts \\
+\midrule
+$SU(5)_2\to SU(2)_5$ & 0.2641 & 0.4345 & 0.2641 & 0.4952 & $0/0/2/0$ \\
+$SU(4)_3\to SU(3)_4$ & 0.3422 & 0.4816 & 0.3444 & 0.4852 & $0/0/3/0$ \\
+\bottomrule
+\end{tabular}
+\caption{Mean absolute error after excluding target fusion entries used for label calibration; the scored triples include both fitting and validation data ($25/27$ and $122/125$ units). The calibration counts correspond to certified/blind/greedy/wrong. All $36$ pairs of relabelings are tested for $Q_{\rm sem}=3$; a predetermined set of $20$ pairs is tested for $Q_{\rm sem}=5$. These scores do not separately measure generalization to unseen semantic triples.}
+\label{tab:finite_gauge_transfer}
+\end{table}
+
+For the $Q_{\rm sem}=5$ fusion target, the exact label multiplicities are $72$, $52$, and $1$ for targets $0$, $1$, and $2$. The MAE-optimal constant predictor is therefore zero, with MAE $54/125=0.432$; the certified result improves on this baseline, while the blind result does not. For $Q_{\rm sem}=3$, the corresponding constant-predictor baseline has MAE $13/27\simeq0.4815$, which both certified and blind transfer outperform.
+
+The paired blind-minus-certified MAE improvement is $0.1704$ (95\% CI $[0.1611,0.1798]$) for $SU(5)_2\to SU(2)_5$ and $0.1394$ ($[0.1313,0.1478]$) for $SU(4)_3\to SU(3)_4$; both exceed the prespecified $0.02$ practical threshold. Wrong alignments are worse than certified transfer in both directions. Relative to blind alignment, they are worse for $SU(5)_2\to SU(2)_5$ but statistically indistinguishable for $SU(4)_3\to SU(3)_4$ (paired effect $0.0036$, 95\% CI $[-0.0059,0.0131]$). After the generic method uses $m_*$ target observations, its MAE matches certified transfer at displayed precision for $Q_{\rm sem}=3$ and differs by about $0.002$ for $Q_{\rm sem}=5$, within the $\pm0.02$ equivalence margin. Thus the certificate saves calibration, not predictive error after the correspondence has been recovered.
+
+These experiments expose different uses of the underlying algebraic information. Mode selection changes approximation errors of specified CAR/Fock observables, whereas the level--rank correspondence identifies fusion labels across paired theories. In the latter task, the certified correspondence reduces the number of exact target fusion values required for alignment. The measurements concern these observables and data requirements; they provide no direct timing comparison of the transfer procedure.
+
+\paragraph{Transfer to previously unseen orbit triples.}
+
+To measure generalization, we trained a predictor on exact source-theory fusion coefficients and used its predictions as fitting targets for a second predictor on the paired theory. Source triples were matched to target triples either by the certified level--rank correspondence or by pairing the numerical indices of independently permuted labels. The input to each predictor consists of the primary data defined above, rather than sampled neural-field observables. All primary representatives of a semantic triple were assigned to the same partition. For five deterministic split seeds, we reserved disjoint $60\%$ fitting, $20\%$ checkpoint-selection and $20\%$ test sets of semantic triples. No exact target fusion coefficient was supplied for fitting or model selection, and the test triples were excluded from both source and target checkpoint selection. We used the previously fixed symmetric-triple MLP, optimizer and one initialization per split, together with the previously specified label-permutation sets; $36$ and $20$ paired relabelings for the three- and five-label cases. Different label permutations reuse trained models and are not counted as independent training runs.   
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Transfer direction & certified & blind & MAE reduction & label pairs \\
+\midrule
+$SU(5)_2\to SU(2)_5$ & 0.3049 & 0.4397 & 0.1348 & 36 \\
+$SU(4)_3\to SU(3)_4$ & 0.3283 & 0.4989 & 0.1706 & 20 \\
+\bottomrule
+\end{tabular}
+\caption{Mean absolute error on target orbit triples excluded from fitting and model selection, averaged over five data partitions and the prescribed label-permutation set (one model initialization per partition). Lower is better. Both transfer arms receive zero exact target fusion labels. Among $36$ pairs of three-label permutations, six happen to induce the exact certified alignment; the certified method has lower mean test error in the other $30$. For all $20$ five-label permutation pairs, the certified method has lower mean test error. Permutations reuse trained models and therefore provide a robustness check rather than independent training trials. These results are separate from the earlier calibration-excluded evaluation.}
+\label{tab:finite_semantic_unseen_transfer}
+\end{table}
+
+The certified correspondence reduces test MAE relative to matching labels by their numerical indices in all five test partitions after averaging over the specified relabelings; the absolute improvements are $0.1348$ and $0.1706$, respectively. The exact level--rank correspondence allows predictions learned from source-theory fusion data to train a model on the target theory's different highest-weight features, with no exact target fusion labels. The transferred information is the certified algebraic correspondence; the study leaves parameter transfer, broader sample-complexity laws, and prediction on physical field samples for separate investigations. For the five-label raw output-index fusion tensor, the full permutation symmetry imposed by the predictor remains stronger than that of its target; the separate experiment using the dual-adjusted symmetric three-point target has a different prediction problem and is excluded from the main benchmark.

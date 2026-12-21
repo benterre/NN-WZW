@@ -1,0 +1,97 @@
+{
+  "small_independent_tests": {
+    "isometry_max": 4.440892098500626e-16,
+    "projector_idempotence_max": 2.220446049250313e-16,
+    "retained_Fock_CAR_max": 0.0,
+    "commutator_identity_max": 1.4458497151625688e-14,
+    "commutator_op": 48.677446949986205,
+    "bound": 94.26561624870914
+  },
+  "reproduced_hardy": [
+    {
+      "config": "su2_3_m6+6",
+      "train_rrms": 0.098056011456233,
+      "heldout_rrms": 0.15426461263552038,
+      "saved_difference": 0.0,
+      "affine": {
+        "structure_relative_residual": 1.0,
+        "central_relative_residual": 1.0,
+        "relations_scored": 19,
+        "relations_vacuous": 8,
+        "isometry_residual": 0.0
+      },
+      "grading_commutator_max": 0.0,
+      "fock_states": 480,
+      "depth": 3
+    },
+    {
+      "config": "su2_3_m8+6",
+      "train_rrms": 0.35863463827868963,
+      "heldout_rrms": 0.6880699331932403,
+      "saved_difference": -1.1102230246251565e-16,
+      "affine": {
+        "structure_relative_residual": 1.0,
+        "central_relative_residual": 1.0,
+        "relations_scored": 20,
+        "relations_vacuous": 7,
+        "isometry_residual": 0.0
+      },
+      "grading_commutator_max": 0.0,
+      "fock_states": 931,
+      "depth": 3
+    },
+    {
+      "config": "su2_3_m10+6",
+      "train_rrms": 0.26355212957547036,
+      "heldout_rrms": 0.5114255985041182,
+      "saved_difference": 0.0,
+      "affine": {
+        "structure_relative_residual": 1.0,
+        "central_relative_residual": 1.0,
+        "relations_scored": 20,
+        "relations_vacuous": 7,
+        "isometry_residual": 0.0
+      },
+      "grading_commutator_max": 0.0,
+      "fock_states": 1610,
+      "depth": 3
+    },
+    {
+      "config": "su3_2_m6+6",
+      "train_rrms": 0.33098287423767986,
+      "heldout_rrms": 0.48857618912187323,
+      "saved_difference": -1.942890293094024e-15,
+      "affine": {
+        "structure_relative_residual": 1.0,
+        "central_relative_residual": 1.0,
+        "relations_scored": 88,
+        "relations_vacuous": 40,
+        "isometry_residual": 0.0
+      },
+      "grading_commutator_max": 0.0,
+      "fock_states": 360,
+      "depth": 2
+    },
+    {
+      "config": "su3_2_m8+6",
+      "train_rrms": 0.40499724529876585,
+      "heldout_rrms": 0.6538402238381834,
+      "saved_difference": -3.1086244689504383e-15,
+      "affine": {
+        "structure_relative_residual": 1.0,
+        "central_relative_residual": 1.0,
+        "relations_scored": 92,
+        "relations_vacuous": 36,
+        "isometry_residual": 0.0
+      },
+      "grading_commutator_max": 0.0,
+      "fock_states": 595,
+      "depth": 2
+    }
+  ],
+  "n_train_nodes": 97,
+  "n_eval_nodes": 64,
+  "wall_seconds": 1.82558012008667,
+  "cpu_seconds": 1.6719080000000002,
+  "optimized_evaluation_status": "NOT_REEXECUTABLE_FROM_SAVED_PROJECTORS: trainer did not persist Q/checkpoints or per-node predictions. Scalars reanalysed only; no replacement optimization run."
+}

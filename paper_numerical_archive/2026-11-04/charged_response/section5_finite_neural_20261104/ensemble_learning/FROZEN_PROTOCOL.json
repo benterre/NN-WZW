@@ -1,0 +1,48 @@
+{
+  "utc": "2026-11-04T14:13:58.961875+00:00",
+  "status": "Prospective fullNNFTensemblepreparationconfirmation; priorconditionallearning andbasisaccuracyoutcomes known",
+  "source_width": 131072,
+  "target_widths": [
+    4,
+    16,
+    64,
+    256,
+    32768,
+    131072,
+    524288,
+    2097152
+  ],
+  "families_forward": [
+    610101,
+    610102,
+    610103,
+    610104,
+    610105
+  ],
+  "families_reverse": [
+    610201,
+    610202,
+    610203,
+    610204,
+    610205
+  ],
+  "source_measurements": "48nonzerorealsfit+16nonzerorealsvalidation; frequencyaveragedmode-sewingobservablesaretheoreticallyreal;knownzeroimaginarychannelsarenotadditionalmeasurements",
+  "primary_target_preparation_measurements": 0,
+  "equal_total_target_comparator_measurements": 64,
+  "basis_cost": "bothsourceandtargetunitpreparationresponseoperatorscomputedfrompublicfieldlaw;notzero targetbasiscomputation",
+  "neural_model": "samechosen tanh32/tanh32/linear2,Adam.01,2000steps,validation25;no settingsweep",
+  "latent_family": "samepublic7Fourierfamily;hidden14realcoefficientsofactualprobe-pairtensorweights;newindependentfamilies",
+  "source_x": "cycle.1,.25,.4;validation.2,.345",
+  "test": "201newpreparationcontrols;cyclingstrictlyunseengeometrynodesfromexistingrefgrid,excludeallfit/valx",
+  "primary_prediction_gate": "nativefulltwo-stageNNFTtargetRRMS<.10 inallfamilies,widths,directions",
+  "physical_reference_gate": "atpredeclaredhighwidths>=32768 reportboth5%and10%native+predictionvsKZ;lowwidthfailuresretained;noallwidthCFTclaim",
+  "scope": "actualfinitegradeconditionallyWickorderedchargedangularpolynomialsaveragedoveroriginalfrequencylaw;suppliedgradepowers;notallgradebarepointidentity",
+  "dependencies": {
+    "ensemble_learning.py": "369e6e40c600922bbd6326ed5d359e2e62076a42317f4acd53068b7fc77cb846",
+    "native_learning.py": "8ba4033b35390a6088707ba37615a7d92a9cbc520a3e6e1462d8ad0c8203c864",
+    "ensemble_mode/FINITE_L_MODE_EXPECTATIONS.npz": "431bd23856b84901793783cf02b554339086f9696e01b421f649be81e81232ba",
+    "identification/highwidth_frozen/REFERENCE.npz": "dd10af45cf8e004282d4b91e12c0c98ac64b2148a2d08dc772af384f3e0cdefd",
+    "ensemble_mode/exact_mode_expectation.py": "e39a9660181ff3e88b5afefdcda4f4a710b82ed9b9bfca976d981dfef4f58b1b",
+    "ensemble_mode/MODE_POLYNOMIALS.npz": "638951c3893e98f688db865025fcccd8b1430540c8cb09223ba242d2939493a1"
+  }
+}

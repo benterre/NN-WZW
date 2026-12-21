@@ -1,0 +1,164 @@
+{
+  "status": "PASS independent complex determinant and pure-state-rank verification",
+  "checks": [
+    {
+      "side": "su2_3",
+      "kind": "ket",
+      "trial": 0,
+      "complex_determinant_max_error": 1.790180836524724e-15,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 3.2946676949620266
+    },
+    {
+      "side": "su2_3",
+      "kind": "bra",
+      "trial": 0,
+      "complex_determinant_max_error": 1.5788995281571398e-15,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 2.363570007141646
+    },
+    {
+      "side": "su2_3",
+      "kind": "ket",
+      "trial": 1,
+      "complex_determinant_max_error": 8.082545620880531e-16,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.1693224282141896
+    },
+    {
+      "side": "su2_3",
+      "kind": "bra",
+      "trial": 1,
+      "complex_determinant_max_error": 8.326672684688674e-16,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.2017754308905777
+    },
+    {
+      "side": "su2_3",
+      "kind": "ket",
+      "trial": 2,
+      "complex_determinant_max_error": 5.79553433516819e-16,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.0
+    },
+    {
+      "side": "su2_3",
+      "kind": "bra",
+      "trial": 2,
+      "complex_determinant_max_error": 5.003707553108401e-16,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.0
+    },
+    {
+      "side": "su2_3",
+      "kind": "ket",
+      "trial": 3,
+      "complex_determinant_max_error": 1.9038382692174193e-15,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.0
+    },
+    {
+      "side": "su2_3",
+      "kind": "bra",
+      "trial": 3,
+      "complex_determinant_max_error": 1.2269290903640981e-15,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.0
+    },
+    {
+      "side": "su3_2",
+      "kind": "ket",
+      "trial": 0,
+      "complex_determinant_max_error": 4.905125646631375e-15,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 2.66394594435351
+    },
+    {
+      "side": "su3_2",
+      "kind": "bra",
+      "trial": 0,
+      "complex_determinant_max_error": 1.6992216372873033e-15,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 2.649489956745339
+    },
+    {
+      "side": "su3_2",
+      "kind": "ket",
+      "trial": 1,
+      "complex_determinant_max_error": 9.160391240386617e-16,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.16932242821419
+    },
+    {
+      "side": "su3_2",
+      "kind": "bra",
+      "trial": 1,
+      "complex_determinant_max_error": 9.43689570931383e-16,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.1693224282141896
+    },
+    {
+      "side": "su3_2",
+      "kind": "ket",
+      "trial": 2,
+      "complex_determinant_max_error": 4.2207643840401625e-16,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.0
+    },
+    {
+      "side": "su3_2",
+      "kind": "bra",
+      "trial": 2,
+      "complex_determinant_max_error": 1.0053497077208614e-15,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.0
+    },
+    {
+      "side": "su3_2",
+      "kind": "ket",
+      "trial": 3,
+      "complex_determinant_max_error": 1.0235750533041808e-15,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.2470538350965756
+    },
+    {
+      "side": "su3_2",
+      "kind": "bra",
+      "trial": 3,
+      "complex_determinant_max_error": 9.155133597044475e-16,
+      "same_grade_other_channel_max": 0.0,
+      "scale": 1.0369505297446762
+    }
+  ],
+  "preparation_independence": [
+    {
+      "side": "su2_3",
+      "source_coherent_bra_singular_values": [
+        2.9555707646872884,
+        1.3066226277332607
+      ],
+      "target_coherent_ket_singular_values": [
+        5.209453105874082,
+        2.4825413576584006
+      ],
+      "fixed_ket_norm": 0.9999999999999999,
+      "fixed_bra_norm": 0.9999999999999998
+    },
+    {
+      "side": "su3_2",
+      "source_coherent_bra_singular_values": [
+        3.234897741711453,
+        1.363041358816225
+      ],
+      "target_coherent_ket_singular_values": [
+        5.4500366668353974,
+        2.43458465276886
+      ],
+      "fixed_ket_norm": 0.9999999999999999,
+      "fixed_bra_norm": 0.9999999999999999
+    }
+  ],
+  "determinant_test": "direct compound determinants over actual Fock state arrays versus symbolic scalar polynomials; arbitrary complex equal-parity mode matrices",
+  "no_empirical_positive_Gram": true,
+  "no_invariant_pair_sum_for_preparation": true
+}

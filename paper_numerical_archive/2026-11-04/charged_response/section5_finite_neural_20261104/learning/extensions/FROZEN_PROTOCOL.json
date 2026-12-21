@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-04T13:59:39.910824+00:00",
+  "status": "Separate prospective extension; forward-native outcomes known",
+  "reverse_families": [
+    410201,
+    410202,
+    410203,
+    410204,
+    410205
+  ],
+  "reverse_frequency_bases": [
+    1210000,
+    1310000,
+    1410000,
+    1510000,
+    1610000
+  ],
+  "native_target_comparator": "Same128realobservations asforward sourcefit, independentlycontractedtargetview;samearchitecture/optimization/initializationseeds;noNNorcostsuperiorityclaim",
+  "reverse_task": "Sourceis3x2array, targetis2x3array; actualsourceprobe\u03b3(s), beta_target=-swap\u03b3(s), noKZ",
+  "primary_reverse_gate": "All5familiesx4widths native-targetRRMS<.10, retainallpools",
+  "dependencies": {
+    "native_extensions.py": "383a9bb022df2388d8e0925eca0558dd1822d8ee1a80ef17b9bd40e6caa05c58",
+    "native_learning.py": "8ba4033b35390a6088707ba37615a7d92a9cbc520a3e6e1462d8ad0c8203c864",
+    "construction/finite_probe.py": "ba5ae32edb93c43045010adccdea2c975f11d1cd0ed413b067fd1590ee2756e1",
+    "identification/native_channel_duality.py": "b67c57b6afcc79a86cdda22c6fd64b6c627d0794813806d6def3c4566e5edfda"
+  }
+}

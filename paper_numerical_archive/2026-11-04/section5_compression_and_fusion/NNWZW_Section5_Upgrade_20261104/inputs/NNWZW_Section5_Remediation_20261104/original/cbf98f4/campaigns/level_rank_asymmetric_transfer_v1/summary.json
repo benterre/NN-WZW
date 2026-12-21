@@ -1,0 +1,67 @@
+{
+  "campaign_id": "level_rank_asymmetric_transfer_v1",
+  "runtime_seconds": 47.41,
+  "gates": {
+    "A": "SOURCE_TASK_NOT_LEARNABLE",
+    "B": "TRANSPORT_SIGNAL_IDENTIFIED",
+    "C": "PASS"
+  },
+  "regimes": {
+    "CONST": {
+      "mean": 0.43150000000000005,
+      "sem": 0.012243807361823782,
+      "ci95": 0.023997862429174614,
+      "n": 20
+    },
+    "ORACLE_TARGET": {
+      "mean": 0.38124561111689453,
+      "sem": 0.00474305676534416,
+      "ci95": 0.009296391260074553,
+      "n": 20
+    },
+    "SOURCE_TEACHER": {
+      "mean": 0.38056410234776294,
+      "sem": 0.0051953075501814695,
+      "ci95": 0.01018280279835568,
+      "n": 20
+    },
+    "CERTIFIED_TRANSFER": {
+      "mean": 0.38744416995525166,
+      "sem": 0.0061264428400987225,
+      "ci95": 0.012007827966593497,
+      "n": 20
+    },
+    "NO_ALIGNMENT_TRANSFER": {
+      "mean": 0.39102662493760076,
+      "sem": 0.006219084858014216,
+      "ci95": 0.012189406321707863,
+      "n": 20
+    },
+    "SHUFFLED_TRANSFER": {
+      "mean": 0.4753596563420368,
+      "sem": 0.00355215342274679,
+      "ci95": 0.006962220708583709,
+      "n": 20
+    },
+    "reverse_CERTIFIED": {
+      "mean": 0.387133996121764,
+      "sem": 0.005993654294610823,
+      "ci95": 0.011747562417437213,
+      "n": 20
+    },
+    "reverse_teacher": {
+      "mean": 0.37388720192910446,
+      "sem": 0.005296895773324472,
+      "ci95": 0.010381915715715964,
+      "n": 20
+    }
+  },
+  "hypotheses": {
+    "H1": "NOT_SUPPORTED",
+    "H2": "NOT_SUPPORTED",
+    "H3": "PASS",
+    "H4": "PASS"
+  },
+  "no_duality_claimed": true,
+  "compression_wording_used": false
+}

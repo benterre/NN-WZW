@@ -1,0 +1,22 @@
+{
+  "mlp_trainable_parameters": 1573,
+  "mlp_forward_flops_per_pair": 1752,
+  "measured_cpu_latency_seconds_per_pair": 8.502441414748318e-07,
+  "ridge_parameters": {
+    "left": 110,
+    "right": 125
+  },
+  "certified_local_current_cost": {
+    "left_SU(3)_4": {
+      "primitive_channels": 24,
+      "current_width": 8,
+      "tensorized_multiplications": 36
+    },
+    "right_SU(4)_3": {
+      "primitive_channels": 24,
+      "current_width": 15,
+      "tensorized_multiplications": 48
+    }
+  },
+  "note": "certified costs come from the frozen capacity audit, not measured here"
+}

@@ -1,0 +1,393 @@
+{
+  "campaign_id": "level_rank_gauge_transfer_confirmation_v1",
+  "runtime_seconds": 2905.680807828903,
+  "final_learning_experiment": true,
+  "stopping_rule": "no further architecture or model sweep after this run",
+  "verdict": "PROMOTE_GAUGE_RANDOMIZED_LEARNING_RESULT",
+  "pairs": {
+    "SU(5)_2 -> SU(2)_5": {
+      "interface": {
+        "target": "SU(2)_5",
+        "source": "SU(5)_2",
+        "Q": 3,
+        "m_star": 2,
+        "alignment_classes": 6,
+        "aut_order": 1,
+        "theta": [
+          0,
+          1,
+          2
+        ],
+        "theta_covariance_failures": 0,
+        "exact_transport_at_m0_mae": 0.0,
+        "atlas_invariants_match": true,
+        "gauge_invariance_from_5d025dc": {
+          "all_gauges_covariant": true,
+          "all_invariants_preserved": true
+        },
+        "n_gauges_used": 36,
+        "artifact_sha256": {
+          "atlas/alignment_complexity.csv": "684d4384a9f36f7dd77c852e4060dd0faa668f5478bc572a4caac0cb83a048c3",
+          "gauge/gauge_trials.json": "c2c1e64fb870e43e9223f5584144f793a9ce184fe63f97ac0fe40a382321d183",
+          "gauge/pair_learnability.json": "1d441ba1ebec9bb49eae46688a1755160e537b0b9541dbff3d12b0a73300ee50",
+          "gauge/hypothesis_tests.json": "030457d308a357044a3186581b7d8a7d5275ea5104a2e04ad36ad51f4b9d8045"
+        },
+        "model": {
+          "encoder_width": 24,
+          "head_width": 32,
+          "epochs": 500,
+          "learning_rate": 0.02,
+          "symmetric_triple_map": true,
+          "features": "full_local",
+          "learned_adapter": false,
+          "provenance": "run_level_rank_triple_learning_v1 (frozen)",
+          "mission_sketch_was": "encoder 16 / head 24",
+          "note": "the frozen prior-gate architecture is used, as the mission permits when it differs from the sketch"
+        }
+      },
+      "means": {
+        "CERTIFIED": {
+          "target_mae": 0.26413098531627,
+          "target_mae_ci95_halfwidth": 0.006833068162185554,
+          "target_rmse": 0.35135203916321345,
+          "exact_rounded_accuracy": 0.8216000000000001,
+          "support_accuracy": 0.8216000000000001,
+          "pseudo_label_mae": 0.2537442769028612,
+          "representative_variance": 0.0011289131330249507,
+          "permutation_symmetry_residual": 2.3479161002257938e-17,
+          "target_calibration_observations": [
+            0
+          ],
+          "alignment_identified_rate": 1.0,
+          "n": 900
+        },
+        "BLIND_IDENTITY": {
+          "target_mae": 0.4344857747587827,
+          "target_mae_ci95_halfwidth": 0.00908200771273288,
+          "target_rmse": 0.5265993709259837,
+          "exact_rounded_accuracy": 0.5852888888888889,
+          "support_accuracy": 0.5852888888888889,
+          "pseudo_label_mae": 0.43191525716604656,
+          "representative_variance": 0.002565961873433286,
+          "permutation_symmetry_residual": 2.5403204916847524e-17,
+          "target_calibration_observations": [
+            0
+          ],
+          "alignment_identified_rate": 0.16666666666666666,
+          "n": 900
+        },
+        "GREEDY_MSTAR": {
+          "target_mae": 0.26413098531627,
+          "target_mae_ci95_halfwidth": 0.006833068162185554,
+          "target_rmse": 0.35135203916321345,
+          "exact_rounded_accuracy": 0.8216000000000001,
+          "support_accuracy": 0.8216000000000001,
+          "pseudo_label_mae": 0.2537442769028612,
+          "representative_variance": 0.0011289131330249507,
+          "permutation_symmetry_residual": 2.3479161002257938e-17,
+          "target_calibration_observations": [
+            2
+          ],
+          "alignment_identified_rate": 1.0,
+          "n": 900
+        },
+        "WRONG_RANDOM": {
+          "target_mae": 0.4951913870485614,
+          "target_mae_ci95_halfwidth": 0.006186069688081495,
+          "target_rmse": 0.5891861955767007,
+          "exact_rounded_accuracy": 0.49506666666666665,
+          "support_accuracy": 0.49506666666666665,
+          "pseudo_label_mae": 0.4970306365545447,
+          "representative_variance": 0.0028892041550446857,
+          "permutation_symmetry_residual": 2.5414484188831242e-17,
+          "target_calibration_observations": [
+            0
+          ],
+          "alignment_identified_rate": 0.0,
+          "n": 900
+        }
+      },
+      "const_baseline_mae": 0.48148148148148145,
+      "calibration": {
+        "m_star": 2,
+        "certified_observations": 0,
+        "blind_identity_observations": 0,
+        "wrong_random_observations": 0,
+        "greedy_observations": [
+          2
+        ],
+        "greedy_identified_rate": 1.0,
+        "greedy_survivors_after_m_star": [
+          1
+        ],
+        "blind_identity_is_theta_rate": 0.16666666666666666,
+        "chance_rate_1_over_B": 0.16666666666666666,
+        "wrong_random_hit_theta": 0,
+        "eval_units_exclude_calibration": true,
+        "eval_units_per_gauge": [
+          25
+        ],
+        "source_mlp_mae": 0.252866814341145,
+        "source_constant_baseline_mae": 0.48148148148148145,
+        "target_constant_baseline_mae": 0.48148148148148145
+      }
+    },
+    "SU(4)_3 -> SU(3)_4": {
+      "interface": {
+        "target": "SU(3)_4",
+        "source": "SU(4)_3",
+        "Q": 5,
+        "m_star": 3,
+        "alignment_classes": 60,
+        "aut_order": 2,
+        "theta": [
+          0,
+          1,
+          3,
+          2,
+          4
+        ],
+        "theta_covariance_failures": 0,
+        "exact_transport_at_m0_mae": 0.0,
+        "atlas_invariants_match": true,
+        "gauge_invariance_from_5d025dc": {
+          "all_gauges_covariant": true,
+          "all_invariants_preserved": true
+        },
+        "n_gauges_used": 20,
+        "artifact_sha256": {
+          "atlas/alignment_complexity.csv": "684d4384a9f36f7dd77c852e4060dd0faa668f5478bc572a4caac0cb83a048c3",
+          "gauge/gauge_trials.json": "c2c1e64fb870e43e9223f5584144f793a9ce184fe63f97ac0fe40a382321d183",
+          "gauge/pair_learnability.json": "1d441ba1ebec9bb49eae46688a1755160e537b0b9541dbff3d12b0a73300ee50",
+          "gauge/hypothesis_tests.json": "030457d308a357044a3186581b7d8a7d5275ea5104a2e04ad36ad51f4b9d8045"
+        },
+        "model": {
+          "encoder_width": 24,
+          "head_width": 32,
+          "epochs": 500,
+          "learning_rate": 0.02,
+          "symmetric_triple_map": true,
+          "features": "full_local",
+          "learned_adapter": false,
+          "provenance": "run_level_rank_triple_learning_v1 (frozen)",
+          "mission_sketch_was": "encoder 16 / head 24",
+          "note": "the frozen prior-gate architecture is used, as the mission permits when it differs from the sketch"
+        }
+      },
+      "means": {
+        "CERTIFIED": {
+          "target_mae": 0.34215280405905224,
+          "target_mae_ci95_halfwidth": 0.00566883341576635,
+          "target_rmse": 0.40127879147279427,
+          "exact_rounded_accuracy": 0.7679344262295081,
+          "support_accuracy": 0.7679344262295081,
+          "pseudo_label_mae": 0.32328802025027004,
+          "representative_variance": 0.0010013511794170766,
+          "permutation_symmetry_residual": 2.1463653899479176e-17,
+          "target_calibration_observations": [
+            0
+          ],
+          "alignment_identified_rate": 1.0,
+          "n": 500
+        },
+        "BLIND_IDENTITY": {
+          "target_mae": 0.48158305753269226,
+          "target_mae_ci95_halfwidth": 0.006285195875545678,
+          "target_rmse": 0.5343013674221881,
+          "exact_rounded_accuracy": 0.5518196721311475,
+          "support_accuracy": 0.5518852459016393,
+          "pseudo_label_mae": 0.48632654131262215,
+          "representative_variance": 0.004396221243023254,
+          "permutation_symmetry_residual": 2.5247705161114533e-17,
+          "target_calibration_observations": [
+            0
+          ],
+          "alignment_identified_rate": 0.0,
+          "n": 500
+        },
+        "GREEDY_MSTAR": {
+          "target_mae": 0.3444310425188494,
+          "target_mae_ci95_halfwidth": 0.005881230312482098,
+          "target_rmse": 0.4028561972838977,
+          "exact_rounded_accuracy": 0.7625573770491804,
+          "support_accuracy": 0.7625573770491804,
+          "pseudo_label_mae": 0.323278646322141,
+          "representative_variance": 0.0010358203844509908,
+          "permutation_symmetry_residual": 2.1316166938563417e-17,
+          "target_calibration_observations": [
+            3
+          ],
+          "alignment_identified_rate": 1.0,
+          "n": 500
+        },
+        "WRONG_RANDOM": {
+          "target_mae": 0.48515986594618155,
+          "target_mae_ci95_halfwidth": 0.005662129834934486,
+          "target_rmse": 0.5389931281571709,
+          "exact_rounded_accuracy": 0.549,
+          "support_accuracy": 0.5490491803278689,
+          "pseudo_label_mae": 0.4858198715422492,
+          "representative_variance": 0.0041062642184256535,
+          "permutation_symmetry_residual": 2.5014665236308584e-17,
+          "target_calibration_observations": [
+            0
+          ],
+          "alignment_identified_rate": 0.0,
+          "n": 500
+        }
+      },
+      "const_baseline_mae": 0.432,
+      "calibration": {
+        "m_star": 3,
+        "certified_observations": 0,
+        "blind_identity_observations": 0,
+        "wrong_random_observations": 0,
+        "greedy_observations": [
+          3
+        ],
+        "greedy_identified_rate": 1.0,
+        "greedy_survivors_after_m_star": [
+          1
+        ],
+        "blind_identity_is_theta_rate": 0.0,
+        "chance_rate_1_over_B": 0.016666666666666666,
+        "wrong_random_hit_theta": 0,
+        "eval_units_exclude_calibration": true,
+        "eval_units_per_gauge": [
+          122
+        ],
+        "source_mlp_mae": 0.3312841894618,
+        "source_constant_baseline_mae": 0.432,
+        "target_constant_baseline_mae": 0.432
+      }
+    }
+  },
+  "hypotheses": {
+    "F1": "PASS",
+    "F2": "PASS",
+    "F3": "PASS",
+    "F4": "PASS"
+  },
+  "controls": {
+    "1_exact_transformed_theta_on_every_gauge": {
+      "SU(5)_2 -> SU(2)_5": {
+        "covariance_failures": 0,
+        "exact_transport_mae_at_m0": 0.0,
+        "pass": true
+      },
+      "SU(4)_3 -> SU(3)_4": {
+        "covariance_failures": 0,
+        "exact_transport_mae_at_m0": 0.0,
+        "pass": true
+      }
+    },
+    "2_no_target_labels_in_training_selection_or_alignment": {
+      "teacher_labels": "exact SOURCE semantic labels only",
+      "student_labels": "teacher pseudo-labels transported through the alignment",
+      "model_selection": "held-out fraction scored against the same non-target labels",
+      "only_target_reads": "the declared m* calibration triples, via a logging oracle",
+      "eval_excludes_calibration_triples": true,
+      "pass": true
+    },
+    "3_blind_identity_independent_of_canonical_labels": {
+      "SU(5)_2 -> SU(2)_5": {
+        "is_theta_rate": 0.16666666666666666,
+        "chance_rate": 0.16666666666666666,
+        "pass": true
+      },
+      "SU(4)_3 -> SU(3)_4": {
+        "is_theta_rate": 0.0,
+        "chance_rate": 0.016666666666666666,
+        "pass": true
+      }
+    },
+    "4_wrong_random_never_in_theta_class": {
+      "SU(5)_2 -> SU(2)_5": true,
+      "SU(4)_3 -> SU(3)_4": true
+    },
+    "5_greedy_uses_exactly_m_star_observations": {
+      "SU(5)_2 -> SU(2)_5": {
+        "observed": [
+          2
+        ],
+        "m_star": 2,
+        "pass": true
+      },
+      "SU(4)_3 -> SU(3)_4": {
+        "observed": [
+          3
+        ],
+        "m_star": 3,
+        "pass": true
+      }
+    },
+    "6_source_learner_beats_frozen_constant_baseline": {
+      "SU(5)_2 -> SU(2)_5": {
+        "source_mae": 0.252866814341145,
+        "constant": 0.48148148148148145,
+        "margin": 0.22861466714033646,
+        "pass": true
+      },
+      "SU(4)_3 -> SU(3)_4": {
+        "source_mae": 0.3312841894618,
+        "constant": 0.432,
+        "margin": 0.1007158105382,
+        "pass": true
+      }
+    },
+    "7_same_splits_and_gauges_across_paired_methods": {
+      "paired_cells_per_contrast": {
+        "SU(5)_2 -> SU(2)_5": 900,
+        "SU(4)_3 -> SU(3)_4": 500
+      },
+      "expected": {
+        "SU(5)_2 -> SU(2)_5": 900,
+        "SU(4)_3 -> SU(3)_4": 500
+      },
+      "pass": true
+    },
+    "8_no_reverse_or_canonical_label_analysis_introduced": {
+      "methods_run": [
+        "CERTIFIED",
+        "BLIND_IDENTITY",
+        "GREEDY_MSTAR",
+        "WRONG_RANDOM"
+      ],
+      "directions_run": [
+        "SU(5)_2 -> SU(2)_5",
+        "SU(4)_3 -> SU(3)_4"
+      ],
+      "canonical_gauge_in_ensemble": {
+        "SU(5)_2 -> SU(2)_5": false,
+        "SU(4)_3 -> SU(3)_4": false
+      },
+      "pass": true
+    },
+    "9_class_lookup_verified_by_explicit_relabelled_rerun": {
+      "SU(5)_2 -> SU(2)_5": true,
+      "SU(4)_3 -> SU(3)_4": true
+    },
+    "all_controls_pass": true
+  },
+  "no_duality_claimed": true,
+  "no_new_conceptual_claims": true,
+  "progress_log": [
+    "  declared before training: gauges {3: 36, 5: 20}, split seeds [0, 1, 2, 3, 4], init seeds [0, 1, 2, 3, 4], features full_local, model H1=24 H2=32 epochs=500 lr=0.02 (all frozen), effect/equivalence margin 0.02",
+    "  SU(5)_2 -> SU(2)_5: Q=3 m*=2 B=6 gauges=36; MLP source MAE 0.2529 vs frozen constant 0.4815",
+    "    distinct alignment PERMUTATIONS needing a student: 6 (classes: 6 of 6)",
+    "    students 5/6 classes (105s)",
+    "    students 6/6 classes (113s)",
+    "    explicit relabelled re-derivation: True (4 checks)",
+    "  SU(4)_3 -> SU(3)_4: Q=5 m*=3 B=60 gauges=20; MLP source MAE 0.3313 vs frozen constant 0.4320",
+    "    distinct alignment PERMUTATIONS needing a student: 37 (classes: 31 of 60)",
+    "    students 5/37 classes (630s)",
+    "    students 10/37 classes (986s)",
+    "    students 15/37 classes (1343s)",
+    "    students 20/37 classes (1700s)",
+    "    students 25/37 classes (2051s)",
+    "    students 30/37 classes (2397s)",
+    "    students 35/37 classes (2744s)",
+    "    students 37/37 classes (2882s)",
+    "    explicit relabelled re-derivation: True (4 checks)"
+  ]
+}

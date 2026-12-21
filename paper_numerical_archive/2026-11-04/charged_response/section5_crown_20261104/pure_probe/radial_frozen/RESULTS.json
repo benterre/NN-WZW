@@ -1,0 +1,286 @@
+{
+  "status": "COMPLETED_ALL_NEW_RADIAL_BANKS_RETAINED",
+  "protocol": {
+    "status": "FROZEN physical-response export before fresh radial banks and learning-family outcomes",
+    "utc": "2026-11-04T15:02:40.700914+00:00",
+    "D": 3,
+    "width": 524288,
+    "seeds": [
+      950441,
+      950442,
+      950443,
+      950444
+    ],
+    "canonical_source_seed": 950441,
+    "heldout_target_seeds": [
+      950442,
+      950443,
+      950444
+    ],
+    "regulator": {
+      "epsilon": 0.02,
+      "lower": 0.001,
+      "upper": 400.0
+    },
+    "outer_radius": 1.0,
+    "inner_radius": "S(x)=x",
+    "xgrid": [
+      0.1,
+      0.11000000000000001,
+      0.12000000000000001,
+      0.13,
+      0.14,
+      0.15000000000000002,
+      0.16000000000000003,
+      0.17,
+      0.18000000000000002,
+      0.19000000000000003,
+      0.2,
+      0.21000000000000002,
+      0.22000000000000003,
+      0.23000000000000004,
+      0.24000000000000002,
+      0.25,
+      0.26,
+      0.27,
+      0.28,
+      0.29000000000000004,
+      0.30000000000000004,
+      0.31000000000000005,
+      0.32000000000000006,
+      0.33000000000000007,
+      0.3400000000000001,
+      0.3500000000000001,
+      0.3600000000000001,
+      0.3700000000000001,
+      0.38,
+      0.39,
+      0.4
+    ],
+    "basepoint": 0.2,
+    "geometry": "One fixed coherent charge+2 sourceket; unknown2Dcoherentcharge-2bra. Onefixedtargetbra; incoming2Dchargedketpreparedbyreferencepairing.",
+    "primary_observable": "7-globalrotation RaoBlackwell estimator ofpurechargedmatrixelement; rawconditionalmatrixelement also retained separately",
+    "rotation_note": "Cyclicfrequency-angle symmetryaverage is unbiased fororiginalisotropicfrequencylaw; no samplewhitening orpositiveGram imposed",
+    "radial_note": "Actual elementaryfields evaluated oninnercircleS=x withweight1/2Jacobian; onlyknownchannel spectator/external prefactor supplied. NativeGamma depends onx.",
+    "physics_accuracy": "reportnativevsCAR-D3,vsfullKZ,rawvsrotationprojected; no allgradelocalpointclaim",
+    "source_hashes": {
+      "pure_probe/export_pure_radial.py": "d65e176c58ee1e6931ce2517479bd4d3fd3b70ebb5033463b012533f19ec70b3",
+      "pure_probe/pure_radial_probe.py": "a60a44b7ac688802733058dd4c42d7c9e5732a39656362addbc69fb66a6c552c",
+      "audit/su2_3_grade3_physical_capability.npz": "3694216569d9c871eef14eb4080d13a5b53f9158c498b4f41ae22376d09fa764",
+      "audit/su3_2_grade3_physical_capability.npz": "e55e25372000283a214a2dc69dda1b823f67a536237f9cb5382370d1e80625e4"
+    }
+  },
+  "metadata": [
+    {
+      "direction": "A_to_B",
+      "source_sensor": {
+        "role": "source",
+        "angle": 0.4172427743048944,
+        "condition": 5.88884966449968,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "target_sensor": {
+        "role": "target",
+        "angle": 2.454369260617026,
+        "condition": 5.963791557333423,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "source_v": [
+        0.9142097557035307,
+        0.40524131400498986
+      ],
+      "target_w": [
+        -0.773010453362737,
+        0.6343932841636455
+      ]
+    },
+    {
+      "direction": "B_to_A",
+      "source_sensor": {
+        "role": "source",
+        "angle": 2.454369260617026,
+        "condition": 5.87165643685199,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "target_sensor": {
+        "role": "target",
+        "angle": 0.4172427743048944,
+        "condition": 5.976068137827809,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "source_v": [
+        -0.773010453362737,
+        0.6343932841636455
+      ],
+      "target_w": [
+        0.9142097557035307,
+        0.40524131400498986
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "seed": 950441,
+      "direction": "A_to_B",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.01205494143553279,
+      "native_to_fullKZ_RRMS": 0.012090713186706403,
+      "raw_conditional_to_projected_RRMS": 0.0026470856105841084,
+      "maximum_node_relative_to_KZ": 0.02186586199308091
+    },
+    {
+      "seed": 950441,
+      "direction": "A_to_B",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.0121945368917944,
+      "native_to_fullKZ_RRMS": 0.01244903943649796,
+      "raw_conditional_to_projected_RRMS": 0.003794649745673399,
+      "maximum_node_relative_to_KZ": 0.02232420450348106
+    },
+    {
+      "seed": 950441,
+      "direction": "B_to_A",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.012171722323364208,
+      "native_to_fullKZ_RRMS": 0.0123892556990637,
+      "raw_conditional_to_projected_RRMS": 0.003977191390912794,
+      "maximum_node_relative_to_KZ": 0.022337204415202996
+    },
+    {
+      "seed": 950441,
+      "direction": "B_to_A",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.012079199090463132,
+      "native_to_fullKZ_RRMS": 0.012126976797745518,
+      "raw_conditional_to_projected_RRMS": 0.001928133132368996,
+      "maximum_node_relative_to_KZ": 0.021860151705901228
+    },
+    {
+      "seed": 950442,
+      "direction": "A_to_B",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.010803680337085977,
+      "native_to_fullKZ_RRMS": 0.010842533966134887,
+      "raw_conditional_to_projected_RRMS": 0.0013802549772231902,
+      "maximum_node_relative_to_KZ": 0.02197988562315794
+    },
+    {
+      "seed": 950442,
+      "direction": "A_to_B",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.01060555973526427,
+      "native_to_fullKZ_RRMS": 0.010672409141400573,
+      "raw_conditional_to_projected_RRMS": 0.00307726043860714,
+      "maximum_node_relative_to_KZ": 0.022202460402468573
+    },
+    {
+      "seed": 950442,
+      "direction": "B_to_A",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.010561810310677095,
+      "native_to_fullKZ_RRMS": 0.010603331910178546,
+      "raw_conditional_to_projected_RRMS": 0.001965807502968819,
+      "maximum_node_relative_to_KZ": 0.022144534806157367
+    },
+    {
+      "seed": 950442,
+      "direction": "B_to_A",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.010843631106972057,
+      "native_to_fullKZ_RRMS": 0.01088040270658523,
+      "raw_conditional_to_projected_RRMS": 0.0016449997838895907,
+      "maximum_node_relative_to_KZ": 0.022014833961894843
+    },
+    {
+      "seed": 950443,
+      "direction": "A_to_B",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.02122417740720152,
+      "native_to_fullKZ_RRMS": 0.021243214695049365,
+      "raw_conditional_to_projected_RRMS": 0.0016261656050960006,
+      "maximum_node_relative_to_KZ": 0.028245505142072014
+    },
+    {
+      "seed": 950443,
+      "direction": "A_to_B",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.02141339391317548,
+      "native_to_fullKZ_RRMS": 0.021677554648348116,
+      "raw_conditional_to_projected_RRMS": 0.0020906398955898757,
+      "maximum_node_relative_to_KZ": 0.028464527913423087
+    },
+    {
+      "seed": 950443,
+      "direction": "B_to_A",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.021299728612479623,
+      "native_to_fullKZ_RRMS": 0.021519935550208216,
+      "raw_conditional_to_projected_RRMS": 0.0023895472104062524,
+      "maximum_node_relative_to_KZ": 0.028460932987917142
+    },
+    {
+      "seed": 950443,
+      "direction": "B_to_A",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.021370053386510383,
+      "native_to_fullKZ_RRMS": 0.021419298993938973,
+      "raw_conditional_to_projected_RRMS": 0.001098396230234218,
+      "maximum_node_relative_to_KZ": 0.028192988034261818
+    },
+    {
+      "seed": 950444,
+      "direction": "A_to_B",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.03902999197018264,
+      "native_to_fullKZ_RRMS": 0.03905187493960805,
+      "raw_conditional_to_projected_RRMS": 0.0025331301877328702,
+      "maximum_node_relative_to_KZ": 0.04466454501719433
+    },
+    {
+      "seed": 950444,
+      "direction": "A_to_B",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.04096824399997486,
+      "native_to_fullKZ_RRMS": 0.04130729145499667,
+      "raw_conditional_to_projected_RRMS": 0.003090710844544285,
+      "maximum_node_relative_to_KZ": 0.0488139164229882
+    },
+    {
+      "seed": 950444,
+      "direction": "B_to_A",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.040695352889500214,
+      "native_to_fullKZ_RRMS": 0.040967492093649915,
+      "raw_conditional_to_projected_RRMS": 0.0037382758488330317,
+      "maximum_node_relative_to_KZ": 0.04786272861031419
+    },
+    {
+      "seed": 950444,
+      "direction": "B_to_A",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.039363502872693086,
+      "native_to_fullKZ_RRMS": 0.039427669775551205,
+      "raw_conditional_to_projected_RRMS": 0.0015398096713564505,
+      "maximum_node_relative_to_KZ": 0.04579989193792857
+    }
+  ],
+  "interface": "NPZ keys A_to_B_source_design,target_design and B_to_A_* each[x,1,2]; targetdesign ALREADYincludesP0^-1. No additionalpairingmultiplication.",
+  "scalar_multiplex": "Use two distinct publicx geometries percontrol toobtain2complexmeasurements withonefixedket; source.1/.4publicobservability conditionabout5.9.",
+  "elapsed_seconds": 137.6562118330039
+}

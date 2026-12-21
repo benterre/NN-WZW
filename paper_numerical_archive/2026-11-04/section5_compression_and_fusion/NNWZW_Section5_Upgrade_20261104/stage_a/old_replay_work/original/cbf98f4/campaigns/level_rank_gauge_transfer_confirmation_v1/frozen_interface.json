@@ -1,0 +1,82 @@
+{
+  "SU(5)_2 -> SU(2)_5": {
+    "target": "SU(2)_5",
+    "source": "SU(5)_2",
+    "Q": 3,
+    "m_star": 2,
+    "alignment_classes": 6,
+    "aut_order": 1,
+    "theta": [
+      0,
+      1,
+      2
+    ],
+    "theta_covariance_failures": 0,
+    "exact_transport_at_m0_mae": 0.0,
+    "atlas_invariants_match": true,
+    "gauge_invariance_from_5d025dc": {
+      "all_gauges_covariant": true,
+      "all_invariants_preserved": true
+    },
+    "n_gauges_used": 36,
+    "artifact_sha256": {
+      "atlas/alignment_complexity.csv": "684d4384a9f36f7dd77c852e4060dd0faa668f5478bc572a4caac0cb83a048c3",
+      "gauge/gauge_trials.json": "c2c1e64fb870e43e9223f5584144f793a9ce184fe63f97ac0fe40a382321d183",
+      "gauge/pair_learnability.json": "1d441ba1ebec9bb49eae46688a1755160e537b0b9541dbff3d12b0a73300ee50",
+      "gauge/hypothesis_tests.json": "030457d308a357044a3186581b7d8a7d5275ea5104a2e04ad36ad51f4b9d8045"
+    },
+    "model": {
+      "encoder_width": 24,
+      "head_width": 32,
+      "epochs": 500,
+      "learning_rate": 0.02,
+      "symmetric_triple_map": true,
+      "features": "full_local",
+      "learned_adapter": false,
+      "provenance": "run_level_rank_triple_learning_v1 (frozen)",
+      "mission_sketch_was": "encoder 16 / head 24",
+      "note": "the frozen prior-gate architecture is used, as the mission permits when it differs from the sketch"
+    }
+  },
+  "SU(4)_3 -> SU(3)_4": {
+    "target": "SU(3)_4",
+    "source": "SU(4)_3",
+    "Q": 5,
+    "m_star": 3,
+    "alignment_classes": 60,
+    "aut_order": 2,
+    "theta": [
+      0,
+      1,
+      3,
+      2,
+      4
+    ],
+    "theta_covariance_failures": 0,
+    "exact_transport_at_m0_mae": 0.0,
+    "atlas_invariants_match": true,
+    "gauge_invariance_from_5d025dc": {
+      "all_gauges_covariant": true,
+      "all_invariants_preserved": true
+    },
+    "n_gauges_used": 20,
+    "artifact_sha256": {
+      "atlas/alignment_complexity.csv": "684d4384a9f36f7dd77c852e4060dd0faa668f5478bc572a4caac0cb83a048c3",
+      "gauge/gauge_trials.json": "c2c1e64fb870e43e9223f5584144f793a9ce184fe63f97ac0fe40a382321d183",
+      "gauge/pair_learnability.json": "1d441ba1ebec9bb49eae46688a1755160e537b0b9541dbff3d12b0a73300ee50",
+      "gauge/hypothesis_tests.json": "030457d308a357044a3186581b7d8a7d5275ea5104a2e04ad36ad51f4b9d8045"
+    },
+    "model": {
+      "encoder_width": 24,
+      "head_width": 32,
+      "epochs": 500,
+      "learning_rate": 0.02,
+      "symmetric_triple_map": true,
+      "features": "full_local",
+      "learned_adapter": false,
+      "provenance": "run_level_rank_triple_learning_v1 (frozen)",
+      "mission_sketch_was": "encoder 16 / head 24",
+      "note": "the frozen prior-gate architecture is used, as the mission permits when it differs from the sketch"
+    }
+  }
+}

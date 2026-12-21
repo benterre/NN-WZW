@@ -1,0 +1,53 @@
+{
+  "scope": "Finite-grade charged angular probe-pair readouts of the original finite Fourier-Berezin fields",
+  "claims": [
+    {
+      "claim": "Explicit finite-neural preparation readouts span two independent invariant directions",
+      "status": "SUPPORTED at grade 2 with the declared modes, reference tensors and regulator",
+      "evidence": ["manuscript/REALIZED_PREPARATIONS.tex", "identification/IDENTIFICATION_REPORT.txt", "inputs/INPUT_VERIFICATION.json"],
+      "boundary": "Generic preparations are linear combinations of charged bra/ket products, with polarization rank four or nine; a single pure local charged bra is not established."
+    },
+    {
+      "claim": "Main training labels and native targets are actual finite-width NNFT expectations",
+      "status": "SUPPORTED numerically with exact finite-width collision bookkeeping and refined radial quadrature",
+      "evidence": ["ensemble_mode/README.txt", "ensemble_mode/exact_mode_expectation.py", "audit/EXACT_MODE_EXPECTATION_AUDIT.json"],
+      "boundary": "Conditional Wick ordering and grade evolution are supplied parts of the observable. This is not evaluation at the mean kernel, symbolic exact arithmetic, or learned spacetime propagation."
+    },
+    {
+      "claim": "Source-trained neural preparation transfer survives realization",
+      "status": "SUPPORTED for all 80 prescribed family/target-width/direction native RRMS gates",
+      "evidence": ["ensemble_learning/FROZEN_PROTOCOL.json", "ensemble_learning/RESULTS.json", "audit/ENSEMBLE_LEARNING_REPLAY.json"],
+      "boundary": "Ten source fits, reused across eight target widths, represent five independent preparation families in each direction; gates are aggregate RRMS, not uniform error bounds. No extra observation noise is added."
+    },
+    {
+      "claim": "Primary predictions need zero observations of the unknown target preparations",
+      "status": "SUPPORTED conditional on 48 real source fitting plus 16 real source validation observations",
+      "evidence": ["ensemble_learning/FROZEN_PROTOCOL.json", "audit/ENSEMBLE_LEARNING_AUDIT_NOTES.txt"],
+      "boundary": "Source and target unit-preparation basis responses, reference normalization and continuum pairing are public computations and separately charged. Zero unknown target preparation observations does not mean zero target computation."
+    },
+    {
+      "claim": "Physical block accuracy holds at arbitrary finite width",
+      "status": "NOT SUPPORTED",
+      "evidence": ["ensemble_learning/RESULTS.json", "figures/finite_neural_ensemble_learning.png"],
+      "boundary": "Low-width physical failures are retained. At L=131072, prediction/full-KZ RRMS means are 3.0153% and 2.6667%; the fixed regulator leaves a high-width bias. Native prediction accuracy and KZ accuracy are distinct."
+    },
+    {
+      "claim": "The experiment proves neural superiority or a total acquisition/runtime saving",
+      "status": "NOT SUPPORTED",
+      "evidence": ["ensemble_learning/RESULTS.json", "REALIZATION_REPORT.txt"],
+      "boundary": "Exact source least-squares essentially recovers this noiseless public Fourier family; equal-count target-trained neural models are competitive."
+    },
+    {
+      "claim": "Exact finite-width KZ transport, flat pairing, or an all-grade bare-point block identity follows",
+      "status": "OPEN and not asserted",
+      "evidence": ["identification/IDENTIFICATION_REPORT.txt", "identification/BLOCK_IDENTIFICATION_CHECKS.json", "ensemble_mode/FINITE_L_MODE_EXPECTATIONS.json"],
+      "boundary": "Source and target are row/column readout sectors of a shared parent. Fixed-grade ordered limits do not establish a uniform all-grade or joint limit. Pairing of two mean responses is not the mean shared-bank bilinear pairing."
+    },
+    {
+      "claim": "Primary results and manuscript patches can be replayed from included bytes",
+      "status": "SUPPORTED by package-relative verification without fitting",
+      "evidence": ["verify_release.py", "RELEASE_VERIFICATION.json", "audit/FINAL_CLAIM_REVIEW.json"],
+      "boundary": "Saved-state, fixed physical-polynomial and public-KZ replay is self-contained. Re-deriving every historical affine-module input requires the separately identified original sources. Full manuscript compilation remains unverified because original graphics are missing."
+    }
+  ]
+}

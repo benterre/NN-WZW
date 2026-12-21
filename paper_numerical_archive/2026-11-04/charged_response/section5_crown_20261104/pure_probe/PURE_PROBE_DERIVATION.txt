@@ -1,0 +1,284 @@
+PURE CHARGED PREPARATIONS FROM THE ORIGINAL FINITE FOURIER--BEREZIN LAW
+===================================================================
+
+Result and scope
+----------------
+The previous finite-grade experiment contracted an invariant tensor against
+several charged bra/ket matrix elements. Its preparation was a linear
+combination of probe-PAIR readouts. Here there is instead ONE fixed charged ket
+and a two-dimensional coherent family of charged bras. The reverse construction
+has ONE fixed bra and a two-dimensional family of charged kets. Each is a single
+charged Grassmann polynomial, including before the frequency ensemble average.
+No ancillary system or mixture is introduced. The exported primary readout is
+the original finite-L frequency-ensemble mean of the resulting matrix element.
+
+The construction is at grade D=3, with actual angularly smeared neural fields,
+conditional Wick ordering, actual radial evaluation, and a known channel scalar
+prefactor. It does not identify a local bare point four-point observable with an
+exact KZ block at finite L. It does not construct an infinite-grade normalizable
+coherent state. These are separate claims.
+
+1. Actual charged polynomials
+-----------------------------
+For each bank omega of L independently sampled frequencies, use exactly the
+six-flavor finite Fourier--Berezin field and radial law in
+section5_finite_neural_20261104/construction/finite_probe.py. Here alpha=1/2,
+p has density exp(-epsilon p)/Z on [lower,upper], angle is uniform, and
+Z=(exp(-epsilon lower)-exp(-epsilon upper))/epsilon. There is no whitening or
+sample covariance inverse.
+
+Take angular Fourier readouts on two radially ordered circles, outer R=1 and
+inner S=x. The annihilator index is n>=1; its paired creator index is 1-k<=0,
+k>=1. Include the ordinary Laurent coefficient factors R^n S^(1-k). Direct
+contraction of the original trigonometric features gives
+
+ Gamma[n-1,k-1](omega;x)
+ = -2 (-1)^n Z i^(n-k) R^n S^(1-k)
+   (1/L) sum_l p_l^(1-2 alpha) J_n(2p_l R) J_(1-k)(2p_l S)
+                          exp(i(k-n) phi_l),
+
+when n-k is even, and zero otherwise. This is a generally complex cross-radius
+pairing. It is not a positive Gram matrix imposed on the neural model. Its
+Bessel expression was independently checked against direct angular quadrature
+of the finite trigonometric feature map in the preceding finite-neural release.
+
+The complete charge +2 excitation Fock basis at grade <=3 is provided by
+audit/{su2_3,su3_2}_grade3_physical_capability.npz. A sector (H,P,s,n) is mapped to
+the correspondingly ordered creator monomial, with its stored CAR sign s and
+conditional Berezin Wick ordering. Every monomial has |P|-|H|=2. The dual
+polynomial has charge -2. Wick ordering subtracts only contractions internal
+to the polynomial, computed from the same known bank and actual neural fields.
+Its cross contractions are determinants of submatrices of Gamma, one for each
+flavor and particle/hole sector. Thus the map is an explicit finite polynomial
+in actual neural Grassmann variables and the known neural parameters.
+
+The Fock vectors were obtained from actual affine current actions and physical
+Gram/Riesz equations, not by fitting KZ values. Their Gram, null-state, Riesz
+sewing and independent Frobenius coefficient checks pass in the audit package.
+The scalar coefficients used below are fixed Ward/Riesz data:
+
+ c[lambda,n,i] = (phi_lambda vec(V_lambda,n^T U_lambda,n))_i.
+
+The independently computed KZ differential equation is used as an accuracy
+reference and to certify the known pairing basis. It never supplies training
+labels or a neural response calibration.
+
+2. A pure preparation with one fixed ket
+---------------------------------------
+For each lambda=0,1 and n=0,...,3 choose the deterministic public polarizations
+specified in pure_radial_probe.py. Normalize the nonzero physical vectors
+U_lambda,n a_lambda and V_lambda,n b_lambda to unit vectors k_lambda,n and
+q_lambda,n. They have distinct grade or affine channel, so within each system
+the eight k vectors are orthonormal; likewise the eight q vectors. Neither
+polarization is selected using native response data or unknown preparations.
+
+Define the physical CAR reference Frobenius matrix
+
+ F_D(x)[:,lambda] = sum_(n=0)^D c[lambda,n,:] x^(alpha_lambda+n),
+ C = F_D(x0)^(-1),   x0=0.2,   U_D(x)=F_D(x) C.
+
+This fixed normalizer is computed once from exact physical coefficients. It is
+not a fit to neural outputs and does not divide by a sampled neural pairing.
+Let v be the public source sensor and r=C v. With N=8 set
+
+ K = (1/sqrt(N)) sum_(lambda,n) k_lambda,n,
+ B_i = sqrt(N) sum_(lambda,n) c[lambda,n,i] r_lambda k_lambda,n.
+
+The source uses the dual negative-charge polynomial B(ell)=sum_i ell_i B_i as
+ONE bra, and K as ONE fixed unit charge +2 ket. Expanding a coherent polynomial
+does not make it a mixed state or require a collection of separately measured
+bra/ket pairs. The raw conditional response contains coherent cross-grade
+terms and is evaluated as B(ell)^T G_omega(x) D(x) K. These terms were retained
+in the supplemental conditional-bank exports.
+
+At the CAR reference Gamma=I, and after applying the radial evolution below,
+
+ < B(ell), D(x) K >_CAR = ell^T U_D(x) v.
+
+For SU2_3 the two physical B_i vectors have singular values 2.95557,1.30662;
+for SU3_2 they are 3.23490,1.36304. Thus the two-dimensional preparation is
+actually present in charged polynomial space, not only in an abstract KZ
+coefficient layer. The fixed ket norms are one to floating-point precision.
+The variable coherent probes have finite reference norm and are generally not
+unit normalized. They are charged observables with adjustable amplitude, not a
+claim about preparing arbitrary unit-normalized probability states.
+
+3. Paired incoming preparation and reversal
+------------------------------------------
+The certified KZ bases have constant pairing P and scalar factor
+f(x)=x^(1/6)(1-x)^(1/3). Let P0=f(0.2)P. For a target output sensor w and its
+own C, put r=C P0^(-1), and define
+
+ Q = (1/sqrt(N)) sum_(lambda,n) q_lambda,n,
+ T_j = sqrt(N) sum_(lambda,n) (w^T c[lambda,n,:]) r[lambda,j] q_lambda,n.
+
+Here Q is ONE fixed unit negative-charge bra and T(ell)=sum_j ell_j T_j is ONE
+coherent charge +2 ket polynomial. At the CAR reference its readout is
+
+ < Q, D(x) T(ell) >_CAR = w^T U_D(x) P0^(-1) ell.
+
+The incoming polynomial map has singular values 5.20945,2.48254 for SU2_3 and
+5.45004,2.43458 for SU3_2. Both are rank two. For reversal exchange the systems
+and replace P0 by P0^T. This is the same certified physical pairing basis used
+in the earlier experiment, not a freely chosen fitted identification.
+
+The public unit sensors v,w maximize the smallest/largest singular-value ratio
+of the two CAR reference measurements x=0.1,0.4 over 128 equally spaced angles.
+This selection uses only public operators before the fresh preparation families
+and native outcomes. Exact finite-L ensemble designs remain observable at these
+two geometries, with conditions 5.89--6.02. Thus two REAL mean readouts per
+control determine the two real preparation coefficients at the population level.
+
+4. Grade dependence from actual radial evaluation
+------------------------------------------------
+A creator of energy j+1/2 is the rescaled angular harmonic S^(-j) of the inner
+field. Evaluate the elementary field at x exp(i theta), and multiply it by the
+weight-1/2 dilation Jacobian x^(1/2). The unrescaled angular readout therefore
+equals x^(j+1/2) times the rescaled mode at S=x. A charge +2 sector of grade n
+has total free excitation energy n+1. Multiplying the actual elementary field
+readouts supplies x^(n+1) to every term of that sector, even when the number of
+elementary fields varies among its monomials. The known channel spectator/
+external factor x^(alpha_lambda-1) then supplies x^(alpha_lambda+n).
+
+Equivalently the resulting exact neural formula is D(x) acting on the fixed
+finite-grade state, with actual Gamma_omega(R=1,S=x) in its contractions. The
+Gamma dependence on x is retained. This is not obtained by evaluating a fixed
+native response once and manually attaching grade powers. It does retain an
+explicit, known non-neural channel scalar factor. No exact conformal covariance
+of finite Fourier features is assumed: these are actual angular readouts on a
+different circle, and their finite-L contractions differ from the CAR limit.
+
+5. Exact finite-L frequency ensemble average
+-------------------------------------------
+Under simultaneous frequency-angle rotation theta, a cross-grade matrix element
+of grades n,m carries phase exp(i(m-n)theta). Its original isotropic ensemble
+mean vanishes when m!=n. Distinct lambda at the same grade belong to inequivalent
+SU2 x SU3 representations and their matrix element vanishes, since the neural
+mode pairing acts identically on each flavor. These facts do not assert that
+raw fixed-bank cross-grade coherences vanish.
+
+For each k=(lambda,n), define the actual scalar norm polynomial
+
+ Q_k^ket(Gamma) = k_k^T G(Gamma) k_k,
+ Q_k^bra(Gamma) = q_k^T G(Gamma) q_k.
+
+PURE_MODE_POLYNOMIALS.npz contains their exact combinatorial determinant
+expansions, at most nine monomials per polynomial and total degree at most 8.
+No polynomial interpolation or regression is used. The coefficients at Gamma=I
+give one, and all retained monomials are angular balanced. Arbitrary complex
+equal-parity Gamma tests compare these expansions to full direct Fock compound
+determinants, with largest scaled error 1.91e-15 and exactly zero tested
+same-grade other-channel entries.
+
+Each Gamma entry is a mean of L one-frequency features. For r factors the exact
+ensemble formula is
+
+ E[ product_(a=1)^r Gamma_(i_a) ]
+ = sum_(pi set partition of {1,...,r}) (L)_(|pi|)/L^r
+       product_(B in pi) E_onefrequency[ product_(a in B) g_(i_a) ].
+
+It includes all repeated-frequency collisions. The angular part of each
+one-frequency moment is integrated analytically; only total harmonic zero
+survives. The remaining one-dimensional radial integral is computed by
+piecewise Gauss--Legendre quadrature. Consequently neither det(E Gamma) nor a
+Gaussian Wick replacement for the frequency-averaged field is used. The export
+is also not an average of four selected banks.
+
+The mean source design is explicitly
+
+ H_source,i(x) = sum_(lambda,n) c[lambda,n,i] (C v)_lambda
+                    x^(alpha_lambda+n) E[Q_(lambda,n)^ket(Gamma(x))],
+
+and the mean paired target design is
+
+ H_target,j(x) = sum_(lambda,n) (w^T c[lambda,n,:]) (C P0^(-1))[lambda,j]
+                    x^(alpha_lambda+n) E[Q_(lambda,n)^bra(Gamma(x))].
+
+These are real under the original angle-integrated law. At finite L the
+preparation is therefore realized by actual charged neural polynomials and the
+two source geometries are rank two. The finite-L maps are close to, rather than
+identical to, the dual CAR/KZ maps.
+
+6. Frozen experimental export and checks
+---------------------------------------
+mean_frozen/PROTOCOL.json was written before the exact mean outcomes and fresh
+learning families. D=3, L=524288, epsilon=0.02, p in [0.001,400], R=1,S=x.
+There are 34 nodes in [0.1,0.4], including x=0.1,0.2,0.25,0.4. Independent radial
+quadrature orders 20 and 28 change every scalar norm expectation by at most
+2.76e-14. This is a numerical refinement estimate, not a proved analytic
+quadrature remainder bound.
+
+Native ensemble design versus independently integrated full KZ transport:
+
+ direction  role       aggregate vector RRMS    maximum node vector relative
+ A -> B     source       0.0201810                    0.0219153
+ A -> B     target       0.0212622                    0.0246424
+ B -> A     source       0.0210687                    0.0240502
+ B -> A     target       0.0203866                    0.0225542
+
+These are operator/design-vector errors over the stated finite grid. They are
+not uniform relative error bounds for every preparation: a scalar readout may
+nearly cancel. The pointwise rigorous linear algebra implication is instead
+|delta H(x) dot ell| <= ||delta H(x)||_2 ||ell||_2. Family-level learning errors
+must be measured on the actual prepared responses, separately from these
+physics discrepancies and from any explicit instrument-noise model.
+
+The supplemental radial_frozen/ export retains all four predeclared banks
+950441--950444 at the same L and regulator, including raw coherent responses
+and their exact seven-rotation symmetry estimator. A seven-point global angle
+average removes grade differences up to three, is unbiased for the isotropic
+law, and agrees with the algebraic projector to 1.12e-16. It is NOT named a
+literal bare pointwise correlator. Bank-level aggregate full-KZ errors span
+1.06%--4.14%; the maximum retained node error is 4.89%. Those bank fluctuations
+are distinct from explicit 1% Gaussian instrument noise in a mean-readout study.
+For every one of the four actual finite-L banks, both the raw coherent and
+rotation-estimated two-geometry response maps have rank two in both directions
+and roles. FINITE_BANK_RANK_VERIFICATION.json records the singular values. This
+checks that neural substitution itself has not collapsed the physical two-probe
+family into a single response direction in any retained bank.
+
+Parent-facing NPZ interface:
+ mean_frozen/PURE_ENSEMBLE_DESIGNS.npz
+ x[34]
+ source_design,target_design,reverse_source_design,reverse_target_design [34,2]
+ corresponding *_KZ_design and *_CAR_design, also [34,2]
+ P0[2,2] and direction-prefixed duplicates.
+The target maps ALREADY include P0 inverse (or inverse transpose on reversal).
+No further pairing multiplication is required.
+
+The separate completion_ladder/ supplement was frozen after the primary D3
+means, and is not used to choose the primary fresh learning outcomes. It extends
+the actual charged-state construction through D=4, using the independently
+verified complete W=5 excitation Fock window. Its full-law means include all
+collision terms through polynomial degree ten. At the three public nodes
+0.1,0.2,0.4, the worst CAR/full-KZ design RRMS decreases from 0.5485% (D2) to
+0.2053% (D3) to 0.07636% (D4). At D4 and L=524288, reducing epsilon from 0.04
+to 0.02 to 0.01 decreases the worst native/full-KZ RRMS from 4.222% to 2.125%
+to 1.059%, with maximum retained node error 1.202% in the last cell. The
+L=2097152 cells are all retained too: the last RRMS is 1.079%, max node 1.217%.
+The finite-L collision correction partly compensates regulator bias in these
+cells, so absolute full-KZ error need not improve monotonically with width at
+a fixed regulator. This is not evidence of failed convergence to the regulated
+limit. Radial quadrature refinement is at most 2.67e-13. An independent
+distinguished-slot multiset recurrence agrees with explicit set partitions, and
+arbitrary complex W=5 direct compound determinants verify the D4 pure scalar
+polynomials. The D3 mean rederived by embedding its lower-grade states in the
+W=5 window agrees with the frozen primary D3 mean at the common nodes.
+
+7. What remains open
+--------------------
+At each fixed finite grade the original bounded finite-window feature law gives
+finite polynomial moments. As L grows, empirical mode products converge to the
+regulated mean-mode products. Moving the regulator and window toward the
+radially ordered Cauchy limit is a separate limit. Grade completion is another
+separate limit, with its own tail and possible state-normalizability question.
+This finite-grade construction does not exchange these limits without proof.
+
+The repaired raw Hodge point-probe diagnostic from the earlier release used the
+actual cross-ratio and rejected the tested response matrix's KZ connection even
+after a common nonholomorphic scalar and constant basis change. That negative
+test applies to that concrete probe family and sampled banks. It is not an
+all-observable no-go theorem. The positive result here is the explicit rich,
+pure charged angular preparation with actual radial neural evaluation, not a
+claim that the original unsmeared point insertion has acquired an all-grade
+KZ identification.

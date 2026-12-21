@@ -1,0 +1,870 @@
+theory,N,K,weight,test_category,readout_dimension,measured,target,abs_error,rel_error,status,evidence_type,notes
+SU(3)_2,3,2,"(0, 0)",primary_readout_candidate,1,implemented,implemented,0,0,PASS,neural_current_primary_readout,columns=(); ambient_dim=1; invariance_residual=0.000e+00
+SU(3)_2,3,2,"(0, 0)",highest_weight_condition,1,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_2,3,2,"(0, 0)",current_primary_OPE,1,0,0,0,0,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_2,3,2,"(0, 0)",representation_commutator,1,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_2,3,2,"(0, 0)",conformal_weight,1,0,0,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_2,3,2,"(0, 0)",negative_control_wrong_highest_weight,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(0, 0)",negative_control_wrong_cartan_charge,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(0, 0)",negative_control_wrong_representation_matrices,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(0, 0)",negative_control_random_readout,1,1.074808807,FAIL_AS_EXPECTED,1.074808807,1.074808807e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(0, 0)",negative_control_omitted_normal_ordering,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 0)",primary_readout_candidate,3,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1,); ambient_dim=3; invariance_residual=0.000e+00"
+SU(3)_2,3,2,"(1, 0)",highest_weight_condition,3,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_2,3,2,"(1, 0)",current_primary_OPE,3,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_2,3,2,"(1, 0)",representation_commutator,3,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_2,3,2,"(1, 0)",conformal_weight,3,0.266666666667,0.266666666667,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_2,3,2,"(1, 0)",negative_control_wrong_highest_weight,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 0)",negative_control_wrong_cartan_charge,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 0)",negative_control_wrong_representation_matrices,3,1.73205080757,FAIL_AS_EXPECTED,1.73205080757,1.73205080757e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 0)",negative_control_random_readout,3,3.55189615399,FAIL_AS_EXPECTED,3.55189615399,3.55189615399e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 0)",negative_control_omitted_normal_ordering,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 1)",primary_readout_candidate,3,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2,); ambient_dim=3; invariance_residual=0.000e+00"
+SU(3)_2,3,2,"(1, 1)",highest_weight_condition,3,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_2,3,2,"(1, 1)",current_primary_OPE,3,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_2,3,2,"(1, 1)",representation_commutator,3,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_2,3,2,"(1, 1)",conformal_weight,3,0.266666666667,0.266666666667,5.55111512313e-17,2.08166817117e-16,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_2,3,2,"(1, 1)",negative_control_wrong_highest_weight,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 1)",negative_control_wrong_cartan_charge,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 1)",negative_control_wrong_representation_matrices,3,1.73205080757,FAIL_AS_EXPECTED,1.73205080757,1.73205080757e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 1)",negative_control_random_readout,3,1.74026663937,FAIL_AS_EXPECTED,1.74026663937,1.74026663937e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(1, 1)",negative_control_omitted_normal_ordering,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 0)",primary_readout_candidate,6,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1); ambient_dim=9; invariance_residual=3.511e-16"
+SU(3)_2,3,2,"(2, 0)",highest_weight_condition,6,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_2,3,2,"(2, 0)",current_primary_OPE,6,2.55736271637e-15,0,2.55736271637e-15,0.255736271637,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_2,3,2,"(2, 0)",representation_commutator,6,7.02166693715e-16,0,7.02166693715e-16,0.0702166693715,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_2,3,2,"(2, 0)",conformal_weight,6,0.666666666667,0.666666666667,3.20237283399e-15,4.80355925098e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_2,3,2,"(2, 0)",negative_control_wrong_highest_weight,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 0)",negative_control_wrong_cartan_charge,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 0)",negative_control_wrong_representation_matrices,6,2.44948974278,FAIL_AS_EXPECTED,2.44948974278,2.44948974278e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 0)",negative_control_random_readout,6,2.43709512276,FAIL_AS_EXPECTED,2.43709512276,2.43709512276e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 0)",negative_control_omitted_normal_ordering,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 1)",primary_readout_candidate,8,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 1); ambient_dim=9; invariance_residual=5.057e-16"
+SU(3)_2,3,2,"(2, 1)",highest_weight_condition,8,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_2,3,2,"(2, 1)",current_primary_OPE,8,2.91282564933e-15,0,2.91282564933e-15,0.291282564933,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_2,3,2,"(2, 1)",representation_commutator,8,1.25607396695e-15,0,1.25607396695e-15,0.125607396695,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_2,3,2,"(2, 1)",conformal_weight,8,0.6,0.6,3.20467363498e-15,5.34112272497e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_2,3,2,"(2, 1)",negative_control_wrong_highest_weight,8,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 1)",negative_control_wrong_cartan_charge,8,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 1)",negative_control_wrong_representation_matrices,8,2.82842712475,FAIL_AS_EXPECTED,2.82842712475,2.82842712475e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 1)",negative_control_random_readout,8,4.22853091978,FAIL_AS_EXPECTED,4.22853091978,4.22853091978e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 1)",negative_control_omitted_normal_ordering,8,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 2)",primary_readout_candidate,6,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2); ambient_dim=9; invariance_residual=3.846e-16"
+SU(3)_2,3,2,"(2, 2)",highest_weight_condition,6,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_2,3,2,"(2, 2)",current_primary_OPE,6,2.76110437563e-15,0,2.76110437563e-15,0.276110437563,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_2,3,2,"(2, 2)",representation_commutator,6,7.02166693715e-16,0,7.02166693715e-16,0.0702166693715,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_2,3,2,"(2, 2)",conformal_weight,6,0.666666666667,0.666666666667,3.07674029821e-15,4.61511044732e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_2,3,2,"(2, 2)",negative_control_wrong_highest_weight,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 2)",negative_control_wrong_cartan_charge,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 2)",negative_control_wrong_representation_matrices,6,2.44948974278,FAIL_AS_EXPECTED,2.44948974278,2.44948974278e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 2)",negative_control_random_readout,6,3.88165404783,FAIL_AS_EXPECTED,3.88165404783,3.88165404783e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,"(2, 2)",negative_control_omitted_normal_ordering,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_2,3,2,(),simple_current_primary_action,0,PASS,PASS,0,0,PASS,neural_current_primary_readout,simple-current action maps every neural primary label to an implemented neural primary readout
+SU(2)_3,2,3,"(0,)",primary_readout_candidate,1,implemented,implemented,0,0,PASS,neural_current_primary_readout,columns=(); ambient_dim=1; invariance_residual=0.000e+00
+SU(2)_3,2,3,"(0,)",highest_weight_condition,1,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_3,2,3,"(0,)",current_primary_OPE,1,0,0,0,0,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_3,2,3,"(0,)",representation_commutator,1,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_3,2,3,"(0,)",conformal_weight,1,0,0,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_3,2,3,"(0,)",negative_control_wrong_highest_weight,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(0,)",negative_control_wrong_cartan_charge,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(0,)",negative_control_wrong_representation_matrices,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(0,)",negative_control_random_readout,1,1.05839678721,FAIL_AS_EXPECTED,1.05839678721,1.05839678721e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(0,)",negative_control_omitted_normal_ordering,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(1,)",primary_readout_candidate,2,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1,); ambient_dim=2; invariance_residual=0.000e+00"
+SU(2)_3,2,3,"(1,)",highest_weight_condition,2,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_3,2,3,"(1,)",current_primary_OPE,2,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_3,2,3,"(1,)",representation_commutator,2,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_3,2,3,"(1,)",conformal_weight,2,0.15,0.15,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_3,2,3,"(1,)",negative_control_wrong_highest_weight,2,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(1,)",negative_control_wrong_cartan_charge,2,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(1,)",negative_control_wrong_representation_matrices,2,1.41421356237,FAIL_AS_EXPECTED,1.41421356237,1.41421356237e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(1,)",negative_control_random_readout,2,2.42857802519,FAIL_AS_EXPECTED,2.42857802519,2.42857802519e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(1,)",negative_control_omitted_normal_ordering,2,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(2,)",primary_readout_candidate,3,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1); ambient_dim=4; invariance_residual=3.140e-16"
+SU(2)_3,2,3,"(2,)",highest_weight_condition,3,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_3,2,3,"(2,)",current_primary_OPE,3,2.51602019536e-15,0,2.51602019536e-15,0.251602019536,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_3,2,3,"(2,)",representation_commutator,3,6.28036983474e-16,0,6.28036983474e-16,0.0628036983474,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_3,2,3,"(2,)",conformal_weight,3,0.4,0.4,6.28036983474e-16,1.57009245868e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_3,2,3,"(2,)",negative_control_wrong_highest_weight,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(2,)",negative_control_wrong_cartan_charge,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(2,)",negative_control_wrong_representation_matrices,3,1.73205080757,FAIL_AS_EXPECTED,1.73205080757,1.73205080757e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(2,)",negative_control_random_readout,3,2.3391788079,FAIL_AS_EXPECTED,2.3391788079,2.3391788079e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(2,)",negative_control_omitted_normal_ordering,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(3,)",primary_readout_candidate,4,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1, 1); ambient_dim=8; invariance_residual=8.864e-16"
+SU(2)_3,2,3,"(3,)",highest_weight_condition,4,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_3,2,3,"(3,)",current_primary_OPE,4,7.13397090776e-15,0,7.13397090776e-15,0.713397090776,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_3,2,3,"(3,)",representation_commutator,4,1.91009991536e-15,0,1.91009991536e-15,0.191009991536,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_3,2,3,"(3,)",conformal_weight,4,0.75,0.75,1.7763568394e-15,2.36847578587e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_3,2,3,"(3,)",negative_control_wrong_highest_weight,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(3,)",negative_control_wrong_cartan_charge,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(3,)",negative_control_wrong_representation_matrices,4,2,FAIL_AS_EXPECTED,2,2e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(3,)",negative_control_random_readout,4,2.33824529759,FAIL_AS_EXPECTED,2.33824529759,2.33824529759e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,"(3,)",negative_control_omitted_normal_ordering,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_3,2,3,(),simple_current_primary_action,0,PASS,PASS,0,0,PASS,neural_current_primary_readout,simple-current action maps every neural primary label to an implemented neural primary readout
+SU(4)_2,4,2,"(0, 0, 0)",primary_readout_candidate,1,implemented,implemented,0,0,PASS,neural_current_primary_readout,columns=(); ambient_dim=1; invariance_residual=0.000e+00
+SU(4)_2,4,2,"(0, 0, 0)",highest_weight_condition,1,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(0, 0, 0)",current_primary_OPE,1,0,0,0,0,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(0, 0, 0)",representation_commutator,1,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(0, 0, 0)",conformal_weight,1,0,0,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(0, 0, 0)",negative_control_wrong_highest_weight,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(0, 0, 0)",negative_control_wrong_cartan_charge,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(0, 0, 0)",negative_control_wrong_representation_matrices,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(0, 0, 0)",negative_control_random_readout,1,0.890783572992,FAIL_AS_EXPECTED,0.890783572992,8.90783572992e+13,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(0, 0, 0)",negative_control_omitted_normal_ordering,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 0, 0)",primary_readout_candidate,4,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1,); ambient_dim=4; invariance_residual=0.000e+00"
+SU(4)_2,4,2,"(1, 0, 0)",highest_weight_condition,4,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(1, 0, 0)",current_primary_OPE,4,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(1, 0, 0)",representation_commutator,4,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(1, 0, 0)",conformal_weight,4,0.3125,0.3125,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(1, 0, 0)",negative_control_wrong_highest_weight,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 0, 0)",negative_control_wrong_cartan_charge,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 0, 0)",negative_control_wrong_representation_matrices,4,2,FAIL_AS_EXPECTED,2,2e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 0, 0)",negative_control_random_readout,4,2.59838664122,FAIL_AS_EXPECTED,2.59838664122,2.59838664122e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 0, 0)",negative_control_omitted_normal_ordering,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 0)",primary_readout_candidate,6,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2,); ambient_dim=6; invariance_residual=0.000e+00"
+SU(4)_2,4,2,"(1, 1, 0)",highest_weight_condition,6,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(1, 1, 0)",current_primary_OPE,6,9.15961657758e-16,0,9.15961657758e-16,0.0915961657758,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(1, 1, 0)",representation_commutator,6,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(1, 1, 0)",conformal_weight,6,0.416666666667,0.416666666667,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(1, 1, 0)",negative_control_wrong_highest_weight,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 0)",negative_control_wrong_cartan_charge,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 0)",negative_control_wrong_representation_matrices,6,2.44948974278,FAIL_AS_EXPECTED,2.44948974278,2.44948974278e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 0)",negative_control_random_readout,6,2.4123464524,FAIL_AS_EXPECTED,2.4123464524,2.4123464524e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 0)",negative_control_omitted_normal_ordering,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 0, 0)",primary_readout_candidate,10,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1); ambient_dim=16; invariance_residual=3.846e-16"
+SU(4)_2,4,2,"(2, 0, 0)",highest_weight_condition,10,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(2, 0, 0)",current_primary_OPE,10,2.79882900741e-15,0,2.79882900741e-15,0.279882900741,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(2, 0, 0)",representation_commutator,10,7.69185074553e-16,0,7.69185074553e-16,0.0769185074553,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(2, 0, 0)",conformal_weight,10,0.75,0.75,4.35116785763e-15,5.80155714351e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(2, 0, 0)",negative_control_wrong_highest_weight,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 0, 0)",negative_control_wrong_cartan_charge,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 0, 0)",negative_control_wrong_representation_matrices,10,3.16227766017,FAIL_AS_EXPECTED,3.16227766017,3.16227766017e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 0, 0)",negative_control_random_readout,10,4.08915632433,FAIL_AS_EXPECTED,4.08915632433,4.08915632433e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 0, 0)",negative_control_omitted_normal_ordering,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 1)",primary_readout_candidate,4,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3,); ambient_dim=4; invariance_residual=0.000e+00"
+SU(4)_2,4,2,"(1, 1, 1)",highest_weight_condition,4,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(1, 1, 1)",current_primary_OPE,4,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(1, 1, 1)",representation_commutator,4,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(1, 1, 1)",conformal_weight,4,0.3125,0.3125,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(1, 1, 1)",negative_control_wrong_highest_weight,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 1)",negative_control_wrong_cartan_charge,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 1)",negative_control_wrong_representation_matrices,4,2,FAIL_AS_EXPECTED,2,2e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 1)",negative_control_random_readout,4,3.28834681343,FAIL_AS_EXPECTED,3.28834681343,3.28834681343e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(1, 1, 1)",negative_control_omitted_normal_ordering,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 0)",primary_readout_candidate,20,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 1); ambient_dim=24; invariance_residual=7.870e-16"
+SU(4)_2,4,2,"(2, 1, 0)",highest_weight_condition,20,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(2, 1, 0)",current_primary_OPE,20,4.06543275873e-15,0,4.06543275873e-15,0.406543275873,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(2, 1, 0)",representation_commutator,20,1.49158783575e-15,0,1.49158783575e-15,0.149158783575,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(2, 1, 0)",conformal_weight,20,0.8125,0.8125,6.50274882724e-15,8.00338317199e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(2, 1, 0)",negative_control_wrong_highest_weight,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 0)",negative_control_wrong_cartan_charge,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 0)",negative_control_wrong_representation_matrices,20,4.472135955,FAIL_AS_EXPECTED,4.472135955,4.472135955e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 0)",negative_control_random_readout,20,6.51859368829,FAIL_AS_EXPECTED,6.51859368829,6.51859368829e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 0)",negative_control_omitted_normal_ordering,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 1)",primary_readout_candidate,15,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 1); ambient_dim=16; invariance_residual=6.480e-16"
+SU(4)_2,4,2,"(2, 1, 1)",highest_weight_condition,15,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(2, 1, 1)",current_primary_OPE,15,2.98396483603e-15,0,2.98396483603e-15,0.298396483603,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(2, 1, 1)",representation_commutator,15,1.25607396695e-15,0,1.25607396695e-15,0.125607396695,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(2, 1, 1)",conformal_weight,15,0.666666666667,0.666666666667,5.59413581345e-15,8.39120372018e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(2, 1, 1)",negative_control_wrong_highest_weight,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 1)",negative_control_wrong_cartan_charge,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 1)",negative_control_wrong_representation_matrices,15,3.87298334621,FAIL_AS_EXPECTED,3.87298334621,3.87298334621e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 1)",negative_control_random_readout,15,5.35202659561,FAIL_AS_EXPECTED,5.35202659561,5.35202659561e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 1, 1)",negative_control_omitted_normal_ordering,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 0)",primary_readout_candidate,20,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2); ambient_dim=36; invariance_residual=6.703e-16"
+SU(4)_2,4,2,"(2, 2, 0)",highest_weight_condition,20,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(2, 2, 0)",current_primary_OPE,20,4.36238619025e-15,0,4.36238619025e-15,0.436238619025,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(2, 2, 0)",representation_commutator,20,1.40433338743e-15,0,1.40433338743e-15,0.140433338743,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(2, 2, 0)",conformal_weight,20,1,1,6.44312076072e-15,6.44312076072e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(2, 2, 0)",negative_control_wrong_highest_weight,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 0)",negative_control_wrong_cartan_charge,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 0)",negative_control_wrong_representation_matrices,20,4.472135955,FAIL_AS_EXPECTED,4.472135955,4.472135955e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 0)",negative_control_random_readout,20,5.42814414666,FAIL_AS_EXPECTED,5.42814414666,5.42814414666e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 0)",negative_control_omitted_normal_ordering,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 1)",primary_readout_candidate,20,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 2); ambient_dim=24; invariance_residual=1.158e-15"
+SU(4)_2,4,2,"(2, 2, 1)",highest_weight_condition,20,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(2, 2, 1)",current_primary_OPE,20,3.98454941808e-15,0,3.98454941808e-15,0.398454941808,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(2, 2, 1)",representation_commutator,20,1.49158783575e-15,0,1.49158783575e-15,0.149158783575,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(2, 2, 1)",conformal_weight,20,0.8125,0.8125,7.15617354645e-15,8.80759821102e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(2, 2, 1)",negative_control_wrong_highest_weight,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 1)",negative_control_wrong_cartan_charge,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 1)",negative_control_wrong_representation_matrices,20,4.472135955,FAIL_AS_EXPECTED,4.472135955,4.472135955e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 1)",negative_control_random_readout,20,5.3592336414,FAIL_AS_EXPECTED,5.3592336414,5.3592336414e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 1)",negative_control_omitted_normal_ordering,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 2)",primary_readout_candidate,10,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 3); ambient_dim=16; invariance_residual=6.081e-16"
+SU(4)_2,4,2,"(2, 2, 2)",highest_weight_condition,10,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_2,4,2,"(2, 2, 2)",current_primary_OPE,10,2.98614084108e-15,0,2.98614084108e-15,0.298614084108,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_2,4,2,"(2, 2, 2)",representation_commutator,10,7.69185074553e-16,0,7.69185074553e-16,0.0769185074553,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_2,4,2,"(2, 2, 2)",conformal_weight,10,0.75,0.75,4.35116785763e-15,5.80155714351e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_2,4,2,"(2, 2, 2)",negative_control_wrong_highest_weight,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 2)",negative_control_wrong_cartan_charge,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 2)",negative_control_wrong_representation_matrices,10,3.16227766017,FAIL_AS_EXPECTED,3.16227766017,3.16227766017e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 2)",negative_control_random_readout,10,4.51006167728,FAIL_AS_EXPECTED,4.51006167728,4.51006167728e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,"(2, 2, 2)",negative_control_omitted_normal_ordering,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_2,4,2,(),simple_current_primary_action,0,PASS,PASS,0,0,PASS,neural_current_primary_readout,simple-current action maps every neural primary label to an implemented neural primary readout
+SU(2)_4,2,4,"(0,)",primary_readout_candidate,1,implemented,implemented,0,0,PASS,neural_current_primary_readout,columns=(); ambient_dim=1; invariance_residual=0.000e+00
+SU(2)_4,2,4,"(0,)",highest_weight_condition,1,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_4,2,4,"(0,)",current_primary_OPE,1,0,0,0,0,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_4,2,4,"(0,)",representation_commutator,1,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_4,2,4,"(0,)",conformal_weight,1,0,0,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_4,2,4,"(0,)",negative_control_wrong_highest_weight,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(0,)",negative_control_wrong_cartan_charge,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(0,)",negative_control_wrong_representation_matrices,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(0,)",negative_control_random_readout,1,2.40318909789,FAIL_AS_EXPECTED,2.40318909789,2.40318909789e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(0,)",negative_control_omitted_normal_ordering,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(1,)",primary_readout_candidate,2,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1,); ambient_dim=2; invariance_residual=0.000e+00"
+SU(2)_4,2,4,"(1,)",highest_weight_condition,2,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_4,2,4,"(1,)",current_primary_OPE,2,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_4,2,4,"(1,)",representation_commutator,2,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_4,2,4,"(1,)",conformal_weight,2,0.125,0.125,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_4,2,4,"(1,)",negative_control_wrong_highest_weight,2,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(1,)",negative_control_wrong_cartan_charge,2,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(1,)",negative_control_wrong_representation_matrices,2,1.41421356237,FAIL_AS_EXPECTED,1.41421356237,1.41421356237e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(1,)",negative_control_random_readout,2,2.75385869844,FAIL_AS_EXPECTED,2.75385869844,2.75385869844e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(1,)",negative_control_omitted_normal_ordering,2,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(2,)",primary_readout_candidate,3,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1); ambient_dim=4; invariance_residual=3.140e-16"
+SU(2)_4,2,4,"(2,)",highest_weight_condition,3,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_4,2,4,"(2,)",current_primary_OPE,3,2.51602019536e-15,0,2.51602019536e-15,0.251602019536,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_4,2,4,"(2,)",representation_commutator,3,6.28036983474e-16,0,6.28036983474e-16,0.0628036983474,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_4,2,4,"(2,)",conformal_weight,3,0.333333333333,0.333333333333,6.28036983474e-16,1.88411095042e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_4,2,4,"(2,)",negative_control_wrong_highest_weight,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(2,)",negative_control_wrong_cartan_charge,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(2,)",negative_control_wrong_representation_matrices,3,1.73205080757,FAIL_AS_EXPECTED,1.73205080757,1.73205080757e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(2,)",negative_control_random_readout,3,2.32053854924,FAIL_AS_EXPECTED,2.32053854924,2.32053854924e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(2,)",negative_control_omitted_normal_ordering,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(3,)",primary_readout_candidate,4,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1, 1); ambient_dim=8; invariance_residual=8.864e-16"
+SU(2)_4,2,4,"(3,)",highest_weight_condition,4,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_4,2,4,"(3,)",current_primary_OPE,4,7.13397090776e-15,0,7.13397090776e-15,0.713397090776,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_4,2,4,"(3,)",representation_commutator,4,1.91009991536e-15,0,1.91009991536e-15,0.191009991536,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_4,2,4,"(3,)",conformal_weight,4,0.625,0.625,1.7763568394e-15,2.84217094304e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_4,2,4,"(3,)",negative_control_wrong_highest_weight,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(3,)",negative_control_wrong_cartan_charge,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(3,)",negative_control_wrong_representation_matrices,4,2,FAIL_AS_EXPECTED,2,2e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(3,)",negative_control_random_readout,4,2.8893056193,FAIL_AS_EXPECTED,2.8893056193,2.8893056193e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(3,)",negative_control_omitted_normal_ordering,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(4,)",primary_readout_candidate,5,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1, 1, 1); ambient_dim=16; invariance_residual=8.068e-16"
+SU(2)_4,2,4,"(4,)",highest_weight_condition,5,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_4,2,4,"(4,)",current_primary_OPE,5,4.0080937544e-15,0,4.0080937544e-15,0.40080937544,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_4,2,4,"(4,)",representation_commutator,5,1.25607396695e-15,0,1.25607396695e-15,0.125607396695,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_4,2,4,"(4,)",conformal_weight,5,1,1,1.7763568394e-15,1.7763568394e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_4,2,4,"(4,)",negative_control_wrong_highest_weight,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(4,)",negative_control_wrong_cartan_charge,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(4,)",negative_control_wrong_representation_matrices,5,2.2360679775,FAIL_AS_EXPECTED,2.2360679775,2.2360679775e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(4,)",negative_control_random_readout,5,2.68921414392,FAIL_AS_EXPECTED,2.68921414392,2.68921414392e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,"(4,)",negative_control_omitted_normal_ordering,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_4,2,4,(),simple_current_primary_action,0,PASS,PASS,0,0,PASS,neural_current_primary_readout,simple-current action maps every neural primary label to an implemented neural primary readout
+SU(5)_2,5,2,"(0, 0, 0, 0)",primary_readout_candidate,1,implemented,implemented,0,0,PASS,neural_current_primary_readout,columns=(); ambient_dim=1; invariance_residual=0.000e+00
+SU(5)_2,5,2,"(0, 0, 0, 0)",highest_weight_condition,1,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(0, 0, 0, 0)",current_primary_OPE,1,0,0,0,0,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(0, 0, 0, 0)",representation_commutator,1,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(0, 0, 0, 0)",conformal_weight,1,0,0,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(0, 0, 0, 0)",negative_control_wrong_highest_weight,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(0, 0, 0, 0)",negative_control_wrong_cartan_charge,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(0, 0, 0, 0)",negative_control_wrong_representation_matrices,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(0, 0, 0, 0)",negative_control_random_readout,1,1.65786574577,FAIL_AS_EXPECTED,1.65786574577,1.65786574577e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(0, 0, 0, 0)",negative_control_omitted_normal_ordering,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 0, 0, 0)",primary_readout_candidate,5,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1,); ambient_dim=5; invariance_residual=0.000e+00"
+SU(5)_2,5,2,"(1, 0, 0, 0)",highest_weight_condition,5,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(1, 0, 0, 0)",current_primary_OPE,5,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(1, 0, 0, 0)",representation_commutator,5,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(1, 0, 0, 0)",conformal_weight,5,0.342857142857,0.342857142857,1.9860273226e-15,5.79257969091e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(1, 0, 0, 0)",negative_control_wrong_highest_weight,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 0, 0, 0)",negative_control_wrong_cartan_charge,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 0, 0, 0)",negative_control_wrong_representation_matrices,5,2.2360679775,FAIL_AS_EXPECTED,2.2360679775,2.2360679775e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 0, 0, 0)",negative_control_random_readout,5,3.11088866651,FAIL_AS_EXPECTED,3.11088866651,3.11088866651e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 0, 0, 0)",negative_control_omitted_normal_ordering,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 0, 0)",primary_readout_candidate,10,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2,); ambient_dim=10; invariance_residual=0.000e+00"
+SU(5)_2,5,2,"(1, 1, 0, 0)",highest_weight_condition,10,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(1, 1, 0, 0)",current_primary_OPE,10,1.12181934273e-15,0,1.12181934273e-15,0.112181934273,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(1, 1, 0, 0)",representation_commutator,10,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(1, 1, 0, 0)",conformal_weight,10,0.514285714286,0.514285714286,1.25607396695e-15,2.44236604684e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(1, 1, 0, 0)",negative_control_wrong_highest_weight,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 0, 0)",negative_control_wrong_cartan_charge,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 0, 0)",negative_control_wrong_representation_matrices,10,3.16227766017,FAIL_AS_EXPECTED,3.16227766017,3.16227766017e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 0, 0)",negative_control_random_readout,10,3.72831114682,FAIL_AS_EXPECTED,3.72831114682,3.72831114682e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 0, 0)",negative_control_omitted_normal_ordering,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 0, 0, 0)",primary_readout_candidate,15,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1); ambient_dim=25; invariance_residual=4.154e-16"
+SU(5)_2,5,2,"(2, 0, 0, 0)",highest_weight_condition,15,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 0, 0, 0)",current_primary_OPE,15,3.02105669632e-15,0,3.02105669632e-15,0.302105669632,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 0, 0, 0)",representation_commutator,15,8.30814836211e-16,0,8.30814836211e-16,0.0830814836211,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 0, 0, 0)",conformal_weight,15,0.8,0.8,1.20478382526e-14,1.50597978157e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 0, 0, 0)",negative_control_wrong_highest_weight,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 0, 0, 0)",negative_control_wrong_cartan_charge,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 0, 0, 0)",negative_control_wrong_representation_matrices,15,3.87298334621,FAIL_AS_EXPECTED,3.87298334621,3.87298334621e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 0, 0, 0)",negative_control_random_readout,15,4.33013606249,FAIL_AS_EXPECTED,4.33013606249,4.33013606249e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 0, 0, 0)",negative_control_omitted_normal_ordering,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 0)",primary_readout_candidate,10,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3,); ambient_dim=10; invariance_residual=0.000e+00"
+SU(5)_2,5,2,"(1, 1, 1, 0)",highest_weight_condition,10,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(1, 1, 1, 0)",current_primary_OPE,10,1.12181934273e-15,0,1.12181934273e-15,0.112181934273,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(1, 1, 1, 0)",representation_commutator,10,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(1, 1, 1, 0)",conformal_weight,10,0.514285714286,0.514285714286,5.756054032e-15,1.11923272844e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(1, 1, 1, 0)",negative_control_wrong_highest_weight,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 0)",negative_control_wrong_cartan_charge,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 0)",negative_control_wrong_representation_matrices,10,3.16227766017,FAIL_AS_EXPECTED,3.16227766017,3.16227766017e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 0)",negative_control_random_readout,10,4.69694385096,FAIL_AS_EXPECTED,4.69694385096,4.69694385096e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 0)",negative_control_omitted_normal_ordering,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 0, 0)",primary_readout_candidate,40,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 1); ambient_dim=50; invariance_residual=1.048e-15"
+SU(5)_2,5,2,"(2, 1, 0, 0)",highest_weight_condition,40,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 1, 0, 0)",current_primary_OPE,40,5.106272609e-15,0,5.106272609e-15,0.5106272609,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 1, 0, 0)",representation_commutator,40,1.73599976295e-15,0,1.73599976295e-15,0.173599976295,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 1, 0, 0)",conformal_weight,40,0.942857142857,0.942857142857,1.12027936375e-14,1.18817508276e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 1, 0, 0)",negative_control_wrong_highest_weight,40,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 0, 0)",negative_control_wrong_cartan_charge,40,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 0, 0)",negative_control_wrong_representation_matrices,40,6.32455532034,FAIL_AS_EXPECTED,6.32455532034,6.32455532034e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 0, 0)",negative_control_random_readout,40,8.06243341149,FAIL_AS_EXPECTED,8.06243341149,8.06243341149e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 0, 0)",negative_control_omitted_normal_ordering,40,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 1)",primary_readout_candidate,5,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(4,); ambient_dim=5; invariance_residual=0.000e+00"
+SU(5)_2,5,2,"(1, 1, 1, 1)",highest_weight_condition,5,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(1, 1, 1, 1)",current_primary_OPE,5,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(1, 1, 1, 1)",representation_commutator,5,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(1, 1, 1, 1)",conformal_weight,5,0.342857142857,0.342857142857,1.9860273226e-15,5.79257969091e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(1, 1, 1, 1)",negative_control_wrong_highest_weight,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 1)",negative_control_wrong_cartan_charge,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 1)",negative_control_wrong_representation_matrices,5,2.2360679775,FAIL_AS_EXPECTED,2.2360679775,2.2360679775e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 1)",negative_control_random_readout,5,3.32602480957,FAIL_AS_EXPECTED,3.32602480957,3.32602480957e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(1, 1, 1, 1)",negative_control_omitted_normal_ordering,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 0)",primary_readout_candidate,45,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 1); ambient_dim=50; invariance_residual=1.233e-15"
+SU(5)_2,5,2,"(2, 1, 1, 0)",highest_weight_condition,45,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 1, 1, 0)",current_primary_OPE,45,5.2100501233e-15,0,5.2100501233e-15,0.52100501233,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 1, 1, 0)",representation_commutator,45,1.97591628954e-15,0,1.97591628954e-15,0.197591628954,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 1, 1, 0)",conformal_weight,45,0.914285714286,0.914285714286,2.65442306787e-14,2.90327523048e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 1, 1, 0)",negative_control_wrong_highest_weight,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 0)",negative_control_wrong_cartan_charge,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 0)",negative_control_wrong_representation_matrices,45,6.7082039325,FAIL_AS_EXPECTED,6.7082039325,6.7082039325e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 0)",negative_control_random_readout,45,9.49074806068,FAIL_AS_EXPECTED,9.49074806068,9.49074806068e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 0)",negative_control_omitted_normal_ordering,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 0, 0)",primary_readout_candidate,50,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2); ambient_dim=100; invariance_residual=1.087e-15"
+SU(5)_2,5,2,"(2, 2, 0, 0)",highest_weight_condition,50,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 2, 0, 0)",current_primary_OPE,50,6.30663612196e-15,0,6.30663612196e-15,0.630663612196,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 2, 0, 0)",representation_commutator,50,1.97981125939e-15,0,1.97981125939e-15,0.197981125939,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 2, 0, 0)",conformal_weight,50,1.2,1.2,1.77940733345e-14,1.48283944454e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 2, 0, 0)",negative_control_wrong_highest_weight,50,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 0, 0)",negative_control_wrong_cartan_charge,50,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 0, 0)",negative_control_wrong_representation_matrices,50,7.07106781187,FAIL_AS_EXPECTED,7.07106781187,7.07106781187e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 0, 0)",negative_control_random_readout,50,9.94669373276,FAIL_AS_EXPECTED,9.94669373276,9.94669373276e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 0, 0)",negative_control_omitted_normal_ordering,50,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 1)",primary_readout_candidate,24,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(4, 1); ambient_dim=25; invariance_residual=9.189e-16"
+SU(5)_2,5,2,"(2, 1, 1, 1)",highest_weight_condition,24,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 1, 1, 1)",current_primary_OPE,24,3.05344707206e-15,0,3.05344707206e-15,0.305344707206,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 1, 1, 1)",representation_commutator,24,1.25852484531e-15,0,1.25852484531e-15,0.125852484531,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 1, 1, 1)",conformal_weight,24,0.714285714286,0.714285714286,9.49872913612e-15,1.32982207906e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 1, 1, 1)",negative_control_wrong_highest_weight,24,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 1)",negative_control_wrong_cartan_charge,24,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 1)",negative_control_wrong_representation_matrices,24,4.89897948557,FAIL_AS_EXPECTED,4.89897948557,4.89897948557e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 1)",negative_control_random_readout,24,6.81359584168,FAIL_AS_EXPECTED,6.81359584168,6.81359584168e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 1, 1, 1)",negative_control_omitted_normal_ordering,24,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 0)",primary_readout_candidate,75,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 2); ambient_dim=100; invariance_residual=2.373e-15"
+SU(5)_2,5,2,"(2, 2, 1, 0)",highest_weight_condition,75,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 2, 1, 0)",current_primary_OPE,75,7.89124595158e-15,0,7.89124595158e-15,0.789124595158,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 2, 1, 0)",representation_commutator,75,3.09824008648e-15,0,3.09824008648e-15,0.309824008648,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 2, 1, 0)",conformal_weight,75,1.14285714286,1.14285714286,2.77533606804e-14,2.42841905954e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 2, 1, 0)",negative_control_wrong_highest_weight,75,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 0)",negative_control_wrong_cartan_charge,75,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 0)",negative_control_wrong_representation_matrices,75,8.66025403784,FAIL_AS_EXPECTED,8.66025403784,8.66025403784e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 0)",negative_control_random_readout,75,12.405784765,FAIL_AS_EXPECTED,12.405784765,1.2405784765e+15,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 0)",negative_control_omitted_normal_ordering,75,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 1)",primary_readout_candidate,45,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(4, 2); ambient_dim=50; invariance_residual=1.855e-15"
+SU(5)_2,5,2,"(2, 2, 1, 1)",highest_weight_condition,45,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 2, 1, 1)",current_primary_OPE,45,4.84920436073e-15,0,4.84920436073e-15,0.484920436073,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 2, 1, 1)",representation_commutator,45,2.02786725829e-15,0,2.02786725829e-15,0.202786725829,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 2, 1, 1)",conformal_weight,45,0.914285714286,0.914285714286,1.34239161243e-14,1.4682408261e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 2, 1, 1)",negative_control_wrong_highest_weight,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 1)",negative_control_wrong_cartan_charge,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 1)",negative_control_wrong_representation_matrices,45,6.7082039325,FAIL_AS_EXPECTED,6.7082039325,6.7082039325e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 1)",negative_control_random_readout,45,8.79885030178,FAIL_AS_EXPECTED,8.79885030178,8.79885030178e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 1, 1)",negative_control_omitted_normal_ordering,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 0)",primary_readout_candidate,50,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 3); ambient_dim=100; invariance_residual=1.503e-15"
+SU(5)_2,5,2,"(2, 2, 2, 0)",highest_weight_condition,50,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 2, 2, 0)",current_primary_OPE,50,6.63481852995e-15,0,6.63481852995e-15,0.663481852995,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 2, 2, 0)",representation_commutator,50,2.12977703176e-15,0,2.12977703176e-15,0.212977703176,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 2, 2, 0)",conformal_weight,50,1.2,1.2,3.07868267864e-14,2.56556889887e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 2, 2, 0)",negative_control_wrong_highest_weight,50,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 0)",negative_control_wrong_cartan_charge,50,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 0)",negative_control_wrong_representation_matrices,50,7.07106781187,FAIL_AS_EXPECTED,7.07106781187,7.07106781187e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 0)",negative_control_random_readout,50,11.12224076,FAIL_AS_EXPECTED,11.12224076,1.112224076e+15,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 0)",negative_control_omitted_normal_ordering,50,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 1)",primary_readout_candidate,40,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(4, 3); ambient_dim=50; invariance_residual=1.908e-15"
+SU(5)_2,5,2,"(2, 2, 2, 1)",highest_weight_condition,40,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 2, 2, 1)",current_primary_OPE,40,5.25262764022e-15,0,5.25262764022e-15,0.525262764022,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 2, 2, 1)",representation_commutator,40,1.89389860564e-15,0,1.89389860564e-15,0.189389860564,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 2, 2, 1)",conformal_weight,40,0.942857142857,0.942857142857,9.7086243306e-15,1.02970258052e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 2, 2, 1)",negative_control_wrong_highest_weight,40,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 1)",negative_control_wrong_cartan_charge,40,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 1)",negative_control_wrong_representation_matrices,40,6.32455532034,FAIL_AS_EXPECTED,6.32455532034,6.32455532034e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 1)",negative_control_random_readout,40,8.16282075501,FAIL_AS_EXPECTED,8.16282075501,8.16282075501e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 1)",negative_control_omitted_normal_ordering,40,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 2)",primary_readout_candidate,15,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(4, 4); ambient_dim=25; invariance_residual=8.308e-16"
+SU(5)_2,5,2,"(2, 2, 2, 2)",highest_weight_condition,15,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(5)_2,5,2,"(2, 2, 2, 2)",current_primary_OPE,15,3.19536803396e-15,0,3.19536803396e-15,0.319536803396,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(5)_2,5,2,"(2, 2, 2, 2)",representation_commutator,15,8.30814836211e-16,0,8.30814836211e-16,0.0830814836211,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(5)_2,5,2,"(2, 2, 2, 2)",conformal_weight,15,0.8,0.8,9.05767818721e-15,1.1322097734e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(5)_2,5,2,"(2, 2, 2, 2)",negative_control_wrong_highest_weight,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 2)",negative_control_wrong_cartan_charge,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 2)",negative_control_wrong_representation_matrices,15,3.87298334621,FAIL_AS_EXPECTED,3.87298334621,3.87298334621e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 2)",negative_control_random_readout,15,6.1800104263,FAIL_AS_EXPECTED,6.1800104263,6.1800104263e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,"(2, 2, 2, 2)",negative_control_omitted_normal_ordering,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(5)_2,5,2,(),simple_current_primary_action,0,PASS,PASS,0,0,PASS,neural_current_primary_readout,simple-current action maps every neural primary label to an implemented neural primary readout
+SU(2)_5,2,5,"(0,)",primary_readout_candidate,1,implemented,implemented,0,0,PASS,neural_current_primary_readout,columns=(); ambient_dim=1; invariance_residual=0.000e+00
+SU(2)_5,2,5,"(0,)",highest_weight_condition,1,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_5,2,5,"(0,)",current_primary_OPE,1,0,0,0,0,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_5,2,5,"(0,)",representation_commutator,1,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_5,2,5,"(0,)",conformal_weight,1,0,0,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_5,2,5,"(0,)",negative_control_wrong_highest_weight,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(0,)",negative_control_wrong_cartan_charge,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(0,)",negative_control_wrong_representation_matrices,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(0,)",negative_control_random_readout,1,0.974420202358,FAIL_AS_EXPECTED,0.974420202358,9.74420202358e+13,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(0,)",negative_control_omitted_normal_ordering,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(1,)",primary_readout_candidate,2,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1,); ambient_dim=2; invariance_residual=0.000e+00"
+SU(2)_5,2,5,"(1,)",highest_weight_condition,2,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_5,2,5,"(1,)",current_primary_OPE,2,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_5,2,5,"(1,)",representation_commutator,2,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_5,2,5,"(1,)",conformal_weight,2,0.107142857143,0.107142857143,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_5,2,5,"(1,)",negative_control_wrong_highest_weight,2,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(1,)",negative_control_wrong_cartan_charge,2,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(1,)",negative_control_wrong_representation_matrices,2,1.41421356237,FAIL_AS_EXPECTED,1.41421356237,1.41421356237e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(1,)",negative_control_random_readout,2,1.88862708031,FAIL_AS_EXPECTED,1.88862708031,1.88862708031e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(1,)",negative_control_omitted_normal_ordering,2,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(2,)",primary_readout_candidate,3,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1); ambient_dim=4; invariance_residual=3.140e-16"
+SU(2)_5,2,5,"(2,)",highest_weight_condition,3,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_5,2,5,"(2,)",current_primary_OPE,3,2.51602019536e-15,0,2.51602019536e-15,0.251602019536,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_5,2,5,"(2,)",representation_commutator,3,6.28036983474e-16,0,6.28036983474e-16,0.0628036983474,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_5,2,5,"(2,)",conformal_weight,3,0.285714285714,0.285714285714,6.28036983474e-16,2.19812944216e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_5,2,5,"(2,)",negative_control_wrong_highest_weight,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(2,)",negative_control_wrong_cartan_charge,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(2,)",negative_control_wrong_representation_matrices,3,1.73205080757,FAIL_AS_EXPECTED,1.73205080757,1.73205080757e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(2,)",negative_control_random_readout,3,2.84747436063,FAIL_AS_EXPECTED,2.84747436063,2.84747436063e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(2,)",negative_control_omitted_normal_ordering,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(3,)",primary_readout_candidate,4,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1, 1); ambient_dim=8; invariance_residual=8.864e-16"
+SU(2)_5,2,5,"(3,)",highest_weight_condition,4,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_5,2,5,"(3,)",current_primary_OPE,4,7.13397090776e-15,0,7.13397090776e-15,0.713397090776,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_5,2,5,"(3,)",representation_commutator,4,1.91009991536e-15,0,1.91009991536e-15,0.191009991536,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_5,2,5,"(3,)",conformal_weight,4,0.535714285714,0.535714285714,1.7763568394e-15,3.31586610021e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_5,2,5,"(3,)",negative_control_wrong_highest_weight,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(3,)",negative_control_wrong_cartan_charge,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(3,)",negative_control_wrong_representation_matrices,4,2,FAIL_AS_EXPECTED,2,2e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(3,)",negative_control_random_readout,4,3.00375981525,FAIL_AS_EXPECTED,3.00375981525,3.00375981525e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(3,)",negative_control_omitted_normal_ordering,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(4,)",primary_readout_candidate,5,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1, 1, 1); ambient_dim=16; invariance_residual=8.068e-16"
+SU(2)_5,2,5,"(4,)",highest_weight_condition,5,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_5,2,5,"(4,)",current_primary_OPE,5,4.0080937544e-15,0,4.0080937544e-15,0.40080937544,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_5,2,5,"(4,)",representation_commutator,5,1.25607396695e-15,0,1.25607396695e-15,0.125607396695,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_5,2,5,"(4,)",conformal_weight,5,0.857142857143,0.857142857143,1.7763568394e-15,2.07241631263e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_5,2,5,"(4,)",negative_control_wrong_highest_weight,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(4,)",negative_control_wrong_cartan_charge,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(4,)",negative_control_wrong_representation_matrices,5,2.2360679775,FAIL_AS_EXPECTED,2.2360679775,2.2360679775e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(4,)",negative_control_random_readout,5,2.85077948129,FAIL_AS_EXPECTED,2.85077948129,2.85077948129e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(4,)",negative_control_omitted_normal_ordering,5,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(5,)",primary_readout_candidate,6,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1, 1, 1, 1); ambient_dim=32; invariance_residual=1.200e-15"
+SU(2)_5,2,5,"(5,)",highest_weight_condition,6,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(2)_5,2,5,"(5,)",current_primary_OPE,6,1.14870448079e-14,0,1.14870448079e-14,1.14870448079,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(2)_5,2,5,"(5,)",representation_commutator,6,5.86634954552e-15,0,5.86634954552e-15,0.586634954552,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(2)_5,2,5,"(5,)",conformal_weight,6,1.25,1.25,7.1054273576e-15,5.68434188608e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(2)_5,2,5,"(5,)",negative_control_wrong_highest_weight,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(5,)",negative_control_wrong_cartan_charge,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(5,)",negative_control_wrong_representation_matrices,6,2.44948974278,FAIL_AS_EXPECTED,2.44948974278,2.44948974278e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(5,)",negative_control_random_readout,6,2.67150832273,FAIL_AS_EXPECTED,2.67150832273,2.67150832273e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,"(5,)",negative_control_omitted_normal_ordering,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(2)_5,2,5,(),simple_current_primary_action,0,PASS,PASS,0,0,PASS,neural_current_primary_readout,simple-current action maps every neural primary label to an implemented neural primary readout
+SU(4)_3,4,3,"(0, 0, 0)",primary_readout_candidate,1,implemented,implemented,0,0,PASS,neural_current_primary_readout,columns=(); ambient_dim=1; invariance_residual=0.000e+00
+SU(4)_3,4,3,"(0, 0, 0)",highest_weight_condition,1,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(0, 0, 0)",current_primary_OPE,1,0,0,0,0,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(0, 0, 0)",representation_commutator,1,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(0, 0, 0)",conformal_weight,1,0,0,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(0, 0, 0)",negative_control_wrong_highest_weight,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(0, 0, 0)",negative_control_wrong_cartan_charge,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(0, 0, 0)",negative_control_wrong_representation_matrices,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(0, 0, 0)",negative_control_random_readout,1,1.14618405936,FAIL_AS_EXPECTED,1.14618405936,1.14618405936e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(0, 0, 0)",negative_control_omitted_normal_ordering,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 0, 0)",primary_readout_candidate,4,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1,); ambient_dim=4; invariance_residual=0.000e+00"
+SU(4)_3,4,3,"(1, 0, 0)",highest_weight_condition,4,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(1, 0, 0)",current_primary_OPE,4,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(1, 0, 0)",representation_commutator,4,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(1, 0, 0)",conformal_weight,4,0.267857142857,0.267857142857,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(1, 0, 0)",negative_control_wrong_highest_weight,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 0, 0)",negative_control_wrong_cartan_charge,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 0, 0)",negative_control_wrong_representation_matrices,4,2,FAIL_AS_EXPECTED,2,2e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 0, 0)",negative_control_random_readout,4,4.85061811574,FAIL_AS_EXPECTED,4.85061811574,4.85061811574e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 0, 0)",negative_control_omitted_normal_ordering,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 0)",primary_readout_candidate,6,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2,); ambient_dim=6; invariance_residual=0.000e+00"
+SU(4)_3,4,3,"(1, 1, 0)",highest_weight_condition,6,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(1, 1, 0)",current_primary_OPE,6,9.15961657758e-16,0,9.15961657758e-16,0.0915961657758,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(1, 1, 0)",representation_commutator,6,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(1, 1, 0)",conformal_weight,6,0.357142857143,0.357142857143,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(1, 1, 0)",negative_control_wrong_highest_weight,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 0)",negative_control_wrong_cartan_charge,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 0)",negative_control_wrong_representation_matrices,6,2.44948974278,FAIL_AS_EXPECTED,2.44948974278,2.44948974278e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 0)",negative_control_random_readout,6,3.90904020474,FAIL_AS_EXPECTED,3.90904020474,3.90904020474e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 0)",negative_control_omitted_normal_ordering,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 0, 0)",primary_readout_candidate,10,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1); ambient_dim=16; invariance_residual=3.846e-16"
+SU(4)_3,4,3,"(2, 0, 0)",highest_weight_condition,10,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(2, 0, 0)",current_primary_OPE,10,2.79882900741e-15,0,2.79882900741e-15,0.279882900741,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(2, 0, 0)",representation_commutator,10,7.69185074553e-16,0,7.69185074553e-16,0.0769185074553,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(2, 0, 0)",conformal_weight,10,0.642857142857,0.642857142857,4.35116785763e-15,6.7684833341e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(2, 0, 0)",negative_control_wrong_highest_weight,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 0, 0)",negative_control_wrong_cartan_charge,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 0, 0)",negative_control_wrong_representation_matrices,10,3.16227766017,FAIL_AS_EXPECTED,3.16227766017,3.16227766017e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 0, 0)",negative_control_random_readout,10,3.61227867447,FAIL_AS_EXPECTED,3.61227867447,3.61227867447e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 0, 0)",negative_control_omitted_normal_ordering,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 1)",primary_readout_candidate,4,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3,); ambient_dim=4; invariance_residual=0.000e+00"
+SU(4)_3,4,3,"(1, 1, 1)",highest_weight_condition,4,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(1, 1, 1)",current_primary_OPE,4,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(1, 1, 1)",representation_commutator,4,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(1, 1, 1)",conformal_weight,4,0.267857142857,0.267857142857,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(1, 1, 1)",negative_control_wrong_highest_weight,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 1)",negative_control_wrong_cartan_charge,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 1)",negative_control_wrong_representation_matrices,4,2,FAIL_AS_EXPECTED,2,2e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 1)",negative_control_random_readout,4,1.84925718063,FAIL_AS_EXPECTED,1.84925718063,1.84925718063e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(1, 1, 1)",negative_control_omitted_normal_ordering,4,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 0)",primary_readout_candidate,20,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 1); ambient_dim=24; invariance_residual=7.870e-16"
+SU(4)_3,4,3,"(2, 1, 0)",highest_weight_condition,20,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(2, 1, 0)",current_primary_OPE,20,4.06543275873e-15,0,4.06543275873e-15,0.406543275873,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(2, 1, 0)",representation_commutator,20,1.49158783575e-15,0,1.49158783575e-15,0.149158783575,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(2, 1, 0)",conformal_weight,20,0.696428571429,0.696428571429,6.50274882724e-15,9.33728036733e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(2, 1, 0)",negative_control_wrong_highest_weight,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 0)",negative_control_wrong_cartan_charge,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 0)",negative_control_wrong_representation_matrices,20,4.472135955,FAIL_AS_EXPECTED,4.472135955,4.472135955e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 0)",negative_control_random_readout,20,6.87472329969,FAIL_AS_EXPECTED,6.87472329969,6.87472329969e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 0)",negative_control_omitted_normal_ordering,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 0, 0)",primary_readout_candidate,20,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1, 1); ambient_dim=64; invariance_residual=1.442e-15"
+SU(4)_3,4,3,"(3, 0, 0)",highest_weight_condition,20,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 0, 0)",current_primary_OPE,20,8.59607743447e-15,0,8.59607743447e-15,0.859607743447,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 0, 0)",representation_commutator,20,2.75997067304e-15,0,2.75997067304e-15,0.275997067304,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 0, 0)",conformal_weight,20,1.125,1.125,1.72224185399e-14,1.53088164799e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 0, 0)",negative_control_wrong_highest_weight,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 0, 0)",negative_control_wrong_cartan_charge,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 0, 0)",negative_control_wrong_representation_matrices,20,4.472135955,FAIL_AS_EXPECTED,4.472135955,4.472135955e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 0, 0)",negative_control_random_readout,20,6.87472329969,FAIL_AS_EXPECTED,6.87472329969,6.87472329969e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 0, 0)",negative_control_omitted_normal_ordering,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 1)",primary_readout_candidate,15,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 1); ambient_dim=16; invariance_residual=6.480e-16"
+SU(4)_3,4,3,"(2, 1, 1)",highest_weight_condition,15,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(2, 1, 1)",current_primary_OPE,15,2.98396483603e-15,0,2.98396483603e-15,0.298396483603,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(2, 1, 1)",representation_commutator,15,1.25607396695e-15,0,1.25607396695e-15,0.125607396695,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(2, 1, 1)",conformal_weight,15,0.571428571429,0.571428571429,5.59413581345e-15,9.78973767354e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(2, 1, 1)",negative_control_wrong_highest_weight,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 1)",negative_control_wrong_cartan_charge,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 1)",negative_control_wrong_representation_matrices,15,3.87298334621,FAIL_AS_EXPECTED,3.87298334621,3.87298334621e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 1)",negative_control_random_readout,15,5.77358043695,FAIL_AS_EXPECTED,5.77358043695,5.77358043695e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 1, 1)",negative_control_omitted_normal_ordering,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 0)",primary_readout_candidate,20,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2); ambient_dim=36; invariance_residual=6.703e-16"
+SU(4)_3,4,3,"(2, 2, 0)",highest_weight_condition,20,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(2, 2, 0)",current_primary_OPE,20,4.36238619025e-15,0,4.36238619025e-15,0.436238619025,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(2, 2, 0)",representation_commutator,20,1.40433338743e-15,0,1.40433338743e-15,0.140433338743,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(2, 2, 0)",conformal_weight,20,0.857142857143,0.857142857143,6.44312076072e-15,7.51697422084e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(2, 2, 0)",negative_control_wrong_highest_weight,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 0)",negative_control_wrong_cartan_charge,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 0)",negative_control_wrong_representation_matrices,20,4.472135955,FAIL_AS_EXPECTED,4.472135955,4.472135955e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 0)",negative_control_random_readout,20,5.74973116649,FAIL_AS_EXPECTED,5.74973116649,5.74973116649e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 0)",negative_control_omitted_normal_ordering,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 0)",primary_readout_candidate,45,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 1, 1); ambient_dim=96; invariance_residual=1.824e-15"
+SU(4)_3,4,3,"(3, 1, 0)",highest_weight_condition,45,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 1, 0)",current_primary_OPE,45,1.14889543462e-14,0,1.14889543462e-14,1.14889543462,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 1, 0)",representation_commutator,45,3.40259449527e-15,0,3.40259449527e-15,0.340259449527,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 1, 0)",conformal_weight,45,1.14285714286,1.14285714286,2.55289859994e-14,2.23378627495e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 1, 0)",negative_control_wrong_highest_weight,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 0)",negative_control_wrong_cartan_charge,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 0)",negative_control_wrong_representation_matrices,45,6.7082039325,FAIL_AS_EXPECTED,6.7082039325,6.7082039325e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 0)",negative_control_random_readout,45,9.22532673256,FAIL_AS_EXPECTED,9.22532673256,9.22532673256e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 0)",negative_control_omitted_normal_ordering,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 1)",primary_readout_candidate,20,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 2); ambient_dim=24; invariance_residual=1.158e-15"
+SU(4)_3,4,3,"(2, 2, 1)",highest_weight_condition,20,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(2, 2, 1)",current_primary_OPE,20,3.98454941808e-15,0,3.98454941808e-15,0.398454941808,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(2, 2, 1)",representation_commutator,20,1.49158783575e-15,0,1.49158783575e-15,0.149158783575,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(2, 2, 1)",conformal_weight,20,0.696428571429,0.696428571429,7.15617354645e-15,1.02755312462e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(2, 2, 1)",negative_control_wrong_highest_weight,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 1)",negative_control_wrong_cartan_charge,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 1)",negative_control_wrong_representation_matrices,20,4.472135955,FAIL_AS_EXPECTED,4.472135955,4.472135955e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 1)",negative_control_random_readout,20,5.81524108845,FAIL_AS_EXPECTED,5.81524108845,5.81524108845e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 1)",negative_control_omitted_normal_ordering,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 1)",primary_readout_candidate,36,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 1, 1); ambient_dim=64; invariance_residual=1.774e-15"
+SU(4)_3,4,3,"(3, 1, 1)",highest_weight_condition,36,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 1, 1)",current_primary_OPE,36,8.41766388066e-15,0,8.41766388066e-15,0.841766388066,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 1, 1)",representation_commutator,36,2.93036793574e-15,0,2.93036793574e-15,0.293036793574,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 1, 1)",conformal_weight,36,0.982142857143,0.982142857143,1.64874148286e-14,1.67871860073e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 1, 1)",negative_control_wrong_highest_weight,36,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 1)",negative_control_wrong_cartan_charge,36,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 1)",negative_control_wrong_representation_matrices,36,6,FAIL_AS_EXPECTED,6,6e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 1)",negative_control_random_readout,36,7.91784908067,FAIL_AS_EXPECTED,7.91784908067,7.91784908067e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 1, 1)",negative_control_omitted_normal_ordering,36,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 0)",primary_readout_candidate,60,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2, 1); ambient_dim=144; invariance_residual=2.149e-15"
+SU(4)_3,4,3,"(3, 2, 0)",highest_weight_condition,60,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 2, 0)",current_primary_OPE,60,1.59159529438e-14,0,1.59159529438e-14,1.59159529438,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 2, 0)",representation_commutator,60,4.08311047663e-15,0,4.08311047663e-15,0.408311047663,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 2, 0)",conformal_weight,60,1.26785714286,1.26785714286,2.75286582036e-14,2.17127444986e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 2, 0)",negative_control_wrong_highest_weight,60,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 0)",negative_control_wrong_cartan_charge,60,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 0)",negative_control_wrong_representation_matrices,60,7.74596669241,FAIL_AS_EXPECTED,7.74596669241,7.74596669241e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 0)",negative_control_random_readout,60,10.765015472,FAIL_AS_EXPECTED,10.765015472,1.0765015472e+15,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 0)",negative_control_omitted_normal_ordering,60,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 2)",primary_readout_candidate,10,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 3); ambient_dim=16; invariance_residual=6.081e-16"
+SU(4)_3,4,3,"(2, 2, 2)",highest_weight_condition,10,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(2, 2, 2)",current_primary_OPE,10,2.98614084108e-15,0,2.98614084108e-15,0.298614084108,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(2, 2, 2)",representation_commutator,10,7.69185074553e-16,0,7.69185074553e-16,0.0769185074553,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(2, 2, 2)",conformal_weight,10,0.642857142857,0.642857142857,4.35116785763e-15,6.7684833341e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(2, 2, 2)",negative_control_wrong_highest_weight,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 2)",negative_control_wrong_cartan_charge,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 2)",negative_control_wrong_representation_matrices,10,3.16227766017,FAIL_AS_EXPECTED,3.16227766017,3.16227766017e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 2)",negative_control_random_readout,10,6.73339393642,FAIL_AS_EXPECTED,6.73339393642,6.73339393642e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(2, 2, 2)",negative_control_omitted_normal_ordering,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 1)",primary_readout_candidate,64,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 2, 1); ambient_dim=96; invariance_residual=3.101e-15"
+SU(4)_3,4,3,"(3, 2, 1)",highest_weight_condition,64,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 2, 1)",current_primary_OPE,64,1.13581401242e-14,0,1.13581401242e-14,1.13581401242,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 2, 1)",representation_commutator,64,4.15700930922e-15,0,4.15700930922e-15,0.415700930922,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 2, 1)",conformal_weight,64,1.07142857143,1.07142857143,2.65659073097e-14,2.47948468224e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 2, 1)",negative_control_wrong_highest_weight,64,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 1)",negative_control_wrong_cartan_charge,64,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 1)",negative_control_wrong_representation_matrices,64,8,FAIL_AS_EXPECTED,8,8e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 1)",negative_control_random_readout,64,12.8186857914,FAIL_AS_EXPECTED,12.8186857914,1.28186857914e+15,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 1)",negative_control_omitted_normal_ordering,64,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 0)",primary_readout_candidate,50,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2, 2); ambient_dim=216; invariance_residual=2.820e-15"
+SU(4)_3,4,3,"(3, 3, 0)",highest_weight_condition,50,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 3, 0)",current_primary_OPE,50,1.75287412135e-14,0,1.75287412135e-14,1.75287412135,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 3, 0)",representation_commutator,50,5.26456765971e-15,0,5.26456765971e-15,0.526456765971,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 3, 0)",conformal_weight,50,1.5,1.5,3.6381155067e-14,2.4254103378e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 3, 0)",negative_control_wrong_highest_weight,50,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 0)",negative_control_wrong_cartan_charge,50,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 0)",negative_control_wrong_representation_matrices,50,7.07106781187,FAIL_AS_EXPECTED,7.07106781187,7.07106781187e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 0)",negative_control_random_readout,50,10.4447561979,FAIL_AS_EXPECTED,10.4447561979,1.04447561979e+15,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 0)",negative_control_omitted_normal_ordering,50,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 2)",primary_readout_candidate,36,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 3, 1); ambient_dim=64; invariance_residual=2.235e-15"
+SU(4)_3,4,3,"(3, 2, 2)",highest_weight_condition,36,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 2, 2)",current_primary_OPE,36,8.24832679396e-15,0,8.24832679396e-15,0.824832679396,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 2, 2)",representation_commutator,36,2.67614748507e-15,0,2.67614748507e-15,0.267614748507,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 2, 2)",conformal_weight,36,0.982142857143,0.982142857143,1.3659310644e-14,1.39076617466e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 2, 2)",negative_control_wrong_highest_weight,36,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 2)",negative_control_wrong_cartan_charge,36,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 2)",negative_control_wrong_representation_matrices,36,6,FAIL_AS_EXPECTED,6,6e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 2)",negative_control_random_readout,36,8.87065815966,FAIL_AS_EXPECTED,8.87065815966,8.87065815966e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 2, 2)",negative_control_omitted_normal_ordering,36,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 1)",primary_readout_candidate,60,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 2, 2); ambient_dim=144; invariance_residual=3.342e-15"
+SU(4)_3,4,3,"(3, 3, 1)",highest_weight_condition,60,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 3, 1)",current_primary_OPE,60,1.5263082245e-14,0,1.5263082245e-14,1.5263082245,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 3, 1)",representation_commutator,60,4.66845225991e-15,0,4.66845225991e-15,0.466845225991,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 3, 1)",conformal_weight,60,1.26785714286,1.26785714286,3.04258950112e-14,2.39978890229e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 3, 1)",negative_control_wrong_highest_weight,60,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 1)",negative_control_wrong_cartan_charge,60,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 1)",negative_control_wrong_representation_matrices,60,7.74596669241,FAIL_AS_EXPECTED,7.74596669241,7.74596669241e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 1)",negative_control_random_readout,60,10.4883502463,FAIL_AS_EXPECTED,10.4883502463,1.04883502463e+15,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 1)",negative_control_omitted_normal_ordering,60,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 2)",primary_readout_candidate,45,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 3, 2); ambient_dim=96; invariance_residual=2.703e-15"
+SU(4)_3,4,3,"(3, 3, 2)",highest_weight_condition,45,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 3, 2)",current_primary_OPE,45,1.09121357424e-14,0,1.09121357424e-14,1.09121357424,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 3, 2)",representation_commutator,45,3.67141571787e-15,0,3.67141571787e-15,0.367141571787,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 3, 2)",conformal_weight,45,1.14285714286,1.14285714286,1.90552736167e-14,1.66733644146e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 3, 2)",negative_control_wrong_highest_weight,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 2)",negative_control_wrong_cartan_charge,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 2)",negative_control_wrong_representation_matrices,45,6.7082039325,FAIL_AS_EXPECTED,6.7082039325,6.7082039325e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 2)",negative_control_random_readout,45,9.69244594702,FAIL_AS_EXPECTED,9.69244594702,9.69244594702e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 2)",negative_control_omitted_normal_ordering,45,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 3)",primary_readout_candidate,20,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(3, 3, 3); ambient_dim=64; invariance_residual=1.583e-15"
+SU(4)_3,4,3,"(3, 3, 3)",highest_weight_condition,20,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(4)_3,4,3,"(3, 3, 3)",current_primary_OPE,20,7.39357710743e-15,0,7.39357710743e-15,0.739357710743,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(4)_3,4,3,"(3, 3, 3)",representation_commutator,20,3.60095836265e-15,0,3.60095836265e-15,0.360095836265,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(4)_3,4,3,"(3, 3, 3)",conformal_weight,20,1.125,1.125,1.36444557837e-14,1.2128405141e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(4)_3,4,3,"(3, 3, 3)",negative_control_wrong_highest_weight,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 3)",negative_control_wrong_cartan_charge,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 3)",negative_control_wrong_representation_matrices,20,4.472135955,FAIL_AS_EXPECTED,4.472135955,4.472135955e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 3)",negative_control_random_readout,20,7.17873493543,FAIL_AS_EXPECTED,7.17873493543,7.17873493543e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,"(3, 3, 3)",negative_control_omitted_normal_ordering,20,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(4)_3,4,3,(),simple_current_primary_action,0,PASS,PASS,0,0,PASS,neural_current_primary_readout,simple-current action maps every neural primary label to an implemented neural primary readout
+SU(3)_4,3,4,"(0, 0)",primary_readout_candidate,1,implemented,implemented,0,0,PASS,neural_current_primary_readout,columns=(); ambient_dim=1; invariance_residual=0.000e+00
+SU(3)_4,3,4,"(0, 0)",highest_weight_condition,1,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(0, 0)",current_primary_OPE,1,0,0,0,0,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(0, 0)",representation_commutator,1,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(0, 0)",conformal_weight,1,0,0,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(0, 0)",negative_control_wrong_highest_weight,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(0, 0)",negative_control_wrong_cartan_charge,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(0, 0)",negative_control_wrong_representation_matrices,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(0, 0)",negative_control_random_readout,1,1.63477616217,FAIL_AS_EXPECTED,1.63477616217,1.63477616217e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(0, 0)",negative_control_omitted_normal_ordering,1,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 0)",primary_readout_candidate,3,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1,); ambient_dim=3; invariance_residual=0.000e+00"
+SU(3)_4,3,4,"(1, 0)",highest_weight_condition,3,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(1, 0)",current_primary_OPE,3,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(1, 0)",representation_commutator,3,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(1, 0)",conformal_weight,3,0.190476190476,0.190476190476,0,0,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(1, 0)",negative_control_wrong_highest_weight,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 0)",negative_control_wrong_cartan_charge,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 0)",negative_control_wrong_representation_matrices,3,1.73205080757,FAIL_AS_EXPECTED,1.73205080757,1.73205080757e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 0)",negative_control_random_readout,3,1.82081522465,FAIL_AS_EXPECTED,1.82081522465,1.82081522465e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 0)",negative_control_omitted_normal_ordering,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 1)",primary_readout_candidate,3,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2,); ambient_dim=3; invariance_residual=0.000e+00"
+SU(3)_4,3,4,"(1, 1)",highest_weight_condition,3,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(1, 1)",current_primary_OPE,3,6.47682699508e-16,0,6.47682699508e-16,0.0647682699508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(1, 1)",representation_commutator,3,0,0,0,0,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(1, 1)",conformal_weight,3,0.190476190476,0.190476190476,2.77555756156e-17,1.45716771982e-16,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(1, 1)",negative_control_wrong_highest_weight,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 1)",negative_control_wrong_cartan_charge,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 1)",negative_control_wrong_representation_matrices,3,1.73205080757,FAIL_AS_EXPECTED,1.73205080757,1.73205080757e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 1)",negative_control_random_readout,3,3.00525161487,FAIL_AS_EXPECTED,3.00525161487,3.00525161487e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(1, 1)",negative_control_omitted_normal_ordering,3,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 0)",primary_readout_candidate,6,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1); ambient_dim=9; invariance_residual=3.511e-16"
+SU(3)_4,3,4,"(2, 0)",highest_weight_condition,6,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(2, 0)",current_primary_OPE,6,2.55736271637e-15,0,2.55736271637e-15,0.255736271637,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(2, 0)",representation_commutator,6,7.02166693715e-16,0,7.02166693715e-16,0.0702166693715,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(2, 0)",conformal_weight,6,0.47619047619,0.47619047619,3.20237283399e-15,6.72498295138e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(2, 0)",negative_control_wrong_highest_weight,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 0)",negative_control_wrong_cartan_charge,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 0)",negative_control_wrong_representation_matrices,6,2.44948974278,FAIL_AS_EXPECTED,2.44948974278,2.44948974278e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 0)",negative_control_random_readout,6,3.34170728966,FAIL_AS_EXPECTED,3.34170728966,3.34170728966e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 0)",negative_control_omitted_normal_ordering,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 1)",primary_readout_candidate,8,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 1); ambient_dim=9; invariance_residual=5.057e-16"
+SU(3)_4,3,4,"(2, 1)",highest_weight_condition,8,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(2, 1)",current_primary_OPE,8,2.91282564933e-15,0,2.91282564933e-15,0.291282564933,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(2, 1)",representation_commutator,8,1.25607396695e-15,0,1.25607396695e-15,0.125607396695,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(2, 1)",conformal_weight,8,0.428571428571,0.428571428571,3.20467363498e-15,7.47757181496e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(2, 1)",negative_control_wrong_highest_weight,8,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 1)",negative_control_wrong_cartan_charge,8,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 1)",negative_control_wrong_representation_matrices,8,2.82842712475,FAIL_AS_EXPECTED,2.82842712475,2.82842712475e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 1)",negative_control_random_readout,8,3.4002137504,FAIL_AS_EXPECTED,3.4002137504,3.4002137504e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 1)",negative_control_omitted_normal_ordering,8,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 0)",primary_readout_candidate,10,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1, 1); ambient_dim=27; invariance_residual=1.216e-15"
+SU(3)_4,3,4,"(3, 0)",highest_weight_condition,10,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(3, 0)",current_primary_OPE,10,7.92106969413e-15,0,7.92106969413e-15,0.792106969413,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(3, 0)",representation_commutator,10,2.16422309958e-15,0,2.16422309958e-15,0.216422309958,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(3, 0)",conformal_weight,10,0.857142857143,0.857142857143,5.02429586779e-15,5.86167851242e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(3, 0)",negative_control_wrong_highest_weight,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 0)",negative_control_wrong_cartan_charge,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 0)",negative_control_wrong_representation_matrices,10,3.16227766017,FAIL_AS_EXPECTED,3.16227766017,3.16227766017e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 0)",negative_control_random_readout,10,2.9423504045,FAIL_AS_EXPECTED,2.9423504045,2.9423504045e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 0)",negative_control_omitted_normal_ordering,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 2)",primary_readout_candidate,6,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2); ambient_dim=9; invariance_residual=3.846e-16"
+SU(3)_4,3,4,"(2, 2)",highest_weight_condition,6,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(2, 2)",current_primary_OPE,6,2.76110437563e-15,0,2.76110437563e-15,0.276110437563,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(2, 2)",representation_commutator,6,7.02166693715e-16,0,7.02166693715e-16,0.0702166693715,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(2, 2)",conformal_weight,6,0.47619047619,0.47619047619,3.07674029821e-15,6.46115462625e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(2, 2)",negative_control_wrong_highest_weight,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 2)",negative_control_wrong_cartan_charge,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 2)",negative_control_wrong_representation_matrices,6,2.44948974278,FAIL_AS_EXPECTED,2.44948974278,2.44948974278e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 2)",negative_control_random_readout,6,3.49910312336,FAIL_AS_EXPECTED,3.49910312336,3.49910312336e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(2, 2)",negative_control_omitted_normal_ordering,6,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 1)",primary_readout_candidate,15,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 1, 1); ambient_dim=27; invariance_residual=1.416e-15"
+SU(3)_4,3,4,"(3, 1)",highest_weight_condition,15,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(3, 1)",current_primary_OPE,15,7.39784823519e-15,0,7.39784823519e-15,0.739784823519,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(3, 1)",representation_commutator,15,2.53291488818e-15,0,2.53291488818e-15,0.253291488818,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(3, 1)",conformal_weight,15,0.761904761905,0.761904761905,1.39158967015e-14,1.82646144207e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(3, 1)",negative_control_wrong_highest_weight,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 1)",negative_control_wrong_cartan_charge,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 1)",negative_control_wrong_representation_matrices,15,3.87298334621,FAIL_AS_EXPECTED,3.87298334621,3.87298334621e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 1)",negative_control_random_readout,15,4.88401837692,FAIL_AS_EXPECTED,4.88401837692,4.88401837692e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 1)",negative_control_omitted_normal_ordering,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 0)",primary_readout_candidate,15,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(1, 1, 1, 1); ambient_dim=81; invariance_residual=1.315e-15"
+SU(3)_4,3,4,"(4, 0)",highest_weight_condition,15,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(4, 0)",current_primary_OPE,15,8.13701204903e-15,0,8.13701204903e-15,0.813701204903,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(4, 0)",representation_commutator,15,3.24063432074e-15,0,3.24063432074e-15,0.324063432074,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(4, 0)",conformal_weight,15,1.33333333333,1.33333333333,1.7763568394e-14,1.33226762955e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(4, 0)",negative_control_wrong_highest_weight,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 0)",negative_control_wrong_cartan_charge,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 0)",negative_control_wrong_representation_matrices,15,3.87298334621,FAIL_AS_EXPECTED,3.87298334621,3.87298334621e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 0)",negative_control_random_readout,15,4.88401837692,FAIL_AS_EXPECTED,4.88401837692,4.88401837692e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 0)",negative_control_omitted_normal_ordering,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 2)",primary_readout_candidate,15,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2, 1); ambient_dim=27; invariance_residual=1.231e-15"
+SU(3)_4,3,4,"(3, 2)",highest_weight_condition,15,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(3, 2)",current_primary_OPE,15,7.45548111508e-15,0,7.45548111508e-15,0.745548111508,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(3, 2)",representation_commutator,15,2.28953501734e-15,0,2.28953501734e-15,0.228953501734,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(3, 2)",conformal_weight,15,0.761904761905,0.761904761905,1.26327566639e-14,1.65804931213e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(3, 2)",negative_control_wrong_highest_weight,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 2)",negative_control_wrong_cartan_charge,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 2)",negative_control_wrong_representation_matrices,15,3.87298334621,FAIL_AS_EXPECTED,3.87298334621,3.87298334621e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 2)",negative_control_random_readout,15,5.56077778379,FAIL_AS_EXPECTED,5.56077778379,5.56077778379e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 2)",negative_control_omitted_normal_ordering,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 1)",primary_readout_candidate,24,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 1, 1, 1); ambient_dim=81; invariance_residual=1.884e-15"
+SU(3)_4,3,4,"(4, 1)",highest_weight_condition,24,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(4, 1)",current_primary_OPE,24,1.20892542172e-14,0,1.20892542172e-14,1.20892542172,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(4, 1)",representation_commutator,24,4.60663127298e-15,0,4.60663127298e-15,0.460663127298,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(4, 1)",conformal_weight,24,1.19047619048,1.19047619048,2.08271319459e-14,1.74947908345e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(4, 1)",negative_control_wrong_highest_weight,24,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 1)",negative_control_wrong_cartan_charge,24,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 1)",negative_control_wrong_representation_matrices,24,4.89897948557,FAIL_AS_EXPECTED,4.89897948557,4.89897948557e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 1)",negative_control_random_readout,24,7.12268790211,FAIL_AS_EXPECTED,7.12268790211,7.12268790211e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 1)",negative_control_omitted_normal_ordering,24,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 3)",primary_readout_candidate,10,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2, 2); ambient_dim=27; invariance_residual=1.353e-15"
+SU(3)_4,3,4,"(3, 3)",highest_weight_condition,10,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(3, 3)",current_primary_OPE,10,7.26153902918e-15,0,7.26153902918e-15,0.726153902918,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(3, 3)",representation_commutator,10,3.20237283399e-15,0,3.20237283399e-15,0.320237283399,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(3, 3)",conformal_weight,10,0.857142857143,0.857142857143,1.02043931465e-14,1.19051253376e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(3, 3)",negative_control_wrong_highest_weight,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 3)",negative_control_wrong_cartan_charge,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 3)",negative_control_wrong_representation_matrices,10,3.16227766017,FAIL_AS_EXPECTED,3.16227766017,3.16227766017e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 3)",negative_control_random_readout,10,4.30515466741,FAIL_AS_EXPECTED,4.30515466741,4.30515466741e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(3, 3)",negative_control_omitted_normal_ordering,10,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 2)",primary_readout_candidate,27,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2, 1, 1); ambient_dim=81; invariance_residual=2.237e-15"
+SU(3)_4,3,4,"(4, 2)",highest_weight_condition,27,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(4, 2)",current_primary_OPE,27,1.40411055212e-14,0,1.40411055212e-14,1.40411055212,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(4, 2)",representation_commutator,27,5.69650085827e-15,0,5.69650085827e-15,0.569650085827,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(4, 2)",conformal_weight,27,1.14285714286,1.14285714286,1.84631135304e-14,1.61552243391e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(4, 2)",negative_control_wrong_highest_weight,27,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 2)",negative_control_wrong_cartan_charge,27,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 2)",negative_control_wrong_representation_matrices,27,5.19615242271,FAIL_AS_EXPECTED,5.19615242271,5.19615242271e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 2)",negative_control_random_readout,27,7.67285669489,FAIL_AS_EXPECTED,7.67285669489,7.67285669489e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 2)",negative_control_omitted_normal_ordering,27,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 3)",primary_readout_candidate,24,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2, 2, 1); ambient_dim=81; invariance_residual=2.883e-15"
+SU(3)_4,3,4,"(4, 3)",highest_weight_condition,24,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(4, 3)",current_primary_OPE,24,1.097052845e-14,0,1.097052845e-14,1.097052845,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(4, 3)",representation_commutator,24,4.45474826976e-15,0,4.45474826976e-15,0.445474826976,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(4, 3)",conformal_weight,24,1.19047619048,1.19047619048,2.23493433723e-14,1.87734484328e-14,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(4, 3)",negative_control_wrong_highest_weight,24,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 3)",negative_control_wrong_cartan_charge,24,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 3)",negative_control_wrong_representation_matrices,24,4.89897948557,FAIL_AS_EXPECTED,4.89897948557,4.89897948557e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 3)",negative_control_random_readout,24,7.19501771424,FAIL_AS_EXPECTED,7.19501771424,7.19501771424e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 3)",negative_control_omitted_normal_ordering,24,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 4)",primary_readout_candidate,15,implemented,implemented,0,0,PASS,neural_current_primary_readout,"columns=(2, 2, 2, 2); ambient_dim=81; invariance_residual=1.927e-15"
+SU(3)_4,3,4,"(4, 4)",highest_weight_condition,15,0,0,0,0,PASS,neural_current_primary_readout,Cartan eigenvalue and simple-raising annihilation on highest vector
+SU(3)_4,3,4,"(4, 4)",current_primary_OPE,15,8.04011737457e-15,0,8.04011737457e-15,0.804011737457,PASS,neural_current_primary_readout,all Cartan/root current simple-pole matrices fitted in Laurent basis
+SU(3)_4,3,4,"(4, 4)",representation_commutator,15,3.14018491737e-15,0,3.14018491737e-15,0.314018491737,PASS,neural_current_primary_readout,"rho([A,B]) = [rho(A),rho(B)] for all certified current generators"
+SU(3)_4,3,4,"(4, 4)",conformal_weight,15,1.33333333333,1.33333333333,1.17830182601e-14,8.83726369511e-15,PASS,neural_current_primary_readout,Sugawara h = C2/(2(K+N)) from current representation Casimir
+SU(3)_4,3,4,"(4, 4)",negative_control_wrong_highest_weight,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 4)",negative_control_wrong_cartan_charge,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 4)",negative_control_wrong_representation_matrices,15,3.87298334621,FAIL_AS_EXPECTED,3.87298334621,3.87298334621e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 4)",negative_control_random_readout,15,4.75442128527,FAIL_AS_EXPECTED,4.75442128527,4.75442128527e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,"(4, 4)",negative_control_omitted_normal_ordering,15,1,FAIL_AS_EXPECTED,1,1e+14,PASS_NEGATIVE_CONTROL,neural_current_primary_readout,FAIL_AS_EXPECTED
+SU(3)_4,3,4,(),simple_current_primary_action,0,PASS,PASS,0,0,PASS,neural_current_primary_readout,simple-current action maps every neural primary label to an implemented neural primary readout
+SU(3)_2,3,2,"(0, 0)",transpose_orbit_primary_label_compatibility,1,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(3)_2 <-> SU(2)_3; removed_full_columns=0
+SU(3)_2,3,2,"(1, 0)",transpose_orbit_primary_label_compatibility,3,"(1,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(3)_2 <-> SU(2)_3; removed_full_columns=0
+SU(3)_2,3,2,"(1, 1)",transpose_orbit_primary_label_compatibility,3,"(2,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(3)_2 <-> SU(2)_3; removed_full_columns=0
+SU(3)_2,3,2,"(2, 0)",transpose_orbit_primary_label_compatibility,6,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(3)_2 <-> SU(2)_3; removed_full_columns=1
+SU(3)_2,3,2,"(2, 1)",transpose_orbit_primary_label_compatibility,8,"(1,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(3)_2 <-> SU(2)_3; removed_full_columns=1
+SU(3)_2,3,2,"(2, 2)",transpose_orbit_primary_label_compatibility,6,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(3)_2 <-> SU(2)_3; removed_full_columns=2
+SU(4)_2,4,2,"(0, 0, 0)",transpose_orbit_primary_label_compatibility,1,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=0
+SU(4)_2,4,2,"(1, 0, 0)",transpose_orbit_primary_label_compatibility,4,"(1,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=0
+SU(4)_2,4,2,"(1, 1, 0)",transpose_orbit_primary_label_compatibility,6,"(2,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=0
+SU(4)_2,4,2,"(2, 0, 0)",transpose_orbit_primary_label_compatibility,10,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=1
+SU(4)_2,4,2,"(1, 1, 1)",transpose_orbit_primary_label_compatibility,4,"(3,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=0
+SU(4)_2,4,2,"(2, 1, 0)",transpose_orbit_primary_label_compatibility,20,"(1,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=1
+SU(4)_2,4,2,"(2, 1, 1)",transpose_orbit_primary_label_compatibility,15,"(2,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=1
+SU(4)_2,4,2,"(2, 2, 0)",transpose_orbit_primary_label_compatibility,20,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=2
+SU(4)_2,4,2,"(2, 2, 1)",transpose_orbit_primary_label_compatibility,20,"(1,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=2
+SU(4)_2,4,2,"(2, 2, 2)",transpose_orbit_primary_label_compatibility,10,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_2 <-> SU(2)_4; removed_full_columns=3
+SU(5)_2,5,2,"(0, 0, 0, 0)",transpose_orbit_primary_label_compatibility,1,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=0
+SU(5)_2,5,2,"(1, 0, 0, 0)",transpose_orbit_primary_label_compatibility,5,"(1,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=0
+SU(5)_2,5,2,"(1, 1, 0, 0)",transpose_orbit_primary_label_compatibility,10,"(2,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=0
+SU(5)_2,5,2,"(2, 0, 0, 0)",transpose_orbit_primary_label_compatibility,15,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=1
+SU(5)_2,5,2,"(1, 1, 1, 0)",transpose_orbit_primary_label_compatibility,10,"(3,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=0
+SU(5)_2,5,2,"(2, 1, 0, 0)",transpose_orbit_primary_label_compatibility,40,"(1,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=1
+SU(5)_2,5,2,"(1, 1, 1, 1)",transpose_orbit_primary_label_compatibility,5,"(4,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=0
+SU(5)_2,5,2,"(2, 1, 1, 0)",transpose_orbit_primary_label_compatibility,45,"(2,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=1
+SU(5)_2,5,2,"(2, 2, 0, 0)",transpose_orbit_primary_label_compatibility,50,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=2
+SU(5)_2,5,2,"(2, 1, 1, 1)",transpose_orbit_primary_label_compatibility,24,"(3,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=1
+SU(5)_2,5,2,"(2, 2, 1, 0)",transpose_orbit_primary_label_compatibility,75,"(1,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=2
+SU(5)_2,5,2,"(2, 2, 1, 1)",transpose_orbit_primary_label_compatibility,45,"(2,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=2
+SU(5)_2,5,2,"(2, 2, 2, 0)",transpose_orbit_primary_label_compatibility,50,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=3
+SU(5)_2,5,2,"(2, 2, 2, 1)",transpose_orbit_primary_label_compatibility,40,"(1,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=3
+SU(5)_2,5,2,"(2, 2, 2, 2)",transpose_orbit_primary_label_compatibility,15,"(0,)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(5)_2 <-> SU(2)_5; removed_full_columns=4
+SU(4)_3,4,3,"(0, 0, 0)",transpose_orbit_primary_label_compatibility,1,"(0, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(1, 0, 0)",transpose_orbit_primary_label_compatibility,4,"(1, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(1, 1, 0)",transpose_orbit_primary_label_compatibility,6,"(2, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(2, 0, 0)",transpose_orbit_primary_label_compatibility,10,"(1, 1)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(1, 1, 1)",transpose_orbit_primary_label_compatibility,4,"(3, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(2, 1, 0)",transpose_orbit_primary_label_compatibility,20,"(2, 1)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(3, 0, 0)",transpose_orbit_primary_label_compatibility,20,"(0, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=1
+SU(4)_3,4,3,"(2, 1, 1)",transpose_orbit_primary_label_compatibility,15,"(3, 1)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(2, 2, 0)",transpose_orbit_primary_label_compatibility,20,"(2, 2)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(3, 1, 0)",transpose_orbit_primary_label_compatibility,45,"(1, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=1
+SU(4)_3,4,3,"(2, 2, 1)",transpose_orbit_primary_label_compatibility,20,"(3, 2)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(3, 1, 1)",transpose_orbit_primary_label_compatibility,36,"(2, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=1
+SU(4)_3,4,3,"(3, 2, 0)",transpose_orbit_primary_label_compatibility,60,"(1, 1)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=1
+SU(4)_3,4,3,"(2, 2, 2)",transpose_orbit_primary_label_compatibility,10,"(3, 3)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=0
+SU(4)_3,4,3,"(3, 2, 1)",transpose_orbit_primary_label_compatibility,64,"(2, 1)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=1
+SU(4)_3,4,3,"(3, 3, 0)",transpose_orbit_primary_label_compatibility,50,"(0, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=2
+SU(4)_3,4,3,"(3, 2, 2)",transpose_orbit_primary_label_compatibility,36,"(2, 2)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=1
+SU(4)_3,4,3,"(3, 3, 1)",transpose_orbit_primary_label_compatibility,60,"(1, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=2
+SU(4)_3,4,3,"(3, 3, 2)",transpose_orbit_primary_label_compatibility,45,"(1, 1)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=2
+SU(4)_3,4,3,"(3, 3, 3)",transpose_orbit_primary_label_compatibility,20,"(0, 0)",implemented dual primary readout,0,0,PASS,neural_current_primary_readout,SU(4)_3 <-> SU(3)_4; removed_full_columns=3

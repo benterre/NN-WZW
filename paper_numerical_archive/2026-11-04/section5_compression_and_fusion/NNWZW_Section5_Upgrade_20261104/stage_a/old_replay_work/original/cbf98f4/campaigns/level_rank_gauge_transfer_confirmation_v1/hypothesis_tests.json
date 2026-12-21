@@ -1,0 +1,149 @@
+{
+  "F1": {
+    "criterion": "paired BLIND_IDENTITY - CERTIFIED > 0.02 MAE with CI95 lower bound > 0",
+    "status": "PASS",
+    "per_pair": {
+      "SU(5)_2 -> SU(2)_5": {
+        "mean_difference": 0.17035478944251264,
+        "ci95": [
+          0.16111243279316326,
+          0.1798288734525059
+        ],
+        "n_paired_cells": 900,
+        "exceeds_margin": true,
+        "ci_lower_positive": true,
+        "ci_lower_exceeds_margin": true,
+        "pass": true
+      },
+      "SU(4)_3 -> SU(3)_4": {
+        "mean_difference": 0.13943025347364,
+        "ci95": [
+          0.13133445409999417,
+          0.14784299082933203
+        ],
+        "n_paired_cells": 500,
+        "exceeds_margin": true,
+        "ci_lower_positive": true,
+        "ci_lower_exceeds_margin": true,
+        "pass": true
+      }
+    },
+    "pairs_passing": [
+      "SU(5)_2 -> SU(2)_5",
+      "SU(4)_3 -> SU(3)_4"
+    ]
+  },
+  "F2": {
+    "criterion": "paired WRONG_RANDOM - CERTIFIED > 0.02 MAE with CI95 lower bound > 0",
+    "status": "PASS",
+    "per_pair": {
+      "SU(5)_2 -> SU(2)_5": {
+        "mean_difference": 0.23106040173229145,
+        "ci95": [
+          0.22311351181541883,
+          0.23912101254611406
+        ],
+        "n_paired_cells": 900,
+        "exceeds_margin": true,
+        "ci_lower_positive": true,
+        "ci_lower_exceeds_margin": true,
+        "pass": true
+      },
+      "SU(4)_3 -> SU(3)_4": {
+        "mean_difference": 0.14300706188712928,
+        "ci95": [
+          0.13517334615638704,
+          0.15085346880669323
+        ],
+        "n_paired_cells": 500,
+        "exceeds_margin": true,
+        "ci_lower_positive": true,
+        "ci_lower_exceeds_margin": true,
+        "pass": true
+      }
+    },
+    "pairs_passing": [
+      "SU(5)_2 -> SU(2)_5",
+      "SU(4)_3 -> SU(3)_4"
+    ]
+  },
+  "F3": {
+    "criterion": "|GREEDY_MSTAR - CERTIFIED| <= 0.02 MAE, paired CI inside margin",
+    "declared_before_running": true,
+    "status": "PASS",
+    "per_pair": {
+      "SU(5)_2 -> SU(2)_5": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_paired_cells": 900,
+        "equivalence_margin": 0.02,
+        "ci_within_margin": true,
+        "calibration_observations": [
+          2
+        ],
+        "identified_rate": 1.0,
+        "pass": true
+      },
+      "SU(4)_3 -> SU(3)_4": {
+        "mean_difference": 0.0022782384597971024,
+        "ci95": [
+          0.0007460907605456466,
+          0.004030964917337529
+        ],
+        "n_paired_cells": 500,
+        "equivalence_margin": 0.02,
+        "ci_within_margin": true,
+        "calibration_observations": [
+          3
+        ],
+        "identified_rate": 1.0,
+        "pass": true
+      }
+    }
+  },
+  "F4": {
+    "criterion": "CERTIFIED ~ GREEDY_MSTAR < BLIND_IDENTITY < WRONG_RANDOM, same qualitative ordering on both pairs, effect sizes may differ",
+    "status": "PASS",
+    "per_pair": {
+      "SU(5)_2 -> SU(2)_5": {
+        "means": {
+          "CERTIFIED": 0.26413098531627,
+          "BLIND_IDENTITY": 0.4344857747587827,
+          "GREEDY_MSTAR": 0.26413098531627,
+          "WRONG_RANDOM": 0.4951913870485614
+        },
+        "order": [
+          "CERTIFIED",
+          "GREEDY_MSTAR",
+          "BLIND_IDENTITY",
+          "WRONG_RANDOM"
+        ],
+        "certified_equiv_greedy": true,
+        "certified_below_blind": true,
+        "blind_below_wrong": true,
+        "pass": true
+      },
+      "SU(4)_3 -> SU(3)_4": {
+        "means": {
+          "CERTIFIED": 0.34215280405905224,
+          "BLIND_IDENTITY": 0.48158305753269226,
+          "GREEDY_MSTAR": 0.3444310425188494,
+          "WRONG_RANDOM": 0.48515986594618155
+        },
+        "order": [
+          "CERTIFIED",
+          "GREEDY_MSTAR",
+          "BLIND_IDENTITY",
+          "WRONG_RANDOM"
+        ],
+        "certified_equiv_greedy": true,
+        "certified_below_blind": true,
+        "blind_below_wrong": true,
+        "pass": true
+      }
+    }
+  }
+}

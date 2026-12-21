@@ -1,0 +1,5461 @@
+{
+  "original_transfer": [
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_calibration_excluded",
+      "method": "CERTIFIED",
+      "mean_mae": 0.34215280405905224,
+      "source": "mlp_results.csv target_mae; identical-mask within gauge"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_calibration_excluded",
+      "method": "BLIND_IDENTITY",
+      "mean_mae": 0.48158305753269226,
+      "source": "mlp_results.csv target_mae; identical-mask within gauge"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_calibration_excluded",
+      "method": "GREEDY_MSTAR",
+      "mean_mae": 0.3444310425188494,
+      "source": "mlp_results.csv target_mae; identical-mask within gauge"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_calibration_excluded",
+      "method": "WRONG_RANDOM",
+      "mean_mae": 0.48515986594618155,
+      "source": "mlp_results.csv target_mae; identical-mask within gauge"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_calibration_excluded",
+      "method": "CERTIFIED",
+      "mean_mae": 0.26413098531627,
+      "source": "mlp_results.csv target_mae; identical-mask within gauge"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_calibration_excluded",
+      "method": "BLIND_IDENTITY",
+      "mean_mae": 0.4344857747587827,
+      "source": "mlp_results.csv target_mae; identical-mask within gauge"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_calibration_excluded",
+      "method": "GREEDY_MSTAR",
+      "mean_mae": 0.26413098531627,
+      "source": "mlp_results.csv target_mae; identical-mask within gauge"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_calibration_excluded",
+      "method": "WRONG_RANDOM",
+      "mean_mae": 0.4951913870485614,
+      "source": "mlp_results.csv target_mae; identical-mask within gauge"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_ordered_heldout",
+      "method": "CERTIFIED",
+      "mean_mae": 0.304903619055338,
+      "source": "saved Oct23 summary; not newly generated predictions"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_ordered_heldout",
+      "method": "BLIND_IDENTITY",
+      "mean_mae": 0.43970277474745173,
+      "source": "saved Oct23 summary; not newly generated predictions"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_ordered_heldout",
+      "method": "CERTIFIED",
+      "mean_mae": 0.3283215452759827,
+      "source": "saved Oct23 summary; not newly generated predictions"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_ordered_heldout",
+      "method": "BLIND_IDENTITY",
+      "mean_mae": 0.4988996093053221,
+      "source": "saved Oct23 summary; not newly generated predictions"
+    }
+  ],
+  "original_effects_corrected_intervals": [
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_calibration_excluded",
+      "contrast": "BLIND_IDENTITY - CERTIFIED",
+      "mean": 0.13943025347364002,
+      "ci95": [
+        0.09350332041872855,
+        0.1853571865285515
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        0.11630973896374941,
+        0.19614390577746796,
+        0.10109813815782742,
+        0.13082396930337964,
+        0.15277551516577564
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "equivalence": "not asserted; old pooled-cell bootstrap invalidates independent-cell interpretation"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_calibration_excluded",
+      "contrast": "WRONG_RANDOM - CERTIFIED",
+      "mean": 0.14300706188712925,
+      "ci95": [
+        0.09876138654000229,
+        0.18725273723425623
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        0.12238753015436046,
+        0.19694166426469084,
+        0.10619930630222685,
+        0.13089408049578824,
+        0.15861272821857994
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "equivalence": "not asserted; old pooled-cell bootstrap invalidates independent-cell interpretation"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_calibration_excluded",
+      "contrast": "GREEDY_MSTAR - CERTIFIED",
+      "mean": 0.0022782384597971024,
+      "ci95": [
+        -0.0036703850842002865,
+        0.00822686200379449
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        8.428238666140509e-05,
+        -0.0013061719627537839,
+        0.0030311593194329513,
+        0.010311514559253616,
+        -0.0007295920036086756
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "equivalence": "not asserted; old pooled-cell bootstrap invalidates independent-cell interpretation"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_calibration_excluded",
+      "contrast": "WRONG_RANDOM - BLIND_IDENTITY",
+      "mean": 0.003576808413489253,
+      "ci95": [
+        -2.7657936933158603e-05,
+        0.0071812747639116645
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        0.006077791190611084,
+        0.0007977584872228816,
+        0.005101168144399411,
+        7.011119240858399e-05,
+        0.005837213052804307
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "equivalence": "not asserted; old pooled-cell bootstrap invalidates independent-cell interpretation"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_calibration_excluded",
+      "contrast": "BLIND_IDENTITY - CERTIFIED",
+      "mean": 0.17035478944251267,
+      "ci95": [
+        0.15919032716628728,
+        0.18151925171873806
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        0.17272451337593261,
+        0.1590820481673828,
+        0.1628902552985233,
+        0.17781998903077134,
+        0.17925714133995332
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "equivalence": "not asserted; old pooled-cell bootstrap invalidates independent-cell interpretation"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_calibration_excluded",
+      "contrast": "WRONG_RANDOM - CERTIFIED",
+      "mean": 0.23106040173229148,
+      "ci95": [
+        0.21307774770478705,
+        0.2490430557597959
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        0.23755693459065189,
+        0.2130299903903217,
+        0.21842401086223712,
+        0.239989983477962,
+        0.24630108934028472
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "equivalence": "not asserted; old pooled-cell bootstrap invalidates independent-cell interpretation"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_calibration_excluded",
+      "contrast": "GREEDY_MSTAR - CERTIFIED",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "equivalence": "not asserted; old pooled-cell bootstrap invalidates independent-cell interpretation"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_calibration_excluded",
+      "contrast": "WRONG_RANDOM - BLIND_IDENTITY",
+      "mean": 0.06070561228977882,
+      "ci95": [
+        0.05357918365890356,
+        0.06783204092065408
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        0.06483242121471927,
+        0.05394794222293891,
+        0.055533755563713844,
+        0.062169994447190624,
+        0.06704394800033142
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "equivalence": "not asserted; old pooled-cell bootstrap invalidates independent-cell interpretation"
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "experiment": "original_ordered_heldout",
+      "contrast": "BLIND_IDENTITY - CERTIFIED",
+      "mean": 0.13479915569211368,
+      "ci95": [
+        0.03814540244904238,
+        0.23145290893518497
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        0.2042557091218152,
+        0.0847284163309639,
+        0.19826366537254841,
+        0.024648247518917272,
+        0.1620997401163236
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "evidence_limit": "computed from saved per-split effects in summary; original 280-row CSV and checkpoints absent from searched locations"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "experiment": "original_ordered_heldout",
+      "contrast": "BLIND_IDENTITY - CERTIFIED",
+      "mean": 0.17057806402933937,
+      "ci95": [
+        0.13526286992337097,
+        0.20589325813530776
+      ],
+      "n_split_clusters": 5,
+      "per_split": [
+        0.1773407257999598,
+        0.20679785707529025,
+        0.13740510898410055,
+        0.1847728595729218,
+        0.14657376871442454
+      ],
+      "method": "paired split-mean Student t, df4; initialization and fixed gauge ensemble averaged within split; conditional descriptive uncertainty with only five splits and one fixed finite dataset",
+      "evidence_limit": "computed from saved per-split effects in summary; original 280-row CSV and checkpoints absent from searched locations"
+    }
+  ],
+  "compression_saved_records_reconciled": [
+    {
+      "configuration": "su2_3_m10+6",
+      "direct_heldout": 0.30977480900915133,
+      "direct_parameters": 768,
+      "direct_train": 0.1681399930248039,
+      "eta_direct": 0.9418875303300166,
+      "eta_o9": 1.0006475886002926,
+      "eta_o9_geometry": 0.30697071854484526,
+      "fock_states": 1610,
+      "grassmann_tangent_rank": 380,
+      "hardy_heldout": 0.5114255985041182,
+      "hardy_train": 0.26355212957547036,
+      "m": 16,
+      "m_minus": 10,
+      "m_plus": 6,
+      "n_descendants": 3,
+      "o9_geometry_heldout": 0.44570555682916724,
+      "o9_heldout": 0.29719473786539197,
+      "o9_hidden": 32,
+      "o9_parameters": 17184,
+      "o9_train": 0.1613727333993932,
+      "oracle_full_domain": 0.2220797568074417,
+      "oracle_heldout": 0.2973333815445064,
+      "random_heldout_best": 15.692446744934339,
+      "setup_seconds": 1.9398939609527588,
+      "side": "su2_3",
+      "error_definition": "relative root sum square; not squared loss",
+      "gap_denominator": 0.21409221695961178,
+      "eta_direct_recomputed": 0.9418875303300166,
+      "eta_o9_recomputed": 1.0006475886002926,
+      "direct_selected_seed": 2,
+      "o9_selected_seed": 1
+    },
+    {
+      "configuration": "su2_3_m6+6",
+      "direct_heldout": 0.15426461263552038,
+      "direct_parameters": 576,
+      "direct_train": 0.098056011456233,
+      "eta_direct": null,
+      "eta_o9": null,
+      "eta_o9_geometry": null,
+      "fock_states": 480,
+      "grassmann_tangent_rank": 252,
+      "hardy_heldout": 0.15426461263552038,
+      "hardy_train": 0.098056011456233,
+      "m": 12,
+      "m_minus": 6,
+      "m_plus": 6,
+      "n_descendants": 3,
+      "o9_geometry_heldout": 23.46955287062958,
+      "o9_heldout": 0.15426461263552038,
+      "o9_hidden": 32,
+      "o9_parameters": 14544,
+      "o9_train": 0.098056011456233,
+      "oracle_full_domain": 0.12177314725204762,
+      "oracle_heldout": 0.15426461263552038,
+      "random_heldout_best": 36.66327800466579,
+      "setup_seconds": 0.5496771335601807,
+      "side": "su2_3",
+      "error_definition": "relative root sum square; not squared loss",
+      "gap_denominator": 0.0,
+      "eta_direct_recomputed": null,
+      "eta_o9_recomputed": null,
+      "direct_selected_seed": 0,
+      "o9_selected_seed": 0
+    },
+    {
+      "configuration": "su2_3_m8+6",
+      "direct_heldout": 0.3277702538716774,
+      "direct_parameters": 672,
+      "direct_train": 0.17701222289873472,
+      "eta_direct": 0.6257697340560923,
+      "eta_o9": 0.4357284379530776,
+      "eta_o9_geometry": 0.11439636262741334,
+      "fock_states": 931,
+      "grassmann_tangent_rank": 320,
+      "hardy_heldout": 0.6880699331932404,
+      "hardy_train": 0.35863463827868963,
+      "m": 14,
+      "m_minus": 8,
+      "m_plus": 6,
+      "n_descendants": 3,
+      "o9_geometry_heldout": 0.6222038956924307,
+      "o9_heldout": 0.437190403676546,
+      "o9_hidden": 32,
+      "o9_parameters": 15996,
+      "o9_train": 0.23101849188259174,
+      "oracle_full_domain": 0.0875562028975118,
+      "oracle_heldout": 0.11229955039414716,
+      "random_heldout_best": 24.503530764230188,
+      "setup_seconds": 0.5893092155456543,
+      "side": "su2_3",
+      "error_definition": "relative root sum square; not squared loss",
+      "gap_denominator": 0.5757703827990932,
+      "eta_direct_recomputed": 0.6257697340560923,
+      "eta_o9_recomputed": 0.4357284379530776,
+      "direct_selected_seed": 0,
+      "o9_selected_seed": 2
+    },
+    {
+      "configuration": "su3_2_m6+6",
+      "direct_heldout": 0.4884594823412098,
+      "direct_parameters": 576,
+      "direct_train": 0.33091951898995703,
+      "eta_direct": 1.0342579060316093,
+      "eta_o9": 0.0,
+      "eta_o9_geometry": -509324.9683044837,
+      "fock_states": 360,
+      "grassmann_tangent_rank": 252,
+      "hardy_heldout": 0.48857618912187517,
+      "hardy_train": 0.33098287423768075,
+      "m": 12,
+      "m_minus": 6,
+      "m_plus": 6,
+      "n_descendants": 2,
+      "o9_geometry_heldout": 57.961356446989406,
+      "o9_heldout": 0.48857618912187517,
+      "o9_hidden": 32,
+      "o9_parameters": 14544,
+      "o9_train": 0.33098287423768075,
+      "oracle_full_domain": 0.4003918687858104,
+      "oracle_heldout": 0.4884633480403763,
+      "random_heldout_best": 62.41034792867058,
+      "setup_seconds": 0.28927111625671387,
+      "side": "su3_2",
+      "error_definition": "relative root sum square; not squared loss",
+      "gap_denominator": 0.00011284108149889338,
+      "eta_direct_recomputed": 1.0342579060316093,
+      "eta_o9_recomputed": 0.0,
+      "direct_selected_seed": 0,
+      "o9_selected_seed": 0
+    },
+    {
+      "configuration": "su3_2_m8+6",
+      "direct_heldout": 0.6416705959711183,
+      "direct_parameters": 672,
+      "direct_train": 0.37232564833550175,
+      "eta_direct": 0.3774975014663099,
+      "eta_o9": -0.00021844120662296257,
+      "eta_o9_geometry": -1.671391435011002,
+      "fock_states": 595,
+      "grassmann_tangent_rank": 320,
+      "hardy_heldout": 0.6538402238381865,
+      "hardy_train": 0.4049972452987672,
+      "m": 14,
+      "m_minus": 8,
+      "m_plus": 6,
+      "n_descendants": 2,
+      "o9_geometry_heldout": 0.7077219361813987,
+      "o9_heldout": 0.6538472658667698,
+      "o9_hidden": 32,
+      "o9_parameters": 15996,
+      "o9_train": 0.4049860116265206,
+      "oracle_full_domain": 0.48165798702262497,
+      "oracle_heldout": 0.6216025856556877,
+      "random_heldout_best": 42.06344246052742,
+      "setup_seconds": 0.3075137138366699,
+      "side": "su3_2",
+      "error_definition": "relative root sum square; not squared loss",
+      "gap_denominator": 0.03223763818249881,
+      "eta_direct_recomputed": 0.3774975014663099,
+      "eta_o9_recomputed": -0.00021844120662296257,
+      "direct_selected_seed": 1,
+      "o9_selected_seed": 0
+    }
+  ],
+  "new_grouped_summary": [
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "certified_mae": 0.5985276585210376,
+      "blind_mae": 0.6138217409801963,
+      "paired_mean": 0.015294082459158708,
+      "paired_ci95": [
+        -0.13935911285974492,
+        0.16994727777806232
+      ],
+      "per_split_effect": [
+        0.000394424365072088,
+        0.20523145383043917,
+        -0.0025573288946548756,
+        0.01758149394837283,
+        -0.14417963095343567
+      ],
+      "splits_positive": 3,
+      "source_fitted_constant_mae": 0.75,
+      "eval_oracle_constant_mae": 0.25,
+      "fixed_zero_constant_mae": 0.65,
+      "symmetry_oracle_mae": 0.0,
+      "uncertainty_unit": "5 split means; Student t df4; fixed gauge set and one initialization per split; finite fixed data; approximate conditional variability, no population or equivalence guarantee"
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "certified_mae": 0.46557824725652647,
+      "blind_mae": 0.4989256750946579,
+      "paired_mean": 0.03334742783813144,
+      "paired_ci95": [
+        -0.07923608745394257,
+        0.14593094313020544
+      ],
+      "per_split_effect": [
+        -0.09813218279377389,
+        0.013705235599417609,
+        0.09461747693355343,
+        0.01735582213408371,
+        0.13919078731737633
+      ],
+      "splits_positive": 4,
+      "source_fitted_constant_mae": 0.404015873015873,
+      "eval_oracle_constant_mae": 0.33734920634920634,
+      "fixed_zero_constant_mae": 0.404015873015873,
+      "symmetry_oracle_mae": 0.11453968253968254,
+      "uncertainty_unit": "5 split means; Student t df4; fixed gauge set and one initialization per split; finite fixed data; approximate conditional variability, no population or equivalence guarantee"
+    }
+  ],
+  "new_grouped_per_split": [
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "split_seed": 0,
+      "certified_mae": 0.6708064946029603,
+      "blind_mae": 0.6712009189680324,
+      "blind_minus_certified": 0.000394424365072088,
+      "group_counts": [
+        6,
+        2,
+        2
+      ],
+      "ordered_counts": [
+        17,
+        4,
+        6
+      ],
+      "source_fitted_constant_mae": 1.0,
+      "fixed_zero_constant_mae": 1.0,
+      "fixed_one_constant_mae": 0.0,
+      "eval_oracle_constant_mae": 0.0,
+      "eval_oracle_constant": 1.0,
+      "symmetry_oracle_mae": 0.0,
+      "symmetry_oracle_mse": 0.0
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "split_seed": 1,
+      "certified_mae": 0.5563301328687087,
+      "blind_mae": 0.7615615866991479,
+      "blind_minus_certified": 0.20523145383043917,
+      "group_counts": [
+        6,
+        2,
+        2
+      ],
+      "ordered_counts": [
+        17,
+        4,
+        6
+      ],
+      "source_fitted_constant_mae": 1.0,
+      "fixed_zero_constant_mae": 1.0,
+      "fixed_one_constant_mae": 0.0,
+      "eval_oracle_constant_mae": 0.0,
+      "eval_oracle_constant": 1.0,
+      "symmetry_oracle_mae": 0.0,
+      "symmetry_oracle_mse": 0.0
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "split_seed": 2,
+      "certified_mae": 0.5799039412086684,
+      "blind_mae": 0.5773466123140135,
+      "blind_minus_certified": -0.0025573288946548756,
+      "group_counts": [
+        6,
+        2,
+        2
+      ],
+      "ordered_counts": [
+        14,
+        9,
+        4
+      ],
+      "source_fitted_constant_mae": 0.75,
+      "fixed_zero_constant_mae": 0.25,
+      "fixed_one_constant_mae": 0.75,
+      "eval_oracle_constant_mae": 0.25,
+      "eval_oracle_constant": 0.0,
+      "symmetry_oracle_mae": 0.0,
+      "symmetry_oracle_mse": 0.0
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "split_seed": 3,
+      "certified_mae": 0.4741527626642868,
+      "blind_mae": 0.4917342566126596,
+      "blind_minus_certified": 0.01758149394837283,
+      "group_counts": [
+        6,
+        2,
+        2
+      ],
+      "ordered_counts": [
+        17,
+        4,
+        6
+      ],
+      "source_fitted_constant_mae": 0.5,
+      "fixed_zero_constant_mae": 0.5,
+      "fixed_one_constant_mae": 0.5,
+      "eval_oracle_constant_mae": 0.5,
+      "eval_oracle_constant": 0.5,
+      "symmetry_oracle_mae": 0.0,
+      "symmetry_oracle_mse": 0.0
+    },
+    {
+      "pair": "SU(5)_2 -> SU(2)_5",
+      "split_seed": 4,
+      "certified_mae": 0.7114449612605638,
+      "blind_mae": 0.5672653303071281,
+      "blind_minus_certified": -0.14417963095343567,
+      "group_counts": [
+        6,
+        2,
+        2
+      ],
+      "ordered_counts": [
+        19,
+        6,
+        2
+      ],
+      "source_fitted_constant_mae": 0.5,
+      "fixed_zero_constant_mae": 0.5,
+      "fixed_one_constant_mae": 0.5,
+      "eval_oracle_constant_mae": 0.5,
+      "eval_oracle_constant": 0.5,
+      "symmetry_oracle_mae": 0.0,
+      "symmetry_oracle_mse": 0.0
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "split_seed": 0,
+      "certified_mae": 0.6291294751842441,
+      "blind_mae": 0.5309972923904702,
+      "blind_minus_certified": -0.09813218279377389,
+      "group_counts": [
+        21,
+        7,
+        7
+      ],
+      "ordered_counts": [
+        78,
+        23,
+        24
+      ],
+      "source_fitted_constant_mae": 0.2916666666666667,
+      "fixed_zero_constant_mae": 0.2916666666666667,
+      "fixed_one_constant_mae": 0.7083333333333334,
+      "eval_oracle_constant_mae": 0.2916666666666667,
+      "eval_oracle_constant": 0.0,
+      "symmetry_oracle_mae": 0.125,
+      "symmetry_oracle_mse": 0.08333333333333333
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "split_seed": 1,
+      "certified_mae": 0.5499922448224733,
+      "blind_mae": 0.5636974804218909,
+      "blind_minus_certified": 0.013705235599417609,
+      "group_counts": [
+        21,
+        7,
+        7
+      ],
+      "ordered_counts": [
+        72,
+        29,
+        24
+      ],
+      "source_fitted_constant_mae": 0.6666666666666666,
+      "fixed_zero_constant_mae": 0.6666666666666666,
+      "fixed_one_constant_mae": 0.3333333333333333,
+      "eval_oracle_constant_mae": 0.3333333333333333,
+      "eval_oracle_constant": 1.0,
+      "symmetry_oracle_mae": 0.125,
+      "symmetry_oracle_mse": 0.08333333333333333
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "split_seed": 2,
+      "certified_mae": 0.4048276888217122,
+      "blind_mae": 0.49944516575526565,
+      "blind_minus_certified": 0.09461747693355343,
+      "group_counts": [
+        21,
+        7,
+        7
+      ],
+      "ordered_counts": [
+        88,
+        19,
+        18
+      ],
+      "source_fitted_constant_mae": 0.3888888888888889,
+      "fixed_zero_constant_mae": 0.3888888888888889,
+      "fixed_one_constant_mae": 0.7222222222222222,
+      "eval_oracle_constant_mae": 0.3888888888888889,
+      "eval_oracle_constant": 0.0,
+      "symmetry_oracle_mae": 0.05555555555555555,
+      "symmetry_oracle_mse": 0.03703703703703704
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "split_seed": 3,
+      "certified_mae": 0.4226674663178149,
+      "blind_mae": 0.4400232884518986,
+      "blind_minus_certified": 0.01735582213408371,
+      "group_counts": [
+        21,
+        7,
+        7
+      ],
+      "ordered_counts": [
+        80,
+        20,
+        25
+      ],
+      "source_fitted_constant_mae": 0.28,
+      "fixed_zero_constant_mae": 0.28,
+      "fixed_one_constant_mae": 0.72,
+      "eval_oracle_constant_mae": 0.28,
+      "eval_oracle_constant": 0.0,
+      "symmetry_oracle_mae": 0.16,
+      "symmetry_oracle_mse": 0.10666666666666667
+    },
+    {
+      "pair": "SU(4)_3 -> SU(3)_4",
+      "split_seed": 4,
+      "certified_mae": 0.32127436113638785,
+      "blind_mae": 0.4604651484537642,
+      "blind_minus_certified": 0.13919078731737633,
+      "group_counts": [
+        21,
+        7,
+        7
+      ],
+      "ordered_counts": [
+        75,
+        22,
+        28
+      ],
+      "source_fitted_constant_mae": 0.39285714285714285,
+      "fixed_zero_constant_mae": 0.39285714285714285,
+      "fixed_one_constant_mae": 0.6071428571428571,
+      "eval_oracle_constant_mae": 0.39285714285714285,
+      "eval_oracle_constant": 0.0,
+      "symmetry_oracle_mae": 0.10714285714285714,
+      "symmetry_oracle_mse": 0.07142857142857142
+    }
+  ],
+  "exact_alignment": [
+    {
+      "pair": "SU(2)_3 <-> SU(3)_2",
+      "Q": 2,
+      "automorphisms_source": [
+        [
+          0,
+          1
+        ]
+      ],
+      "automorphisms_target": [
+        [
+          0,
+          1
+        ]
+      ],
+      "classes": 2,
+      "class_keys": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "action": "postcomposition pi -> aut_source o pi",
+      "true_alignment": [
+        0,
+        1
+      ],
+      "m_true_specific": 1,
+      "minimum_witness": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "exhaustive_minimality": [
+        {
+          "size": 0,
+          "subsets_tested": 1,
+          "successful_sets": 0
+        },
+        {
+          "size": 1,
+          "subsets_tested": 8,
+          "successful_sets": 6
+        }
+      ],
+      "old_greedy_witness": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "old_greedy_size": 1,
+      "old_greedy_objective": "hit largest count of remaining wrong-vs-TRUE disagreement sets; tie lex first triple; requires full target labels before querying",
+      "old_greedy_cannot_claim_budget_only_access": true,
+      "random95_recomputed": 2,
+      "saved_random_probability_max_difference": 0.0,
+      "random_protocol": "all ordered triples; subsets without replacement uniform; fixed canonical true alignment; no adaptivity; MC seed20260808+Q,20000 draws when choose(T,m)>400000; first m with lower normal95 bound >=.95; no all-alignment or worst-case guarantee",
+      "source_only_global_fixed_greedy_witness": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "source_only_global_query_count": 1,
+      "source_only_global_objective": "greedily separate maximum remaining pairs of source-induced candidate tensors, lex-first query tie; independent of target answers",
+      "global_optimality": "NOT_CLAIMED",
+      "capacity": {
+        "channels": 12,
+        "currents": [
+          3,
+          8
+        ],
+        "bilinear_multiplications": [
+          12,
+          18
+        ],
+        "integrable_sectors": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "pair": "SU(2)_4 <-> SU(4)_2",
+      "Q": 3,
+      "automorphisms_source": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "automorphisms_target": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "classes": 6,
+      "class_keys": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "action": "postcomposition pi -> aut_source o pi",
+      "true_alignment": [
+        0,
+        1,
+        2
+      ],
+      "m_true_specific": 1,
+      "minimum_witness": [
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "exhaustive_minimality": [
+        {
+          "size": 0,
+          "subsets_tested": 1,
+          "successful_sets": 0
+        },
+        {
+          "size": 1,
+          "subsets_tested": 27,
+          "successful_sets": 3
+        }
+      ],
+      "old_greedy_witness": [
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "old_greedy_size": 1,
+      "old_greedy_objective": "hit largest count of remaining wrong-vs-TRUE disagreement sets; tie lex first triple; requires full target labels before querying",
+      "old_greedy_cannot_claim_budget_only_access": true,
+      "random95_recomputed": 7,
+      "saved_random_probability_max_difference": 0.0,
+      "random_protocol": "all ordered triples; subsets without replacement uniform; fixed canonical true alignment; no adaptivity; MC seed20260808+Q,20000 draws when choose(T,m)>400000; first m with lower normal95 bound >=.95; no all-alignment or worst-case guarantee",
+      "source_only_global_fixed_greedy_witness": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "source_only_global_query_count": 2,
+      "source_only_global_objective": "greedily separate maximum remaining pairs of source-induced candidate tensors, lex-first query tie; independent of target answers",
+      "global_optimality": "NOT_CLAIMED",
+      "capacity": {
+        "channels": 16,
+        "currents": [
+          3,
+          15
+        ],
+        "bilinear_multiplications": [
+          16,
+          32
+        ],
+        "integrable_sectors": [
+          5,
+          10
+        ]
+      }
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "Q": 3,
+      "automorphisms_source": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "automorphisms_target": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "classes": 6,
+      "class_keys": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "action": "postcomposition pi -> aut_source o pi",
+      "true_alignment": [
+        0,
+        1,
+        2
+      ],
+      "m_true_specific": 2,
+      "minimum_witness": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "exhaustive_minimality": [
+        {
+          "size": 0,
+          "subsets_tested": 1,
+          "successful_sets": 0
+        },
+        {
+          "size": 1,
+          "subsets_tested": 27,
+          "successful_sets": 0
+        },
+        {
+          "size": 2,
+          "subsets_tested": 351,
+          "successful_sets": 18
+        }
+      ],
+      "old_greedy_witness": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "old_greedy_size": 2,
+      "old_greedy_objective": "hit largest count of remaining wrong-vs-TRUE disagreement sets; tie lex first triple; requires full target labels before querying",
+      "old_greedy_cannot_claim_budget_only_access": true,
+      "random95_recomputed": 21,
+      "saved_random_probability_max_difference": 0.0,
+      "random_protocol": "all ordered triples; subsets without replacement uniform; fixed canonical true alignment; no adaptivity; MC seed20260808+Q,20000 draws when choose(T,m)>400000; first m with lower normal95 bound >=.95; no all-alignment or worst-case guarantee",
+      "source_only_global_fixed_greedy_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "source_only_global_query_count": 4,
+      "source_only_global_objective": "greedily separate maximum remaining pairs of source-induced candidate tensors, lex-first query tie; independent of target answers",
+      "global_optimality": "NOT_CLAIMED",
+      "capacity": {
+        "channels": 20,
+        "currents": [
+          3,
+          24
+        ],
+        "bilinear_multiplications": [
+          20,
+          50
+        ],
+        "integrable_sectors": [
+          6,
+          15
+        ]
+      }
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "Q": 5,
+      "automorphisms_source": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          2,
+          1,
+          4
+        ]
+      ],
+      "automorphisms_target": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          4
+        ]
+      ],
+      "classes": 60,
+      "class_keys": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          2
+        ],
+        [
+          0,
+          1,
+          4,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          0,
+          2,
+          4,
+          1,
+          3
+        ],
+        [
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          4,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        [
+          1,
+          0,
+          3,
+          4,
+          2
+        ],
+        [
+          1,
+          0,
+          4,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          4,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          0,
+          4,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          0,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          1,
+          2,
+          4,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          4,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          0,
+          4,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          0,
+          4
+        ],
+        [
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        [
+          1,
+          3,
+          4,
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          4,
+          2,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          4,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          0,
+          4,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          1,
+          0,
+          4,
+          3
+        ],
+        [
+          2,
+          1,
+          3,
+          0,
+          4
+        ],
+        [
+          2,
+          1,
+          3,
+          4,
+          0
+        ],
+        [
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          4,
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          4,
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          4,
+          2,
+          1,
+          3,
+          0
+        ]
+      ],
+      "action": "postcomposition pi -> aut_source o pi",
+      "true_alignment": [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      "m_true_specific": 3,
+      "minimum_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "exhaustive_minimality": [
+        {
+          "size": 0,
+          "subsets_tested": 1,
+          "successful_sets": 0
+        },
+        {
+          "size": 1,
+          "subsets_tested": 125,
+          "successful_sets": 0
+        },
+        {
+          "size": 2,
+          "subsets_tested": 7750,
+          "successful_sets": 0
+        },
+        {
+          "size": 3,
+          "subsets_tested": 317750,
+          "successful_sets": 1462
+        }
+      ],
+      "old_greedy_witness": [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "old_greedy_size": 3,
+      "old_greedy_objective": "hit largest count of remaining wrong-vs-TRUE disagreement sets; tie lex first triple; requires full target labels before querying",
+      "old_greedy_cannot_claim_budget_only_access": true,
+      "random95_recomputed": 17,
+      "saved_random_probability_max_difference": 0.0,
+      "random_protocol": "all ordered triples; subsets without replacement uniform; fixed canonical true alignment; no adaptivity; MC seed20260808+Q,20000 draws when choose(T,m)>400000; first m with lower normal95 bound >=.95; no all-alignment or worst-case guarantee",
+      "source_only_global_fixed_greedy_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "source_only_global_query_count": 7,
+      "source_only_global_objective": "greedily separate maximum remaining pairs of source-induced candidate tensors, lex-first query tie; independent of target answers",
+      "global_optimality": "NOT_CLAIMED",
+      "capacity": {
+        "channels": 24,
+        "currents": [
+          8,
+          15
+        ],
+        "bilinear_multiplications": [
+          36,
+          48
+        ],
+        "integrable_sectors": [
+          15,
+          20
+        ]
+      }
+    }
+  ],
+  "constants_identical_masks": [
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.44,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 20,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 20,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 20,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 20,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 20,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 21,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 21,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 21,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 21,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 21,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 22,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 22,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 22,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 22,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 22,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 23,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 23,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 23,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 23,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 23,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 24,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 24,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 24,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 24,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 24,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 25,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 25,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 25,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 25,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 25,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 26,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 26,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 26,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 26,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 26,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 27,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 27,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 27,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 27,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 27,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 28,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 28,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 28,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 28,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 28,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 29,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 29,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 29,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 29,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 29,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 30,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 30,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 30,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 30,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 30,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 31,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 31,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 31,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 31,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 31,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 32,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 32,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 32,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 32,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 32,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 33,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 33,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 33,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 33,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 33,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 34,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 34,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 34,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 34,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 34,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 35,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 35,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 35,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 35,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.48,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "calibration_excluded",
+      "gauge": 35,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.52,
+      "fixed_zero_mae": 0.52,
+      "fixed_one_mae": 0.48,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.48
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 0,
+      "n_eval": 6,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.8333333333333334,
+      "fixed_zero_mae": 0.16666666666666666,
+      "fixed_one_mae": 0.8333333333333334,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.16666666666666666
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 1,
+      "n_eval": 6,
+      "source_train_median": 0.5,
+      "source_fitted_mae": 0.5,
+      "fixed_zero_mae": 0.5,
+      "fixed_one_mae": 0.5,
+      "eval_oracle_median": 0.5,
+      "eval_oracle_mae": 0.5
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 2,
+      "n_eval": 6,
+      "source_train_median": 0.5,
+      "source_fitted_mae": 0.5,
+      "fixed_zero_mae": 0.5,
+      "fixed_one_mae": 0.5,
+      "eval_oracle_median": 0.5,
+      "eval_oracle_mae": 0.5
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 3,
+      "n_eval": 6,
+      "source_train_median": 0.5,
+      "source_fitted_mae": 0.5,
+      "fixed_zero_mae": 0.5,
+      "fixed_one_mae": 0.5,
+      "eval_oracle_median": 0.5,
+      "eval_oracle_mae": 0.5
+    },
+    {
+      "pair": "SU(2)_5 <-> SU(5)_2",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 4,
+      "n_eval": 6,
+      "source_train_median": 0.5,
+      "source_fitted_mae": 0.5,
+      "fixed_zero_mae": 0.6666666666666666,
+      "fixed_one_mae": 0.3333333333333333,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.3333333333333333
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 0,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 1,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 2,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 3,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 4,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 5,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 6,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 7,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 8,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 9,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 10,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 11,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4180327868852459,
+      "fixed_zero_mae": 0.4180327868852459,
+      "fixed_one_mae": 0.5819672131147541,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4180327868852459
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 12,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 13,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 14,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4262295081967213,
+      "fixed_zero_mae": 0.4262295081967213,
+      "fixed_one_mae": 0.5737704918032787,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4262295081967213
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 15,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 16,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 17,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 18,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 0,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 1,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 2,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 3,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "calibration_excluded",
+      "gauge": 19,
+      "split_seed": 4,
+      "n_eval": 122,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4098360655737705,
+      "fixed_zero_mae": 0.4098360655737705,
+      "fixed_one_mae": 0.5901639344262295,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4098360655737705
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 0,
+      "n_eval": 25,
+      "source_train_median": 1.0,
+      "source_fitted_mae": 0.72,
+      "fixed_zero_mae": 0.28,
+      "fixed_one_mae": 0.72,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.28
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 1,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.56,
+      "fixed_zero_mae": 0.56,
+      "fixed_one_mae": 0.52,
+      "eval_oracle_median": 1.0,
+      "eval_oracle_mae": 0.52
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 2,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4,
+      "fixed_zero_mae": 0.4,
+      "fixed_one_mae": 0.68,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 3,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.44,
+      "fixed_zero_mae": 0.44,
+      "fixed_one_mae": 0.56,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.44
+    },
+    {
+      "pair": "SU(3)_4 <-> SU(4)_3",
+      "experiment": "ordered_heldout",
+      "gauge": -1,
+      "split_seed": 4,
+      "n_eval": 25,
+      "source_train_median": 0.0,
+      "source_fitted_mae": 0.4,
+      "fixed_zero_mae": 0.4,
+      "fixed_one_mae": 0.6,
+      "eval_oracle_median": 0.0,
+      "eval_oracle_mae": 0.4
+    }
+  ]
+}

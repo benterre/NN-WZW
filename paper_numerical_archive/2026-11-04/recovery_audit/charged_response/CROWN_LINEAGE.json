@@ -1,0 +1,448 @@
+{
+  "status": "RECOVERED_ORIGINAL_CROWN_CLOSURE",
+  "source_of_publication_numbering": "NNWZW_arxiv_fixed_20261116.zip/main.tex; labels changed crown->lr from November4",
+  "arxiv_source_sha256": "e3a2c7e0e0b1cd8d9fdd3b661d45576c68d682931bba8a33981cce206613a136",
+  "scope": "Figures4/7 and Tables4/5/6 in Nov16 source; Tables2/3/14 and AppendixE handled by separate Upgrade crosswalk. Historical November4 numbering is not used.",
+  "experiments": [
+    {
+      "publication": "Figure 4 left",
+      "label": "fig:lr_precision_transfer",
+      "prior_label": "fig:crown_precision_transfer",
+      "arxiv_asset": "figures/sec5/rrms_max_grade.pdf",
+      "original_panel": "A",
+      "record": "section5_crown_20261104/audit/PHYSICAL_GRADE_CONVERGENCE.json",
+      "arrays": [
+        "section5_crown_20261104/audit/su2_3_grade4_physical_capability.npz",
+        "section5_crown_20261104/audit/su3_2_grade4_physical_capability.npz"
+      ],
+      "driver": "section5_crown_20261104/audit/verify_grade_convergence.py",
+      "domain": "301 equally spaced cross ratios in [0.1,0.4]; x0=.2; grades2,3,4 displayed",
+      "values": [
+        {
+          "side": "su2_3",
+          "grade": 2,
+          "domain": [
+            0.1,
+            0.4
+          ],
+          "nodes": 301,
+          "normalization_x0": 0.2,
+          "normalized_physical_CAR_vs_independent_KZ_RRMS": 0.0049507019367111115,
+          "max_absolute_operator_error": 0.017865168010251616,
+          "certified_analytic_operator_bound_max": 0.09790588565592363,
+          "basepoint_tail_bound": 0.02038447873326223,
+          "basepoint_truncation_min_singular": 2.3624152300947707
+        },
+        {
+          "side": "su2_3",
+          "grade": 3,
+          "domain": [
+            0.1,
+            0.4
+          ],
+          "nodes": 301,
+          "normalization_x0": 0.2,
+          "normalized_physical_CAR_vs_independent_KZ_RRMS": 0.001663364059386928,
+          "max_absolute_operator_error": 0.006554356252971258,
+          "certified_analytic_operator_bound_max": 0.029249435167585696,
+          "basepoint_tail_bound": 0.00343301085680684,
+          "basepoint_truncation_min_singular": 2.3638682447450483
+        },
+        {
+          "side": "su2_3",
+          "grade": 4,
+          "domain": [
+            0.1,
+            0.4
+          ],
+          "nodes": 301,
+          "normalization_x0": 0.2,
+          "normalized_physical_CAR_vs_independent_KZ_RRMS": 0.0005636131712145794,
+          "max_absolute_operator_error": 0.0024004372442525696,
+          "certified_analytic_operator_bound_max": 0.009636604386390388,
+          "basepoint_tail_bound": 0.000601973548092459,
+          "basepoint_truncation_min_singular": 2.3641260650695166
+        },
+        {
+          "side": "su3_2",
+          "grade": 2,
+          "domain": [
+            0.1,
+            0.4
+          ],
+          "nodes": 301,
+          "normalization_x0": 0.2,
+          "normalized_physical_CAR_vs_independent_KZ_RRMS": 0.00740461023201332,
+          "max_absolute_operator_error": 0.027816167376811224,
+          "certified_analytic_operator_bound_max": 0.14894642177846168,
+          "basepoint_tail_bound": 0.01873690750454082,
+          "basepoint_truncation_min_singular": 1.4876864311253029
+        },
+        {
+          "side": "su3_2",
+          "grade": 3,
+          "domain": [
+            0.1,
+            0.4
+          ],
+          "nodes": 301,
+          "normalization_x0": 0.2,
+          "normalized_physical_CAR_vs_independent_KZ_RRMS": 0.002598522547859431,
+          "max_absolute_operator_error": 0.010579015679549731,
+          "certified_analytic_operator_bound_max": 0.04587646324404991,
+          "basepoint_tail_bound": 0.0032608635820619673,
+          "basepoint_truncation_min_singular": 1.4893879515993744
+        },
+        {
+          "side": "su3_2",
+          "grade": 4,
+          "domain": [
+            0.1,
+            0.4
+          ],
+          "nodes": 301,
+          "normalization_x0": 0.2,
+          "normalized_physical_CAR_vs_independent_KZ_RRMS": 0.0009095460122768993,
+          "max_absolute_operator_error": 0.003985123780967693,
+          "certified_analytic_operator_bound_max": 0.015506466108968645,
+          "basepoint_tail_bound": 0.0005871160379727087,
+          "basepoint_truncation_min_singular": 1.489688989950715
+        }
+      ],
+      "scope": "Physical CAR grade convergence versus independently integrated full KZ. This is not the finite-neural 34-node Table4 experiment.",
+      "helper_closure": "Original driver imports sibling section5_capstone_20261104/design_probe/paired_covector.py. That exact helper is included in original Capstone archive; it imports NumPy/SciPy and nnwzw.blocks.kz/transport. The same nnwzw code is bundled in finite-neural/inputs/vendor. Set PYTHONPATH to this vendor in a fresh working extraction; historical absolute sys.path entry is provenance, not a required read."
+    },
+    {
+      "publication": "Figure 4 right; Table 5 first two rows",
+      "label": "fig:lr_precision_transfer;tab:lr_no_refit",
+      "prior_label": "fig:crown_precision_transfer;tab:crown_no_refit",
+      "arxiv_asset": "figures/sec5/rrms_family.pdf",
+      "original_panel": "C",
+      "record": "section5_crown_20261104/learning/NO_REFIT_RESULTS.json",
+      "arrays": [
+        "section5_crown_20261104/continuum/GRADE3_RESPONSES.npz",
+        "section5_crown_20261104/learning/PRIMARY_{A_to_B,B_to_A}_family{610101..610105,610201..610205}.npz",
+        "section5_finite_neural_20261104/ensemble_learning/{A_to_B,B_to_A}/family*/source_data.npz",
+        "section5_finite_neural_20261104/ensemble_learning/{A_to_B,B_to_A}/family*/source_model.pt"
+      ],
+      "drivers": [
+        "section5_crown_20261104/learning/no_refit_grade3.py",
+        "section5_finite_neural_20261104/ensemble_learning.py",
+        "section5_finite_neural_20261104/native_learning.py"
+      ],
+      "protocols": [
+        "section5_crown_20261104/learning/NO_REFIT_PROTOCOL.json",
+        "section5_finite_neural_20261104/ensemble_learning/FROZEN_PROTOCOL.json"
+      ],
+      "values": [
+        {
+          "direction": "A_to_B",
+          "case": "eps0.001_L2097152",
+          "native_RRMS": 0.003223183624529524,
+          "prediction_KZ_RRMS": 0.00466381426307251,
+          "physical_native_KZ_RRMS": 0.0031165990184605645,
+          "exact_source_LS_native_RRMS": 1.383798141333691e-15,
+          "frozen_previous_targettrained_native_RRMS": 0.0030357439461892815,
+          "wrong_pairing_native_RRMS": 1.2363277002755833,
+          "triangle_error_budget_on_KZ_scale": 0.006333347135259728,
+          "max_family_native_RRMS": 0.004550492109836029,
+          "max_family_prediction_KZ_RRMS": 0.005720808373519383,
+          "max_single_vector_native_relative": 0.04138919158643892
+        },
+        {
+          "direction": "B_to_A",
+          "case": "eps0.001_L2097152",
+          "native_RRMS": 0.0034594110263581473,
+          "prediction_KZ_RRMS": 0.004002898289307978,
+          "physical_native_KZ_RRMS": 0.001816787345871615,
+          "exact_source_LS_native_RRMS": 1.027693966778911e-15,
+          "frozen_previous_targettrained_native_RRMS": 0.0037598534495629473,
+          "wrong_pairing_native_RRMS": 1.0556949476500033,
+          "triangle_error_budget_on_KZ_scale": 0.005271605657172572,
+          "max_family_native_RRMS": 0.006050904214705038,
+          "max_family_prediction_KZ_RRMS": 0.0064247436045641385,
+          "max_single_vector_native_relative": 0.02138033650663633
+        }
+      ],
+      "all_regimes_retained": {
+        "families": 10,
+        "target_cells": 20,
+        "metrics_rows": 200
+      },
+      "primary": "grade3,epsilon=.001,L=2097152; 201 controls x29 strictly unseen geometries x2 readouts per family;64 original real source observations (48fit+16validation);0 new fitting;0 unknown target-preparation observations"
+    },
+    {
+      "publication": "Table 5 last row",
+      "label": "tab:lr_no_refit",
+      "prior_label": "tab:crown_no_refit",
+      "record": "section5_crown_20261104/learning/GRADE4_NO_REFIT_RESULTS.json",
+      "arrays": [
+        "section5_crown_20261104/continuum/GRADE4_RESPONSES.npz",
+        "section5_crown_20261104/learning/PRIMARY_*.npz",
+        "section5_finite_neural_20261104/ensemble_learning/*/family*/source_data.npz"
+      ],
+      "driver": "section5_crown_20261104/learning/no_refit_grade4.py",
+      "protocol": "section5_crown_20261104/learning/GRADE4_NO_REFIT_PROTOCOL.json",
+      "values": [
+        {
+          "direction": "A_to_B",
+          "native_RRMS": 0.003223982973711512,
+          "prediction_KZ_RRMS": 0.0036269680902679636,
+          "physical_native_KZ_RRMS": 0.0015191179225369654,
+          "max_family_prediction_KZ_RRMS": 0.004703090301261405
+        },
+        {
+          "direction": "B_to_A",
+          "native_RRMS": 0.003459678896983413,
+          "prediction_KZ_RRMS": 0.003670150622229218,
+          "physical_native_KZ_RRMS": 0.001067319421871315,
+          "max_family_prediction_KZ_RRMS": 0.006137939199459046
+        }
+      ],
+      "scope": "Supplemental same-ten-state no-refit grade4 challenge; grade3 remains primary"
+    },
+    {
+      "publication": "Figure 7",
+      "label": "fig:lr_regulator_width",
+      "prior_label": "fig:crown_regulator_width",
+      "arxiv_asset": "figures/sec5/rrms_vs_epsilon.pdf",
+      "original_panel": "B",
+      "record": "section5_crown_20261104/continuum/GRADE3_RESULTS.json",
+      "arrays": [
+        "section5_crown_20261104/continuum/GRADE3_RESPONSES.npz",
+        "section5_crown_20261104/audit/GRADE3_MODE_POLYNOMIALS.npz",
+        "section5_finite_neural_20261104/identification/finitegrade_frozen/REFERENCE.npz"
+      ],
+      "drivers": [
+        "section5_crown_20261104/continuum/grade3_refined.py",
+        "section5_crown_20261104/continuum/regulator_ladder.py",
+        "section5_finite_neural_20261104/ensemble_mode/exact_mode_expectation.py"
+      ],
+      "protocol": "section5_crown_20261104/continuum/GRADE3_PROTOCOL.json",
+      "scope": "All20 frozen epsilon/width cells per theory,34geometrynodes,epsilon [.02,.005,.002,.001,.0005], widths2^17,2^21,2^25 andceil(1000/epsilon^2). Exact frequency-angle and finite-width collision average; numerical finite-window radial quadrature16/24. No sampled frequency-bank seed."
+    },
+    {
+      "publication": "Table 4",
+      "label": "tab:lr_physical_precision",
+      "prior_label": "tab:crown_physical_precision",
+      "record": "section5_crown_20261104/continuum/GRADE4_RESULTS.json",
+      "arrays": [
+        "section5_crown_20261104/continuum/GRADE4_RESPONSES.npz",
+        "section5_crown_20261104/audit/GRADE4_MODE_POLYNOMIALS.npz",
+        "section5_finite_neural_20261104/identification/finitegrade_frozen/REFERENCE.npz"
+      ],
+      "drivers": [
+        "section5_crown_20261104/continuum/grade4_precision_cell.py",
+        "section5_crown_20261104/continuum/angular_moment_provider.py"
+      ],
+      "protocol": "section5_crown_20261104/continuum/GRADE4_PROTOCOL.json",
+      "values": [
+        {
+          "side": "su2_3",
+          "depth": 2,
+          "grade_RRMS": 0.005128407423631869,
+          "regulator_RRMS": 0.0012761522239676686,
+          "width_RRMS": 0.0004678586311942852,
+          "total_RRMS": 0.005456004405781988,
+          "max_node_relative": 0.013472745491345967,
+          "quad16vs24_coefficient_max": 1.865174681370263e-14
+        },
+        {
+          "side": "su2_3",
+          "depth": 3,
+          "grade_RRMS": 0.001747133256931676,
+          "regulator_RRMS": 0.001281500012707344,
+          "width_RRMS": 0.00047330858166312004,
+          "total_RRMS": 0.0021736414316417094,
+          "max_node_relative": 0.005286059675501812,
+          "quad16vs24_coefficient_max": 1.865174681370263e-14,
+          "previous_grade3_max_overlap_error": 8.215650382226158e-15
+        },
+        {
+          "side": "su2_3",
+          "depth": 4,
+          "grade_RRMS": 0.0006009092710800762,
+          "regulator_RRMS": 0.0012833513057305661,
+          "width_RRMS": 0.0004749530495566082,
+          "total_RRMS": 0.0011760577810018703,
+          "max_node_relative": 0.0023439811499334044,
+          "quad16vs24_coefficient_max": 1.865174681370263e-14
+        },
+        {
+          "side": "su3_2",
+          "depth": 2,
+          "grade_RRMS": 0.007684729505056485,
+          "regulator_RRMS": 0.0012932749417922452,
+          "width_RRMS": 0.0004684690371751206,
+          "total_RRMS": 0.008076828777785889,
+          "max_node_relative": 0.019276335347855292,
+          "quad16vs24_coefficient_max": 1.1546319456101628e-14
+        },
+        {
+          "side": "su3_2",
+          "depth": 3,
+          "grade_RRMS": 0.002734204602547752,
+          "regulator_RRMS": 0.0013010091670550418,
+          "width_RRMS": 0.00047365263321126486,
+          "total_RRMS": 0.00318551434356144,
+          "max_node_relative": 0.007746015367760447,
+          "quad16vs24_coefficient_max": 1.1546319456101628e-14,
+          "previous_grade3_max_overlap_error": 8.43769498715119e-15
+        },
+        {
+          "side": "su3_2",
+          "depth": 4,
+          "grade_RRMS": 0.000971339581196335,
+          "regulator_RRMS": 0.0013037945311401968,
+          "width_RRMS": 0.00047531846350643947,
+          "total_RRMS": 0.001526217616464643,
+          "max_node_relative": 0.003359582164692737,
+          "quad16vs24_coefficient_max": 1.1546319456101628e-14
+        }
+      ],
+      "scope": "Fixed epsilon=.001,L=2097152,R1,S.5,p-=1e-6,p+=(log32-3logepsilon)/epsilon; same34-node grid; separate fixed CAR normalizer at eachgrade; full finite-width expectations, not Figure4CARlimit"
+    },
+    {
+      "publication": "Table 6",
+      "label": "tab:lr_pure_learning",
+      "prior_label": "tab:crown_pure_learning",
+      "record": "section5_crown_20261104/learning/pure/RESULTS.json",
+      "arrays": [
+        "section5_crown_20261104/learning/pure/*/noise*/family*/data.npz",
+        "section5_crown_20261104/learning/pure/*/noise*/family*/selected_models.npz",
+        "section5_crown_20261104/pure_probe/mean_frozen/PURE_ENSEMBLE_DESIGNS.npz",
+        "section5_crown_20261104/pure_probe/PURE_MODE_POLYNOMIALS.npz",
+        "section5_crown_20261104/pure_probe/PURE_PHYSICAL_STATES.npz",
+        "section5_crown_20261104/audit/*_grade3_physical_capability.npz"
+      ],
+      "drivers": [
+        "section5_crown_20261104/learning/pure_learning.py",
+        "section5_crown_20261104/pure_probe/export_pure_mean.py",
+        "section5_crown_20261104/pure_probe/pure_radial_probe.py",
+        "section5_crown_20261104/pure_probe/extract_pure_polynomials.py",
+        "section5_crown_20261104/continuum/angular_moment_provider.py"
+      ],
+      "protocols": [
+        "section5_crown_20261104/learning/pure/PROTOCOL.json",
+        "section5_crown_20261104/pure_probe/mean_frozen/PROTOCOL.json"
+      ],
+      "values": [
+        {
+          "direction": "A_to_B",
+          "noise": 0.0,
+          "native_RRMS": 0.013450298320479068,
+          "prediction_KZ_RRMS": 0.02655909755025162,
+          "physical_native_KZ_RRMS": 0.022403321032436047,
+          "source_KRR_native_RRMS": 0.00029098951111753807,
+          "equal_total_target_NN_native_RRMS": 0.0032918486700577614,
+          "wrong_map_RRMS": 2.204154068897091,
+          "all_five_native_pass": true
+        },
+        {
+          "direction": "A_to_B",
+          "noise": 0.01,
+          "native_RRMS": 0.026505659658270314,
+          "prediction_KZ_RRMS": 0.03528084727854571,
+          "physical_native_KZ_RRMS": 0.022403321032436047,
+          "source_KRR_native_RRMS": 0.030190604523651753,
+          "equal_total_target_NN_native_RRMS": 0.005856223092858883,
+          "wrong_map_RRMS": 2.2035654047344986,
+          "all_five_native_pass": true
+        },
+        {
+          "direction": "B_to_A",
+          "noise": 0.0,
+          "native_RRMS": 0.024898925933174405,
+          "prediction_KZ_RRMS": 0.034392354951618784,
+          "physical_native_KZ_RRMS": 0.020620674514708743,
+          "source_KRR_native_RRMS": 0.00034420395118375547,
+          "equal_total_target_NN_native_RRMS": 0.00402787791494517,
+          "wrong_map_RRMS": 1.5860765243351476,
+          "all_five_native_pass": true
+        },
+        {
+          "direction": "B_to_A",
+          "noise": 0.01,
+          "native_RRMS": 0.034629038093099536,
+          "prediction_KZ_RRMS": 0.045586275797729905,
+          "physical_native_KZ_RRMS": 0.020620674514708743,
+          "source_KRR_native_RRMS": 0.03770784278736827,
+          "equal_total_target_NN_native_RRMS": 0.009224259776599023,
+          "wrong_map_RRMS": 1.5841750297019779,
+          "all_five_native_pass": true
+        }
+      ],
+      "scope": "20 direction/family/noise cells,40selectedsource+targetNNstates;20KRR states are stored as kernelcontrols+weights indata.npz withselectedhyperparameters inRESULT.json;201controls x32 interiorgeometrynodes actually saved,6432scalar testtargets percell;48fit+16validation sourceobservations;additive0/1%instrumentnoise is declared separately from exact frequency means;pureoperator epsilon=.02,L524288,R1,S=x"
+    }
+  ],
+  "seeds_and_sampling": {
+    "frozen_transfer_families": {
+      "A_to_B": [
+        610101,
+        610102,
+        610103,
+        610104,
+        610105
+      ],
+      "B_to_A": [
+        610201,
+        610202,
+        610203,
+        610204,
+        610205
+      ]
+    },
+    "frozen_transfer_seed_semantics": "np.random.default_rng(family) generates7x2hiddenFouriercoefficients,scaledbySTD [.5,.4,.3,.2,.4,.3,.2]; torch.manual_seed(family+100000) initializesbothsourceandequal-counttargetmodel; no frequency MC seed in ensemble means",
+    "pure_families": {
+      "A_to_B": [
+        810101,
+        810102,
+        810103,
+        810104,
+        810105
+      ],
+      "B_to_A": [
+        810201,
+        810202,
+        810203,
+        810204,
+        810205
+      ]
+    },
+    "pure_seed_semantics": "teacher np.random.default_rng(family),hidden12tanhunits; instrumentnoise rng=family+int(noisefraction*1e6),drawsourcefit,sourceval,targetfit,targetval sequentially;torch seeds family+100000 source and family+200000 target",
+    "controls": "fitlinspace(-.95,.95,24);validationlinspace(-.88,.88,8)+.0031;testlinspace(-1,1,201)+.0000123",
+    "neural_training": "1-32tanh-32tanh-2,float64,Adam.01,2000steps,sourcevalidationevery25; selectedweights/historiesretained",
+    "extra_seeded_bank_diagnostics": "pure_probe/radial_frozen/L524288_seed950441..950444.npz are conditional-bank diagnostics, not the exact pure ensemble learning inputs"
+  },
+  "plot_source": "Original figures/make_crown_figure.py reads four hashed originalJSON files in PLOT_PROVENANCE.json, does not import mathematicalhelpers. Nov16 PDFs have differentexport bytes; A/BlineverticesmatchoriginalSVGwithin.00012sourceunits,Cvisuallycheckedalltenpoints+fourmeans. No bitwisePDFidentityclaimed.",
+  "recommended_complete_export": [
+    "Full original Crown archive extracted as both siblingdirectories section5_crown_20261104 and section5_finite_neural_20261104, with188+536hashentries unchanged",
+    "Full original Capstone archive extracted as sibling section5_capstone_20261104,119manifestedfiles,closesoriginalgradeconvergencedriverhelper",
+    "Full original Jupyter Upgrade archive separately for Table2/3/14 and originalhistorical campaigns;Crown onlyincludesprior8873fileintegrityrecord,notthatfulltree"
+  ],
+  "archives": [
+    {
+      "archive": "NNWZW_Crown_20261104_Source.zip",
+      "bytes": 31363181,
+      "files": 726,
+      "sha256": "b2ee4c9732c624cca2336d83cef214bf60df3c9d4debd85744a0d7d768d52817"
+    },
+    {
+      "archive": "NNWZW_Section5_Capstone_20261104_Source.zip",
+      "bytes": 1130899,
+      "files": 120,
+      "sha256": "01f805ab8544a1a9549255a789104b83741b7efd039949f03c5f1e646b0f9c3d"
+    }
+  ],
+  "file_inventory": "FROZEN_INPUT_AND_STATE_INVENTORY.json",
+  "recorded_value_verification": "RECORDED_VALUE_VERIFICATION.json",
+  "new_fits": 0,
+  "new_CAR_KZ_or_field_recomputation": false,
+  "limitations": [
+    "Recorded-value and lineage verification is distinct from new optimization or numerical-field generation.",
+    "Some preserved generators insert historicalabsoluteJupyterpaths;bundledvendor/PYTHONPATH or existingportablewrapper resolveslocaldependencies. Originalscriptbytes remain unchanged.",
+    "Prospectiveprotocolassertionsrefuseexistingfrozenoutputs;rerungeneratorsonly inthrowawayworkingcopies afterremovingonlytheir destinationoutputs. Neverdeletearchivalrecords.",
+    "SourceLS,KRR,andtarget-trainedNNbaselinesarepreserved;no neuralortotal-costadvantageclaimed.",
+    "The corrected/supersededMCdiagnostic is retained; do notomititwhenexportingwholeCrown."
+  ]
+}

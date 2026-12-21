@@ -1,0 +1,33 @@
+{
+  "status": "FROZEN highwidth extension; all lowerwidth outcomes already known",
+  "utc": "2026-11-04T14:04:37.949919+00:00",
+  "width": 524288,
+  "seeds": [
+    940331,
+    940332,
+    940333,
+    940334
+  ],
+  "regulator": {
+    "epsilon": 0.02,
+    "lower": 0.001,
+    "upper": 400.0,
+    "R": 1.0,
+    "S": 0.5
+  },
+  "reason": "Chosen from disclosed lowerwidth empiricalvariance, not favorable highwidth outcomes; no rejection/replacement.",
+  "grade": 2,
+  "x0": 0.2,
+  "domain": [
+    0.1,
+    0.4
+  ],
+  "normalization": "exactCAR finitegrade referenceFrobeniusmatrix atx0 only; no measuredneural normalization",
+  "source_hashes": {
+    "identification/highwidth_neural_response.py": "f253d73a122b4c22a8ef31d7af2ab57265ea2d3273df864ea81aef9832ca85b4",
+    "identification/finitegrade_neural_response.py": "1d7b17ed69def098616fec140db9100edb20b897bd77d0ecc0d41295df4fe9b8",
+    "identification/neural_mode_substitution.py": "a95094f6557f96caec0d8fd798efa3e447efaa15885f97a7633b2b4a931b85b0",
+    "construction/finite_probe.py": "ba5ae32edb93c43045010adccdea2c975f11d1cd0ed413b067fd1590ee2756e1"
+  },
+  "accuracy_reporting": "report both 5% and10%maxnodephysical tolerances plusaggregateRRMS; no gate silentlychanged"
+}

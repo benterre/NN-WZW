@@ -1,0 +1,445 @@
+{
+  "G1_gauge_covariance": {
+    "status": "PASS",
+    "covariance_failures": {
+      "SU(2)_3 <-> SU(3)_2": 0,
+      "SU(2)_4 <-> SU(4)_2": 0,
+      "SU(2)_5 <-> SU(5)_2": 0,
+      "SU(3)_4 <-> SU(4)_3": 0
+    },
+    "total_gauge_trials": 276,
+    "note": "exact certificate on every Q^3 tensor entry of every trial"
+  },
+  "G2_canonical_label_artifact_removed": {
+    "status": "PASS",
+    "per_pair": {
+      "SU(2)_3 <-> SU(3)_2": {
+        "total_variation_from_uniform": 0.0,
+        "blind_is_theta_rate": 0.5,
+        "expected_if_uniform": 0.5,
+        "blind_mean_d1": 0.375,
+        "uniform_mean_d1": 0.375,
+        "matches_uniform": true,
+        "exhaustive_gauge_group": true
+      },
+      "SU(2)_4 <-> SU(4)_2": {
+        "total_variation_from_uniform": 0.0,
+        "blind_is_theta_rate": 0.16666666666666666,
+        "expected_if_uniform": 0.16666666666666666,
+        "blind_mean_d1": 0.5679012345679012,
+        "uniform_mean_d1": 0.5679012345679012,
+        "matches_uniform": true,
+        "exhaustive_gauge_group": true
+      },
+      "SU(2)_5 <-> SU(5)_2": {
+        "total_variation_from_uniform": 0.0,
+        "blind_is_theta_rate": 0.16666666666666666,
+        "expected_if_uniform": 0.16666666666666666,
+        "blind_mean_d1": 0.345679012345679,
+        "uniform_mean_d1": 0.34567901234567905,
+        "matches_uniform": true,
+        "exhaustive_gauge_group": true
+      },
+      "SU(3)_4 <-> SU(4)_3": {
+        "total_variation_from_uniform": 0.23166666666666674,
+        "blind_is_theta_rate": 0.02,
+        "expected_if_uniform": 0.016666666666666666,
+        "blind_mean_d1": 0.47104,
+        "uniform_mean_d1": 0.4853333333333333,
+        "matches_uniform": true,
+        "exhaustive_gauge_group": false
+      }
+    },
+    "mechanism": "under independent sigma_L, sigma_R the blind-identity alignment is sigma_R^-1 sigma_L, which is uniform on S_Q; the ensemble confirms it"
+  },
+  "G3_zero_calibration_semantic_advantage": {
+    "status": "PASS",
+    "per_pair": {
+      "SU(2)_3 <-> SU(3)_2": {
+        "certified": 0.0,
+        "blind_identity": 0.375,
+        "wrong_random": 0.75,
+        "certified_calibration_observations": 0,
+        "beats_blind": true,
+        "beats_wrong_random": true
+      },
+      "SU(2)_4 <-> SU(4)_2": {
+        "certified": 0.0,
+        "blind_identity": 0.5679012345679012,
+        "wrong_random": 0.6851851851851851,
+        "certified_calibration_observations": 0,
+        "beats_blind": true,
+        "beats_wrong_random": true
+      },
+      "SU(2)_5 <-> SU(5)_2": {
+        "certified": 0.0,
+        "blind_identity": 0.345679012345679,
+        "wrong_random": 0.3909465020576132,
+        "certified_calibration_observations": 0,
+        "beats_blind": true,
+        "beats_wrong_random": true
+      },
+      "SU(3)_4 <-> SU(4)_3": {
+        "certified": 0.0,
+        "blind_identity": 0.47104,
+        "wrong_random": 0.4821600000000001,
+        "certified_calibration_observations": 0,
+        "beats_blind": true,
+        "beats_wrong_random": true
+      }
+    },
+    "note": "exact semantic-label result, no learner involved"
+  },
+  "G4_learned_transfer_advantage": {
+    "status": "PASS",
+    "per_pair": {
+      "SU(2)_3 <-> SU(3)_2": {
+        "skipped": "PAIR_NOT_LEARNABLE"
+      },
+      "SU(2)_4 <-> SU(4)_2": {
+        "skipped": "PAIR_NOT_LEARNABLE"
+      },
+      "SU(2)_5 <-> SU(5)_2": {
+        "n_gauges": 36,
+        "certified_mae": 0.3868501925338814,
+        "blind_identity_mae": 0.5002666281700926,
+        "mean_difference": 0.11341643563621114,
+        "bootstrap_ci95": [
+          0.08653529469412975,
+          0.13954613430192858
+        ],
+        "threshold": 0.02,
+        "material": true,
+        "other_methods": {
+          "CERTIFIED": 0.3868501925338814,
+          "BLIND_IDENTITY": 0.5002666281700926,
+          "GREEDY_0": 0.5002666281700926,
+          "GREEDY_2": 0.3868501925338814,
+          "WRONG_RANDOM": 0.5207747994504018
+        }
+      },
+      "SU(3)_4 <-> SU(4)_3": {
+        "n_gauges": 40,
+        "certified_mae": 0.38352978250884184,
+        "blind_identity_mae": 0.4837753644897404,
+        "mean_difference": 0.10024558198089846,
+        "bootstrap_ci95": [
+          0.07869126500701255,
+          0.12298813838911331
+        ],
+        "threshold": 0.02,
+        "material": true,
+        "other_methods": {
+          "CERTIFIED": 0.38352978250884184,
+          "BLIND_IDENTITY": 0.4837753644897404,
+          "GREEDY_0": 0.4837753644897404,
+          "GREEDY_3": 0.38352978250884184,
+          "WRONG_RANDOM": 0.4948071586426656
+        }
+      }
+    },
+    "note": "evaluated only on pairs that pass the pair-specific learnability gate"
+  },
+  "G5_designed_calibration_advantage": {
+    "status": "PASS",
+    "curve_comparison": {
+      "n_points": 61,
+      "z_critical_bonferroni_5pct": 3.3460648833579736,
+      "test": "two-sample z on the unique-identification rate"
+    },
+    "per_pair": {
+      "SU(2)_3 <-> SU(3)_2": {
+        "m_star": 1,
+        "greedy_identified_rate_at_m_star": 1.0,
+        "greedy_rate_curve": {
+          "0": 0.0,
+          "1": 1.0
+        },
+        "random_unique_identification_curve": {
+          "0": 0.0,
+          "1": 0.77,
+          "2": 0.9685,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0
+        },
+        "random_selected_is_theta_curve": {
+          "0": 0.5,
+          "1": 0.8825,
+          "2": 0.9845,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0
+        },
+        "random_draws_per_budget": {
+          "0": 2000,
+          "1": 2000,
+          "2": 2000,
+          "3": 2000,
+          "4": 2000,
+          "5": 2000
+        },
+        "random_identified_rate_at_m_star": 0.77,
+        "random_first_m_at_95pct": 2,
+        "atlas_95pct_scale": 2,
+        "max_deviation_from_atlas_curve": 0.020000000000000018,
+        "max_abs_z_vs_atlas_curve": 2.094269541458479,
+        "n_points_compared": 4,
+        "reproduces_atlas_curve": true,
+        "greedy_exact_at_m_star": true,
+        "random_worse_at_m_star": true,
+        "random_needs_more": true,
+        "z_critical_bonferroni_5pct": 3.3460648833579736
+      },
+      "SU(2)_4 <-> SU(4)_2": {
+        "m_star": 1,
+        "greedy_identified_rate_at_m_star": 1.0,
+        "greedy_rate_curve": {
+          "0": 0.0,
+          "1": 1.0
+        },
+        "random_unique_identification_curve": {
+          "0": 0.0,
+          "1": 0.10962301587301587,
+          "2": 0.3551587301587302,
+          "3": 0.5763888888888888,
+          "4": 0.7108134920634921,
+          "5": 0.847718253968254,
+          "6": 0.908234126984127,
+          "7": 0.9568452380952381,
+          "8": 0.9717261904761905,
+          "9": 0.9871031746031746,
+          "10": 0.9970238095238095
+        },
+        "random_selected_is_theta_curve": {
+          "0": 0.16666666666666666,
+          "1": 0.4017857142857143,
+          "2": 0.6096230158730159,
+          "3": 0.7673611111111112,
+          "4": 0.8556547619047619,
+          "5": 0.9226190476190477,
+          "6": 0.9499007936507936,
+          "7": 0.9821428571428571,
+          "8": 0.9861111111111112,
+          "9": 0.9920634920634921,
+          "10": 0.9990079365079365
+        },
+        "random_draws_per_budget": {
+          "0": 2016,
+          "1": 2016,
+          "2": 2016,
+          "3": 2016,
+          "4": 2016,
+          "5": 2016,
+          "6": 2016,
+          "7": 2016,
+          "8": 2016,
+          "9": 2016,
+          "10": 2016
+        },
+        "random_identified_rate_at_m_star": 0.10962301587301587,
+        "random_first_m_at_95pct": 8,
+        "atlas_95pct_scale": 7,
+        "max_deviation_from_atlas_curve": 0.029927248677248608,
+        "max_abs_z_vs_atlas_curve": 3.0120250133997897,
+        "n_points_compared": 11,
+        "reproduces_atlas_curve": true,
+        "greedy_exact_at_m_star": true,
+        "random_worse_at_m_star": true,
+        "random_needs_more": true,
+        "z_critical_bonferroni_5pct": 3.3460648833579736
+      },
+      "SU(2)_5 <-> SU(5)_2": {
+        "m_star": 2,
+        "greedy_identified_rate_at_m_star": 1.0,
+        "greedy_rate_curve": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 1.0
+        },
+        "random_unique_identification_curve": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.049107142857142856,
+          "3": 0.13194444444444445,
+          "4": 0.22271825396825398,
+          "5": 0.31299603174603174,
+          "6": 0.37003968253968256,
+          "7": 0.44146825396825395,
+          "8": 0.5099206349206349,
+          "9": 0.566468253968254,
+          "10": 0.6036706349206349,
+          "11": 0.6532738095238095,
+          "12": 0.7018849206349206,
+          "13": 0.7336309523809523,
+          "14": 0.7862103174603174,
+          "15": 0.8110119047619048,
+          "16": 0.8358134920634921,
+          "17": 0.8764880952380952,
+          "18": 0.9117063492063492,
+          "19": 0.9226190476190477,
+          "20": 0.9409722222222222,
+          "21": 0.9573412698412699,
+          "22": 0.964781746031746,
+          "23": 0.9836309523809523,
+          "24": 0.9895833333333334
+        },
+        "random_selected_is_theta_curve": {
+          "0": 0.16666666666666666,
+          "1": 0.30009920634920634,
+          "2": 0.4117063492063492,
+          "3": 0.5133928571428571,
+          "4": 0.5922619047619048,
+          "5": 0.6512896825396826,
+          "6": 0.6805555555555556,
+          "7": 0.7177579365079365,
+          "8": 0.7633928571428571,
+          "9": 0.7807539682539683,
+          "10": 0.8025793650793651,
+          "11": 0.8184523809523809,
+          "12": 0.8472222222222222,
+          "13": 0.8695436507936508,
+          "14": 0.8948412698412699,
+          "15": 0.8983134920634921,
+          "16": 0.9156746031746031,
+          "17": 0.9389880952380952,
+          "18": 0.9548611111111112,
+          "19": 0.9588293650793651,
+          "20": 0.9672619047619048,
+          "21": 0.9796626984126984,
+          "22": 0.9806547619047619,
+          "23": 0.9925595238095238,
+          "24": 0.9955357142857143
+        },
+        "random_draws_per_budget": {
+          "0": 2016,
+          "1": 2016,
+          "2": 2016,
+          "3": 2016,
+          "4": 2016,
+          "5": 2016,
+          "6": 2016,
+          "7": 2016,
+          "8": 2016,
+          "9": 2016,
+          "10": 2016,
+          "11": 2016,
+          "12": 2016,
+          "13": 2016,
+          "14": 2016,
+          "15": 2016,
+          "16": 2016,
+          "17": 2016,
+          "18": 2016,
+          "19": 2016,
+          "20": 2016,
+          "21": 2016,
+          "22": 2016,
+          "23": 2016,
+          "24": 2016
+        },
+        "random_identified_rate_at_m_star": 0.049107142857142856,
+        "random_first_m_at_95pct": 22,
+        "atlas_95pct_scale": 21,
+        "max_deviation_from_atlas_curve": 0.017903292359814083,
+        "max_abs_z_vs_atlas_curve": 2.4194963546344574,
+        "n_points_compared": 25,
+        "reproduces_atlas_curve": true,
+        "greedy_exact_at_m_star": true,
+        "random_worse_at_m_star": true,
+        "random_needs_more": true,
+        "z_critical_bonferroni_5pct": 3.3460648833579736
+      },
+      "SU(3)_4 <-> SU(4)_3": {
+        "m_star": 3,
+        "greedy_identified_rate_at_m_star": 1.0,
+        "greedy_rate_curve": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 1.0
+        },
+        "random_unique_identification_curve": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.004,
+          "4": 0.0384,
+          "5": 0.122,
+          "6": 0.24,
+          "7": 0.3914,
+          "8": 0.5408,
+          "9": 0.6432,
+          "10": 0.7328,
+          "11": 0.7906,
+          "12": 0.8562,
+          "13": 0.8904,
+          "14": 0.9222,
+          "15": 0.9388,
+          "16": 0.956,
+          "17": 0.967,
+          "18": 0.9772,
+          "19": 0.9812,
+          "20": 0.985
+        },
+        "random_selected_is_theta_curve": {
+          "0": 0.02,
+          "1": 0.0352,
+          "2": 0.0656,
+          "3": 0.128,
+          "4": 0.2382,
+          "5": 0.3744,
+          "6": 0.4898,
+          "7": 0.6264,
+          "8": 0.725,
+          "9": 0.7944,
+          "10": 0.8524,
+          "11": 0.8908,
+          "12": 0.9242,
+          "13": 0.9408,
+          "14": 0.959,
+          "15": 0.9686,
+          "16": 0.979,
+          "17": 0.9854,
+          "18": 0.9888,
+          "19": 0.9896,
+          "20": 0.9938
+        },
+        "random_draws_per_budget": {
+          "0": 5000,
+          "1": 5000,
+          "2": 5000,
+          "3": 5000,
+          "4": 5000,
+          "5": 5000,
+          "6": 5000,
+          "7": 5000,
+          "8": 5000,
+          "9": 5000,
+          "10": 5000,
+          "11": 5000,
+          "12": 5000,
+          "13": 5000,
+          "14": 5000,
+          "15": 5000,
+          "16": 5000,
+          "17": 5000,
+          "18": 5000,
+          "19": 5000,
+          "20": 5000
+        },
+        "random_identified_rate_at_m_star": 0.004,
+        "random_first_m_at_95pct": 16,
+        "atlas_95pct_scale": 17,
+        "max_deviation_from_atlas_curve": 0.014749999999999985,
+        "max_abs_z_vs_atlas_curve": 2.149241912392365,
+        "n_points_compared": 21,
+        "reproduces_atlas_curve": true,
+        "greedy_exact_at_m_star": true,
+        "random_worse_at_m_star": true,
+        "random_needs_more": true,
+        "z_critical_bonferroni_5pct": 3.3460648833579736
+      }
+    }
+  }
+}

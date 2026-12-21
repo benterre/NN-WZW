@@ -1,0 +1,214 @@
+{
+  "campaign_id": "level_rank_alignment_distortion_v1",
+  "runtime_seconds": 2.0,
+  "ledger": {
+    "EXACT_LABEL_TRANSPORT": "PASS",
+    "EXACT_ALIGNMENT_CALIBRATION_0v3": "PASS",
+    "WRONG_ALIGNMENT_CAN_HURT": "PASS",
+    "CERTIFIED_BEATS_NO_ALIGNMENT": "NOT_SUPPORTED",
+    "GENERIC_NEEDS_CALIBRATION_FOR_MAE": "NOT_SUPPORTED",
+    "MATCHED_ERROR_LOWER_LOCAL_COST": "PASS_WITH_SCOPE",
+    "retraction": "the previous H3 PASS is NOT retained under its predictive-error reading; it holds only as a statement about target label/calibration cost",
+    "source_supervision_note": "certified transfer consumes ZERO target labels and zero target calibration, but it still consumes SOURCE supervision -- it is label-free only on the target side"
+  },
+  "distortion": {
+    "theta": {
+      "class": "[0, 1, 3, 2, 4]",
+      "rank_d1": 1,
+      "d0": 0.0,
+      "d1": 0.0,
+      "d2": 0.0,
+      "false_zero": 0,
+      "false_nonzero": 0,
+      "e01": 0,
+      "e02": 0,
+      "e12": 0
+    },
+    "identity": {
+      "class": "[0, 1, 2, 3, 4]",
+      "rank_d1": 2,
+      "d0": 0.208,
+      "d1": 0.208,
+      "d2": 0.45607017003965516,
+      "false_zero": 13,
+      "false_nonzero": 13,
+      "e01": 26,
+      "e02": 0,
+      "e12": 0
+    },
+    "shuffled": {
+      "class": "[1, 0, 2, 4, 3]",
+      "rank_d1": 25,
+      "d0": 0.52,
+      "d1": 0.528,
+      "d2": 0.737563556583431,
+      "false_zero": 32,
+      "false_nonzero": 32,
+      "e01": 63,
+      "e02": 1,
+      "e12": 1
+    },
+    "best_wrong": {
+      "class": "[0, 1, 2, 3, 4]",
+      "rank_d1": 2,
+      "d0": 0.208,
+      "d1": 0.208,
+      "d2": 0.45607017003965516,
+      "false_zero": 13,
+      "false_nonzero": 13,
+      "e01": 26,
+      "e02": 0,
+      "e12": 0
+    },
+    "median_wrong": {
+      "class": "[2, 1, 4, 3, 0]",
+      "rank_d1": 31,
+      "d0": 0.536,
+      "d1": 0.544,
+      "d2": 0.7483314773547883,
+      "false_zero": 33,
+      "false_nonzero": 33,
+      "e01": 65,
+      "e02": 1,
+      "e12": 1
+    },
+    "worst_wrong": {
+      "class": "[3, 1, 4, 0, 2]",
+      "rank_d1": 60,
+      "d0": 0.6,
+      "d1": 0.608,
+      "d2": 0.7899367063252599,
+      "false_zero": 37,
+      "false_nonzero": 37,
+      "e01": 73,
+      "e02": 1,
+      "e12": 1
+    },
+    "greedy_canonical": {
+      "0": {
+        "class": "[0, 1, 2, 3, 4]",
+        "rank_d1": 2,
+        "d0": 0.208,
+        "d1": 0.208,
+        "d2": 0.45607017003965516,
+        "false_zero": 13,
+        "false_nonzero": 13,
+        "e01": 26,
+        "e02": 0,
+        "e12": 0
+      },
+      "1": {
+        "class": "[0, 1, 2, 3, 4]",
+        "rank_d1": 2,
+        "d0": 0.208,
+        "d1": 0.208,
+        "d2": 0.45607017003965516,
+        "false_zero": 13,
+        "false_nonzero": 13,
+        "e01": 26,
+        "e02": 0,
+        "e12": 0
+      },
+      "2": {
+        "class": "[0, 1, 3, 2, 4]",
+        "rank_d1": 1,
+        "d0": 0.0,
+        "d1": 0.0,
+        "d2": 0.0,
+        "false_zero": 0,
+        "false_nonzero": 0,
+        "e01": 0,
+        "e02": 0,
+        "e12": 0
+      }
+    }
+  },
+  "m_epsilon": {
+    "0.0": 3,
+    "0.02": 3,
+    "0.05": 3,
+    "0.1": 3,
+    "0.2": 3
+  },
+  "correlations": {
+    "d0_vs_student_mae": {
+      "pearson": 0.7871011786476332,
+      "spearman": 0.7952982846030974
+    },
+    "d1_vs_student_mae": {
+      "pearson": 0.7888459188970554,
+      "spearman": 0.7952982846030974
+    },
+    "d2_vs_student_mae": {
+      "pearson": 0.7009633496251163,
+      "spearman": 0.7952982846030974
+    },
+    "pseudo_mae_vs_student_mae": {
+      "pearson": 0.9624159041024343,
+      "spearman": 0.9204458642961315
+    }
+  },
+  "attenuation": {
+    "THETA": {
+      "pseudo": 0.3845091768675294,
+      "student": 0.38744416995525166,
+      "attenuation": 0.0029349930877222265
+    },
+    "IDENTITY": {
+      "pseudo": 0.39456472074939647,
+      "student": 0.39102662493760076,
+      "attenuation": -0.003538095811795741
+    },
+    "SHUFFLED": {
+      "pseudo": 0.49001548303967446,
+      "student": 0.4753596563420368,
+      "attenuation": -0.014655826697637634
+    },
+    "BEST_WRONG": {
+      "pseudo": 0.39456472074939647,
+      "student": 0.39102662493760076,
+      "attenuation": -0.003538095811795741
+    },
+    "MEDIAN_WRONG": {
+      "pseudo": 0.5943979446476821,
+      "student": 0.5824880479078828,
+      "attenuation": -0.011909896739799447
+    },
+    "WORST_WRONG": {
+      "pseudo": 0.49748990211337285,
+      "student": 0.49236356808511655,
+      "attenuation": -0.00512633402825626
+    }
+  },
+  "mlp_gate_open": true,
+  "mlp": {
+    "THETA": {
+      "mean": 0.3605451284352016,
+      "ci95": 0.017547672074024027,
+      "n": 45
+    },
+    "IDENTITY": {
+      "mean": 0.3878344255764417,
+      "ci95": 0.016924929876437084,
+      "n": 45
+    },
+    "SHUFFLED": {
+      "mean": 0.4777435115552204,
+      "ci95": 0.01189186907529338,
+      "n": 45
+    },
+    "MEDIAN_WRONG": {
+      "mean": 0.5513411957144011,
+      "ci95": 0.013142600837482442,
+      "n": 45
+    }
+  },
+  "ridge_same_alignments": {
+    "THETA": 0.38744416995525166,
+    "IDENTITY": 0.39102662493760076,
+    "SHUFFLED": 0.4753596563420368,
+    "MEDIAN_WRONG": 0.5824880479078828
+  },
+  "mlp_more_sensitive_on_theta_vs_identity": true,
+  "no_duality_claimed": true
+}

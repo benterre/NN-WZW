@@ -1,0 +1,179 @@
+{
+  "scope": "Actual finite-neural angular charge\u00b12 seed observables, not individual KZ blocks",
+  "field": "Fourier-Berezin alpha=.5 at declared annular regulator",
+  "radius_outer": 1.4,
+  "radius_inner": 0.6,
+  "normalization": "No conditional inverse/whitening; original R^n angular rescaling only",
+  "sector_projector_ranks": [
+    9,
+    6
+  ],
+  "rows": [
+    {
+      "width": 1,
+      "kappa_real": 0.5407589901980515,
+      "kappa_imag": 8.326672684688674e-17,
+      "direct_feature_vs_Bessel_error": 2.3714374201337736e-16,
+      "q2_gram_max_error": 0.0,
+      "channel_response_rank": 2,
+      "channel_response_real": [
+        [
+          0.2924202854800163,
+          0.0
+        ],
+        [
+          0.0,
+          0.2924202854800163
+        ]
+      ]
+    },
+    {
+      "width": 2,
+      "kappa_real": 0.23484593910951435,
+      "kappa_imag": 4.163336342344337e-17,
+      "direct_feature_vs_Bessel_error": 5.003707553108401e-17,
+      "q2_gram_max_error": 0.0,
+      "channel_response_rank": 2,
+      "channel_response_real": [
+        [
+          0.05515261511622971,
+          0.0
+        ],
+        [
+          0.0,
+          0.05515261511622971
+        ]
+      ]
+    },
+    {
+      "width": 8,
+      "kappa_real": 0.8092775359445753,
+      "kappa_imag": 9.71445146547012e-17,
+      "direct_feature_vs_Bessel_error": 1.4752290795525882e-16,
+      "q2_gram_max_error": 0.0,
+      "channel_response_rank": 2,
+      "channel_response_real": [
+        [
+          0.6549301301845233,
+          0.0
+        ],
+        [
+          0.0,
+          0.6549301301845233
+        ]
+      ]
+    },
+    {
+      "width": 32,
+      "kappa_real": 1.0929676351201025,
+      "kappa_imag": 1.2766480581016815e-16,
+      "direct_feature_vs_Bessel_error": 1.2766480581016815e-16,
+      "q2_gram_max_error": 0.0,
+      "channel_response_rank": 2,
+      "channel_response_real": [
+        [
+          1.1945782514200294,
+          0.0
+        ],
+        [
+          0.0,
+          1.1945782514200294
+        ]
+      ]
+    },
+    {
+      "width": 128,
+      "kappa_real": 0.6864987135055103,
+      "kappa_imag": 1.077019333092788e-16,
+      "direct_feature_vs_Bessel_error": 1.546792102469968e-16,
+      "q2_gram_max_error": 0.0,
+      "channel_response_rank": 2,
+      "channel_response_real": [
+        [
+          0.4712804836447206,
+          0.0
+        ],
+        [
+          0.0,
+          0.4712804836447206
+        ]
+      ]
+    },
+    {
+      "width": 512,
+      "kappa_real": 0.7993554419297358,
+      "kappa_imag": 1.4600954097933636e-16,
+      "direct_feature_vs_Bessel_error": 1.4600954097933636e-16,
+      "q2_gram_max_error": 0.0,
+      "channel_response_rank": 2,
+      "channel_response_real": [
+        [
+          0.6389691225426832,
+          0.0
+        ],
+        [
+          0.0,
+          0.6389691225426832
+        ]
+      ]
+    }
+  ],
+  "ensemble_means": [
+    {
+      "width": 8,
+      "exact_mean_charged_seed_norm": 0.8177507066212132,
+      "Wick_of_mean_kernel": 0.6735614014791855,
+      "finite_width_collision": 0.14418930514202766,
+      "MC_mean": 0.8198940725214031,
+      "MC_standard_error": 0.014977493315619352
+    },
+    {
+      "width": 32,
+      "exact_mean_charged_seed_norm": 0.7096087277646924,
+      "Wick_of_mean_kernel": 0.6735614014791855,
+      "finite_width_collision": 0.036047326285506914,
+      "MC_mean": 0.705460589053994,
+      "MC_standard_error": 0.007050807232727165
+    },
+    {
+      "width": 128,
+      "exact_mean_charged_seed_norm": 0.6825732330505623,
+      "Wick_of_mean_kernel": 0.6735614014791855,
+      "finite_width_collision": 0.009011831571376729,
+      "MC_mean": 0.6775693788764939,
+      "MC_standard_error": 0.0034642163967902578
+    },
+    {
+      "width": 512,
+      "exact_mean_charged_seed_norm": 0.6758143593720297,
+      "Wick_of_mean_kernel": 0.6735614014791855,
+      "finite_width_collision": 0.002252957892844182,
+      "MC_mean": 0.6745391596914205,
+      "MC_standard_error": 0.0017382965897767627
+    }
+  ],
+  "regulator_elementary_check": [
+    {
+      "pmin": 0.2,
+      "pmax": 3.0,
+      "epsilon": 0.3,
+      "mean_crossradius_pair": 0.8207078661004691,
+      "elementary_CAR_limit_error": 0.17929213389953091
+    },
+    {
+      "pmin": 0.05,
+      "pmax": 12.0,
+      "epsilon": 0.15,
+      "mean_crossradius_pair": 0.9299849338970773,
+      "elementary_CAR_limit_error": 0.07001506610292274
+    },
+    {
+      "pmin": 0.01,
+      "pmax": 40.0,
+      "epsilon": 0.05,
+      "mean_crossradius_pair": 0.978438941771234,
+      "elementary_CAR_limit_error": 0.021561058228765972
+    }
+  ],
+  "unresolved": "Ward/descendant matching beyond tested seeds and native four-point KZ identification remain separate gates"
+}

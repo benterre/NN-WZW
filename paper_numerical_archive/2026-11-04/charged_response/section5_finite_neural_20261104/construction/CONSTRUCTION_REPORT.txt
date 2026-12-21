@@ -1,0 +1,164 @@
+ACTUAL FINITE-NEURAL CHARGED PROBES — CONSTRUCTION AND VERIFICATION
+4 November 2026
+
+RESULT
+
+Two explicit negative-charge-six neural probes resolve two independent native
+channel-preparation directions while preserving physical SU(2)xSU(3) symmetry.
+They use two ordinary field-evaluation modes, not new latent variables,
+conditional whitening, a changed frequency law, a fitted KZ output, or an
+empirical covariance inverse. Charge balance with the positive external
+charges(1,1,2,2) is exact. The local SU(6)-singlet rank-one obstruction is
+reproduced when the two evaluation points coincide.
+
+The native finite-width expectation of this family has a rank-two response map,
+including after the shared frequencies are averaged correctly. This establishes
+physical realizability of a two-dimensional FINITE-NEURAL CHANNEL preparation.
+It does not by itself identify these preparations with the two WZW conformal
+blocks, establish a KZ equation, remove spectator factors, or prove all-grade
+affine sewing. Those are different identification questions.
+
+1. EXPLICIT PROBE
+
+Let E=C²xC³ be the six complex fermionic channels. For ordered pairs
+A=(I<J), use the orthonormal wedge²E basis. The row-index exchange S_R on the
+two E factors descends to this antisymmetric space. Its projectors are
+
+   P_plus=(I+S_R)/2,  rank9: (3,bar3),
+   P_minus=(I-S_R)/2, rank6: (1,6).
+
+They commute with the physical SU(2)xSU(3) action. For two fixed evaluation
+points y0=-.43+.27i and y1=.31+.46i, define
+
+   B^-_mu(y0,y1) = sum_{A,C} P_mu[A,C] eps(C,C^c)
+                    psi_A(y0) psi_{C^c}(y1).
+
+Here psi_A=psi^I psi^J in increasing order and psi_{C^c} is the increasing
+product of the four complementary negative fields. This is a literal degree-six
+polynomial in the manuscript's finite Fourier--Berezin network outputs. Its
+coefficients are constant channel tensors, independent of sampled frequencies.
+The Hodge map on the four-field factor and the projector make it a physical
+subgroup singlet. It need not be invariant under the larger SU(6), which is the
+restriction responsible for the old local obstruction.
+
+For h and g denoting two formal evaluation-mode banks, the probes lie in the
+degree(2,4) sector wedge²E_h x wedge⁴E_g. Its physical singlet multiplicity is2,
+because wedge²E has the two irreducible summands above. This realizes exactly
+two of the ten physical singlets in wedge⁶(C²mode x C⁶channel). The full ten
+versus seven SU(6) count can be understood from the mode-occupation sectors:
+physical multiplicities for r=0..6 are1,1,2,2,2,1,1; full SU(6) gives one per r.
+
+When y0=y1, the ordered polynomial reduces to
+   B_plus=9 psi¹...psi⁶, B_minus=6 psi¹...psi⁶.
+Thus6B_plus=9B_minus and only one local direction remains. For separated modes
+the formal polynomial coefficient matrix has rank2. This is a constructive
+escape from the local assumption, not a contradiction of the local no-go.
+
+2. ACTUAL FINITE-NEURAL PARAMETER LAW
+
+The implemented family fixes alpha=1/2, p∈[.2,3], epsilon=.3. Radial density is
+exp(-epsilon p)/Z, and the angle is uniform. This is the manuscript's regulated
+spectral law at alpha=1/2. At widthL the conditional kernel is
+
+   S_L(z,w) = (2Z/L) sum_j p_j^(-2alpha) W_j
+                  sin(2 Re[W_j(z-w)]).
+
+The same kernel is independently obtained from the literal cos/sin feature
+coefficient vectors f(z)^T J f(w). The square-root branch is identical in the
+two features, and no conjugate-Hermitian covariance is substituted for the
+antisymmetric Berezin pairing. Complex conjugate field species have zero
+same-species pairing and mixed kernel S_L.
+
+At fixed frequencies, the six-negative/six-positive contraction is the ordered
+Pfaffian. For the displayed order it is(-1)^15 times the determinant of the
+six mixed contractions. The full evaluator sums every sparse projector term.
+The external positive fields have charges1,1,2,2; both charge-two legs are
+projected to(3,bar3), so this is the same external representation family used
+by the current six-channel example, not a mixture of arbitrary external sectors.
+
+The two frozen external basis readouts are indices
+ (0,3,14,5) and(0,4,5,13) in E,E,wedge²E,wedge²E, with pair indices in lexicographic
+order. Their charge-two pairs lie entirely inside P_plus. Because every channel
+appears once in these readouts, only diagonal A=C terms survive. The fast
+response_matrix API uses this exact algebraic sparsity; it agrees with the full
+determinant tensor evaluator and is not a fit to it.
+
+Rows of M_L are B_plus/B_minus and columns are the two frozen readouts. An
+actual probe B_beta(s)=beta_plus(s)B_plus+beta_minus(s)B_minus has measured
+response beta(s)^T M_L. Rank2 therefore gives a genuinely rich preparation
+coefficient family and a measurable map. The source/target array transpose and
+its channel-orientation signs must be derived independently when applying this
+family to learning; no WZW/KZ map is inserted by this construction.
+
+3. FROZEN CONSTRUCTION CHECKS
+
+CONSTRUCTION_FREEZE.json records code identity, geometry, basis indices and all
+new pool/width identities before the fresh tests. The readout indices were
+chosen from one disclosed L16seed123 development rank fixture. No fresh pool was
+replaced based on conditioning or outcome.
+
+112 fresh frequency pools across L=1,2,4,8,16,32,64 were evaluated. Every sampled
+conditional map has rank2, but the worst condition number is6477.8. Thus a
+pointwise universal conditioning bound is not established, and downstream
+learning must retain difficult pools and record conditioning rather than hide
+them with a whitening or selection rule.
+
+Numerical checks:
+- Physical SU(2)xSU(3) Lie-generator invariance: max1.11e-16.
+- Independent mixed determinant/Pfaffian ordering fixture: max9.55e-15.
+- Actual Fourier feature pairing versus empirical kernel: max1.57e-15.
+- Full determinant tensor versus sparse response on fresh pools: max4.02e-14.
+- Local coincident-mode collapse6B_plus=9B_minus checked in every fresh pool.
+- Formal degree-six probe-polynomial rank:2; external charge balance:-6+1+1+2+2=0.
+
+4. FULL FREQUENCY AVERAGING, NOT WICK OF THE MEAN KERNEL
+
+Monte Carlo frequency averages at smallL have substantial variance. They were
+not used as a misleading high-confidence rank certificate. ensemble_exact.py
+instead expands the product of six empirical kernel factors over all203 set
+partitions of six labelled contractions. For a partition with b blocks, its
+coefficient is(L)_b/L^6 times the product of the b one-frequency block moments.
+This accounts for the shared frequency pool and all repeated-feature terms.
+
+For alpha=1/2, a single feature contribution is
+   g_delta(W)=2Z exp(i phi) sin(2p Re[exp(i phi)delta]).
+For r factors with signed sums D_sigma=sum sigma_j delta_j, its angular average
+has the Bessel form
+   Z^(r-1) integral exp(-epsilon p) sum_sigma prod(sigma_j)
+          J_r(2p|D_sigma|) exp(-ir arg D_sigma) dp.
+
+Only a smooth radial integral remains. Independent direct angular quadrature
+agrees for a one-factor moment to7.45e-16 and a six-factor moment to9.24e-14.
+Radial Gauss48/Gauss80 results agree to3.95e-13 over tested response matrices.
+The finite-neural audit agent independently checked the factors, angular phase
+and set-partition counting.
+
+EXACT_ENSEMBLE_RESULTS.json gives rank2 for every tested width1,2,4,8,16,32,64,256
+at the construction geometry; condition numbers range13.2..34.4.
+
+NATIVE_EXACT_ENSEMBLE_MATRICES.json is a separately labelled supplementary
+postconfirmation calculation at the native learning geometry [0,.37,1,1.6+.2i].
+For L=4,16,64,256 the exact mean maps have condition numbers28.74,12.92,14.40,14.75,
+and radial refinement errors at most4.77e-14. There is no new fitting and no
+change to frozen finite_probe.py.
+
+5. REPRODUCTION AND SCOPE
+
+Dependencies: Python,NumPy,SciPy. No neural training, network access or historical
+NN-WZW package is needed for these construction checks. From this directory:
+  PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 python verify_construction.py
+  PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 python ensemble_exact.py
+  PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 python native_ensemble_matrices.py
+Run regeneration in a working copy because outputJSONfiles are written.
+
+finite_probe.py was frozen before the new pool tests and remains unchanged.
+The supplementary exact-ensemble calculation does not amend a learning gate.
+No spectral-law modification, frequency-dependent coefficients, conditional
+canonicalization, target-label fit, KZ coefficient fit or probe normalization
+was used. The result is an actual finite-neural charged channel family.
+
+It remains incorrect to infer from rank2 alone that these amplitudes are the two
+individual WZW blocks. The native determinant family may contain other tensor
+or spectator structures and need not obey the KZ connection. The block-space
+identification is being investigated separately; native learning results should
+name the actual finite-neural observables evaluated here.

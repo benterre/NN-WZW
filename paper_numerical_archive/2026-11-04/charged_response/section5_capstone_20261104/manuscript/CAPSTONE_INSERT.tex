@@ -1,0 +1,139 @@
+\subsection{Learning unknown preparations through level--rank duality}
+\label{sec:duality_preparation_learning}
+
+The fusion-label experiment concerns a fixed algebraic table whose correspondence
+is already computable from public representation data. We now consider a different
+learning problem: an unknown block-space probe covector in the certified
+conformal-block spaces of the fermionic operator completion. All KZ equations,
+basis conventions, and duality data remain public. These data determine how a
+prepared state propagates, but do not determine which state was prepared.
+The observations below are controlled simulations of probe measurements; they
+are not samples of a finite-width neural charged correlator.
+No realization of every sampled covector by a local finite-neural charged probe
+is assumed; the probe-realizability problem discussed earlier remains open.
+
+Let $U_A(x)$ and $U_B(x)$ be the independently constructed fundamental KZ
+solutions, normalized to the identity at $x_0=1/2$, for the two-dimensional
+$SU(2)_3$ and $SU(3)_2$ block spaces used in Section~\ref{sec:quantized_neural_transport}.
+The certified pairing obeys
+\begin{align}
+ f(x)U_A(x)^T P U_B(x)&=P_0,
+ & f(x)&=x^{1/6}(1-x)^{1/3},
+ & P_0&=f(x_0)P .
+ \label{eq:capstone_flat_pairing}
+\end{align}
+Fix an unknown source covector $\ell(s)$, indexed by an external preparation
+control $s$. The preparation contract defines its paired target state by
+$d(s)=P_0^{-1}\ell(s)$. Source and target scalar readouts are then
+\begin{align}
+ y_A(s,x;v)&=\ell(s)^T U_A(x)v,
+ & y_B(s,x;w)&=w^T U_B(x)P_0^{-1}\ell(s).
+ \label{eq:capstone_paired_readouts}
+\end{align}
+This is an explicitly paired preparation, not a claim that arbitrary
+independently prepared probes are related. Under a passive change of source and
+target bases, the pairing, covector, state, readout coordinates, and prior all
+transform together. The scalar predictions and the risk below are invariant.
+
+\paragraph{Which information can be learned from the other theory?}
+For a Gaussian preparation prior $\ell\sim\mathcal N(0,\Sigma)$ and independent
+linear observations $z_a=H_a\ell+\epsilon_a$, with positive-definite prior
+covariance $\Sigma$ and noise covariances $R_a$,
+the exact target-only and joint posterior covariances are
+\begin{align}
+ C_t&=(\Sigma^{-1}+H_t^TR_t^{-1}H_t)^{-1},\\
+ C_{st}&=(C_t^{-1}+H_s^TR_s^{-1}H_s)^{-1}.
+ \label{eq:capstone_posterior_covariance}
+\end{align}
+For a held-out target response operator $H_*$, the reduction in expected squared
+prediction error is
+\begin{align}
+ \Delta\mathcal R
+ &=\frac{1}{n_*}\operatorname{tr}\!\left[
+ H_*C_tH_s^T(R_s+H_sC_tH_s^T)^{-1}H_sC_tH_*^T\right]\ge0 .
+ \label{eq:capstone_information_gain}
+\end{align}
+It is strictly positive precisely when $H_*C_tH_s^T\ne0$.
+Thus the source helps when its measurements contain information about the
+unknown preparation relevant to the target. A known correspondence alone
+supplies no preparation observations. The exact Gaussian estimator is a strong
+duality-aware baseline, not a method that a neural implementation must outperform
+for this information-transfer mechanism to hold. The same formula applies to a
+finite preparation family by augmenting the design matrices with its features.
+
+\paragraph{A neural preparation family.}
+We use a public seven-feature Fourier family for $\ell(s)$, with unknown Gaussian
+coefficients, and a declared diagonal coefficient prior. The learner sees noisy
+source readouts but not those coefficients or any target responses. A
+$1\to32\to32\to2$ tanh network learns $\ell(s)$, and
+\eqref{eq:capstone_paired_readouts} supplies the target prediction. The learned
+object is the preparation map; cross-ratio propagation is supplied by the public
+KZ system, rather than learned anew. Observation noise is prescribed Gaussian
+instrument noise, not an estimate of finite-neural-width fluctuations.
+
+Each fit uses $48$ scalar source observations and $16$ additional scalar source
+observations for checkpoint selection. Target observation cost is zero for both
+the transferred neural predictor and the Gaussian linear estimator. Adam uses
+learning rate $0.01$ for $1200$ steps, with source validation every $25$ steps.
+The forward experiment follows one disclosed development family and five newly
+frozen confirmation families; the reverse experiment has a separate freeze and
+five further families, with the same settings. Each primary test uses $201$
+held-out $(s,x)$ pairs. A subsequent Cartesian-grid check is reported separately
+and does not replace the frozen primary test.
+
+More explicitly, the public preparation features are the constant $1$, followed
+by the three sine and then three cosine features with frequencies
+$(0.7,1.4,2.1)$.
+Each component has independent zero-mean Gaussian coefficients with standard
+deviations $(0.5,0.4,0.3,0.2,0.4,0.3,0.2)$, and scalar observation noise has
+standard deviation $0.02$. The $24$ fitting controls lie uniformly in
+$[-0.95,0.95]$; eight validation controls are an offset grid in $[-0.88,0.88]$.
+At each control both coordinate readouts are observed. Fitting cross ratios
+cycle through $(0.16,0.28,0.62,0.78)$ and validation ratios through $(0.21,0.71)$.
+The exact arrays and all family, noise, and initialization identities are
+retained in the frozen protocols and saved-data release.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+source $\to$ target & source NN + duality & source Gaussian + duality & target NN & target Gaussian\\
+\midrule
+$SU(2)_3\to SU(3)_2$ & 0.02751 & 0.01363 & 0.01035 & 0.00623\\
+$SU(3)_2\to SU(2)_3$ & 0.02618 & 0.01489 & 0.00943 & 0.00715\\
+\bottomrule
+\end{tabular}
+\caption{Mean held-out target RRMS in the controlled paired-preparation task,
+over all five frozen families in each direction. The source methods use $64$
+source and zero target scalar observations; the target methods use zero source
+and $64$ target observations, including validation. All methods have the public
+KZ equations, pairing, and preparation-family prior. Gaussian denotes the exact
+Gaussian-prior linear estimator in the public family. These are distinct
+acquisition allocations, not evidence of a lower total observation cost.}
+\label{tab:capstone_preparation_learning}
+\end{table}
+
+All ten source-trained neural fits satisfy the prespecified RRMS threshold of
+$0.10$. In the forward direction their errors range from $0.02487$ to $0.03281$.
+The zero-target prior mean has RRMS one. An incorrect bridge gives mean error
+$0.8593$ in the forward direction and $1.2251$ in the reverse direction.
+The correct bridge therefore permits a preparation learned through source
+measurements to predict the paired theory without target observations. The
+Gaussian source estimator performs better than the neural estimator, and the
+equal-total target-only methods perform better still. No neural-specific
+advantage, universal total-data saving, or runtime advantage is inferred.
+
+An additional frozen simulation with $1000$ independent Gaussian preparations
+and eight noise repetitions per preparation checks
+\eqref{eq:capstone_information_gain} in both directions. Source costs are
+explicitly included. A supplementary public-operator target-sensor optimization
+outperforms the fixed source/target allocation at equal total observation count;
+the relevant benefit is access to target predictions from existing source
+information, rather than a universal advantage in acquisition design.
+
+These experiments demonstrate learning from duality for specified unknown
+preparations in the limiting operator completion. They do not identify individual
+finite-neural charged correlators with conformal blocks, discover the duality,
+or establish its utility for every independently chosen preparation. They
+separate the exact relation between theories from the state-dependent
+information that must be learned.

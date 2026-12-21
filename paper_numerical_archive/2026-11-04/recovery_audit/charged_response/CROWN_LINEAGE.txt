@@ -1,0 +1,167 @@
+ORIGINAL CHARGED-RESPONSE RECORDS: NOVEMBER 16 PUBLICATION CROSSWALK
+
+Scope and identity
+------------------
+Use the labels in NNWZW_arxiv_fixed_20261116.zip/main.tex, not the older
+November 4 table numbers. This report covers Figures 4/7 and Tables 4/5/6.
+The separate Upgrade crosswalk covers the actual publication Tables 2/3/14.
+
+The original complete Crown source archive contains two sibling directories:
+section5_crown_20261104 (188 manifested original files) and
+section5_finite_neural_20261104 (536 manifested original files). Its 726 file
+entries include both manifest files. All 724 original hashes were rechecked
+read-only during this recovery. No original record, model, script, or result
+was changed. The complete Capstone source archive adds 119 manifested files
+and its manifest. Exporting these original directories preserves substantially
+more evidence than copying the three plotted PDFs or just the summary JSONs.
+
+CROWN_LINEAGE.json gives the machine-readable mapping and precise source
+paths. FROZEN_INPUT_AND_STATE_INVENTORY.json indexes 420 relevant original
+files with hashes and byte sizes, including the neural states and vendored
+inputs. RECORDED_VALUE_VERIFICATION.json records the bounded checks made now.
+The full original release manifests remain the authoritative full inventory.
+
+Figure 4 left: fig:lr_precision_transfer; November 4 panel A
+-----------------------------------------------------------
+Published PDF: figures/sec5/rrms_max_grade.pdf.
+Original numerical record: crown/audit/PHYSICAL_GRADE_CONVERGENCE.json.
+Original generator: crown/audit/verify_grade_convergence.py.
+Inputs: actual grade-four charged Fock/Riesz arrays for both theories,
+audit/{su2_3,su3_2}_grade4_physical_capability.npz. It truncates these physical
+CAR coefficients at grades 2/3/4 and compares to independent full KZ transport
+at 301 equally spaced cross ratios in [0.1,0.4], normalized at x0=.2.
+The plotted RRMS percentages are approximately:
+  SU(2)_3: 0.495070, 0.166336, 0.0563613;
+  SU(3)_2: 0.740461, 0.259852, 0.0909546.
+This CAR-limit plot is distinct from Table 4's actual finite-neural responses.
+
+The grade-convergence generator imports the original Capstone helper
+section5_capstone_20261104/design_probe/paired_covector.py. The exact helper
+in the Capstone archive is byte-identical to the local original, SHA256
+d9f7c9bdf27dbca6e216dc4bc5924c87af4b8098e12f4c59f2cf1862fb9a21e9.
+It uses NumPy/SciPy and nnwzw.blocks.kz/transport, already included in the
+finite-neural vendor. The original helper inserts an absolute historical
+Jupyter path. A supplied local vendor in PYTHONPATH resolves its module import
+without that historical tree. No helper is imported by the plotting script
+make_crown_figure.py itself; that script simply reads frozen JSON records.
+
+Figure 4 right and Table 5: frozen transfer; November 4 panel C
+-------------------------------------------------------------
+Labels: fig:lr_precision_transfer and tab:lr_no_refit.
+Published PDF: figures/sec5/rrms_family.pdf.
+Primary records: crown/learning/NO_REFIT_PROTOCOL.json and NO_REFIT_RESULTS.json.
+All 200 family/regime rows are retained, not only the primary 10 plotted rows.
+PRIMARY_*.npz retains native targets, predictions, KZ references, operators,
+true and estimated preparations on the full 201 x29 x2 Cartesian test array.
+The ten original source_model.pt states, source_data.npz inputs, comparator
+states, and training histories are in the finite-neural/ensemble_learning
+family directories. Source learning was frozen at grade 2, epsilon .02,
+width 131072. The primary new target is grade 3, epsilon .001, width 2097152.
+It uses 48 real source fitting and 16 validation observations per family,
+zero new fitting and zero unknown target-preparation observations.
+Table 5 mean percentages match exactly at printed precision:
+  grade-three native response: 0.322 / 0.346;
+  grade-three KZ comparison:   0.466 / 0.400;
+  grade-four KZ comparison:    0.363 / 0.367.
+The grade-four row is a separate, declared supplemental no-refit check in
+GRADE4_NO_REFIT_{PROTOCOL,RESULTS}.json, with its original driver preserved.
+
+Figure 7: regulator/width study; November 4 panel B
+--------------------------------------------------
+Label: fig:lr_regulator_width. Published PDF: figures/sec5/rrms_vs_epsilon.pdf.
+Original files: crown/continuum/GRADE3_{PROTOCOL,RESULTS}.json and
+GRADE3_RESPONSES.npz; driver grade3_refined.py, plus regulator_ladder.py and
+the sibling finite-neural/ensemble_mode/exact_mode_expectation.py dependency.
+All 20 frozen cells per theory are retained: five epsilon values and four
+width paths. The same 34-node geometry grid is used. Means retain all shared
+frequency collisions; there is no sampled frequency-bank seed for this exact
+ensemble calculation. Finite-window radial quadrature is numerical and was
+refined at orders 16/24. The original full-width failures remain archived.
+
+Table 4: actual finite-neural precision, not the CAR-limit plot
+---------------------------------------------------------------
+Label: tab:lr_physical_precision. Original files are crown/continuum/
+GRADE4_{PROTOCOL,RESULTS}.json and GRADE4_RESPONSES.npz; driver
+grade4_precision_cell.py with angular_moment_provider.py. Fixed epsilon=.001,
+L=2097152, R=1, S=.5 and the same 34 nodes. The grade-four determinant
+polynomials and physical states are preserved in crown/audit, along with
+the extraction and actual CAR/PBW/Gram/null/Riesz construction scripts.
+All 12 printed percentages match the original record:
+  grade2 RRMS .546/.808, maximum-node 1.347/1.928;
+  grade3 RRMS .217/.319, maximum-node .529/.775;
+  grade4 RRMS .118/.153, maximum-node .234/.336.
+
+Table 6: fresh nonlinear pure charged probes
+--------------------------------------------
+Label: tab:lr_pure_learning. The original protocol/summary and all 20 cell
+RESULT.json files are in crown/learning/pure. Every cell retains data.npz
+and selected_models.npz, the latter containing both source and comparator
+network weights: 40 selected networks altogether. The source KRR estimator
+is retained as kernel_controls and kernel_weights in data.npz, with selected
+hyperparameters in RESULT.json. The original teacher, noise, model seed rules,
+control grids and full training histories are preserved in pure_learning.py
+and CROWN_LINEAGE.json. Family seeds are 810101..810105 and 810201..810205;
+the older frozen transfer seeds are 610101..610105 and 610201..610205.
+
+The physical inputs are pure_probe/mean_frozen/PURE_ENSEMBLE_DESIGNS.npz,
+its frozen protocol and results, PURE_MODE_POLYNOMIALS.npz,
+PURE_PHYSICAL_STATES.npz and the actual grade-three Fock arrays. The observable
+is a single charged bra/ket with fixed partner, R=1,S(x)=x, epsilon=.02,
+L=524288. There is no averaging of a few sampled banks in these labels.
+The four seeded radial_frozen bank diagnostics are separate retained checks.
+Actual saved test data have 201 controls x32 interior geometry nodes (6432
+scalar targets per cell). This count comes from the stored arrays and driver.
+The printed five-family mean percentages match exactly:
+  zero added noise 1.35 / 2.49;
+  declared 1% Gaussian instrument noise 2.65 / 3.46.
+Instrument noise is a separate observation scenario, not frequency MC error.
+Competitive KRR/target-network baselines are retained; no neural or total-cost
+advantage is supported by these original records.
+
+Plot byte provenance
+--------------------
+The November 16 PDFs have different crop/font/export bytes from the November 4
+vector panels. They are not claimed byte-identical. All three actual PDFs
+were rendered and inspected during recovery. The colored line vertices for
+all two grade curves and eight regulator/width curves match the frozen
+original SVG, allowing translation and PDF/SVG vertical reversal, within
+0.00012 original figure units. All ten family points and their four means
+were visually compared with original panel C. The four source JSON hashes
+and the original make_crown_figure.py hash match PLOT_PROVENANCE.json.
+The original master plotting script, original numerical records, and the
+actual published PDFs should all be retained to preserve this export history.
+
+Replay and regeneration costs
+------------------------------
+Use a fresh working extraction; original manifests and results are immutable.
+From section5_crown_20261104, the original safe selected-state/physical/moment
+replay command is:
+  PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python verify_release.py
+The external Crown release verification records a successful fresh guarded
+replay in about 30 seconds, with historical workspace/Jupyter reads blocked.
+It covers saved states, original-law primary moments, determinant fixtures,
+public KZ, pure mean inputs and manuscript composition, not a complete new
+historical optimization campaign. No such replay was repeated in this recovery.
+
+The original plot command is python figures/make_crown_figure.py in a working
+copy. To run the historical grade-convergence driver with its exact helper,
+keep the Capstone sibling and set PYTHONPATH to the finite-neural inputs/vendor
+directory, then run python audit/verify_grade_convergence.py. It replaces only
+the working-copy summary, so do not invoke it on an archival tree.
+
+The original portable physical rebuild is:
+  python audit/build_physical_portable.py 3 --output <new-directory>
+Use grade 4 instead of 3 for the larger construction. Recorded original costs:
+grade3 physical construction 6.01s; grade4 141.23s; full grade3 epsilon/width
+ladder 16.11s; fixed-cell grade4 expectations 6.21s; pure exact mean export
+8.93s. These are recorded machine-specific times, not new benchmarks.
+Fresh learning costs 20 original frozen-study networks or 40 pure-study
+networks, 2000 Adam steps each, plus KRR validation. A trustworthy overall
+wall time is not recorded. The scientific generators refuse to overwrite
+their prospective protocols: use only a disposable copy and clear only its
+destination outputs before attempting a full new run. Do not remove or
+rewrite original records to make the generator run.
+
+No new fitting, CAR/KZ/field recomputation, or expensive rerun was performed
+for this archival mapping. The new verifier checks recorded values, geometry,
+source hashes and file closure only.

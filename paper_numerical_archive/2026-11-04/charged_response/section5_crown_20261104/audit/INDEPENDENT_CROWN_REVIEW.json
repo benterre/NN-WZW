@@ -1,0 +1,333 @@
+{
+  "status": "PASS scoped independent scientific review",
+  "learning": {
+    "status": "PASS independent NumPy forward and all 200 metric-cell replay",
+    "source_models": 10,
+    "max_weight_forward_error": 1.3322676295501878e-15,
+    "max_metric_absolute_error": 2.886579864025407e-15,
+    "max_saved_primary_array_error": 0.0,
+    "source_counts": [
+      {
+        "direction": "A_to_B",
+        "family": 610101,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      },
+      {
+        "direction": "A_to_B",
+        "family": 610102,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      },
+      {
+        "direction": "A_to_B",
+        "family": 610103,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      },
+      {
+        "direction": "A_to_B",
+        "family": 610104,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      },
+      {
+        "direction": "A_to_B",
+        "family": 610105,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610201,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610202,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610203,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610204,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610205,
+        "source_fit_scalars": 48,
+        "source_validation_scalars": 16,
+        "Cartesian_vectors": 5829
+      }
+    ],
+    "dependency_hash_matches": {
+      "continuum/GRADE3_RESPONSES.npz": true,
+      "learning/no_refit_grade3.py": true
+    },
+    "all_ten_primary_native_RRMS_under_1percent": true,
+    "all_ten_primary_full_KZ_RRMS_under_1percent": true,
+    "primary_max_single_vector_relative": 0.04138919158643892,
+    "uniform_pointwise_under_1percent": false,
+    "primary": [
+      {
+        "direction": "A_to_B",
+        "family": 610101,
+        "native_RRMS": 0.0027019612025479416,
+        "prediction_KZ_RRMS": 0.004541658024626779,
+        "physical_native_KZ_RRMS": 0.0037239037717486283,
+        "exact_source_LS_native_RRMS": 1.2945379810269593e-15,
+        "frozen_previous_targettrained_native_RRMS": 0.0024580694260843954,
+        "wrong_pairing_native_RRMS": 0.9581242802181159,
+        "estimation_error_on_KZ_scale": 0.0026950952182746915,
+        "max_single_vector_native_relative": 0.04138919158643892,
+        "native_vectors_over_1percent": 246,
+        "triangle_error_budget_on_KZ_scale": 0.00641899899002332
+      },
+      {
+        "direction": "A_to_B",
+        "family": 610102,
+        "native_RRMS": 0.0008051368415762169,
+        "prediction_KZ_RRMS": 0.004061418494364576,
+        "physical_native_KZ_RRMS": 0.004038935479942717,
+        "exact_source_LS_native_RRMS": 1.093579893041266e-15,
+        "frozen_previous_targettrained_native_RRMS": 0.0010302739039346792,
+        "wrong_pairing_native_RRMS": 1.121180920427544,
+        "estimation_error_on_KZ_scale": 0.0008027883224769847,
+        "max_single_vector_native_relative": 0.0057700529345674125,
+        "native_vectors_over_1percent": 0,
+        "triangle_error_budget_on_KZ_scale": 0.004841723802419702
+      },
+      {
+        "direction": "A_to_B",
+        "family": 610103,
+        "native_RRMS": 0.003973869759492233,
+        "prediction_KZ_RRMS": 0.004705562427896505,
+        "physical_native_KZ_RRMS": 0.0027388408646386864,
+        "exact_source_LS_native_RRMS": 1.3304598775252043e-15,
+        "frozen_previous_targettrained_native_RRMS": 0.0033439511353532563,
+        "wrong_pairing_native_RRMS": 1.245989672659579,
+        "estimation_error_on_KZ_scale": 0.003967251033095875,
+        "max_single_vector_native_relative": 0.025880631201131116,
+        "native_vectors_over_1percent": 203,
+        "triangle_error_budget_on_KZ_scale": 0.006706091897734561
+      },
+      {
+        "direction": "A_to_B",
+        "family": 610104,
+        "native_RRMS": 0.004084458209195197,
+        "prediction_KZ_RRMS": 0.0042896239949553085,
+        "physical_native_KZ_RRMS": 0.0011313114331721289,
+        "exact_source_LS_native_RRMS": 2.089912535998761e-15,
+        "frozen_previous_targettrained_native_RRMS": 0.005423359839086084,
+        "wrong_pairing_native_RRMS": 1.2929914614436149,
+        "estimation_error_on_KZ_scale": 0.004081283970196724,
+        "max_single_vector_native_relative": 0.017282836584343386,
+        "native_vectors_over_1percent": 87,
+        "triangle_error_budget_on_KZ_scale": 0.005212595403368853
+      },
+      {
+        "direction": "A_to_B",
+        "family": 610105,
+        "native_RRMS": 0.004550492109836028,
+        "prediction_KZ_RRMS": 0.0057208083735193855,
+        "physical_native_KZ_RRMS": 0.00395000354280066,
+        "exact_source_LS_native_RRMS": 1.1105004190762643e-15,
+        "frozen_previous_targettrained_native_RRMS": 0.0029230654264879893,
+        "wrong_pairing_native_RRMS": 1.5633521666290626,
+        "estimation_error_on_KZ_scale": 0.004537322039951532,
+        "max_single_vector_native_relative": 0.02060560570183535,
+        "native_vectors_over_1percent": 145,
+        "triangle_error_budget_on_KZ_scale": 0.008487325582752192
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610201,
+        "native_RRMS": 0.006050904214705043,
+        "prediction_KZ_RRMS": 0.006424743604564137,
+        "physical_native_KZ_RRMS": 0.002324822247833171,
+        "exact_source_LS_native_RRMS": 1.1830982533318627e-15,
+        "frozen_previous_targettrained_native_RRMS": 0.006581348686289967,
+        "wrong_pairing_native_RRMS": 1.464682125547062,
+        "estimation_error_on_KZ_scale": 0.00604092630812248,
+        "max_single_vector_native_relative": 0.01729383470675469,
+        "native_vectors_over_1percent": 236,
+        "triangle_error_budget_on_KZ_scale": 0.00836574855595565
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610202,
+        "native_RRMS": 0.005147180047086936,
+        "prediction_KZ_RRMS": 0.005541117228908722,
+        "physical_native_KZ_RRMS": 0.0017752632118142359,
+        "exact_source_LS_native_RRMS": 1.4418320191755867e-15,
+        "frozen_previous_targettrained_native_RRMS": 0.0053319108740895885,
+        "wrong_pairing_native_RRMS": 1.5315674846742453,
+        "estimation_error_on_KZ_scale": 0.005140988540434179,
+        "max_single_vector_native_relative": 0.01903463353331159,
+        "native_vectors_over_1percent": 248,
+        "triangle_error_budget_on_KZ_scale": 0.006916251752248415
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610203,
+        "native_RRMS": 0.0020625147563342215,
+        "prediction_KZ_RRMS": 0.0023392361433535063,
+        "physical_native_KZ_RRMS": 0.000987105317328343,
+        "exact_source_LS_native_RRMS": 1.1078878318940984e-15,
+        "frozen_previous_targettrained_native_RRMS": 0.003003722290031268,
+        "wrong_pairing_native_RRMS": 0.8625763844994659,
+        "estimation_error_on_KZ_scale": 0.002061032843708083,
+        "max_single_vector_native_relative": 0.02138033650663633,
+        "native_vectors_over_1percent": 137,
+        "triangle_error_budget_on_KZ_scale": 0.003048138161036426
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610204,
+        "native_RRMS": 0.0019035295232351752,
+        "prediction_KZ_RRMS": 0.0028632906708119274,
+        "physical_native_KZ_RRMS": 0.0021733675728982595,
+        "exact_source_LS_native_RRMS": 5.549739755478883e-16,
+        "frozen_previous_targettrained_native_RRMS": 0.0014076268807603181,
+        "wrong_pairing_native_RRMS": 0.5630731738365647,
+        "estimation_error_on_KZ_scale": 0.0019007545505984479,
+        "max_single_vector_native_relative": 0.017267698469124,
+        "native_vectors_over_1percent": 145,
+        "triangle_error_budget_on_KZ_scale": 0.004074122123496707
+      },
+      {
+        "direction": "B_to_A",
+        "family": 610205,
+        "native_RRMS": 0.0021329265904293663,
+        "prediction_KZ_RRMS": 0.0028461037989016003,
+        "physical_native_KZ_RRMS": 0.0018233783794840642,
+        "exact_source_LS_native_RRMS": 8.506777539451211e-16,
+        "frozen_previous_targettrained_native_RRMS": 0.002474658516643599,
+        "wrong_pairing_native_RRMS": 0.8565755696926775,
+        "estimation_error_on_KZ_scale": 0.0021303893136415935,
+        "max_single_vector_native_relative": 0.007889287722689509,
+        "native_vectors_over_1percent": 0,
+        "triangle_error_budget_on_KZ_scale": 0.003953767693125658
+      }
+    ],
+    "scientific_scope": [
+      "No new optimization: frozen old grade2 source learners are evaluated on new grade3 native target basis.",
+      "Hidden preparation coefficients enter truth and diagnostics only; forward(state,s) receives controls and frozen weights.",
+      "Known target physical basis calculations remain a separate supplied cost; zero unknown target-preparation labels is correct.",
+      "Exact noiseless source Fourier LS succeeds at machine precision; this is no demonstrated neural or total-cost advantage.",
+      "Frozen old target-trained baseline is an out-of-grade comparator, not a newly target-trained grade3 optimum.",
+      "Family-level RRMS<1percent is not a uniform pointwise vector claim; all 200 regime cells and larger local errors are retained."
+    ]
+  },
+  "moments": {
+    "status": "PASS independent clipped-EGF power, 17point quadrature and all shared-pairing/covariance replay",
+    "exponents": 38,
+    "widths": [
+      4,
+      16,
+      64,
+      256,
+      32768,
+      131072,
+      524288,
+      2097152
+    ],
+    "max_moment_relative_scaled_error_vs_recursion32": 1.5654144647214707e-14,
+    "max_shared_pairing_relative_scaled_replay": 4.487572958289448e-15,
+    "max_covariance_relative_scaled_replay": 2.6645352591003757e-15,
+    "max_mean_relative_scaled_replay": 2.886579864025407e-15,
+    "Monte_Carlo_verifier_review": "Corrected S^(1-k) factor matches actual neural mode formula; only independent MC verifier was corrected, production moments already had factor. Superseded diagnostic is preserved.",
+    "MC_max_absolute_real_zscore": 0.6818601421660525,
+    "scope": "Two-stage shared-frequency expectation and positive frequency-law covariance after Berezin contraction; not a positive Berezin measure or learned-noise experiment.",
+    "rows": [
+      {
+        "L": 4,
+        "shared_pairing_P0_RRMS": 98708998.2310716,
+        "product_of_means_P0_RRMS": 242291.5925182605,
+        "single_bank_relative_RMS_at_x0": 18.917777090759913,
+        "covariance_min_eigenvalue": 0.00011181367971678731
+      },
+      {
+        "L": 16,
+        "shared_pairing_P0_RRMS": 2808.6510730485293,
+        "product_of_means_P0_RRMS": 40.251974147526475,
+        "single_bank_relative_RMS_at_x0": 5.5129077574876115,
+        "covariance_min_eigenvalue": 3.694685671715317e-06
+      },
+      {
+        "L": 64,
+        "shared_pairing_P0_RRMS": 9.076100524954903,
+        "product_of_means_P0_RRMS": 2.071157541786558,
+        "single_bank_relative_RMS_at_x0": 1.6010533662409863,
+        "covariance_min_eigenvalue": 1.7355748228332611e-07
+      },
+      {
+        "L": 256,
+        "shared_pairing_P0_RRMS": 1.168379216828887,
+        "product_of_means_P0_RRMS": 0.32826224683043137,
+        "single_bank_relative_RMS_at_x0": 0.7984562864560842,
+        "covariance_min_eigenvalue": 9.205905219288584e-09
+      },
+      {
+        "L": 32768,
+        "shared_pairing_P0_RRMS": 0.04676026590580492,
+        "product_of_means_P0_RRMS": 0.05174033419908757,
+        "single_bank_relative_RMS_at_x0": 0.07263516534351719,
+        "covariance_min_eigenvalue": 4.275636912721197e-14
+      },
+      {
+        "L": 131072,
+        "shared_pairing_P0_RRMS": 0.052486426852856025,
+        "product_of_means_P0_RRMS": 0.05373078598387146,
+        "single_bank_relative_RMS_at_x0": 0.036325487014109384,
+        "covariance_min_eigenvalue": 6.912761118449526e-16
+      },
+      {
+        "L": 524288,
+        "shared_pairing_P0_RRMS": 0.05391712240828857,
+        "product_of_means_P0_RRMS": 0.05422815821566477,
+        "single_bank_relative_RMS_at_x0": 0.01816373328186208,
+        "covariance_min_eigenvalue": -8.243517676100962e-17
+      },
+      {
+        "L": 2097152,
+        "shared_pairing_P0_RRMS": 0.054274730303690684,
+        "product_of_means_P0_RRMS": 0.05435248571019955,
+        "single_bank_relative_RMS_at_x0": 0.009081990416938801,
+        "covariance_min_eigenvalue": -2.276073991112477e-16
+      }
+    ]
+  },
+  "pointwise_holomorphy_obstruction": {
+    "status": "PASS as scoped",
+    "reason": "Compact support and fixed-coefficient finite point-polynomials/derivatives yield bounded real-analytic amplitudes on R2; CR identity extends globally and Liouville forces constant. Invertible R0 excludes nonzero constant homogeneous KZ solutions.",
+    "essential_scope": "Excludes coordinate singular factors, angular/contour readouts, regulator limits and general nonholomorphic spectators. It does not prove a universal projective scalar no-go."
+  },
+  "grade_realization": "Actual D3 and D4 physical CAR Fock/Gram/null/Riesz inputs verified separately; read GRADE3_PHYSICAL_RESULTS.json, GRADE4_PHYSICAL_RESULTS.json and PHYSICAL_GRADE_CONVERGENCE.json.",
+  "reviewed_sha256": {
+    "theory/POINTWISE_HOLOMORPHY_OBSTRUCTION.tex": "a0e67e3aa175c3740209945687bdb61f10e7f6b3f2937ea3692dbaa27fe98352",
+    "moments/multiset_moments.py": "5152871981663f281d65541cfeb04e6d6430c7aa70959dba4b8b023fd09956ac",
+    "moments/shared_pairing.py": "1d669c4f44d80c7b893e20de7d013322e9f7fcfc78d013a075493ba591e10dc9",
+    "moments/MOMENT_VERIFICATION.json": "c3b4e18f116efa1cf8e13588212ebba2380c162403f34743648444904f36c803",
+    "learning/no_refit_grade3.py": "2d358d587caf318b11f40f4c89485f2a4532bbecc9d57fc61107f4a97a0d3df0",
+    "learning/NO_REFIT_RESULTS.json": "19e7baff96d7384091302024f854000795eb203b4b7006d15cbf13ebdefd2022"
+  }
+}

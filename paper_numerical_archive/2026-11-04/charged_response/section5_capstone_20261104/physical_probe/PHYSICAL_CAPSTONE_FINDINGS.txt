@@ -1,0 +1,170 @@
+PHYSICAL QUOTIENT-FIRST COMPRESSION — TESTED FEASIBILITY AND SMALL PILOT
+4 November 2026
+
+RESULT
+
+A mathematically coherent, null-safe polarized compression can be implemented
+within the common fermionic parent. The necessary change is to construct the
+physical charged reference states first and then apply a linear compression in
+the particle/hole excitation Fock space. It must not reconstruct descendant
+words from compressed current generators and then invert their new Gram form.
+
+The tested construction reproduces the reference affine Gram forms and sewing
+coefficients, preserves actual null states after compression, and handles the
+occupied sea correctly. This closes a concrete correctness obstacle at the
+tested finite grade. It is not a proof of all-grade convergence, affine closure,
+or a positive learning advantage. The small frozen radial learning pilot is
+neutral: source-trained and target-trained maps return to Hardy accuracy.
+
+1. INTRINSIC PHYSICAL STATE DEFINITION
+
+At grade n, let S_n have the physical reference descendant vectors as its rows.
+The complete reference-window Fock construction satisfies G_n=S_n S_n^T, with
+the same positive affine Gram form as the analytical module. For both Ward
+coupling arrays C_n,D_n, define their physical Riesz representatives
+
+    u_n = S_n^T G_n^+ C_n,       v_n = S_n^T G_n^+ D_n.
+
+Then v_n^T u_n = D_n^T G_n^+ C_n. Null additions to coefficient lifts do not
+change the physical vectors, because S_n^T N_n=0 for every true null vector N_n.
+The implementation uses the declared physical quotient of the reference,
+without a soft inverse or Q-dependent rank selection.
+
+Let U_h and U_p be isometries selecting hole and particle excitation modes.
+Their exterior-power contraction on excitation Fock space defines
+
+    T_U = Gamma(U_h^T) tensor Gamma(U_p^T).
+
+In each charge sector, T_U is implemented with determinant minors and the
+explicit conversion phase between electron-occupation and hole/particle bases.
+It is linear and contractive. The projected grade coefficient is
+
+    a_n(U) = phi_n [(T_U v_n)^T (T_U u_n)],
+
+and the declared approximate block is the grade-diagonal finite series
+
+    F_U(x) = sum_{n=0}^D x^(alpha+n) a_n(U).
+
+This is a projected reference-state sewing approximation. It is neither the old
+compressed-current Gram-inverse functional nor a new affine representation.
+The grade-diagonal definition is explicit: U may mix radial energies, so one
+cannot silently identify it with a single compressed Hamiltonian's propagator
+or discard cross-grade effects without declaring the approximation.
+
+2. POLARIZATION, CHARGE, AND RESOURCE COUNTS
+
+At D=2, the complete reference energy window needs W=3 modes per sign and six
+flavours, giving 36 electron modes and an 18-electron reference sea. Charge +2
+has 20 electrons. Naive Gamma(Q^T) into 12 ordinary electron modes annihilates
+every such state. That is not the intended compression.
+
+Relative to the occupied sea, hole creation is electron annihilation and
+particle creation is electron creation. The reference vacuum is the empty
+quasiparticle state. Charge is particle count minus hole count. The energy-
+complete charge +2 window through grade 2 has 1,107 states:
+  grade 0: 15; grade 1: 156; grade 2: 936.
+
+Retaining six hole and six particle quasiparticle modes gives 12 retained modes
+and 360 charge +2 excitation states through the corresponding excitation-count
+bound (15+120+225). This is a fixed-polarization product-Grassmannian family,
+not the old full sea/particle/complement flag family, and the reference window
+is 36 rather than 48 modes. Those resource changes must be named in any new
+experiment. Retained quasiparticle CAR holds on the full retained Fock space;
+an energy/excitation window must not be mistaken for the full CAR representation.
+
+3. ACTUAL CORRECTNESS RESULTS
+
+Both SU(2)_3 and SU(3)_2 were tested in their existing charge-two channels at
+grades 0,1,2. Results are in POLARIZED_FOCK_RESULTS.json:
+- Physical reference Fock Gram versus exact affine Gram max error: 2.84e-14.
+- Uncompressed physical Riesz sewing versus analytical sewing: 3.61e-16.
+- True null-state norm after Hardy or random polarized compression: <=4.37e-15.
+- Compression operator norm: 1 for Hardy and 0.98335 for the sampled random map.
+
+POLARIZED_MAP_CERTIFICATE.json supplies separate checks:
+- Explicit small electron-Fock quasiparticle CAR residual: 2.22e-16.
+- Electron-operator construction versus determinant-minor phase convention: 0.
+- Retained Fock isometry residual: 4.44e-16.
+- Hole/particle within-block gauge invariance of physical inner products:
+  7.11e-15.
+
+RADIAL_CORRECTNESS.json verifies the differentiable map against the independently
+implemented NumPy exterior map to 1.11e-16 and a directional gradient against
+finite differences to 4.30e-12. This supplementary fixture was completed after
+the scoring process began. Its first invocation failed on JSON list/tuple
+formatting, before the mathematical comparison; only the fixture conversion
+was repaired. No fit, selection rule, model or production code changed.
+
+4. IMPORTANT EXACT ANALYTICAL BASELINE
+
+Quotient-first compression by an arbitrary physical descendant-state projector
+has a powerful representer baseline. In orthonormal physical coordinates,
+sewing is d_n^T c_n. Projection onto span(c_n) preserves the full contraction
+exactly, at rank at most dim(V_1)dim(V_2), regardless of the PBW dimension.
+
+QUOTIENT_FIRST_RESULTS.json verifies all existing low-grade modules: rank <=4
+on SU(2)_3 and <=9 on SU(3)_2 recovers every coefficient, even where physical
+quotient ranks reach 45 and 93. Null-lift and reduced-basis changes remain at
+about 1e-15. This is an essential baseline, not a neural learning result.
+
+Consequently, a benchmark that only learns arbitrary per-grade physical
+projectors for fixed external couplings risks being algebraically trivial.
+Meaningful compression learning needs constraints such as a common one-particle
+map across grades/probes/sectors, or genuinely held-out physical probes. The
+particle/hole construction above provides such a shared one-particle constraint;
+the arbitrary Ward-support projector belongs to a different resource family.
+
+5. REFERENCE QUALITY AND THE FROZEN SMALL LEARNING PILOT
+
+The new shorter domain was explicitly declared; it is not a relabelling of the
+old [0.1,0.9] benchmark. At grade 2, frozen evaluation nodes .105..395 give:
+  SU(2)_3 full-reference physical RRMS 0.006285, max-node error 0.01618.
+  SU(3)_2 full-reference physical RRMS 0.009337, max-node error 0.02292.
+Thus the sampled reference-quality requirement of 5% passes on this new task.
+The old full [0.1,0.9] low-grade reference still fails.
+
+RADIAL_PILOT_PROTOCOL.json was written before any learned target scores. It
+fixes three starts, 64 Adam steps, learning rate .05, and source labels at
+x=.1,.25,.4. Source is SU(2)_3; target is SU(3)_2 at the 30 different evaluation
+nodes. The very small family is U_h=v_h tensor I_6 and U_p=v_p tensor I_6,
+with unit radial vectors in R^3. The same learned parent map is used on both
+current sectors. Repeated starts and nearby evaluation nodes do not constitute
+independent physical datasets; no significance claim is made.
+
+The learner radial_worker.py imports no algebra backend or target evaluator.
+Its source run receives one source capability file with source physical Riesz
+arrays and source labels. All three source-selected states were hashed into
+SOURCE_SELECTION_SEAL.json before target-trained fits or learned-target scoring.
+No target file path or target labels enter those source calls. This is a code/
+capability separation, not a hostile operating-system sandbox. A separately
+labelled target-trained comparator receives the target capability and its own
+three vector-valued target training observations (12 real scalar components in
+the two channels); it is not a zero-target-data arm.
+
+Physical evaluation RRMS (all prescribed starts retained):
+                      SU(2)_3 source      SU(3)_2 target
+  Hardy               0.0594051           0.1024386
+  fixed random mean   0.9123576           0.9119032
+  source-trained mean 0.0594100           0.1024445
+  target-trained mean 0.0594054           0.1024389
+
+The source-trained map transfers Hardy-level quality, but does not improve it.
+The target-trained comparator also returns Hardy-level quality. The flavour-
+symmetric radial family is insufficient to demonstrate adaptive learning here.
+No favorable seed or setting was substituted. Six fits used about 7.92 summed
+worker wall seconds; the complete folder is about 2MB. No efficiency advantage
+is inferred from these development timings.
+
+6. NEXT SCIENTIFIC GATE
+
+The construction supports a next experiment with general fixed-polarization
+hole/particle isometries and a common map learned on source physical probes,
+then tested on untouched dual-sector probes. Before training that larger family,
+measure derivative cost and define probe/rank coverage, analytic Ward-support
+baselines, target-labelled comparators, and physical reference tolerances.
+Held-out external polarizations should be specified as physical states, not
+arbitrary row identifiers, with symmetry-equivalent probes kept together.
+
+The present files establish finite-grade mathematical feasibility and a neutral
+small pilot. They do not yet establish a positive duality learning advantage,
+neural added value, an all-grade physical theorem, or closure of the capstone.

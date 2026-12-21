@@ -1,0 +1,294 @@
+ORIGINAL-LAW CONTINUUM LIMIT AND FINITE-GRADE ERROR BUDGET
+2026-11-04
+
+Scope and outcome
+=================
+The construction retains the original independent Fourier-frequency law and
+Berezin contraction. The charged readouts are finite angular projections of
+the actual neural fields, followed by the fixed physical Riesz-state
+polynomials. There is no empirical covariance inversion, whitening, fitted
+KZ coefficient, change of frequency distribution, or normalization of the
+finite-neural response to its own value at the reference point.
+
+For grade 3 the frozen practical cell epsilon=0.001, L=2,097,152 meets the
+predeclared 1% relative Frobenius error criterion at every one of the fixed
+34 sampled cross-ratios in [0.1,0.4]. The maximum sampled-node errors are
+0.528606% for SU(2)_3 and 0.774602% for SU(3)_2. Aggregate relative errors
+are 0.217364% and 0.318551%. These are full-frequency ensemble expectations
+of actual finite-L charged polynomials, rather than polynomials evaluated
+at the mean pairing. They do not establish that a single randomly drawn
+frequency bank of that width attains the same precision.
+
+All 20 frozen grade-3 parameter cells, including failures, are retained in
+GRADE3_RESULTS.json. The separate grade-2 ladder has all 27 frozen cells.
+The sub-1% statement above concerns sampled points, not a supremum over
+the continuous interval. No outward-rounded interval certificate is claimed.
+
+1. Actual neural angular pairing
+===============================
+Let the independent frequency samples have polar coordinates (p,phi),
+with phi uniform and radial density
+
+  rho(p) = p^(2 alpha-1) exp(-epsilon p)/Z,
+  Z = integral_[p_-,p_+] p^(2 alpha-1) exp(-epsilon p) dp.
+
+For outer radius R=1 and inner radius S=1/2, the empirical cross-radius
+angular pairing for n,k>=1 of equal parity is
+
+  Gamma_nk = L^(-1) sum_i g_nk(p_i,phi_i),
+
+  g_nk = -2 (-1)^n Z i^(n-k) R^n S^(1-k)
+          p^(1-2 alpha) J_n(2pR) J_(1-k)(2pS)
+          exp(i(k-n)phi).
+
+Opposite-parity entries vanish by the antisymmetric sine kernel before
+averaging. Angular integration sets the mean of every off-diagonal entry
+to zero. The radial power in g cancels the sampling-density power, so
+the diagonal mean is independent of alpha. Its Cauchy limit is 1.
+
+The degree-3 probe coefficients are obtained by substituting this actual
+Gamma into products of hole and particle minors, not by identifying
+rank two with the KZ equation. The physical-state files and their exact
+determinant polynomial extraction are in ../audit/. There are eight
+allowed Gamma variables, 17 unique monomials through grade 3, and maximum
+polynomial degree 8. Coefficients were checked against direct determinants
+at independently chosen complex matrices. Bra and ket charges are -2 and
++2. Conditional Berezin Wick ordering removes contractions internal to
+each charged polynomial; cross contractions remain the actual Gamma.
+This Wick subtraction is explicitly conditioned on the sampled frequency
+bank. Consequently, when expanded in ordinary field monomials, its lower
+terms can have known bank-dependent coefficients. That dependence is part
+of the disclosed observable design; it neither changes the frequency law
+nor replaces the cross pairing by the identity.
+
+The reported physical response is U_L,epsilon^[D](x)=R_L,epsilon^[D](x) N_D,
+where N_D is the inverse CAR finite-grade matrix at x0=0.2. N_D is computed
+from the fixed physical states with Gamma=I. It neither depends on L or
+epsilon nor uses the finite-neural response or the KZ target as fitting data.
+The KZ reference is used only to evaluate the physical approximation error.
+
+2. Analytic regulated Cauchy limit
+================================
+At alpha=1/2 the mean point pairing before radial cutoffs can be integrated:
+
+  K_epsilon(delta) = (1/delta)
+       [1 - epsilon/sqrt(epsilon^2 + 4 |delta|^2)].
+
+This follows by angularly integrating the actual neural sine kernel and
+using the Laplace transform of J_1. It derives the limiting Cauchy pairing
+from the original frequency law; it does not impose canonical
+anticommutation relations on the finite neural fields.
+
+On the two circles |delta|>=R-S=1/2. Cutting out p<p_- gives a point-kernel
+error at most 1.5 p_-^2: use |J_1(2p|delta|)|<=p|delta| and |delta|<=3/2.
+The upper tail is at most 2 exp(-epsilon p_+)/epsilon, using |J_1|<=1.
+The infinite-window regulator contribution is at most 2 epsilon.
+Consequently, with A_n=R^n S^(1-n),
+
+  |E Gamma_nn - 1| <= A_n [2 epsilon + 1.5 p_-^2
+                            + 2 exp(-epsilon p_+)/epsilon].        (1)
+
+For D=3, A_n=(1,2,4,8). The frozen ladder uses
+
+  p_- = epsilon^2,
+  p_+ = [log(32)-3 log(epsilon)]/epsilon.
+
+Thus the right side tends to zero and the largest upper-tail contribution
+in (1) is no larger than epsilon^2/2. For D=2 the corresponding constant
+inside the logarithm is 16. The cutoffs vary with the regulator but the
+functional form of the law remains unchanged. A fixed finite cutoff and
+fixed positive epsilon have a genuine regulator floor; increasing width
+alone cannot remove it.
+
+3. Exact finite-width averaging
+==============================
+For any fixed monomial with r pairing factors, independence gives
+
+ E product_(a=1)^r Gamma_(t_a)
+   = sum_(pi set partition of {1,...,r}) (L)_(|pi|)/L^r
+         product_(B in pi) E product_(a in B) g_(t_a).               (2)
+
+Falling factorials are zero if |pi|>L. Each one-feature block moment is
+integrated against the original radial law. It vanishes exactly unless
+sum_(a in B)(k_a-n_a)=0. No Wick or Gaussian replacement is made in (2).
+For r<=8, 4,140 partitions at the largest degree are inexpensive. The
+frequency mean has already incorporated finite-width collision terms
+before any polynomial coefficient or learning response is reported.
+
+The numerical radial integral uses composite Gauss--Legendre quadrature
+on panels of width at most one, with orders 16 and 24. All frozen parameter
+cells pass coefficient agreement within the stated tolerance. At the
+practical grade-3 cell the largest coefficient discrepancy is at the
+scale of floating-point rounding. Refinement agreement is numerical
+validation; it is not an interval enclosure of the quadrature error.
+
+4. A sufficient joint width--regulator limit
+==========================================
+Fix finitely many angular modes and any finite-degree charged readout.
+For 0<alpha<1, one-feature absolute block moments of order r>=2 obey
+
+  |E product_(a=1)^r g_(t_a)| <= C_(t_1,...,t_r) Z^(r-1),           (3)
+
+with constants uniform as epsilon decreases, p_- decreases and p_+
+increases. To see this, write g=Z kappa. At small p, the Bessel bounds
+give kappa=O(p^(2-2 alpha)); the radial integrand in a block moment is
+O(p^(2r-1-2 alpha(r-1))), which is integrable. At large p, fixed-order
+Bessel asymptotics give kappa=O(p^(-2 alpha)); the integrand is
+O(p^(-1-2 alpha(r-1))), also integrable. The same estimates apply when
+some factors are complex conjugates.
+
+Singleton means stay bounded and converge by (1). In a partition with
+b blocks, (3) and (2) give a collision contribution bounded by a constant
+times (Z/L)^(r-b). The all-distinct coefficient tends to one. Hence
+
+  Z/L -> 0, p_- -> 0,
+  exp(-epsilon p_+)/epsilon -> 0                                  (4)
+
+are sufficient for convergence of every fixed finite collection of these
+moments to the Cauchy/CAR finite-grade result. In the present cutoff ladder
+Z~Gamma(2 alpha) epsilon^(-2 alpha), so L epsilon^(2 alpha)->infinity is
+sufficient. At alpha=1/2, the chosen L proportional to epsilon^(-2)
+satisfies this condition. This is a sufficient joint path, not a claim
+of optimal width scaling.
+
+Applying the same argument to products with conjugates establishes
+frequency-bank variance O(Z/L) for each fixed polynomial and RMS
+fluctuation O(sqrt(Z/L)). Constants depend on the readout, finite grade,
+and mode set. A numerically small error of E[U] therefore does not itself
+certify a typical-bank error or a high-probability sample complexity.
+
+There is no uniform-in-grade result here. Derivatives at coincident
+points, bare all-grade point correlators, and an exchange of the
+infinite-grade and regulator/width limits are outside the proof.
+
+5. Explicit finite-width majorants at alpha=1/2
+==============================================
+For the implemented finite mode set, write kappa_i=g_i/Z. On 0<=p<=10,
+
+  |kappa_i| <= B_i,
+  B_i = sqrt(2) A_i if the second Bessel order is zero, otherwise A_i.
+
+This uses |J_0|<=1 and |J_n|<=1/sqrt(2) for positive integer n. For p>=10,
+
+  |kappa_i| <= D_i/p,
+  D_i = [2 A_i/(pi sqrt(RS))] q_n(20) q_|1-k|(10),
+  q_n(z) = sum_(j=0)^ell |a_j(n)| z^(-j),
+  a_j(n) = product_(s=1)^j [4n^2-(2s-1)^2]/(8^j j!),
+  ell >= max(n-1/2,1).
+
+The last included term bounds the first omitted remainder in the
+fixed-order real Hankel expansion, using the DLMF real-argument remainder
+bound. Thus for an angularly balanced block of order r>=2,
+
+  |E product g_i| <= Z^(r-1)
+    [10 product B_i + 10^(1-r) product D_i/(r-1)].                  (5)
+
+An unbalanced block has moment zero. Singleton bounds are 1+delta_i
+on diagonal modes and zero on off-diagonal modes, where delta_i is (1).
+
+To bound the width bias of a monomial, bound the missing all-distinct
+coefficient by [1-(L)_r/L^r] times the singleton-product bound, and add
+every collision partition using (5). To bound the regulator bias of a
+diagonal-only monomial, use product_i(1+delta_i)^(e_i)-1. Monomials with
+an off-diagonal factor have zero product of singleton means, hence zero
+regulator bias relative to their CAR value. Absolute polynomial
+coefficients, positive x powers, and the entrywise absolute CAR
+normalizer propagate these estimates into matrix error bounds.
+
+The decomposition is
+
+  ||U_L,epsilon^[D] - U_KZ||
+    <= ||U_CAR^[D]-U_KZ||       [finite grade]
+       + ||U_mean,epsilon^[D]-U_CAR^[D]|| [regulator]
+       + ||E U_L,epsilon^[D]-U_mean,epsilon^[D]|| [width].           (6)
+
+Here U_mean substitutes E Gamma into the polynomial; it is a comparison
+term only and is not substituted for the actual finite-L answer. The
+grade component uses an independently validated numerical KZ reference.
+The other two components have the analytic majorants above. Evaluation
+in float64 and the numerical grade reference mean that (6), as reported,
+is not an outward-rounded interval certificate.
+
+6. Results and resource cost
+===========================
+All percentages below use Frobenius norms, with the fixed KZ response
+as denominator. Aggregate relative error is the norm of the stacked
+34-node matrix array; maximum-node error takes the largest per-node ratio.
+
+Practical grade-3 cell: epsilon=.001, L=2,097,152
+                       SU(2)_3     SU(3)_2
+  Grade-only RRMS       0.174713%   0.273420%
+  Regulator RRMS        0.128150%   0.130101%
+  Width RRMS            0.047331%   0.047365%
+  Actual total RRMS     0.217364%   0.318551%
+  Maximum-node error    0.528606%   0.774602%
+  Triangle majorant     2.172007%   2.078327%
+
+The separate norm terms need not add to the observed total because their
+errors can point in different directions. The practical numerical pass
+must not be advertised as passing the conservative analytic bound.
+
+Conservative grade-3 cell: epsilon=.0005, L=4,000,000,000
+                       SU(2)_3     SU(3)_2
+  Actual total RRMS     0.209725%   0.309296%
+  Maximum-node error    0.524456%   0.764183%
+  Triangle majorant     0.422421%   0.502872%
+  Max-node majorant     0.744595%   0.960881%
+
+The last row is the maximum, over the same sampled nodes, of the
+nodewise version of (6), using the analytic regulator and width bounds
+plus the validated numerical grade error. It is not a continuous-domain
+or interval-certified bound.
+
+At grade 2, the exact CAR truncation already has maximum-node errors
+about 1.30% and 1.87% on this domain. Refining the frequency law cannot
+remove that grade floor. It can achieve aggregate sub-1%: the frozen
+epsilon=.0005, L=4e9 cell has observed RRMS .541648%/.800429% and
+aggregate triangle majorants .757964%/.994235%. Actual grade-3 states
+are required for the sampled uniform precision target.
+
+Exact expectation computation does not scale linearly in the nominal
+width: L enters the finite partition weights analytically. The complete
+grade-3 ladder ran in about 16 seconds in this workspace, rather than
+drawing billions of frequencies. This is an analytic-computational
+evaluation of a finite-width model, not a demonstration of economical
+frequency-bank sampling at L=4e9. A naive float64 p,phi bank at that
+width alone would require about 64 GB, before features or contractions.
+At L=2^21 the same p,phi arrays require about 32 MiB, but actual
+conditional-bank concentration and readout cost need their own analysis.
+
+7. Optional distinct-neuron readout (not used)
+============================================
+For a monomial of degree r, a neuron-resolved U-statistic
+
+  [(L)_r]^(-1) sum_(i_1,...,i_r all distinct) product_a g_(t_a)(W_i_a)
+
+has expectation equal to product_a E g_(t_a), exactly at finite L>=r.
+It could remove frequency-collision bias without altering the law or
+inverting a covariance. This is a different observable class: it needs
+neuron identities and distinct-index constraints and is not, in general,
+the same polynomial of the summed neural fields. For charged probes one
+must impose the relevant constraint across all surviving cross
+contractions, and conditional Wick ordering must still be specified.
+The experiments above use the ordinary actual finite-neural determinant
+polynomials and all their collision terms. No U-statistic correction is
+silently included. Treat this as an optional future readout extension,
+not as an improvement already demonstrated for the manuscript model.
+
+Primary mathematical references
+==============================
+NIST DLMF, section 10.14, real-argument Bessel inequalities:
+  https://dlmf.nist.gov/10.14
+NIST DLMF, section 10.17(iii), fixed-order large-argument expansions
+and real-argument remainder bounds:
+  https://dlmf.nist.gov/10.17#iii
+
+Files
+=====
+regulator_ladder.py, FROZEN_PROTOCOL.json, RESULTS.json,
+  CONTINUUM_RESPONSES.npz: original prospective grade-2 ladder.
+grade3_refined.py, GRADE3_PROTOCOL.json, GRADE3_RESULTS.json,
+  GRADE3_RESPONSES.npz: prospective physical grade-3 ladder.
+GRADE3_NODEWISE_BUDGETS.json: supplementary nodewise triangle bounds
+  evaluated only at already frozen parameter cells; no learning redesign.
+All prior source, release, script and result bytes remain unchanged.

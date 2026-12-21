@@ -1,0 +1,221 @@
+FINITE-NEURAL CHARGED-PROBE IDENTIFICATION — TESTED RESULTS
+4 November 2026
+
+RESULT AND SCIENTIFIC BOUNDARY
+
+Two useful realizability statements now have explicit implementations:
+1. A nonlocal, physical-SU(2)xSU(3)-invariant charge-6 Hodge probe has two actual
+   finite-neural preparation directions, with an exact row/column-transposition
+   identity at every tested width. These are raw pointwise parent amplitudes.
+2. Finite-grade charged Riesz-state probes can be realized as conditionally
+   Wickordered polynomials of the architecture's actual angular neural fields.
+   Their measured finite-L coefficients approach the independently certified
+   physical reference, and have a full-rank two-dimensional preparation map.
+
+Neither statement proves that arbitrary bare pointwise finite-neural charge-6
+correlators are individual WZW blocks at all grades. The explicit Hodge family
+fails that stronger identification check. The angular construction instead
+defines a grade-diagonal charged mode-sewing readout, with public Sugawara grade
+weights; its finite-width departures from KZ and the flat pairing are measured.
+
+1. EXACT NATIVE ROW/COLUMN CHANNEL MAP
+
+native_channel_duality.py independently contracts the two Hodge probes from
+construction/finite_probe.py, using raw determinants of actual conditional
+Fourier--Berezin kernels. It does not import KZ data or whiten frequencies.
+
+Channel transposition maps the 2x3 array to a 3x2 array through
+  pi = (0,2,4,1,3,5), det(pi)=-1.
+The source row-symmetric/column-antisymmetric wedge-two projector maps to the
+target row-antisymmetric/column-symmetric projector, and conversely. The Hodge
+volume orientation and external wedge signs are explicit.
+
+Source raw external indices:
+  (0,3,14,5), (0,4,5,13).
+Their transposed target indices:
+  (0,1,13,10), (0,3,10,8).
+For these indices the external wedge signs are both positive. With canonical
+epsilon conventions,
+  M_target = -M_source swap,
+  beta_target = -swap beta_source.
+Thus the paired raw native readouts agree exactly, without target observations.
+The identity was checked for widths4,16,64 and four moving insertion positions.
+The independently contracted source responses agree with the construction API
+to1.99e-15; the channel-projector transformation residual is zero.
+This identity concerns shared-parent charged channel readouts, not a complete
+equivalence of the two WZW theories or equality of their conformal blocks.
+
+2. WHY RANK TWO ALONE DOES NOT IDENTIFY KZ BLOCKS
+
+check_block_identification.py varies the second insertion in the actual geometry
+(0,z,1,w), w=1.6+0.2i. It uses the actual complex cross ratio
+  chi=z(1-w)/(z-w), chi'=w(w-1)/(z-w)^2.
+The earlier preliminary comparison treating z itself as canonical cross ratio
+was invalid and is superseded. No learning or probe code changed in this repair.
+
+The actual raw response matrices have large antiholomorphic dependence at finite
+width/regulator. Their real-path connection's discriminant, tr(A)^2-4det(A),
+also differs from either transformed individual KZ connection. This invariant
+is unchanged by constant channel-basis conjugation or addition of an arbitrary
+scalar connection. A tracefree antiholomorphic connection test independently
+checks that a common nonholomorphic scalar spectator cannot remove the defect.
+The rational residue invariants were independently compared with the certified
+KZ implementation: errors1.67e-16/2.22e-16.
+
+This falsifies an exact identification of the tested bare Hodge responses with
+individual blocks by only a constant basis/calibration and scalar prefactor.
+It does not rule out controlled limits, more elaborate sector-separating probes,
+or the finite-grade angular construction below.
+
+3. ACTUAL ANGULAR NEURAL SUBSTITUTION
+
+For bra harmonic n>=1 at outer radius R and ket harmonic1-k<=0 at inner S,
+the actual rescaled Bessel feature pairing is
+
+ Gamma_L[n,k] = -2(-1)^n i^(n-k) Z R^n S^(1-k)
+   mean_j[p_j^(1-2alpha) J_n(2p_jR) J_(1-k)(2p_jS) exp(i(k-n)phi_j)]
+
+when n-k is even, and zero otherwise. This is exactly the contraction of the
+architecture's angular Fourier features; no positive-Hermitian Gram, inverse
+frequency normalization, or sample-dependent whitening is imposed. Gamma_L is
+generally complex and need not be positive.
+
+Every existing fixed-grade physical Fock/Riesz state is a finite linear
+combination of particle/hole creation monomials. Replace each creation mode by
+the actual negative-NS neural angular mode. Define the bra using positive modes
+at the outer radius. Conditional Wick ordering inside each polynomial removes
+all within-bra and within-ket contractions, as allowed by the manuscript's
+finite-neural composite prescription. Cross correlations are determinant minors
+of Gamma_L on particle and hole modes, with the electron/quasiparticle phases
+explicit. Each ket has net charge+2 and each bra charge-2.
+
+For fixed grade this is a literal finite-neural charged polynomial observable.
+The physical Riesz coefficients and channel tensors are fixed independently of
+frequency samples, neural response values, or KZ outputs. Reference null vectors
+represented by a zero Fock polynomial remain zero under this substitution.
+The contractions are computed before frequency averaging. In particular,
+E[det Gamma_L] must not be replaced by det(E Gamma_L) at finiteL.
+
+Independent direct angular integration of the original trigonometric features
+with2048angularnodes agrees with the Bessel formula to1.07e-14. At fixed annular
+regulator, empirical width convergence is toward the regulated Gaussian-mode
+reference; that reference then approaches the CAR pairing after regulator
+removal. The tested regulator sequence reduces physical finite-grade bias from
+about24%at epsilon.2 to2.54/2.58%at epsilon.02. Low-width finite-frequency banks
+can have substantial error and are retained in the records.
+
+4. FROZEN MATRIX EXPORT FOR THE ACTUAL FINITE-NEURAL LEARNING TEST
+
+finitegrade_neural_response.py first froze all four fresh frequency seeds at
+L32768/131072. The highwidth extension then froze L524288 and seeds940331--940334
+after the lower-width variance was known, without viewing the new highwidth
+outcomes. All four new banks are retained. The first bank was designated the
+canonical source before the outcomes were sent to the parent session.
+
+At grade<=2, assemble the actual neural Frobenius matrices F_A,L(x),F_B,L(x):
+rows are external invariant tensor components and columns the two channels.
+The normalized matrices are
+  A_L(x)=F_A,L(x) [F_A,CAR,grade2(.2)]^-1,
+  B_L(x)=F_B,L(x) [F_B,CAR,grade2(.2)]^-1.
+Only the fixed exact-CAR reference matrices normalize them. Their actual neural
+basepoint values are NOT reset to identity. The physical output tensor bases
+were independently verified against ReducedTask.kz: the residue differences
+are exactlyzero for both sides. Therefore the exported P and P0=f(.2)P use the
+correct bases, not an arbitrary block-space isomorphism.
+
+The response polynomial is finite-grade angular sewing:
+  F_lambda,L(x)=sum_(n=0)^2 x^(alpha_lambda+n) a_lambda,n,L.
+The powers are public grade-evolution weights derived from the representation;
+the coefficients are actual finite-neural contractions. This must not be
+described as measurement of a bare pointwise charge-6 four-point function.
+
+On the separately declared domain[.1,.4], the exact CAR grade-two matrix differs
+from full KZ by0.51%SU2/0.77%SU3aggregateRRMS. For all four L524288banks, actual
+native-to-full-KZ RRMS values are:
+  SU2:0.514%,2.687%,3.633%,1.544%.
+  SU3:0.767%,2.852%,3.814%,1.804%.
+All8side-bankconditions pass10%max-node relative error. Seven pass5%; the
+SU3seed940333 condition has5.003825%max-node error and fails5%, retained openly.
+Actual flat-pairing RRMS defects are0.615%,5.252%,7.093%,2.969%, not zero.
+
+At x0=.2 the minimum singular value across all eight native preparation maps is
+0.96475. Thus outgoing invariant covectors and incoming channel combinations
+span a sufficiently rich two-dimensional family of actual finite-neural
+mode-sewing probes. Source ell^T A_L(x)v and target w^T B_L(x)P0^-1ell are fixed
+linear combinations of those charged polynomials. Their relationship is a
+declared paired preparation, with measured finite-width duality defects.
+
+5. EXPLICIT REALIZATION FORMULA AND THE NATIVE LEARNING AUDIT
+
+Write U_(lambda,n,a),L for the conditionally Wickordered charge+2 neural
+polynomial obtained by substituting actual angular creation modes into physical
+Riesz ket column a. Write V_(lambda,n,b),L for the charge-2 dual polynomial.
+Their cross contraction is the actual finite-L Berezin tensor
+  T_(lambda,n),L[b,a] = <V_(lambda,n,b),L U_(lambda,n,a),L>_(Gr|W).
+Let Phi_(lambda)[i,b,a] be the fixed invariant tensor projection stored in the
+physical capability. Let C_A be the exact-CAR finite-grade Frobenius matrix at
+x0, and r=C_A^-1 v. The source scalar is the expectation of the explicit
+charge-balanced polynomial readout
+
+  O_A,L(ell,v;x) = sum_(lambda,n,i,b,a)
+    ell_i r_lambda x^(alpha_lambda+n) Phi_(lambda)[i,b,a]
+    V_(lambda,n,b),L U_(lambda,n,a),L.
+
+By linearity, <O_A,L>=ell^T A_L(x)v. For the target, replace the source
+polynomials/projection by their target counterparts and set
+  r=C_B^-1 P0^-1ell,
+with outgoing contraction w_i. This gives <O_B,L>=w^T B_L(x)P0^-1ell.
+All coefficients, exponent weights, reference normalizers and P0 are fixed by
+the stated architecture/representation conventions. No measured KZ response or
+target neural response is substituted for a contraction in this definition.
+
+Important purity distinction: a generic contraction ell_i Phi[i,b,a] is not
+generally rank1 in the external bra/ket indices. Direct rank checks give4in
+the SU2 external9x4tensor and9in the SU3 external9x9tensor. Thus the formula is
+proved as a finite linear combination of charged probe-PAIR readouts, rather
+than a claimed single pure outgoing bra polynomial at a fixed ket. Such sums
+are still actual finite-neural charge-balanced polynomial observables; an SVD
+or ordinary matrix-unit expansion realizes them as finitely many charged
+polynomial-pair outputs with a fixed linear head. No additional sampled neural
+variables are introduced. This does not prove local point-probe realization.
+
+The parent session's frozen finitegrade_learning.py was inspected. It builds
+source observations using A_L^T and target truth using B_L P0^-1, retains real
+and imaginary parts, and gives its fitting/selection routines only the native
+source observations. KZ arrays are used only in the separate physical-error
+comparison. The first frequency bank940331 is source; banks940332--940334 are
+held-out targets. Five fresh preparation families per direction give30family/
+heldout-bank scoring cells; all prescribed cells remain included.
+
+The executed root study reports mean native target neural RRMS0.004693 for
+SU2->SU3 and0.002945 for SU3->SU2, with zero target observations in source fitting
+or selection. Prediction versus the full KZ reference is about0.028788/0.026027,
+which includes the physical finite-width/finite-grade mismatch. The selected
+fit used48complexsource fitting+16complexsource validation readouts, equivalently
+96+32rawreal components. Those are not128independent scientific samples; the
+complex quadratures and repeated preparations are structured measurements.
+
+This closes a useful finite-grade MODE-SEWING realization and native-learning
+test. It does not close exact finite-L flat KZ transport, local charge-6 point
+four-point identification, or all-grade neural conformal-block identification.
+Those distinctions are necessary for the stronger result to be stated correctly.
+
+6. FILES AND REPRODUCTION
+
+- native_channel_duality.py / NATIVE_CHANNEL_DUALITY.json: exact raw parent map.
+- check_block_identification.py / BLOCK_IDENTIFICATION_CHECKS.json: rawpoint
+  falsification using actual geometry; supersedes preliminary coordinate check.
+- neural_mode_substitution.py / NEURAL_MODE_SUBSTITUTION_RESULTS.json: actual
+  empirical angularmode substitution and iterated width/regulator diagnostics.
+- verify_neural_modes.py / NEURAL_MODE_VERIFICATION.json: direct angular fixture
+  and initial large-width development banks.
+- finitegrade_frozen/: first fresh two-width/four-seed matrix experiment.
+- highwidth_frozen/: all four final banks, reference, protocol and results.
+- highwidth_neural_response.py: exported matrix evaluator and frozen generator.
+- independent_identification_checks.py / IDENTIFICATION_INDEPENDENT_CHECKS.json:
+  certified residue invariants and actual preparation-rank checks.
+
+All scripts use NumPy/SciPy; full physical-reference generation additionally
+uses the existing prior NN-WZW backend and capability arrays at their identified
+local paths. No original evidence was modified. Existing frozen runs refuse
+overwrite. Use a fresh working copy for reconstruction, not the frozen directories.

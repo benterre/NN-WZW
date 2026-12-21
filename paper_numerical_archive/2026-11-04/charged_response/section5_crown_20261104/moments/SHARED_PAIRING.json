@@ -1,0 +1,94 @@
+{
+  "status": "PASS full degree12 sharedfrequency expectation and covariance computed",
+  "protocol": {
+    "status": "Frozen before degree12 results; prior degree6 outcomes known",
+    "widths": [
+      4,
+      16,
+      64,
+      256,
+      32768,
+      131072,
+      524288,
+      2097152
+    ],
+    "epsilon": 0.02,
+    "lower": 0.001,
+    "upper": 400.0,
+    "R": 1.0,
+    "S": 0.5,
+    "grade": 2,
+    "quadrature_orders": [
+      20,
+      32
+    ],
+    "object": "E[f A_L^T P B_L] with a SHARED frequency bank, not product of means",
+    "covariance": "E[z z^dagger]-E[z]E[z]^dagger for eight source/target response entries at x0",
+    "source_files": {
+      "ensemble_mode/MODE_POLYNOMIALS.npz": "638951c3893e98f688db865025fcccd8b1430540c8cb09223ba242d2939493a1",
+      "identification/highwidth_frozen/REFERENCE.npz": "dd10af45cf8e004282d4b91e12c0c98ac64b2148a2d08dc772af384f3e0cdefd"
+    }
+  },
+  "max_degree6_mean_replay_absolute": 1.8189894035458565e-12,
+  "max_degree12_radial_refinement_relative_scaled": 1.503273426781898e-14,
+  "rows": [
+    {
+      "L": 4,
+      "expected_shared_pairing_to_P0_RRMS": 98708998.23107147,
+      "product_of_means_pairing_to_P0_RRMS": 242291.59251826,
+      "collision_covariance_pairing_correction_RRMS": 406.39760825274453,
+      "single_bank_joint_response_relative_RMS_fluctuation_at_x0": 18.917777090759923
+    },
+    {
+      "L": 16,
+      "expected_shared_pairing_to_P0_RRMS": 2808.6510730485265,
+      "product_of_means_pairing_to_P0_RRMS": 40.251974147526475,
+      "collision_covariance_pairing_correction_RRMS": 67.55862365184066,
+      "single_bank_joint_response_relative_RMS_fluctuation_at_x0": 5.512907757487611
+    },
+    {
+      "L": 64,
+      "expected_shared_pairing_to_P0_RRMS": 9.076100524954917,
+      "product_of_means_pairing_to_P0_RRMS": 2.071157541786566,
+      "collision_covariance_pairing_correction_RRMS": 2.290214403825713,
+      "single_bank_joint_response_relative_RMS_fluctuation_at_x0": 1.6010533662409847
+    },
+    {
+      "L": 256,
+      "expected_shared_pairing_to_P0_RRMS": 1.1683792168288942,
+      "product_of_means_pairing_to_P0_RRMS": 0.3282622468304372,
+      "collision_covariance_pairing_correction_RRMS": 0.6332942913549404,
+      "single_bank_joint_response_relative_RMS_fluctuation_at_x0": 0.7984562864560832
+    },
+    {
+      "L": 32768,
+      "expected_shared_pairing_to_P0_RRMS": 0.04676026590579974,
+      "product_of_means_pairing_to_P0_RRMS": 0.05174033419908254,
+      "collision_covariance_pairing_correction_RRMS": 0.005292264589403269,
+      "single_bank_joint_response_relative_RMS_fluctuation_at_x0": 0.07263516534351878
+    },
+    {
+      "L": 131072,
+      "expected_shared_pairing_to_P0_RRMS": 0.05248642685285075,
+      "product_of_means_pairing_to_P0_RRMS": 0.05373078598386602,
+      "collision_covariance_pairing_correction_RRMS": 0.0013236649806706476,
+      "single_bank_joint_response_relative_RMS_fluctuation_at_x0": 0.03632548701410645
+    },
+    {
+      "L": 524288,
+      "expected_shared_pairing_to_P0_RRMS": 0.05391712240828314,
+      "product_of_means_pairing_to_P0_RRMS": 0.054228158215659565,
+      "collision_covariance_pairing_correction_RRMS": 0.0003309537177028054,
+      "single_bank_joint_response_relative_RMS_fluctuation_at_x0": 0.01816373328187169
+    },
+    {
+      "L": 2097152,
+      "expected_shared_pairing_to_P0_RRMS": 0.054274730303685424,
+      "product_of_means_pairing_to_P0_RRMS": 0.05435248571019433,
+      "collision_covariance_pairing_correction_RRMS": 8.274077216984201e-05,
+      "single_bank_joint_response_relative_RMS_fluctuation_at_x0": 0.009081990416933923
+    }
+  ],
+  "elapsed_seconds": 1.4407039160141721,
+  "scope": "Numerical quadrature with exact collision combinatorics, not symbolic arithmetic; covariance is over positive frequency law after conditional Berezin integration"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "fixture": "file_read",
+    "blocked": true,
+    "returncode": 0,
+    "models_fit": 0,
+    "stderr": ""
+  },
+  {
+    "fixture": "privileged_schema",
+    "blocked": true,
+    "returncode": 1,
+    "models_fit": 0,
+    "stderr": "Traceback (most recent call last):\n  File \"/Users/brandonrobinson/Jupyter/NNWZW_Section5_Upgrade_20261104/src/transfer_worker.py\", line 44, in <module>\n    if __name__=='__main__':run(sys.argv[1],sys.argv[2])\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/brandonrobinson/Jupyter/NNWZW_Section5_Upgrade_20261104/src/transfer_worker.py\", line 13, in run\n    cap=Path(cap).resolve();out=Path(out).resolve();events=install_guard(cap,out);bundle=json.loads((cap/'job.json').read_text());validate_public(bundle)\n                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/brandonrobinson/Jupyter/NNWZW_Section5_Upgrade_20261104/src/capabilities.py\", line 7, in validate_public\n    if FORBIDDEN&set(value):raise PermissionError('forbidden privileged field')\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPermissionError: forbidden privileged field\n"
+  }
+]

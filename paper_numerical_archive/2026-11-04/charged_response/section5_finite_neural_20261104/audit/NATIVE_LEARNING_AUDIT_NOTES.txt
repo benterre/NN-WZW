@@ -1,0 +1,105 @@
+NATIVE FINITE-NEURAL LEARNING — INDEPENDENT AUDIT
+4 November 2026
+
+REPLAY RESULT
+
+replay_native_learning.py imports neither the training module nor its metrics.
+It reconstructs the five selected neural states with NumPy and recalculates all
+four width scores from all stored target arrays. It also reconstructs the exact
+source least-squares problem with separate explicit design loops, recomputes
+the actual selected source-validation loss, checks selected epochs, and directly
+recontracts endpoint target geometries through the independently implemented
+native column contractor. Frozen dependency hashes are unchanged.
+
+Maximum selected neural output discrepancy:6.66e-16.
+Maximum selected source-validation criterion discrepancy:2.27e-19.
+Sampled target-native geometry discrepancy:0.
+Every reported aggregate score matches within1e-12.
+
+Mean neural target RRMS:
+  L4     .00543930059
+  L16    .00716525643
+  L64    .00567029224
+  L256   .00583588856
+
+The exact source least-squares estimator obtains target errors about9e-16.
+Its128rawreal-observation design has rank14, matching the public seven-feature,
+two-component preparation family. This is an essentially exact analytical
+identification baseline. The neural study establishes accurate transfer of an
+unknown preparation function, not superiority over that baseline.
+
+FIT/SELECTION INFORMATION
+
+The audited train() interface receives only s, source design matrices, source
+observations and source validation responses. The hidden preparation coefficients,
+target truth, target contractor and final target responses do not enter it.
+They are used outside the fit, after source checkpoint selection. This is an
+audited data-dependency separation, not an operating-system security sandbox.
+
+The source fitting and validation costs are96+32=128real components:24fitting
+controls and8validationcontrols, each with two complex readouts. These are raw
+component acquisition counts, not128independent preparations. A complex pair
+can carry correlated real/imaginary data. The source Gaussian/linear baseline
+uses all those same acquired components, including validation; its better use
+of a known exact preparation basis is a legitimate strong comparator.
+
+The common scale used to express fitting losses is the RMS of the public source
+design on fitting cases. It multiplies prediction and observed labels equally
+and does not redefine the neural field or conditionally invert its covariance.
+It is not the forbidden frequency-wise whitening of a physical readout.
+
+Source, source-validation and target frequency identities are disjoint in the
+saved study, including across widths and preparation families. These identities
+were checked directly. There is one frozen set of five underlying preparation
+functions; their603target pools per width are repeated observable evaluations,
+not603new independently learned physical theories.
+
+THE PRIMARY METRIC IS AGGREGATE RRMS
+
+All20family/width aggregate criteria pass. This does not imply every individual
+two-complex-component vector has error below10%. The audit additionally measures
+individual vector relative errors, preserving small/cancelled denominators.
+The largest is about41.6%; up to1.66% of vectors exceed10% in one cell. No case
+was discarded. This is compatible with small global RRMS, which weights high-
+amplitude responses more strongly. Uniform error guarantees must not be claimed.
+
+SCOPE: CONDITIONAL NEURAL READOUT VERSUS FULL CORRELATOR
+
+native_design() draws one finite W pool and computes its exact conditional
+Berezin charged amplitude. The primary experiment therefore learns actual
+sampled-frequency finite-network charged readouts. It does not itself average
+over the frequency law at each observation. This is a valid native finite-neural
+task, but should be named explicitly.
+
+The exact ensemble calculation in construction/ensemble_exact.py separately
+implements the full two-stage expectation, with all shared-feature collision
+terms. A supplementary no-training test of saved beta(s) against those exact
+mean responses can establish transfer to full NNFT correlation outputs. Such a
+test must be labelled supplementary if chosen after the conditional experiment;
+it does not retroactively change the frozen primary task.
+
+SCOPE: NATIVE CHANNEL IDENTITY VERSUS WZW BLOCK DUALITY
+
+The target layer is an independently checked row/column array transpose and
+joint-sector/Hodge correspondence. Its beta_target=-swap(beta_source) map is a
+native common-parent channel identity. No KZ block values or empirical kernel
+inverse are used to fabricate the labels. This corrects the arbitrary-covector
+problem of the previous capstone for the native charged-readout task.
+
+It does not prove that the new nonlocal charge-six background produces a fixed
+covector in the prior two-dimensional homogeneous KZ block space. Such probes
+can introduce excited-background/spectator terms. The higher-grade Ward/KZ
+identification gate remains independent. Full native preparation rank and exact
+channel transfer must not be renamed all-grade block realization.
+
+REMAINING COMPARATOR
+
+An equal-total target-only neural comparator is absent from the frozen primary
+study. No total-acquisition, runtime or neural-added-value claim is supported.
+It can be added as a separately declared supplementary comparison with the same
+128real-component acquisition budget and fixed model/settings, with target
+validation fully charged. The current exact source LS result already demonstrates
+that neural-specific advantage is not established.
+
+All detailed records and per-cell tails are in NATIVE_LEARNING_REPLAY.json.
+No frozen production file or earlier evidence was modified by this audit.

@@ -1,0 +1,345 @@
+{
+  "status": "PASS selected-state/metric/native-geometry audit",
+  "scope": "actual finite-neural common-parent charged amplitudes; not individual WZW/KZ blocks",
+  "new_training_fits": 0,
+  "frozen_dependency_hashes_unchanged": true,
+  "source_only_fit_API_verified": true,
+  "source_training_loaded_names": [
+    "DT",
+    "Net",
+    "S_E",
+    "abs",
+    "best",
+    "beststep",
+    "estimate",
+    "float",
+    "h",
+    "history",
+    "hv",
+    "k",
+    "loss",
+    "m",
+    "mv",
+    "net",
+    "np",
+    "opt",
+    "pred",
+    "range",
+    "real_design",
+    "s",
+    "scale",
+    "seed",
+    "selected",
+    "st",
+    "step",
+    "sv",
+    "svt",
+    "torch",
+    "v",
+    "val",
+    "vv",
+    "y",
+    "yv",
+    "yy"
+  ],
+  "max_neural_forward_discrepancy": 6.661338147750939e-16,
+  "max_selected_validation_discrepancy": 2.270048298641525e-19,
+  "max_sampled_native_target_geometry_discrepancy": 0.0,
+  "neural_means_by_width": {
+    "4": 0.005439300593849951,
+    "16": 0.0071652564274523045,
+    "64": 0.00567029223565896,
+    "256": 0.005835888563506929
+  },
+  "exact_source_LS_means_by_width": {
+    "4": 9.303794250561184e-16,
+    "16": 9.554816284157634e-16,
+    "64": 8.777352106522468e-16,
+    "256": 8.627956358664006e-16
+  },
+  "wrong_bridge_means_by_width": {
+    "4": 1.8515424130180669,
+    "16": 1.8407954678246647,
+    "64": 1.855444824973127,
+    "256": 1.8772234870814324
+  },
+  "equal_total_target_only_comparator": "NOT INCLUDED in frozen primary study; required before total-acquisition/neural-superiority claim",
+  "observation_accounting": "96fit+32validation rawrealcomponents; correlated publicforwarddesign rank14, not128independent preparations",
+  "records": [
+    {
+      "family": 410101,
+      "source_neural_forward_max": 2.220446049250313e-16,
+      "source_validation_discrepancy": 6.352747104407253e-22,
+      "source_LS_saved_coefficient_difference": 2.3266943927069406e-12,
+      "source_LS_hidden_truth_coefficient_difference": 1.0624834345662748e-12,
+      "source_raw_real_components": 96,
+      "validation_raw_real_components": 32,
+      "exact_source_real_design_rank": 14,
+      "source_frequency_pools": 32,
+      "target_frequency_pools": 2412,
+      "source_target_frequency_disjoint": true,
+      "widths": [
+        {
+          "L": 4,
+          "neural_target_RRMS": 0.0069738290793382755,
+          "exact_source_LS_target_RRMS": 8.149893034762267e-16,
+          "wrong_bridge_target_RRMS": 2.187614846675377,
+          "individual_vector_relative_error_median": 0.00732220417807883,
+          "individual_vector_relative_error_p95": 0.032254104107702034,
+          "individual_vector_relative_error_max": 0.1535652159984957,
+          "fraction_individual_vectors_over10percent": 0.001658374792703151
+        },
+        {
+          "L": 16,
+          "neural_target_RRMS": 0.008268178055507149,
+          "exact_source_LS_target_RRMS": 7.379747279988386e-16,
+          "wrong_bridge_target_RRMS": 2.2606697798531554,
+          "individual_vector_relative_error_median": 0.0070114536624856305,
+          "individual_vector_relative_error_p95": 0.023387768907481274,
+          "individual_vector_relative_error_max": 0.14181921591604743,
+          "fraction_individual_vectors_over10percent": 0.001658374792703151
+        },
+        {
+          "L": 64,
+          "neural_target_RRMS": 0.00823231518230831,
+          "exact_source_LS_target_RRMS": 6.587292634434656e-16,
+          "wrong_bridge_target_RRMS": 2.273606411623392,
+          "individual_vector_relative_error_median": 0.0066500562496632065,
+          "individual_vector_relative_error_p95": 0.015982306089866262,
+          "individual_vector_relative_error_max": 0.04560573616461226,
+          "fraction_individual_vectors_over10percent": 0.0
+        },
+        {
+          "L": 256,
+          "neural_target_RRMS": 0.008713538339671494,
+          "exact_source_LS_target_RRMS": 5.920824315505242e-16,
+          "wrong_bridge_target_RRMS": 2.2264310004972763,
+          "individual_vector_relative_error_median": 0.006522835352396127,
+          "individual_vector_relative_error_p95": 0.01402459413975522,
+          "individual_vector_relative_error_max": 0.02318309230145571,
+          "fraction_individual_vectors_over10percent": 0.0
+        }
+      ]
+    },
+    {
+      "family": 410102,
+      "source_neural_forward_max": 6.661338147750939e-16,
+      "source_validation_discrepancy": 1.9481757786848908e-19,
+      "source_LS_saved_coefficient_difference": 1.3412604360496516e-12,
+      "source_LS_hidden_truth_coefficient_difference": 4.322653346378047e-13,
+      "source_raw_real_components": 96,
+      "validation_raw_real_components": 32,
+      "exact_source_real_design_rank": 14,
+      "source_frequency_pools": 32,
+      "target_frequency_pools": 2412,
+      "source_target_frequency_disjoint": true,
+      "widths": [
+        {
+          "L": 4,
+          "neural_target_RRMS": 0.00473219725432973,
+          "exact_source_LS_target_RRMS": 1.0876581982982063e-15,
+          "wrong_bridge_target_RRMS": 1.811540615061585,
+          "individual_vector_relative_error_median": 0.006858282647853943,
+          "individual_vector_relative_error_p95": 0.050599988586107765,
+          "individual_vector_relative_error_max": 0.36919053559554,
+          "fraction_individual_vectors_over10percent": 0.004975124378109453
+        },
+        {
+          "L": 16,
+          "neural_target_RRMS": 0.010004794107139163,
+          "exact_source_LS_target_RRMS": 1.1087718203298682e-15,
+          "wrong_bridge_target_RRMS": 1.9329771566004939,
+          "individual_vector_relative_error_median": 0.0055196360576785265,
+          "individual_vector_relative_error_p95": 0.0424326457688942,
+          "individual_vector_relative_error_max": 0.14180945250666394,
+          "fraction_individual_vectors_over10percent": 0.003316749585406302
+        },
+        {
+          "L": 64,
+          "neural_target_RRMS": 0.004737099554979357,
+          "exact_source_LS_target_RRMS": 1.1528395192253862e-15,
+          "wrong_bridge_target_RRMS": 2.0249867757970947,
+          "individual_vector_relative_error_median": 0.0037826241580388746,
+          "individual_vector_relative_error_p95": 0.03190108043874777,
+          "individual_vector_relative_error_max": 0.10409683472545056,
+          "fraction_individual_vectors_over10percent": 0.001658374792703151
+        },
+        {
+          "L": 256,
+          "neural_target_RRMS": 0.004217288323011759,
+          "exact_source_LS_target_RRMS": 1.1016322442596309e-15,
+          "wrong_bridge_target_RRMS": 2.026114434303846,
+          "individual_vector_relative_error_median": 0.0032435379220885677,
+          "individual_vector_relative_error_p95": 0.01912230194301455,
+          "individual_vector_relative_error_max": 0.061556688307411726,
+          "fraction_individual_vectors_over10percent": 0.0
+        }
+      ]
+    },
+    {
+      "family": 410103,
+      "source_neural_forward_max": 4.440892098500626e-16,
+      "source_validation_discrepancy": 1.0503208545953324e-19,
+      "source_LS_saved_coefficient_difference": 6.852129974532772e-12,
+      "source_LS_hidden_truth_coefficient_difference": 4.973355061110851e-12,
+      "source_raw_real_components": 96,
+      "validation_raw_real_components": 32,
+      "exact_source_real_design_rank": 14,
+      "source_frequency_pools": 32,
+      "target_frequency_pools": 2412,
+      "source_target_frequency_disjoint": true,
+      "widths": [
+        {
+          "L": 4,
+          "neural_target_RRMS": 0.0041718111122952565,
+          "exact_source_LS_target_RRMS": 9.390089946905348e-16,
+          "wrong_bridge_target_RRMS": 1.746561166840129,
+          "individual_vector_relative_error_median": 0.0031693418056119986,
+          "individual_vector_relative_error_p95": 0.04025750370587629,
+          "individual_vector_relative_error_max": 0.41627208169863966,
+          "fraction_individual_vectors_over10percent": 0.01658374792703151
+        },
+        {
+          "L": 16,
+          "neural_target_RRMS": 0.0030273996325558498,
+          "exact_source_LS_target_RRMS": 8.226571303463249e-16,
+          "wrong_bridge_target_RRMS": 1.5412742589421382,
+          "individual_vector_relative_error_median": 0.0027779852564984997,
+          "individual_vector_relative_error_p95": 0.03501275146021148,
+          "individual_vector_relative_error_max": 0.1375437408351905,
+          "fraction_individual_vectors_over10percent": 0.001658374792703151
+        },
+        {
+          "L": 64,
+          "neural_target_RRMS": 0.0030728672832264436,
+          "exact_source_LS_target_RRMS": 8.032104889161054e-16,
+          "wrong_bridge_target_RRMS": 1.51258362734285,
+          "individual_vector_relative_error_median": 0.0019888194861339683,
+          "individual_vector_relative_error_p95": 0.037514636199360095,
+          "individual_vector_relative_error_max": 0.09414622817752859,
+          "fraction_individual_vectors_over10percent": 0.0
+        },
+        {
+          "L": 256,
+          "neural_target_RRMS": 0.0028406892112940786,
+          "exact_source_LS_target_RRMS": 7.740565574739874e-16,
+          "wrong_bridge_target_RRMS": 1.5717170062485437,
+          "individual_vector_relative_error_median": 0.001811879878997701,
+          "individual_vector_relative_error_p95": 0.04011224552192534,
+          "individual_vector_relative_error_max": 0.26389012685976293,
+          "fraction_individual_vectors_over10percent": 0.004975124378109453
+        }
+      ]
+    },
+    {
+      "family": 410104,
+      "source_neural_forward_max": 6.661338147750939e-16,
+      "source_validation_discrepancy": 2.270048298641525e-19,
+      "source_LS_saved_coefficient_difference": 5.486722187697524e-13,
+      "source_LS_hidden_truth_coefficient_difference": 1.6196072261109862e-12,
+      "source_raw_real_components": 96,
+      "validation_raw_real_components": 32,
+      "exact_source_real_design_rank": 14,
+      "source_frequency_pools": 32,
+      "target_frequency_pools": 2412,
+      "source_target_frequency_disjoint": true,
+      "widths": [
+        {
+          "L": 4,
+          "neural_target_RRMS": 0.002234560872680482,
+          "exact_source_LS_target_RRMS": 1.2558508179343751e-15,
+          "wrong_bridge_target_RRMS": 1.5324243367126416,
+          "individual_vector_relative_error_median": 0.001206889961351914,
+          "individual_vector_relative_error_p95": 0.010899530114692565,
+          "individual_vector_relative_error_max": 0.11537734068469492,
+          "fraction_individual_vectors_over10percent": 0.001658374792703151
+        },
+        {
+          "L": 16,
+          "neural_target_RRMS": 0.002158982318848394,
+          "exact_source_LS_target_RRMS": 1.2723517062071754e-15,
+          "wrong_bridge_target_RRMS": 1.405537650340725,
+          "individual_vector_relative_error_median": 0.0011093574859154856,
+          "individual_vector_relative_error_p95": 0.009897918688743871,
+          "individual_vector_relative_error_max": 0.17231747975211267,
+          "fraction_individual_vectors_over10percent": 0.001658374792703151
+        },
+        {
+          "L": 64,
+          "neural_target_RRMS": 0.0023048614317671997,
+          "exact_source_LS_target_RRMS": 1.151306968633359e-15,
+          "wrong_bridge_target_RRMS": 1.3694284529125953,
+          "individual_vector_relative_error_median": 0.0009941152918455283,
+          "individual_vector_relative_error_p95": 0.005412379792267882,
+          "individual_vector_relative_error_max": 0.17200998333369857,
+          "fraction_individual_vectors_over10percent": 0.001658374792703151
+        },
+        {
+          "L": 256,
+          "neural_target_RRMS": 0.0026881119686350007,
+          "exact_source_LS_target_RRMS": 1.1586691131753792e-15,
+          "wrong_bridge_target_RRMS": 1.4469101305248928,
+          "individual_vector_relative_error_median": 0.000916362249586399,
+          "individual_vector_relative_error_p95": 0.004715699479506466,
+          "individual_vector_relative_error_max": 0.01817794570422194,
+          "fraction_individual_vectors_over10percent": 0.0
+        }
+      ]
+    },
+    {
+      "family": 410105,
+      "source_neural_forward_max": 4.440892098500626e-16,
+      "source_validation_discrepancy": 1.2874900798265365e-19,
+      "source_LS_saved_coefficient_difference": 1.963762485956977e-12,
+      "source_LS_hidden_truth_coefficient_difference": 2.574607194105738e-12,
+      "source_raw_real_components": 96,
+      "validation_raw_real_components": 32,
+      "exact_source_real_design_rank": 14,
+      "source_frequency_pools": 32,
+      "target_frequency_pools": 2412,
+      "source_target_frequency_disjoint": true,
+      "widths": [
+        {
+          "L": 4,
+          "neural_target_RRMS": 0.00908410465060601,
+          "exact_source_LS_target_RRMS": 5.543898108812495e-16,
+          "wrong_bridge_target_RRMS": 1.9795710998006015,
+          "individual_vector_relative_error_median": 0.007916120878820753,
+          "individual_vector_relative_error_p95": 0.051878550221086825,
+          "individual_vector_relative_error_max": 0.18790770602500168,
+          "fraction_individual_vectors_over10percent": 0.013266998341625208
+        },
+        {
+          "L": 16,
+          "neural_target_RRMS": 0.012366928023210964,
+          "exact_source_LS_target_RRMS": 8.3565275719661e-16,
+          "wrong_bridge_target_RRMS": 2.06351849338681,
+          "individual_vector_relative_error_median": 0.006258484745563778,
+          "individual_vector_relative_error_p95": 0.04354879713694634,
+          "individual_vector_relative_error_max": 0.21099664366558624,
+          "fraction_individual_vectors_over10percent": 0.011608623548922056
+        },
+        {
+          "L": 64,
+          "neural_target_RRMS": 0.010004317726013488,
+          "exact_source_LS_target_RRMS": 6.225898130429178e-16,
+          "wrong_bridge_target_RRMS": 2.096618857189702,
+          "individual_vector_relative_error_median": 0.0047244295702728745,
+          "individual_vector_relative_error_p95": 0.029177982683994373,
+          "individual_vector_relative_error_max": 0.15177806642341019,
+          "fraction_individual_vectors_over10percent": 0.001658374792703151
+        },
+        {
+          "L": 256,
+          "neural_target_RRMS": 0.010719814974922309,
+          "exact_source_LS_target_RRMS": 6.875378328724815e-16,
+          "wrong_bridge_target_RRMS": 2.114944863832603,
+          "individual_vector_relative_error_median": 0.003691292524471914,
+          "individual_vector_relative_error_p95": 0.01898407312140382,
+          "individual_vector_relative_error_max": 0.049610088970967824,
+          "fraction_individual_vectors_over10percent": 0.0
+        }
+      ]
+    }
+  ]
+}

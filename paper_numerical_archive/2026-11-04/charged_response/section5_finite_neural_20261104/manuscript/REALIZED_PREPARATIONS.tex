@@ -1,0 +1,156 @@
+\subsection{Realizable charged preparations and finite-neural transfer}
+\label{sec:duality_preparation_learning}
+
+We now realize the preparation readouts as explicit polynomials of the finite
+Fourier--Berezin networks, rather than supplying arbitrary block-space data.
+The construction uses angular modes and charged probe pairs. It does not assert
+that a single local charge-balancing probe realizes every preparation, or that
+the original point-insertion correlator is an individual WZW block at finite
+width.
+
+\paragraph{Actual charged probe-pair readouts.}
+At fixed grade $n$, in the real reference bases used here, let $S_{\lambda n}$
+contain the physical reference descendant states and let
+$G_{\lambda n}=S_{\lambda n}S_{\lambda n}^T$. The reference Ward
+arrays define physical Riesz vectors
+\[
+ u_{\lambda n a}=S_{\lambda n}^TG_{\lambda n}^+C_{\lambda n a},\qquad
+ v_{\lambda n b}=S_{\lambda n}^TG_{\lambda n}^+D_{\lambda n b}.
+\]
+Their fixed Fock coefficients specify finite polynomials $\mathcal U_{\lambda n a,L}$
+and $\mathcal V_{\lambda n b,L}$ in the actual inner and outer angular neural
+readouts of \eqref{eq:fermionic_neural_mode_network}. Each polynomial is Wick
+ordered conditionally on the sampled frequencies. Its net charge is $+2$ or
+$-2$, respectively. No empirical covariance inverse, whitening, positive Gram,
+or finite-width CAR is imposed.
+
+Writing $\Phi_{\lambda,i,ba}$ for the fixed external invariant tensors, define
+the finite-grade neural response columns by
+\begin{align}
+ (F_{X,L})_{i\lambda}(x)
+ =\sum_{n=0}^{D}x^{\alpha_\lambda+n}
+ \sum_{a,b}\Phi_{\lambda,i,ba}
+ \mathbb E_{\Theta_F}\!
+ [\mathcal V_{\lambda n b,L}\mathcal U_{\lambda n a,L}].
+ \label{eq:capstone_realized_neural_response}
+\end{align}
+The expectation includes both Berezin contraction and the original frequency
+law. The powers of $x$, reference Ward data and basis normalizations are supplied
+by the declared grading. Thus $x$ is the evolution parameter of this specified
+angular sewing readout; \eqref{eq:capstone_realized_neural_response} is not a
+derivation of the bare pointwise four-point functional.
+
+Let $C_X$ be the exact CAR finite-grade response at $x_0=0.2$, and set
+$A_L=F_{A,L}C_A^{-1}$, $B_L=F_{B,L}C_B^{-1}$. These are fixed reference basis
+changes, not normalizations fitted to neural outputs. For an unknown preparation
+covector $\ell(s)$ and fixed readouts $v,w$, the source and target observables are
+\begin{align}
+ y_{A,L}(s,x;v)&=\ell(s)^T A_L(x)v,\\
+ y_{B,L}(s,x;w)&=w^TB_L(x)P_0^{-1}\ell(s),\qquad
+ P_0=x_0^{1/6}(1-x_0)^{1/3}P .
+ \label{eq:capstone_realized_paired_readouts}
+\end{align}
+Here $P$ is the independently certified continuum pairing, in the verified
+invariant bases. These equations specify paired preparations; independently
+chosen preparations need not obey this contract.
+
+The first scalar is an explicit finite sum of charged polynomial products with
+coefficients
+$\ell_i(C_A^{-1}v)_\lambda x^{\alpha_\lambda+n}\Phi_{\lambda,i,ba}$;
+the target has the analogous coefficients
+$w_i(C_B^{-1}P_0^{-1}\ell)_\lambda$. This proves realizability as a probe-pair
+readout. The invariant contractions generally have bra/ket matrix ranks four or
+nine, so they need not factor into one pure outgoing probe at a fixed ket.
+At $L=131072$, the two full-ensemble preparation maps at $x_0$ have minimum
+singular values $0.97394$ and $0.97398$, establishing two independent preparation
+directions in the tested family.
+
+\paragraph{Finite-width expectation and physical accuracy.}
+Cross contractions of the actual neural modes form an empirical complex pairing
+$\Gamma_L$. It need not be positive or equal to the CAR pairing. Through grade
+two, the charged response coefficients are fixed linear combinations of eight
+monomials in its nonzero entries:
+\[
+ a^2,\quad ac,\quad a^4,\quad c^2,\quad bd,\quad ae,\quad a^3c,\quad a^6,
+ \qquad
+ \Gamma_L=\begin{pmatrix}a&0&b\\0&c&0\\d&0&e\end{pmatrix}.
+\]
+Their finite-$L$ frequency expectations retain every repeated-feature term.
+Set partitions carry weights $(L)_{|\pi|}/L^r$, with $203$ partitions at degree
+six. Angular integration enforces the exact harmonic selection rule; radial
+Bessel-product quadrature supplies the remaining moments. Evaluating the
+response at $\mathbb E\Gamma_L$ would omit these corrections.
+
+For a fixed mode bank and regulator, continuity of these finite polynomials and
+the law of large numbers give the Gaussian regulated limit as $L\to\infty$.
+The radially ordered regulator limit then gives the reference CAR matrix
+elements. This is a fixed-grade ordered-limit statement, not a uniform all-grade
+or joint-limit theorem. Direct feature, determinant, independent polynomial,
+frequency Monte Carlo and quadrature checks are supplied in the release.
+
+The experiment fixes $D=2$, $\alpha=1/2$, $p\in[0.001,400]$,
+$\epsilon_F=0.02$, outer radius $R=1$ and inner radius $S=1/2$. On the reference
+grid covering $x\in[0.1,0.4]$, the CAR grade-two reference has RRMS errors $0.51\%$ and
+$0.77\%$ against independent full KZ transport. Actual finite-neural responses
+also have regulator and width errors. At very small widths the frequency
+collision terms produce large physical bias; those failures are retained.
+The finite-width pairing is not asserted to be exactly flat.
+
+\paragraph{Learning from source preparations.}
+The public preparation family contains a constant and sine/cosine features at
+frequencies $(0.7,1.4,2.1)$ in each of two components. Its fourteen actual
+coefficients are unknown; independent Gaussian coefficient draws define the
+test families. A $1\to32\to32\to2$ tanh network learns $\ell(s)$ from the actual
+source expectations in \eqref{eq:capstone_realized_paired_readouts}. All field
+laws, probe tensors, reference data, pairing and preparation-family basis are
+public to every method. No KZ response is used as a training label.
+
+Each learner receives $48$ real source fitting observations and $16$ real source
+validation observations. The frequency-averaged responses are real; known zero
+imaginary channels are not charged as extra observations. Adam uses learning
+rate $0.01$ for $2000$ steps, with source-only selection every $25$ steps. Five
+new families in each direction are frozen before their outcomes are inspected.
+The source width is $131072$; target widths range from $4$ to $2097152$.
+The primary test uses $201$ held-out preparation controls paired with $29$
+geometry nodes excluding every fitting and validation geometry.
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lrrr}\toprule
+source sector $\to$ target sector & neural target & KZ reference & target-trained NN\\
+\midrule
+$SU(2)_3\to SU(3)_2$ & $0.3333\%$ & $3.0153\%$ & $0.3000\%$\\
+$SU(3)_2\to SU(2)_3$ & $0.3525\%$ & $2.6667\%$ & $0.3638\%$\\
+\bottomrule\end{tabular}
+\caption{Mean held-out RRMS over all five frozen families in each direction,
+at target width $L=131072$. The first column compares the transferred prediction
+with the actual two-stage finite-neural target correlator; the second compares
+that prediction with independent full KZ transport. Source transfer uses $64$
+source preparation observations and zero target preparation observations.
+The last column instead uses $64$ target observations and no source observations.
+Both sector basis responses are computed from the public field law; their
+construction costs are recorded separately.}
+\label{tab:capstone_realized_preparations}
+\end{table}
+
+Every frozen family/width native-prediction cell passes the prescribed $10\%$
+aggregate RRMS criterion. This is a finite-family statement, not uniform accuracy
+for every preparation or a population result over theories. An exact
+source-only least-squares estimator in the public preparation family recovers
+the noiseless native targets to numerical precision; the neural predictor does
+not improve on that estimator. Equal-count target-trained networks are also
+competitive. No neural superiority, universal total-acquisition saving or
+speedup is established. The benefit is prediction of unknown paired target
+preparations from already acquired source information.
+
+Both source and target basis-response operators are computed from the public
+field law. Zero target preparation observations therefore does not mean zero
+target-sector computation. The simulations add no instrument noise: they test
+the specified ensemble correlations themselves. The learned object is the
+unknown preparation map, not space-time propagation or a new duality.
+
+This closes the finite-grade angular probe-pair realization used in this test.
+It does not identify the original charge-six bare point correlator with an
+individual block, establish exact finite-width affine symmetry, or prove an
+all-grade neural block theorem. Separate tests of richer bare point probes
+recover rank-two native responses but fail the individual-KZ identification
+check. Those negative controls remain part of the evidence.

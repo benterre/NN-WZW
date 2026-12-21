@@ -1,0 +1,42 @@
+NNWZW CROWN EXTENSION — 4 NOVEMBER 2026
+
+Read CROWN_REPORT.txt, then CLAIM_LEDGER.json.
+
+Main evidence:
+  continuum/GRADE4_RESULTS.json: actual compatible grade2/3/4 physical precision
+  learning/NO_REFIT_RESULTS.json: primary frozen grade3 transfer; all200cells
+  learning/GRADE4_NO_REFIT_RESULTS.json: supplementary grade4 transfer
+  pure_probe/PURE_PROBE_DERIVATION.txt: one fixed chargedket/two purechargedbras
+  pure_probe/mean_frozen/RESULTS.json: true finiteL pure radial mean operators
+  learning/pure/RESULTS.json: fresh nonlinear preparations,0/1%instrumentnoise
+  audit/INDEPENDENT_CROWN_REVIEW.json and PURE_LEARNING_REPLAY.json: audits
+  audit/ORDERED_LIMIT_AND_TAIL.tex: precise additional Ward-input and limit theorem
+  theory/POINTWISE_HOLOMORPHY_OBSTRUCTION.tex: scoped finitecutoff barepoint no-go
+  moments/SHARED_PAIRING.json: actual sharedbank degree12mean and covariance
+
+Manuscript:
+  manuscript/CANONICAL_CROWN_CANDIDATE.tex
+  manuscript/SECTION5_CROWN_CANDIDATE.tex
+  manuscript/CROWN_TECHNICAL_APPENDIX.tex
+  manuscript/CROWN_REFERENCES.bib (add alongside the original bibliography assets)
+  manuscript/FROM_FINITE_NEURAL_RELEASE.patch
+  manuscript/FROM_UPGRADE_RELEASE.patch
+  manuscript/INTEGRATION_VERIFICATION.json
+
+The archive includes the preserved section5_finite_neural_20261104 directory
+as a sibling dependency, with its manifest and exact delivered bytes unchanged.
+Run verification ONLY in a working extraction:
+  PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python verify_release.py
+
+Scientific generators refuse to overwrite frozen protocols. Replay is not new
+fitting. The external archive verification records CRC, both manifests and
+fresh-extraction replay with historical paths blocked. Read its explicit scope
+before treating a replay as a full historical rebuild. The portable physical
+wrapper permits actual grade3 reconstruction; full grade4 regeneration costs
+roughly minutes and is a separate optional operation.
+
+All failures, stronger baselines, instrument-noise assumptions, finite-width
+costs and the corrected MC-verifier diagnostic remain documented. Exact finite-
+cutoff barepoint blocks and total-cost/neural superiority are not claimed.
+All-grade approximation refers to a controlled angular-polynomial sequence
+using specified affine Ward/sewing input, not spontaneous inference of that input.

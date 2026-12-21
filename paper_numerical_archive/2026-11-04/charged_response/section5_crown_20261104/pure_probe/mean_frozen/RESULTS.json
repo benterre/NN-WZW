@@ -1,0 +1,190 @@
+{
+  "status": "PASS ORIGINAL_FINITE_L_ENSEMBLE_PURE_CHARGED_RADIAL_MEANS",
+  "protocol": {
+    "status": "FROZEN before exact ensemble outcomes and fresh learning families",
+    "utc": "2026-11-04T15:07:33.388619+00:00",
+    "grade": 3,
+    "width": 524288,
+    "regulator": {
+      "epsilon": 0.02,
+      "lower": 0.001,
+      "upper": 400.0
+    },
+    "outer_radius": 1.0,
+    "inner_radius": "S(x)=x",
+    "basepoint": 0.2,
+    "xgrid": [
+      0.1,
+      0.105,
+      0.11499999999999999,
+      0.125,
+      0.135,
+      0.14500000000000002,
+      0.155,
+      0.165,
+      0.175,
+      0.185,
+      0.195,
+      0.2,
+      0.20500000000000002,
+      0.21500000000000002,
+      0.22500000000000003,
+      0.23500000000000004,
+      0.245,
+      0.25,
+      0.255,
+      0.265,
+      0.275,
+      0.28500000000000003,
+      0.29500000000000004,
+      0.30500000000000005,
+      0.31500000000000006,
+      0.325,
+      0.335,
+      0.34500000000000003,
+      0.35500000000000004,
+      0.36500000000000005,
+      0.37500000000000006,
+      0.385,
+      0.395,
+      0.4
+    ],
+    "source_geometry": [
+      0.1,
+      0.4
+    ],
+    "quadrature_orders": [
+      20,
+      28
+    ],
+    "exact_scope": "Exact frequency-angle integration and finite-L shared-frequency set partitions; finite-window radial quadrature is numerical.",
+    "observable": "Full original isotropic frequency-ensemble mean of ONE coherent charged bra with ONE fixed charged ket, or ONE fixed bra with coherent charged ket.",
+    "no_empirical_fit": "All charged polynomial coefficients come from physical affine Ward/Riesz arrays and fixed public polarizations; no neural response, KZ value, preparation family, or target label is fitted.",
+    "source_hashes": {
+      "pure_probe/export_pure_mean.py": "aae92f9fc8985594dd890241efca58bf4ffe3eff3042cda0060322f88520d8e6",
+      "pure_probe/pure_radial_probe.py": "a60a44b7ac688802733058dd4c42d7c9e5732a39656362addbc69fb66a6c552c",
+      "pure_probe/PURE_MODE_POLYNOMIALS.npz": "c71564efc6b34cbed971d1e95f3463d4dd4994dcff247ab6e7843af11b5f1933",
+      "continuum/angular_moment_provider.py": "a6795c4e5fd831eec59fdb08ba701f8232d85cdfdcc51f2aae50bf458e47df95"
+    }
+  },
+  "metadata": [
+    {
+      "direction": "A_to_B",
+      "source_v": [
+        0.9142097557035307,
+        0.40524131400498986
+      ],
+      "target_w": [
+        -0.773010453362737,
+        0.6343932841636455
+      ],
+      "source_sensor": {
+        "role": "source",
+        "angle": 0.4172427743048944,
+        "condition": 5.88884966449968,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "target_sensor": {
+        "role": "target",
+        "angle": 2.454369260617026,
+        "condition": 5.963791557333423,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      }
+    },
+    {
+      "direction": "B_to_A",
+      "source_v": [
+        -0.773010453362737,
+        0.6343932841636455
+      ],
+      "target_w": [
+        0.9142097557035307,
+        0.40524131400498986
+      ],
+      "source_sensor": {
+        "role": "source",
+        "angle": 2.454369260617026,
+        "condition": 5.87165643685199,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "target_sensor": {
+        "role": "target",
+        "angle": 0.4172427743048944,
+        "condition": 5.976068137827809,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "direction": "A_to_B",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.020150303997466194,
+      "native_to_fullKZ_RRMS": 0.02018100895350285,
+      "maximum_node_relative_KZ": 0.021915264515791923,
+      "public_two_geometry_singular_values": [
+        1.3932429825447157,
+        0.23557922245286367
+      ],
+      "public_two_geometry_condition": 5.9141165678288345
+    },
+    {
+      "direction": "A_to_B",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.020910123481487818,
+      "native_to_fullKZ_RRMS": 0.021262191674634147,
+      "maximum_node_relative_KZ": 0.024642445480935613,
+      "public_two_geometry_singular_values": [
+        2.795838120258629,
+        0.4665021691574667
+      ],
+      "public_two_geometry_condition": 5.993194255255222
+    },
+    {
+      "direction": "B_to_A",
+      "role": "source",
+      "native_to_CAR_RRMS": 0.020783012372363883,
+      "native_to_fullKZ_RRMS": 0.02106871135417701,
+      "maximum_node_relative_KZ": 0.024050165123001923,
+      "public_two_geometry_singular_values": [
+        1.4035539036065745,
+        0.23841498665190708
+      ],
+      "public_two_geometry_condition": 5.887020456712332
+    },
+    {
+      "direction": "B_to_A",
+      "role": "target",
+      "native_to_CAR_RRMS": 0.02031538121684127,
+      "native_to_fullKZ_RRMS": 0.020386639005253476,
+      "maximum_node_relative_KZ": 0.022554217455824206,
+      "public_two_geometry_singular_values": [
+        2.7753721826534274,
+        0.461107163143407
+      ],
+      "public_two_geometry_condition": 6.018930965490707
+    }
+  ],
+  "maximum_scalar_norm_polynomial_quadrature_refinement": 2.7533531010703882e-14,
+  "interface": "x[34]; source_design,target_design,reverse_source_design,reverse_target_design each[x,2] REAL. target maps already include reference pairing inverse. Corresponding *_KZ_design and *_CAR_design. Direction-prefixed duplicates retained.",
+  "finiteL_mean_not_mean_covariance": true,
+  "not_a_few_bank_average": true,
+  "all_crossgrade_coherence_integrates_to_zero": "exact global angular selection; same-grade distinct affine channels are orthogonal by flavor-group invariance",
+  "elapsed_seconds": 8.926945207989775
+}

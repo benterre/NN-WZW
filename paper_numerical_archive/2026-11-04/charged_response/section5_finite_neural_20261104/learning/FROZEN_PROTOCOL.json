@@ -1,0 +1,38 @@
+{
+  "utc": "2026-11-04T13:56:21.122718+00:00",
+  "status": "Prospective native finite-neural learning test; development outcomes known",
+  "families": [
+    410101,
+    410102,
+    410103,
+    410104,
+    410105
+  ],
+  "frequency_bases": [
+    710000,
+    810000,
+    910000,
+    1010000,
+    1110000
+  ],
+  "source_width": 64,
+  "test_widths": [
+    4,
+    16,
+    64,
+    256
+  ],
+  "three_frequency_repeats_per_width": true,
+  "model": "tanh32,tanh32,linear2;Adam.01;2000steps;sourcevalidationevery25",
+  "source_data": "24controls x2complexamplitudes=96realfit;8controls x2complex=32realvalidation;allcharged",
+  "target_data": "zero for fitting/selection; independenttargetarraycontractedonlyaftersourceselection",
+  "physics": "actual finitefeaturelawalpha.5,p\u2208[.2,3],eps.3;fixedtwo-modeB+/-charge-6probes;noempiricalinverseorKZlayer",
+  "primary_rule": "neural native-target RRMS<.10 in every frozen family/width; no skippingpoorlyconditionedpools",
+  "baselines": "exactsourceleast-squaresinpublic7Fourierfamily;normpreservingwrongbridge;no-sourcepriorzeroRRMS1",
+  "scope": "finite-neural nativechargedparentchanneltransfer, not individualWZWblocks or neural/totaldataadvantage",
+  "dependencies": {
+    "native_learning.py": "8ba4033b35390a6088707ba37615a7d92a9cbc520a3e6e1462d8ad0c8203c864",
+    "construction/finite_probe.py": "ba5ae32edb93c43045010adccdea2c975f11d1cd0ed413b067fd1590ee2756e1",
+    "identification/native_channel_duality.py": "b67c57b6afcc79a86cdda22c6fd64b6c627d0794813806d6def3c4566e5edfda"
+  }
+}

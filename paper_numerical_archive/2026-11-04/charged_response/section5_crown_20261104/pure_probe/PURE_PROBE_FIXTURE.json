@@ -1,0 +1,148 @@
+{
+  "status": "PURE_CHARGED_FIXED_KET_REFERENCE_REALIZATION_VERIFIED",
+  "grade": 3,
+  "one_fixed_source_ket": true,
+  "one_fixed_target_bra": true,
+  "source_unknown": "coherent linear combination of two actual charged bra polynomials",
+  "target_unknown": "coherent linear combination of two actual charged ket polynomials",
+  "reference_matching": "fixedphysicalWard/Rieszcoefficients only, not KZvaluefit",
+  "radial_rule": "each elementary ket field evaluated atS=2x and multiplied by its weight1/2 dilationJacobian; totalfreegrade n+1; knownchannel spectator/external factor x^(alpha\u03bb-1)",
+  "no_exact_conformal_covariance_claim": "finite Fourierfeatures are not exactlyprimary; radial evaluation produces actual x-dependentGamma, not fixedcoefficientsreweighted",
+  "rotation_estimator": "7-point globalfrequency-angle RaoBlackwell average; unbiased for original isotropic frequencylaw and eliminates crossgrades<=3 perbank. Each summand uses pure charged bra/ket.",
+  "conditional_raw_response": [
+    [
+      0.9233893786248306,
+      0.3558484888166635
+    ],
+    [
+      -0.0051766157632658506,
+      0.0006129616638949596
+    ]
+  ],
+  "rotation_projected_response": [
+    [
+      0.928543374704082,
+      0.35287028516093
+    ],
+    [
+      5.052744856380029e-06,
+      -6.219362922395374e-06
+    ]
+  ],
+  "rotation_average_max_error": 1.1102284827436246e-16,
+  "metadata": [
+    {
+      "direction": "A_to_B",
+      "source_sensor": {
+        "role": "source",
+        "angle": 0.4172427743048944,
+        "condition": 5.88884966449968,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "target_sensor": {
+        "role": "target",
+        "angle": 2.454369260617026,
+        "condition": 5.963791557333423,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "source_v": [
+        0.9142097557035307,
+        0.40524131400498986
+      ],
+      "target_w": [
+        -0.773010453362737,
+        0.6343932841636455
+      ]
+    },
+    {
+      "direction": "B_to_A",
+      "source_sensor": {
+        "role": "source",
+        "angle": 2.454369260617026,
+        "condition": 5.87165643685199,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "target_sensor": {
+        "role": "target",
+        "angle": 0.4172427743048944,
+        "condition": 5.976068137827809,
+        "sensor_nodes": [
+          0.1,
+          0.4
+        ],
+        "selection": "maximize publicCARreference observability min/max singular value on128unitangles; no preparation or native outcomes used"
+      },
+      "source_v": [
+        -0.773010453362737,
+        0.6343932841636455
+      ],
+      "target_w": [
+        0.9142097557035307,
+        0.40524131400498986
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "direction": "A_to_B",
+      "x": 0.1,
+      "source_pure_reference_error": 1.1102230246251565e-16,
+      "target_pure_reference_error": 2.220446049250313e-16
+    },
+    {
+      "direction": "A_to_B",
+      "x": 0.2,
+      "source_pure_reference_error": 2.220446049250313e-16,
+      "target_pure_reference_error": 2.220446049250313e-16
+    },
+    {
+      "direction": "A_to_B",
+      "x": 0.3,
+      "source_pure_reference_error": 1.1102230246251565e-16,
+      "target_pure_reference_error": 6.661338147750939e-16
+    },
+    {
+      "direction": "A_to_B",
+      "x": 0.4,
+      "source_pure_reference_error": 0.0,
+      "target_pure_reference_error": 4.440892098500626e-16
+    },
+    {
+      "direction": "B_to_A",
+      "x": 0.1,
+      "source_pure_reference_error": 1.1102230246251565e-16,
+      "target_pure_reference_error": 2.220446049250313e-16
+    },
+    {
+      "direction": "B_to_A",
+      "x": 0.2,
+      "source_pure_reference_error": 2.220446049250313e-16,
+      "target_pure_reference_error": 4.440892098500626e-16
+    },
+    {
+      "direction": "B_to_A",
+      "x": 0.3,
+      "source_pure_reference_error": 1.1102230246251565e-16,
+      "target_pure_reference_error": 0.0
+    },
+    {
+      "direction": "B_to_A",
+      "x": 0.4,
+      "source_pure_reference_error": 3.3306690738754696e-16,
+      "target_pure_reference_error": 4.440892098500626e-16
+    }
+  ],
+  "elapsed_seconds": 0.4419468749547377
+}

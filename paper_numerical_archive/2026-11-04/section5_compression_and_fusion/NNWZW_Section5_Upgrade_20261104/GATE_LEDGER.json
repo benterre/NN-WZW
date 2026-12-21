@@ -1,0 +1,44 @@
+{
+  "T0": {
+    "criterion": "S2 symmetry, group partitions, capability isolation, honest query accounting, independent replay",
+    "command": "python src/prepare_transfer.py; python src/transfer_jobs.py fixture; python src/stage_a_gauge.py",
+    "result": "stage_a/transfer_checks.json",
+    "status": "ESTABLISHED_WITHIN_STATED_SCOPE"
+  },
+  "T1": {
+    "criterion": "Exact exceeds strongest zero-query comparator by frozen delta_T in both directions and competitive with simple predictor",
+    "command": "python src/run_confirmatory.py transfer; python src/query_broker.py; python src/score_transfer.py",
+    "result": "scoring/transfer_summary.json",
+    "status": "REFUTED_IN_TESTED_SCOPE"
+  },
+  "T2": {
+    "criterion": "Complete common-test query risk curves; frozen threshold/noninferiority crossing uses fewer observations than strongest honest comparator",
+    "command": "python src/run_confirmatory.py transfer; python src/query_broker.py; python src/score_transfer.py",
+    "result": "scoring/query_curves.json",
+    "status": "NOT_ESTABLISHED"
+  },
+  "C0": {
+    "criterion": "Applied quotient or fixed-lift reduced Galerkin with measured descent defects, covariance, differentiation, matched full-flag geometry",
+    "command": "python src/stage_a_compression.py; python src/reference_convergence.py; python src/check_real_conventions.py",
+    "result": "stage_a/compression_checks.json",
+    "status": "ESTABLISHED_WITHIN_STATED_SCOPE: fixed-lift Galerkin only"
+  },
+  "C1": {
+    "criterion": "Held-out adaptive improvement over Hardy and random by frozen margin, per condition",
+    "command": "python src/run_confirmatory.py compression; python src/score_compression.py; python src/replay.py compression",
+    "result": "scoring/compression_summary.json",
+    "status": "ESTABLISHED_WITHIN_STATED_SCOPE"
+  },
+  "C2": {
+    "criterion": "Neural improves direct at matched evaluation budget or noninferior at lower complete cost under frozen rule",
+    "command": "python src/run_confirmatory.py compression; python src/score_compression.py; python src/replay.py compression",
+    "result": "scoring/compression_summary.json",
+    "status": "NOT_ESTABLISHED"
+  },
+  "C3": {
+    "criterion": "Measured complete cost advantage at common error tolerance",
+    "command": "python src/run_confirmatory.py compression; python src/score_compression.py; python src/replay.py compression",
+    "result": "scoring/cost_summary.json",
+    "status": "NOT_ESTABLISHED"
+  }
+}

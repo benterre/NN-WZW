@@ -1,0 +1,57 @@
+NN-WZW SECTION 5 CAPSTONE RESEARCH — 4 NOVEMBER 2026
+
+New work was executed, not only proposed. Start with CAPSTONE_REPORT.txt.
+
+MAIN RESULT
+An unknown nonlinear prepared-probe covector is learned from source measurements
+and transferred through the exact level-rank pairing to target predictions.
+All KZ systems, pairing, family prior and physics are public. They do not specify
+the actual unknown preparation. Five new frozen families in each direction give
+mean neural target RRMS 0.02751 and 0.02618, with64source scalar observations
+including validation and0targetobservations per fit. The exact source Gaussian
+baseline and equal-total native-target estimators are better; no neural or total
+acquisition advantage is claimed. This is a controlled synthetic preparation
+experiment on the certified operator-completion block spaces.
+
+MANUSCRIPT CANDIDATE
+- manuscript/CAPSTONE_INSERT.tex: self-contained new learning subsection.
+- manuscript/SECTION5_CAPSTONE_CANDIDATE.tex: integrated Section5 candidate,
+  with the reviewed node-count error corrected and a null-safe compression note.
+- manuscript/CANONICAL_CAPSTONE_CANDIDATE.tex: composed manuscript candidate.
+- manuscript/CAPSTONE_FROM_UPGRADE.patch: verified against the exact submitted
+  CANONICAL_UPGRADED.tex, SHA256
+  56d6d1b4b6a89dbd80fade2cfc2c756764dfa87627361a8a46106ec285811ff6.
+- manuscript/INTEGRATION_VERIFICATION.json: byte-composition and syntax checks.
+- manuscript/capstone_learning.png/.svg: family-level figure; no invented CI.
+
+The new subsection is a reviewable candidate, not an assertion that arbitrary
+NNFT finite-width charged correlators are now identified with blocks. The full
+manuscript graphic assets remain missing; only the Section5 syntax harness is
+verified. Original files and earlier results were not overwritten.
+
+NUMERICAL CONTENT
+- learning_probe/: frozen forward/reverse neural studies, all20selectedstates,
+  source/target data, Gaussian comparators, replay and Cartesian checks.
+- design_probe/: paired-preparation semantics, public-KZ implementation, exact
+  Gaussian information-gain identity and basis/solver checks.
+- state_confirmation/: separately frozen1000-state,8-noise-repeat study in both
+  directions and the explicitly postconfirmation optimal-sensor robustness audit.
+- physical_probe/: actual null-safe particle/hole reference-state compression,
+  physical Gram/sewing/CAR checks, representer baseline, and a neutral radial
+  cross-presentation pilot. See PHYSICAL_CAPSTONE_FINDINGS.txt.
+
+REPLAY WITHOUT RETRAINING
+On a working copy, with Python, NumPy and CPU Torch installed:
+  PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python verify_saved.py
+This package-relative checker replays all20selectedneuralstates without importing
+the historical NN-WZW backend. Its saved report is SAVED_STATE_VERIFICATION.json.
+Recreating the original physical-reference generators and neural training scripts
+requires the already supplied prior NN-WZW backend at the explicit paths named
+in those scripts. They have not been silently rewritten after their freezes.
+See each probe's reproduction notes; do not claim all generators are portable
+from this folder alone. Existing state-confirmation/freeze files refuse overwrite.
+
+The full archive includes source, frozen records, selected models, arrays and
+evidence. SHA256SUMS verifies included files (excluding itself). Run replay in a
+copy because it writes its own verification report. Local hashes are identity
+records, not externally registered preregistration or independent collaboration.

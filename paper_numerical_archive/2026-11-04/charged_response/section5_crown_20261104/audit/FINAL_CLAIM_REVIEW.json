@@ -1,0 +1,123 @@
+{
+  "status": "PASS FINAL SCIENTIFIC CLAIM REVIEW",
+  "utc": "2026-11-04T15:17:35.589495+00:00",
+  "reviewer": "probe_block_identification independent pure-probe construction and semantics review",
+  "scope": "Current CROWN source, generated preparations, technical appendix, report and claim ledger; frozen physical and learning result files read only.",
+  "reviewed_sha256": {
+    "manuscript/CROWN_RESULTS.tex": "5b50727c68a8a894c5c248799cb017880cc1f9b09f97e1140d4494d7d6d97404",
+    "manuscript/CROWN_PREPARATIONS.tex": "194d0db705c5a00b934390643a3040609b7c29b4814d135fe94a132bfe38c4d5",
+    "manuscript/CROWN_TECHNICAL_APPENDIX.tex": "7e872170725066852a6d6814b92d8288f3396c42db62189dfba7a7e946999b28",
+    "CROWN_REPORT.txt": "4ccfdc4a189eadc1c955d7ee895897e33746cd20158671b4eac5ad3a29e64d29",
+    "CLAIM_LEDGER.json": "2bc4c3decf0d1a3163b0af61118cd631767d758802b3c7bf4ed393884ddd0abf",
+    "manuscript/CANONICAL_CROWN_CANDIDATE.tex": "1c5fdc38c3af0ed02f09640c982ba879b4ea224fbb588a6dabb6e16451343a6b",
+    "pure_probe/PURE_PROBE_DERIVATION.txt": "b4e36272113ae685ce3edc1f27c398786988990acf4b24545690a80af068ec19",
+    "pure_probe/PURE_POLYNOMIAL_VERIFICATION.json": "dcc3fd1ffbd311260af677144f9c8b04f1272639e055442fce3fcb1b8c40fc20",
+    "pure_probe/FINITE_BANK_RANK_VERIFICATION.json": "d05fbb59ea79734387681647f9dccfe9f17cea65154a08e4f18c5bd598951490",
+    "pure_probe/mean_frozen/RESULTS.json": "de2b982ef0c6e625175feba910828800856510b879ff8865712d5393943195c7",
+    "pure_probe/mean_frozen/PURE_ENSEMBLE_DESIGNS.npz": "1b999e1d249d3a3881575a4284092f9844781d05052d5abc98e3c8d1c83c5294",
+    "pure_probe/completion_ladder/VERIFICATION.json": "ca3768f921ee427c0a06d030f5227fe60dd2aca44365e264ccfeb59657478866",
+    "learning/pure/RESULTS.json": "be4778d5876dff3107d951a13a9ef063173823204edf28c317c344e2f860fd28"
+  },
+  "checks": [
+    {
+      "topic": "Pure charged preparation rather than invariant pair mixture",
+      "status": "PASS",
+      "finding": "The construction is an individual coherent charge -2 polynomial against one fixed charge +2 ket, with the incoming dual construction on the target. Physical Ward coefficients and fixed CAR basis normalizers are explicitly supplied, not learned from neural responses.",
+      "evidence": [
+        "pure_probe/PURE_PROBE_DERIVATION.txt",
+        "pure_probe/PURE_POLYNOMIAL_VERIFICATION.json"
+      ]
+    },
+    {
+      "topic": "Reference normalization and finite-L metric distinction",
+      "status": "PASS",
+      "finding": "Current manuscript and report explicitly state variable probes are generally unnormalized Berezin observables. Fixed unit ket/bra normalization is in the reference CAR form; no positive finite-L Hilbert norm or unit-normalized probability-state family is claimed."
+    },
+    {
+      "topic": "Raw coherent bank observable versus seven-rotation estimator",
+      "status": "PASS",
+      "finding": "Raw conditional cross-grade terms are retained. Isotropic ensemble averaging removes cross-grade terms; the seven-rotation estimator is a symmetry average of pure matrix elements, with separately retained raw and averaged outputs. The report expressly says each summand remains pure, rather than naming the averaged estimator one raw fixed-bank matrix element."
+    },
+    {
+      "topic": "Same-grade different-channel entries",
+      "status": "PASS_WITH_EXPLICIT_DERIVATION_IN_RELEASE",
+      "finding": "Different affine channels at the same grade are inequivalent SU2 x SU3 representations. Flavor-identical mode pairing is invariant and has no cross-channel matrix elements. This reduction is proved in the delivered derivation and independently tested for arbitrary complex mode matrices; the condensed manuscript does not falsely attribute it to cross-grade angular selection.",
+      "evidence": [
+        "pure_probe/PURE_PROBE_DERIVATION.txt",
+        "pure_probe/PURE_POLYNOMIAL_VERIFICATION.json",
+        "pure_probe/completion_ladder/VERIFICATION.json"
+      ]
+    },
+    {
+      "topic": "Actual radial field geometry",
+      "status": "PASS",
+      "finding": "Pure study uses outer R=1 and actual inner S=x on the declared real interval [0.1,0.4], with weight-1/2 elementary dilation factors and explicit known channel spectator/external scalar. The actual Bessel pairing retains x dependence. The report expressly disclaims finite-field primary transformation. The fixed-radius graded probe-pair theorem and the real-radius pure experiment are separate constructions."
+    },
+    {
+      "topic": "Exact finite-L frequency mean",
+      "status": "PASS",
+      "finding": "Primary pure designs are original-law frequency-ensemble means retaining all repeated-frequency partitions, not a few-bank average and not a Wick replacement at mean Gamma. The finite radial quadrature is described as numerical refinement, not an interval remainder certificate."
+    },
+    {
+      "topic": "Actual neural preparation richness",
+      "status": "PASS",
+      "finding": "Pure physical maps are rank two. Every retained raw and rotation-averaged bank response is rank two at x=0.1,0.4, minimum singular value 0.23091018015243872. The manuscript conditions about six agree with full-law mean designs.",
+      "evidence": [
+        "pure_probe/FINITE_BANK_RANK_VERIFICATION.json",
+        "pure_probe/mean_frozen/RESULTS.json"
+      ]
+    },
+    {
+      "topic": "Supplied physical Ward/sewing input",
+      "status": "PASS",
+      "finding": "The manuscript and report explain that known affine Ward/Riesz coefficients are encoded in the readout. They do not claim primary couplings are learned, recovered automatically from CAR, or inferred from neural measurements."
+    },
+    {
+      "topic": "Native accuracy, KZ accuracy and noise",
+      "status": "PASS",
+      "finding": "Roughly 2 percent pure radial physics bias is distinct from learning error. Optional 1 percent independent Gaussian instrument noise is explicitly an observation model, not frequency-bank sampling noise. Pair-readout subpercent precision and pure-readout precision are kept distinct."
+    },
+    {
+      "topic": "Learning scope and baselines",
+      "status": "PASS",
+      "finding": "Current displayed means match frozen results. All twenty aggregate native gates pass; the worst family is 7.311902080730072 percent, now correctly reported below 7.32 percent. No uniform-family bound, neural superiority, zero target physics computation, total-cost advantage or speedup is claimed."
+    },
+    {
+      "topic": "Fixed-grade joint width-regulator argument",
+      "status": "PASS_CONDITIONAL_THEOREM",
+      "finding": "For fixed modes/radii and 0<alpha<1, the displayed r>=2 absolute moment bound follows from the integrable small-p power and large-p exponent -1-2alpha(r-1). Collision factors are O((Z/L)^(r-number_of_blocks)); bounded signed first moments use the separate radial CAR limit. Applying the same argument to conjugate products yields L2 convergence. Constants are not asserted uniform in grade."
+    },
+    {
+      "topic": "Frobenius tail and normalizer perturbation",
+      "status": "PASS",
+      "finding": "The stated residue gap/norm majorants imply the beta/n recurrence and negative-binomial coefficient bound. Restarting from the computed partial-sum norm is valid for the tail. The displayed normalizer perturbation follows from sigma_min(C_D)>eta_0. The conclusion is an ordered approximation sequence with specified compatible Ward data, not an unqualified all-grade finite-L identity."
+    },
+    {
+      "topic": "Bare-point obstruction",
+      "status": "PASS_WITH_STATED_HYPOTHESES",
+      "finding": "Fixed finite point polynomials/derivatives at compact frequency support and coefficients independent of the moving point have bounded real-analytic expectations. Real-analytic continuation of dbar F and Liouville exclude nonconstant holomorphic readouts in that class. Coordinate-dependent spectators, nonlocal angular probes and regulator limits are expressly outside the hypotheses; general projective extraction is not excluded."
+    },
+    {
+      "topic": "No exact finite-width chiral or primary identity",
+      "status": "PASS",
+      "finding": "Current text distinguishes actual finite charged angular observables, CAR/reference sewing, controlled limits, and bare local point insertions. No exact finite-L WZW, KZ, primary covariance, local charge-six block identification, or infinite-grade pure-state normalizability is claimed."
+    }
+  ],
+  "mandatory_corrections": [],
+  "resolved_corrections": [
+    {
+      "issue": "Worst family rounding",
+      "before": "worst family is 7.32 percent",
+      "after": "worst family is below 7.32 percent",
+      "frozen_value_percent": 7.311902080730072,
+      "status": "RESOLVED before these hashes"
+    }
+  ],
+  "optional_exposition": [
+    "An explicit sqrt(8), C v and C P0 inverse source/target formula, and same-grade representation-orthogonality sentence, could be added to the manuscript appendix. Both are already fully specified in PURE_PROBE_DERIVATION.txt and are not substantive correctness blockers."
+  ],
+  "limits": [
+    "This is a scientific scope and displayed-math review, not an independent proof of every external affine sewing theorem or a full manuscript compilation.",
+    "A separate portable numerical verifier should replay original-law pure moments; the present review checks the delivered determinant verification and frozen result consistency."
+  ]
+}

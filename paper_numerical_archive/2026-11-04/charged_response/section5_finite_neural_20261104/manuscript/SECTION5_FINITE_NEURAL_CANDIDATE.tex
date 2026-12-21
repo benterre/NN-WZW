@@ -1,0 +1,380 @@
+% S5-T2 / S5-C2: generated results from frozen, replayed records.
+\section{Finite-resource geometry, compression and transfer}
+\label{sec:finite_resource_geometry}
+
+After the continuum limit, we study two uses of the limiting algebraic data: retaining operator modes to approximate a specified sewn observable, and transferring fusion predictions between paired theories. Neural width $L$, reference mode cutoff $M$, retained rank $m$, sewing depth $D=N_{\max}$ and observed target coefficients are different resources. Detailed numerical choices and secondary metrics are given in Appendix~\ref{app:s5_upgrade_methods}. Neither experiment identifies finite neural architectures or establishes all-grade neural conformal blocks.
+
+\subsection{Polarized mode compression}
+\label{sec:finite_mode_compression}
+
+Let $Q=(Q_-,Q_+)$ embed retained sea and particle spaces in a positive Hermitian reference one-particle space:
+\begin{align}
+ Q^\dagger Q=1_m,\qquad P_\pm=Q_\pm Q_\pm^\dagger,\qquad m=m_-+m_+.
+ \label{eq:finite_resource_isometry}
+\end{align}
+The polarized flag $(P_-,P_+)$ is the geometric object. Its gauge consists of separate basis rotations within the two retained spaces; rotations mixing them can change the observable even when $P_-+P_+$ is fixed. The isometry preserves CAR on the full retained Fock space:
+\begin{align}
+ \{a(Qe_\mu),a^\dagger(Qe_\nu)\}=\delta_{\mu\nu}1,\qquad
+ \{a(Qe_\mu),a(Qe_\nu)\}=0.
+ \label{eq:compressed_car}
+\end{align}
+The further excitation window used numerically is a separate truncation. For $A_Q=Q^\dagger A Q$ and $P=P_-+P_+$,
+\begin{align}
+ [A_Q,B_Q]-Q^\dagger[A,B]Q
+ =-Q^\dagger A(1-P)BQ+Q^\dagger B(1-P)AQ .
+ \label{eq:compressed_commutator_defect}
+\end{align}
+For Hermitian $A,B$, with $\delta_Q(A)=\|(1-P)AQ\|_{\rm op}$,
+\begin{align}
+ \|[A_Q,B_Q]-Q^\dagger[A,B]Q\|_{\rm op}
+ \le 2\delta_Q(A)\delta_Q(B).
+ \label{eq:compressed_commutator_bound}
+\end{align}
+This finite-matrix statement does not determine the affine central term. We test the polarized Schwinger trace separately, retaining the nonvacuous mixed-mode relations.
+
+\paragraph{A fixed reference-reduced observable.}
+\label{sec:observable_dependent_compression}
+\label{sec:finite_resource_experiments}
+
+The reference space is $\mathbb C^8\otimes\mathbb C^6$, with NS modes $-7/2,\ldots,7/2$, sea $n<0$, $M=4$ per sign, and flavour space $\mathbb C^2\otimes\mathbb C^3$. We use a real matrix family in this complex Hilbert space. Row and column current symbols are mode shifts tensored with $t^a\otimes1_3$ or $1_2\otimes t^a$. The five conditions are $SU(2)_3$ at $(m_-,m_+)=(6,6),(8,6),(10,6)$ and $D=3$, and $SU(3)_2$ at $(6,6),(8,6)$ and $D=2$. External representations are respectively $(\mathbf2,\mathbf2,\mathbf3,\mathbf3)$ and $(\mathbf3,\mathbf3,\overline{\mathbf3},\overline{\mathbf3})$, with channels $j=0,1$ and $\overline{\mathbf3},\mathbf6$.
+
+At grade $n$, let $L_n$ be a fixed lift of the positive reference affine quotient, retaining normalized-Gram eigenvalues above $10^{-9}\max(1,\max|\lambda|)$. For the compressed state matrix $\Psi_n(Q)$, form $G_n(Q)=\Psi_n(Q)\Psi_n(Q)^T$ and apply the lift to \emph{both} Ward covectors:
+\[
+ \widetilde G_n=L_n^T G_n(Q)L_n,\quad
+ \widetilde C_n=L_n^T C_n,\quad
+ \widetilde D_n=L_n^T D_n.
+\]
+Write $H_n=L_n^TG_n^{\rm ref}L_n$ and $A_n=H_n^{-1/2}\widetilde G_nH_n^{-1/2}$. The reduced inverse used in sewing is
+\[
+ \mathcal I_n=H_n^{-1/2}A_n(A_n^2+10^{-4}1)^{-1}H_n^{-1/2}.
+\]
+The grade coefficient is the supplied singlet projection of $\widetilde D_n^T\mathcal I_n\widetilde C_n$, summed with fixed powers $x^{\alpha_\lambda+n}$ through $D$. The same soft inverse defines the finite reference; the lift is fixed, rather than recomputed to discard compressed directions. The channel exponents and Ward data are supplied. Primary vectors are rescaled by $\sqrt{t_\lambda/\sum_v\|\psi_{\lambda,v}(Q)\|^2}$, with reference trace $t_\lambda$ fixed and the factor dependent on $Q$; raw norm at most $10^{-16}$ is a failed evaluation.
+
+The real Ward covectors and singlet maps have vanishing imaginary parts in the implemented conventions. Complex-bilinear sewing covariance is checked independently, rather than inferred from Hermitian one-particle geometry. Compression does not generally preserve reference null decoupling: changing the reference lift can change the result. We therefore define a \emph{fixed-lift reference-reduced Galerkin approximation}, not an exact compressed WZW block. Reduced-basis covariance, corruption of the retained physical space, independent contraction, nongauge derivatives, and separate sea/particle gauge tests are verified. The low-grade reference itself fails the declared $5\%$ physical-accuracy tolerance near $x=0.9$; total error against independent KZ transport is reported separately.
+
+For nodes $S$ and both channels, the objective and reported relative RMS error are
+\begin{align}
+ \mathcal E_S(P_-,P_+)
+ &=\frac{\sum_{x\in S,c}\|F_c(Q;x)-F_c^{\rm ref}(x)\|_2^2}
+ {\sum_{x\in S,c}\|F_c^{\rm ref}(x)\|_2^2},\qquad R_S=\sqrt{\mathcal E_S}.
+ \label{eq:compression_observable_objective}
+\end{align}
+The $161$ equally spaced cross ratios in $[0.1,0.9]$ use the frozen zero-based index blocks $0$--$32$, $33$--$63$, $64$--$96$, $97$--$128$, and $129$--$160$. Fitting uses blocks $0,1$ ($64$ nodes), selection block $3$ ($32$), and final scoring blocks $2,4$ ($65$). Channels and orthonormal singlet components have equal weights. Each scored subset has its own reference denominator; nodes within a curve are not independent experimental units.
+
+Direct (D) and neural (N) optimization use the same full real flag chart, including directions between sea and particle spaces and between retained and unused coordinates. A common off-block skew matrix $\Omega(z)$ gives $Q=Q_0 e^{\Omega(z)}E_m$, where $E_m=(I_m,0)^T$, with dimension $m_-m_++m(48-m)$. D optimizes $z$; N emits it from a fixed-input $8\to32\to\dim z$ tanh/linear network. Its output bias makes N an overparameterization of the same family, not extra geometric expressivity. Five prescribed initial flags coincide in D and N. A two-setting, five-start development allowance selects Adam learning rates $0.01$ and $0.001$, respectively; both receive $64$ gradient evaluations, clipping at $10$ and post-update checkpoint selection every eight steps. The checkpoint parameters, optimizer state, frame and recorded objective refer to the same state.
+
+Hardy (H) retains the lowest-$|n|$ coordinates; R comprises five prescribed Haar-distributed polarized flags. The same-rank proxy P fits all nodes and is evaluation-informed, not a held-out competitor, optimum or lower bound. We report all starts and failures, with accuracy at equal gradient budgets and complete measured costs including development, setup, selection, evaluation and replay.
+
+\paragraph{Compression results.}
+\label{sec:finite_resource_experimental_results}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lrrrrr}\toprule
+condition & H & R mean & D mean & N mean & P mean\\\midrule
+$SU(2)_3$ $(6,6)$ & 0.0458 & 7.0854 & 0.0520 & 0.0738 & 0.0452 \\
+$SU(2)_3$ $(8,6)$ & 0.5792 & 6.5633 & 0.3828 & 0.4162 & 0.3931 \\
+$SU(2)_3$ $(10,6)$ & 0.3871 & 6.2779 & 0.4054 & 0.4010 & 0.3514 \\
+$SU(3)_2$ $(6,6)$ & 0.3865 & 9.8797 & 0.3387 & 0.3479 & 0.3394 \\
+$SU(3)_2$ $(8,6)$ & 0.5470 & 9.8454 & 0.5492 & 0.5579 & 0.5424 \\
+\bottomrule\end{tabular}
+\caption{New S5-C2 final-block RRMS against the finite fixed-lift Galerkin reference, averaged over all five prescribed starts. P fits the final nodes and is an achievable comparison value only. These are new optimizations of a different, explicitly reduced readout; legacy optimized scalars are not substituted here. Per-start, block, channel and total physical errors are in the evidence release.}
+\label{tab:charged_projector_fits}
+\end{table}
+
+The practical adaptive criterion requires every prescribed start to improve both H and its paired R error by $0.02$ in a condition. Both D and N meet this criterion at $SU(2)_3$ $(8,6)$, $SU(3)_2$ $(6,6)$, while the other three conditions do not. The separate neural-value criterion requires consistent $0.02$ improvement over D, or $0.01$ noninferiority at at least $20\%$ lower complete cost and no per-start cost increase. No condition meets that neural-value criterion. These are finite-seed statements, not a universal ordering of the paired theories. The finite reference has truncation test RRMS 0.1627 for $SU(2)_3$ and 0.2953 for $SU(3)_2$. The physical-accuracy prerequisite fails, and no end-to-end physical-block cost advantage is established.
+
+An optional gap score uses unrounded RRMS errors,
+\begin{align}
+ \eta_{\rm gap}=(R_H-R)/(R_H-R_P),
+ \label{eq:charged_projector_gap_closure}
+\end{align}
+and is undefined for nonpositive or smaller-than-$10^{-6}$ denominators. It is not an optimization certificate. Distances between sea and particle projectors are separately reported in Frobenius and operator norms; similar functional errors need not identify the same flag. Exact retained CAR does not imply affine closure. The historical $432/476$ curvature counts were coordinate-direction scans, omitted some flag directions, and were not Hessian spectra; no positive-semidefinite Hessian or strict-minimum claim is made.
+
+
+\paragraph{A null-preserving reference-state alternative.}
+An additional finite-grade construction addresses the lift dependence directly.
+Let $S_n$ contain the physical reference descendant vectors as its rows, so that
+$G_n=S_nS_n^T$. For Ward arrays $C_n,D_n$, their physical Riesz vectors are
+$u_n=S_n^TG_n^+C_n$ and $v_n=S_n^TG_n^+D_n$. A linear contraction $T_U$ on
+particle/hole excitation Fock space then gives the projected coefficient
+$\phi_n[(T_Uv_n)^T(T_Uu_n)]$. Genuine null vectors remain zero under this map.
+At grades through two, reference Fock and affine Grams agree within
+$2.84\times10^{-14}$ and null residuals after compression are at most
+$4.37\times10^{-15}$. The polarization is essential: an ordinary electron-wedge
+projection would annihilate the charge-two states in the tested dimensions.
+The new window has $36$ electron modes; retaining six hole and six particle
+quasiparticle modes gives $360$ excitation states from a $1107$-state reference.
+These are different resources from the earlier full-flag experiment.
+
+This defines a grade-diagonal projected reference-state approximation, not a
+new affine representation. On a separately declared shorter domain, its grade-two
+reference passes the sampled $5\%$ physical-accuracy check. A three-start,
+source-to-target pilot in a flavour-preserving radial family returns Hardy-level
+accuracy, rather than an adaptive improvement. Arbitrary per-grade projectors
+onto the Ward ket-support can instead reproduce fixed-coupling sewing exactly
+at ranks at most four or nine; that analytic baseline prevents treating such
+unconstrained fixed-observable compression as a learning result. The physical
+construction and its neutral pilot are retained separately from the preceding
+fixed-lift optimization results.
+
+\subsection{Fusion-label transfer}
+\label{sec:duality_transfer}
+
+This task uses integrable representation data, not Fourier-network field samples. For simple-current orbits $[a]$, retain the raw output-index target
+\begin{align}
+ \mathsf F_X(a,b;c)=\frac{\sum_{\lambda\in[a],\mu\in[b],\nu\in[c]}N_{\lambda\mu}^{\ \nu}}{|[a]|\,|[b]|}.
+ \label{eq:transfer_fusion_dataset_target}
+\end{align}
+Primary Verlinde coefficients are checked within $10^{-6}$ of integers before rounding; rational orbit sums and integrality are checked separately. The two learning interfaces contain $27$ entries ($13$ zeros, $14$ ones) and $125$ ($72$ zeros, $52$ ones, one two). Nonuniform fixed-point orbit sizes in the four-pair enumeration are handled explicitly.
+
+Individual primaries retain the local feature convention
+\begin{align}
+ x_{N,K}(\lambda)&=(\lambda_1,\ldots,\lambda_{N-1},\lambda_0,\dim V_\lambda,C_2,h_\lambda,I_\lambda),
+ \label{eq:transfer_full_local_features}\\
+ C_2&=\lambda^T A^{-1}(\lambda+2\rho),\quad h_\lambda=\frac{C_2}{2(K+N)},\quad
+ I_\lambda=\frac{\dim V_\lambda C_2}{N^2-1}.\nonumber
+\end{align}
+Here $C_2$ and $I$ are twice the convention associated with $\operatorname{tr}(t^at^b)=\delta^{ab}/2$; $h$ compensates. Centering and scaling use primary rows appearing in fitting groups only. A shared tanh encoder maps primaries to $24$ numbers and averages these within each orbit. The repaired predictor uses
+\begin{align}
+ \Phi(e_a,e_b,e_c)=(e_a+e_b,\ e_a\circledast e_b,\ e_c),
+ \label{eq:transfer_symmetric_triple_map}
+\end{align}
+followed by a tanh-$32$ scalar head. Thus the two inputs are interchangeable and the output slot distinguished, matching the raw target. The former fully $S_3$-invariant map is retained as a matched control, not as the primary predictor. These learned orbit averages define a new representative-invariant architecture; they are not the old expanded-primary experiment relabelled.
+
+\paragraph{Counts, alignment and available information.}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+level--rank pair & channels $2NK$ & currents & bilinear mult. & integrable sectors \\
+\midrule
+$SU(2)_3\leftrightarrow SU(3)_2$ & 12 & $3/8$ & $12/18$ & $4/6$ \\
+$SU(2)_4\leftrightarrow SU(4)_2$ & 16 & $3/15$ & $16/32$ & $5/10$ \\
+$SU(2)_5\leftrightarrow SU(5)_2$ & 20 & $3/24$ & $20/50$ & $6/15$ \\
+$SU(3)_4\leftrightarrow SU(4)_3$ & 24 & $8/15$ & $36/48$ & $15/20$ \\
+\bottomrule
+\end{tabular}
+\caption{Algebraic channel, current and local readout counts. The channels column counts $2NK$ real (Majorana) fermionic channels; the currents column gives the traceless components $(N^2-1)/(K^2-1)$. Slash-separated entries refer to the two sides in order. Bilinear multiplications count the unprojected local tensorized readouts $N^2K/K^2N$ per regulator mode, not total training or inference costs. The last column counts integrable sectors of the respective WZW theories.}
+\label{tab:finite_level_rank_capacity}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+level--rank pair & $Q_{\rm sem}$ & classes & $|\mathrm{Aut}(\mathsf F)|$ & $m_*$ & random $95\%$ \\
+\midrule
+$SU(2)_3\leftrightarrow SU(3)_2$ & 2 & 2 & 1 & 1 & 2 \\
+$SU(2)_4\leftrightarrow SU(4)_2$ & 3 & 6 & 1 & 1 & 7 \\
+$SU(2)_5\leftrightarrow SU(5)_2$ & 3 & 6 & 1 & 2 & 21 \\
+$SU(3)_4\leftrightarrow SU(4)_3$ & 5 & 60 & 2 & 3 & 17 \\
+\bottomrule
+\end{tabular}
+\caption{Orbit-label correspondences and the number of target fusion values needed to identify them. Here $Q_{\rm sem}$ is the number of simple-current orbits, $\mathsf F$ is the orbit-fusion tensor, and the column headed classes counts label bijections modulo automorphisms that preserve $\mathsf F$. The value $m_*$ is the exact minimum for the particular true alignment, not a global separating-set minimum. The last column conditions on that fixed true alignment: nonadaptive uniformly sampled subsets without replacement, exact enumeration below $400000$ subsets or $20000$ samples, with the first budget whose normal-approximation lower $95\%$ bound reaches $0.95$. These mathematical budgets are separate from S5-T2 predictive query costs. The table covers four level--rank pairs with $Q_{\rm sem}\le5$.}
+\label{tab:finite_semantic_alignment}
+\end{table}
+
+The mathematical enumeration uses complete tensors. Its historical identifying-set minimum $m_*$ is conditional on a particular true alignment; it is not a single set separating every class. The independent source-only all-class greedy witnesses have sizes $1,2,4,7$, which are upper bounds for that different design problem. Neither quantity is a measured neural predictive query saving.
+
+Public highest weights, orbit membership and theory ranks already determine the exact correspondence by Young-diagram transposition. This derivation succeeds under every declared independent relabeling. The visible transported masks also often identify the map; that side information is accounted for rather than hidden. The strongest source-only method S receives the same public metadata and derives the match without observed target coefficients. E receives the exact correspondence. With matched training problems, E and S select identical models. S uses the public Young-transpose construction as algorithmic side information. This compares receiving the map with computing it, not possessing duality knowledge with its absence. Withholding this available construction from S would define a different information regime. Public theory data also determines fusion algebraically in principle; the operational learners are prohibited from recomputing protected coefficients, so no information-theoretic secrecy or unknown-theory discovery is claimed.
+
+\paragraph{Prospective held-out and query protocols.}
+
+All permutations and representatives of an unordered orbit multiset remain together, even though the repaired target needs only input-pair symmetry. We use $30$ prescribed partitions and five initializations, paired across methods. A response-independent calibration pool reserves one of ten groups for the three-orbit task and seven of $35$ for the five-orbit task. The remaining fitting/selection/test group counts are $5/2/2$ and $16/5/7$. Source selection is internal to the target fitting groups: all true source counterparts of target selection, calibration and test groups are excluded from labelled source fitting and selection. Source fitting uses exact permitted source labels; target fitting and selection use teacher predictions only. No test groups enter distillation or fitted preprocessing, and their predictions are generated only after model selection.
+
+The feature convention, group weights and symmetric control are frozen before confirmatory scoring. Adam trains $500$ epochs at learning rate $0.02$, selecting every $25$ epochs. Public metadata and permitted source labels are supplied through isolated worker capabilities; files containing the exact map or full tensors are unavailable to S and Q. Model reuse under relabeling is justified by identical input rows and gradients; concrete incorrect maps are cached separately. The primary estimand gives equal weight to test multisets, then averages over initializations, relabelings and partitions. Ordered-triple MAE is a separate secondary metric. Overlapping partitions and relabelings do not create independent semantic cases or theory pairs.
+
+Q uses a calibration-only oracle, with budgets $0,1,2,3$ or $0,1,2,4,7$. A separate policy process fixes requests without oracle access; source-information-gain and random policies use the same pool and test groups. Here public metadata leaves one candidate already at $m=0$, so information gains are zero and frozen tie rules apply. Every paid prefix and response is recorded. Unique coefficient units, duplicate calls, input-pair equivalence closures, labelled development costs and evaluator-only access are counted separately. Queries never remove cases from scoring. The simple baselines are a source-fitted weighted median and a source-trained kernel predictor, neither fitted to evaluation labels.
+
+\paragraph{New prediction and query results.}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lrrrrrr}\toprule
+$Q$ & E = S & Blind & Wrong & kernel & median & $S_3$ control\\\midrule
+3 & 0.7577 & 0.6640 & 0.5912 & 0.5872 & 0.5667 & 0.6729 \\
+5 & 0.4510 & 0.6011 & 0.5250 & 0.5002 & 0.6032 & 0.4056 \\
+\bottomrule\end{tabular}
+\caption{New S5-T2 equal-group final-test MAE on the two fixed tensors ($Q=3$: $SU(5)_2\to SU(2)_5$; $Q=5$: $SU(4)_3\to SU(3)_4$). Every prescribed partition, initialization and relabeling is retained. Kernel and median use permitted source fitting labels only. E/S reuse is an exact training-problem identity, not a statistical equivalence claim. Ordered-triple results and per-group out-of-fold errors are reported separately.}
+\label{tab:s5t2_predictions}
+\end{table}
+
+The three-orbit neural predictor is worse than the source kernel and median baselines; the five-orbit predictor has a lower reported mean error than both. Correcting symmetry removes a forced approximation restriction, but does not itself guarantee better generalization: the matched $S_3$ control has lower mean error in both directions. The $0.02$ positive-effect gate against S cannot pass when their predictions are identical. The complete paid-query curves are also identical to S at zero queries: no target-observation saving is demonstrated against this strongest comparator. Neither direction reaches the frozen risk criterion within the tested budgets; both query-complexity curves are right-censored. Risk thresholds ($0.40$ group MAE) and $0.02$ noninferiority margins were fixed before scoring. Paired partition resampling describes conditional variation of the fixed-tensor partition mechanism, after averaging initializations and relabelings; it does not establish population claims over semantic groups or theory pairs.
+
+\paragraph{Historical controls and scope.}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{llrr}\toprule
+historical protocol & direction & Certified & Blind\\\midrule
+calibration excluded & $SU(5)_2\to SU(2)_5$ & 0.2641 & 0.4345\\
+calibration excluded & $SU(4)_3\to SU(3)_4$ & 0.3422 & 0.4816\\
+ordered triple held out & $SU(5)_2\to SU(2)_5$ & 0.3049 & 0.4397\\
+ordered triple held out & $SU(4)_3\to SU(3)_4$ & 0.3283 & 0.4989\\
+remediation grouped, $S_3$ & $SU(5)_2\to SU(2)_5$ & 0.5985 & 0.6138\\
+remediation grouped, $S_3$ & $SU(4)_3\to SU(3)_4$ & 0.4656 & 0.4989\\\bottomrule
+\end{tabular}
+\caption{Preserved historical MAEs, not current primary evidence. Calibration-excluded scoring includes fitted inputs; ordered-triple splits share symmetry-equivalent inputs and some true source counterparts. The later grouped remediation retained the old $S_3$ predictor. Its feature/predictor, partition and weighting conventions differ from S5-T2, so numerical changes do not isolate one repair. The old calibrated query designer inspected the full target tensor and does not establish its advertised total observation budget.}
+\label{tab:finite_gauge_transfer}
+\label{tab:finite_semantic_unseen_transfer}
+\end{table}
+
+\subsection{Realizable charged preparations and finite-neural transfer}
+\label{sec:duality_preparation_learning}
+
+We now realize the preparation readouts as explicit polynomials of the finite
+Fourier--Berezin networks, rather than supplying arbitrary block-space data.
+The construction uses angular modes and charged probe pairs. It does not assert
+that a single local charge-balancing probe realizes every preparation, or that
+the original point-insertion correlator is an individual WZW block at finite
+width.
+
+\paragraph{Actual charged probe-pair readouts.}
+At fixed grade $n$, in the real reference bases used here, let $S_{\lambda n}$
+contain the physical reference descendant states and let
+$G_{\lambda n}=S_{\lambda n}S_{\lambda n}^T$. The reference Ward
+arrays define physical Riesz vectors
+\[
+ u_{\lambda n a}=S_{\lambda n}^TG_{\lambda n}^+C_{\lambda n a},\qquad
+ v_{\lambda n b}=S_{\lambda n}^TG_{\lambda n}^+D_{\lambda n b}.
+\]
+Their fixed Fock coefficients specify finite polynomials $\mathcal U_{\lambda n a,L}$
+and $\mathcal V_{\lambda n b,L}$ in the actual inner and outer angular neural
+readouts of \eqref{eq:fermionic_neural_mode_network}. Each polynomial is Wick
+ordered conditionally on the sampled frequencies. Its net charge is $+2$ or
+$-2$, respectively. No empirical covariance inverse, whitening, positive Gram,
+or finite-width CAR is imposed.
+
+Writing $\Phi_{\lambda,i,ba}$ for the fixed external invariant tensors, define
+the finite-grade neural response columns by
+\begin{align}
+ (F_{X,L})_{i\lambda}(x)
+ =\sum_{n=0}^{D}x^{\alpha_\lambda+n}
+ \sum_{a,b}\Phi_{\lambda,i,ba}
+ \mathbb E_{\Theta_F}\!
+ [\mathcal V_{\lambda n b,L}\mathcal U_{\lambda n a,L}].
+ \label{eq:capstone_realized_neural_response}
+\end{align}
+The expectation includes both Berezin contraction and the original frequency
+law. The powers of $x$, reference Ward data and basis normalizations are supplied
+by the declared grading. Thus $x$ is the evolution parameter of this specified
+angular sewing readout; \eqref{eq:capstone_realized_neural_response} is not a
+derivation of the bare pointwise four-point functional.
+
+Let $C_X$ be the exact CAR finite-grade response at $x_0=0.2$, and set
+$A_L=F_{A,L}C_A^{-1}$, $B_L=F_{B,L}C_B^{-1}$. These are fixed reference basis
+changes, not normalizations fitted to neural outputs. For an unknown preparation
+covector $\ell(s)$ and fixed readouts $v,w$, the source and target observables are
+\begin{align}
+ y_{A,L}(s,x;v)&=\ell(s)^T A_L(x)v,\\
+ y_{B,L}(s,x;w)&=w^TB_L(x)P_0^{-1}\ell(s),\qquad
+ P_0=x_0^{1/6}(1-x_0)^{1/3}P .
+ \label{eq:capstone_realized_paired_readouts}
+\end{align}
+Here $P$ is the independently certified continuum pairing, in the verified
+invariant bases. These equations specify paired preparations; independently
+chosen preparations need not obey this contract.
+
+The first scalar is an explicit finite sum of charged polynomial products with
+coefficients
+$\ell_i(C_A^{-1}v)_\lambda x^{\alpha_\lambda+n}\Phi_{\lambda,i,ba}$;
+the target has the analogous coefficients
+$w_i(C_B^{-1}P_0^{-1}\ell)_\lambda$. This proves realizability as a probe-pair
+readout. The invariant contractions generally have bra/ket matrix ranks four or
+nine, so they need not factor into one pure outgoing probe at a fixed ket.
+At $L=131072$, the two full-ensemble preparation maps at $x_0$ have minimum
+singular values $0.97394$ and $0.97398$, establishing two independent preparation
+directions in the tested family.
+
+\paragraph{Finite-width expectation and physical accuracy.}
+Cross contractions of the actual neural modes form an empirical complex pairing
+$\Gamma_L$. It need not be positive or equal to the CAR pairing. Through grade
+two, the charged response coefficients are fixed linear combinations of eight
+monomials in its nonzero entries:
+\[
+ a^2,\quad ac,\quad a^4,\quad c^2,\quad bd,\quad ae,\quad a^3c,\quad a^6,
+ \qquad
+ \Gamma_L=\begin{pmatrix}a&0&b\\0&c&0\\d&0&e\end{pmatrix}.
+\]
+Their finite-$L$ frequency expectations retain every repeated-feature term.
+Set partitions carry weights $(L)_{|\pi|}/L^r$, with $203$ partitions at degree
+six. Angular integration enforces the exact harmonic selection rule; radial
+Bessel-product quadrature supplies the remaining moments. Evaluating the
+response at $\mathbb E\Gamma_L$ would omit these corrections.
+
+For a fixed mode bank and regulator, continuity of these finite polynomials and
+the law of large numbers give the Gaussian regulated limit as $L\to\infty$.
+The radially ordered regulator limit then gives the reference CAR matrix
+elements. This is a fixed-grade ordered-limit statement, not a uniform all-grade
+or joint-limit theorem. Direct feature, determinant, independent polynomial,
+frequency Monte Carlo and quadrature checks are supplied in the release.
+
+The experiment fixes $D=2$, $\alpha=1/2$, $p\in[0.001,400]$,
+$\epsilon_F=0.02$, outer radius $R=1$ and inner radius $S=1/2$. On the reference
+grid covering $x\in[0.1,0.4]$, the CAR grade-two reference has RRMS errors $0.51\%$ and
+$0.77\%$ against independent full KZ transport. Actual finite-neural responses
+also have regulator and width errors. At very small widths the frequency
+collision terms produce large physical bias; those failures are retained.
+The finite-width pairing is not asserted to be exactly flat.
+
+\paragraph{Learning from source preparations.}
+The public preparation family contains a constant and sine/cosine features at
+frequencies $(0.7,1.4,2.1)$ in each of two components. Its fourteen actual
+coefficients are unknown; independent Gaussian coefficient draws define the
+test families. A $1\to32\to32\to2$ tanh network learns $\ell(s)$ from the actual
+source expectations in \eqref{eq:capstone_realized_paired_readouts}. All field
+laws, probe tensors, reference data, pairing and preparation-family basis are
+public to every method. No KZ response is used as a training label.
+
+Each learner receives $48$ real source fitting observations and $16$ real source
+validation observations. The frequency-averaged responses are real; known zero
+imaginary channels are not charged as extra observations. Adam uses learning
+rate $0.01$ for $2000$ steps, with source-only selection every $25$ steps. Five
+new families in each direction are frozen before their outcomes are inspected.
+The source width is $131072$; target widths range from $4$ to $2097152$.
+The primary test uses $201$ held-out preparation controls paired with $29$
+geometry nodes excluding every fitting and validation geometry.
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lrrr}\toprule
+source sector $\to$ target sector & neural target & KZ reference & target-trained NN\\
+\midrule
+$SU(2)_3\to SU(3)_2$ & $0.3333\%$ & $3.0153\%$ & $0.3000\%$\\
+$SU(3)_2\to SU(2)_3$ & $0.3525\%$ & $2.6667\%$ & $0.3638\%$\\
+\bottomrule\end{tabular}
+\caption{Mean held-out RRMS over all five frozen families in each direction,
+at target width $L=131072$. The first column compares the transferred prediction
+with the actual two-stage finite-neural target correlator; the second compares
+that prediction with independent full KZ transport. Source transfer uses $64$
+source preparation observations and zero target preparation observations.
+The last column instead uses $64$ target observations and no source observations.
+Both sector basis responses are computed from the public field law; their
+construction costs are recorded separately.}
+\label{tab:capstone_realized_preparations}
+\end{table}
+
+Every frozen family/width native-prediction cell passes the prescribed $10\%$
+aggregate RRMS criterion. This is a finite-family statement, not uniform accuracy
+for every preparation or a population result over theories. An exact
+source-only least-squares estimator in the public preparation family recovers
+the noiseless native targets to numerical precision; the neural predictor does
+not improve on that estimator. Equal-count target-trained networks are also
+competitive. No neural superiority, universal total-acquisition saving or
+speedup is established. The benefit is prediction of unknown paired target
+preparations from already acquired source information.
+
+Both source and target basis-response operators are computed from the public
+field law. Zero target preparation observations therefore does not mean zero
+target-sector computation. The simulations add no instrument noise: they test
+the specified ensemble correlations themselves. The learned object is the
+unknown preparation map, not space-time propagation or a new duality.
+
+This closes the finite-grade angular probe-pair realization used in this test.
+It does not identify the original charge-six bare point correlator with an
+individual block, establish exact finite-width affine symmetry, or prove an
+all-grade neural block theorem. Separate tests of richer bare point probes
+recover rank-two native responses but fail the individual-KZ identification
+check. Those negative controls remain part of the evidence.
+
+The experiments separate algebraic identification from learning an unknown preparation. A supplied and a publicly computed fusion map give the same predictions. In the paired-preparation task, the exact relation instead converts measured source information into target predictions for a state-dependent quantity not fixed by metadata. The finite-grade angular probe-pair construction realizes the tested preparations in actual Fourier--Berezin correlators. Its accuracy and resource claims are restricted to the stated mode bank, grade, regulator and domain. Identification of the original bare point correlator at all grades and end-to-end physical-block efficiency remain separate questions.

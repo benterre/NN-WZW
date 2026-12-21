@@ -1,0 +1,100 @@
+{
+  "all_replay_commands_succeeded": true,
+  "new_training_fits": 0,
+  "records": [
+    {
+      "command": [
+        "verify_release_integrity.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.31561179202981293,
+      "child_cpu_seconds": 0.29735100000000003,
+      "log": "fresh_replay_logs/verify_release_integrity.log"
+    },
+    {
+      "command": [
+        "materialize_capabilities.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.15100883302511647,
+      "child_cpu_seconds": 0.13280499999999984,
+      "log": "fresh_replay_logs/materialize_capabilities.log"
+    },
+    {
+      "command": [
+        "verify_capabilities.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.3480461250292137,
+      "child_cpu_seconds": 0.30625900000000017,
+      "log": "fresh_replay_logs/verify_capabilities.log"
+    },
+    {
+      "command": [
+        "replay.py",
+        "transfer"
+      ],
+      "returncode": 0,
+      "wall_seconds": 8.001264374994207,
+      "child_cpu_seconds": 7.9808140000000005,
+      "log": "fresh_replay_logs/replay_transfer.log"
+    },
+    {
+      "command": [
+        "replay.py",
+        "compression"
+      ],
+      "returncode": 0,
+      "wall_seconds": 11.766910999955144,
+      "child_cpu_seconds": 11.064222000000001,
+      "log": "fresh_replay_logs/replay_compression.log"
+    },
+    {
+      "command": [
+        "verify_kernel_and_scores.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 1.9144599999999627,
+      "child_cpu_seconds": 1.8884090000000007,
+      "log": "fresh_replay_logs/verify_kernel_and_scores.log"
+    },
+    {
+      "command": [
+        "verify_active_reduction.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 3.176599625032395,
+      "child_cpu_seconds": 3.119391999999999,
+      "log": "fresh_replay_logs/verify_active_reduction.log"
+    },
+    {
+      "command": [
+        "verify_structure.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 2.701308458985295,
+      "child_cpu_seconds": 2.674185000000004,
+      "log": "fresh_replay_logs/verify_structure.log"
+    },
+    {
+      "command": [
+        "verify_manuscript.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 1.0804593749926426,
+      "child_cpu_seconds": 1.0104609999999972,
+      "log": "fresh_replay_logs/verify_manuscript.log"
+    }
+  ],
+  "platform": "darwin",
+  "peak_child_rss_bytes": 573980672,
+  "memory_scope": "maximum child-process RSS in this sequential replay suite; not original training memory",
+  "independent_collaborator_reproduction": "PENDING; fresh-directory self-reproduction",
+  "full_manuscript": "expected missing-graphics build failure separately recorded; syntax harness must pass",
+  "tested_archive_sha256": "29418bcfd8f9c8aabacfce3d08a33238cf9335d66a5319f5e4868d62daab858c",
+  "tested_archive_role": "assembled source/evidence archive before adding this replay record and its logs; final ZIP identity is in the external checksum and release-verification sidecars",
+  "tested_root": "/private/tmp/nnwzw-upgrade-fresh-7gb4zopq/NNWZW_Section5_Upgrade_20261104",
+  "neural_max_prediction_difference": 1.3322676295501878e-15,
+  "compression_max_frame_state_difference": 4.6629367034256575e-15,
+  "unmodified_release_manifest_rechecked": true
+}

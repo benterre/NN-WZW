@@ -1,0 +1,56 @@
+FINITE-NEURAL REALIZATION RELEASE — 4 NOVEMBER 2026
+
+Start with REALIZATION_REPORT.txt. The main result is actual finite-neural
+charged ANGULAR PROBE-PAIR preparation learning, with true two-stage frequency
+expectations at finite width. It is not an all-grade bare-point block theorem.
+
+Main results: ensemble_learning/RESULTS.json and its FROZEN_PROTOCOL.json.
+AtL131072, mean prediction errors versus actualNNFT targets are0.3333%/0.3525%
+in the two directions; versus the independent fullKZ reference3.0153%/2.6667%.
+Each primary learner uses48+16real source observations and0 observations of the
+unknown target preparations. Source/target basis construction is public and
+separately charged computation. Exact source least-squares is stronger.
+
+Readout construction and mathematical evidence:
+- identification/IDENTIFICATION_REPORT.txt: actual angular mode-polynomial
+  realization, explicit probe-pair tensor, rank/basis checks and exact scope.
+- construction/CONSTRUCTION_REPORT.txt: separate explicit point charge6 family,
+  local rank1 collapse and actual finite-feature contraction.
+- ensemble_mode/README.txt: full finite-L moments and all collision partitions.
+- audit/ENSEMBLE_LEARNING_AUDIT_NOTES.txt: independent main-study review.
+
+Manuscript outputs:
+- manuscript/REALIZED_PREPARATIONS.tex: new actual-field subsection.
+- manuscript/SECTION5_FINITE_NEURAL_CANDIDATE.tex: complete Section5 candidate.
+- manuscript/CANONICAL_FINITE_NEURAL_CANDIDATE.tex: composed full source.
+- manuscript/FROM_UPGRADE_RELEASE.patch: exact submitted upgraded source baseline.
+- manuscript/FROM_CAPSTONE_CANDIDATE.patch: exact previous capstone candidate.
+- manuscript/INTEGRATION_VERIFICATION.json: hashes and actual patch/syntax checks.
+
+The primary full-ensemble study is separate from supporting point-probe and
+conditional-bank studies. Keep the protocols and failures separate. All real
+finite-frequency collisions remain in the expectation; do not replace them
+with a determinant evaluated at the mean pairing. All low-width physical
+accuracy failures remain in the data.
+
+Replay only in a WORKING COPY. Use Python3.11, NumPy, SciPy, CPU Torch. Set
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1.
+The package-relative verify_release.py verifies the selected-state/physical
+readout evidence without new fitting. See RELEASE_VERIFICATION.json.
+Run: python verify_release.py. It replays all20primary selected states, checks
+all80native gates, regenerates public KZ references, checks the fixed physical
+polynomials and byte-applies both manuscript patches. Typical runtime is seconds.
+Original scientific generator files retain their frozen identities and explicit
+historical source paths. Saved-state replay uses the included fixed input probe
+polynomials, not hidden external caches. A full derivation from original affine
+modules still requires those separately identified original sources.
+
+SHA256SUMS covers delivered bytes except itself. A replay writes generated
+verification records, so do not mutate the immutable source release while
+checking its original manifest. Full manuscript graphics remain missing.
+The internal RELEASE_VERIFICATION.json records the pre-packaging computational
+check. The external archive verification JSON records CRC, full manifest and
+fresh-extraction replay, including a guard against historical input reads.
+
+CLAIM_LEDGER.json states which claims are supported and which remain open.
+figures/ contains the PNG/SVG figure, caption and reproduction script.

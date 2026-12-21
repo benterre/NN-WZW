@@ -1,0 +1,169 @@
+\section{Controlled charged preparations and approximation limits}
+\label{app:crown_controlled_preparations}
+% Scientific statement and elementary estimates; no finite-L KZ identity.
+\paragraph{Consistency of charged mode preparations.}
+Fix a finite descendant grade $D$ and a finite collection of radially ordered
+angular modes. Let the rows of $S_{\lambda,n}$ be the affine PBW states in the
+complete six-flavour CAR excitation Fock space, and let $N_{\lambda,n}$ be its
+physical null space. Use the integrable physical form and specified compatible
+affine-primary three-point Ward covectors to construct its charged Riesz
+polynomials. If $Q_{L,\theta}$ substitutes the actual neural angular modes,
+then $S_{\lambda,n}^{T}N_{\lambda,n}=0$ implies
+$Q_{L,\theta}S_{\lambda,n}^{T}N_{\lambda,n}=0$ before any numerical pairing.
+This is physical null descent, without requiring the finite-width cross form to
+be CAR, positive, or Hermitian. In particular it differs from imposing a
+reference lift on a compressed-current Gram matrix.
+
+At fixed $D$, conditional Berezin integration of these charged polynomials is a
+finite polynomial $P_D(\Gamma_{L,\theta})$ in actual empirical mode pairings.
+The bounded regulated law gives
+\[
+ \lim_{\theta\to\mathrm{CAR}}\lim_{L\to\infty}
+ \mathbb E P_D(\Gamma_{L,\theta})=P_D(I),
+\]
+and convergence in $L^2$ holds at fixed regulator. Here regulator removal means
+the proved fixed-mode radial limit $\mu_\theta=\mathbb E\Gamma_{L,\theta}\to I$,
+with the original frequency law and elementary radial mode rescalings; it is
+not empirical whitening. The CAR value is the actual physical grade-$D$ sewing
+truncation. Specified affine-primary Ward data and the Sugawara identity then
+identify its coefficients with the selected KZ Frobenius series
+\cite{Knizhnik:1984nr,TsuchiyaKanie1988,TUY1989}.
+The Ward/intertwiner input chooses the three-point sewing data and is additional
+to the CAR representation itself.
+
+For completeness, the fixed-mode moment estimate can also support a joint
+width--regulator limit. Write $\Gamma_{L,j}=L^{-1}\sum_{a=1}^L g_j(W_a)$.
+For the original radial density
+$Z_\theta^{-1}p^{2\alpha-1}e^{-\epsilon p}$, a mode feature is a fixed
+constant times
+$Z_\theta p^{1-2\alpha}J_n(2pR)J_{1-k}(2pS)e^{i(k-n)\phi}$.
+For $0<\alpha<1$, fixed positive $R,S$, fixed modes, and every $r\ge2$,
+\[
+ \mathbb E\prod_{j=1}^r|g_{i_j}|\le C_r Z_\theta^{r-1}.
+\]
+Indeed the radial integrand after removing $Z_\theta^{r-1}$ is bounded at
+infinity by a constant times $p^{-1-2\alpha(r-1)}$, using the fixed-order Bessel
+bound $|J_m(p)|=O(p^{-1/2})$, and at zero by an integrable power, since
+$n+|1-k|\ge1$. The first moments have the separate radial CAR limit.
+For a degree-$r$ monomial the exact set-partition expectation contains a factor
+$(L)_{|\pi|}/L^r$ and one joint feature moment per block. Every collision term
+is therefore $O((Z_\theta/L)^{r-|\pi|})$. Thus the same fixed-$D$ conclusion,
+including $L^2$ convergence by applying the argument to conjugate products,
+holds along any original-law regulator sequence for which
+$Z_\theta/L\to0$ and the first moments tend to CAR. In the untruncated
+exponential scaling $Z_\theta\asymp\epsilon^{-2\alpha}$, the sufficient
+condition is $L\epsilon^{2\alpha}\to\infty$.
+This assertion is for each fixed mode bank and fixed grade; its constants are
+not uniform in $D$.
+
+\paragraph{A certified grade tail.}
+In an orthonormal invariant frame consider
+\[
+ F'=(R_0/x+R_1/(x-1))F,\qquad
+ F_\lambda=x^{a}\sum_{n\ge0}v_n x^n.
+\]
+The nonresonant Frobenius recurrence is
+\[
+ ((a+n)I-R_0)v_n=-R_1\sum_{j<n}v_j.
+\]
+The public $R_0$ are real symmetric with eigenvalue gap $2/5$, while
+$\|R_1\|_2=2/5$ for $SU(2)_3$ and $8/15$ for $SU(3)_2$. Therefore
+\[
+ \|v_n\|_2\le\frac{\beta}{n}\left\|\sum_{j<n}v_j\right\|_2,
+ \qquad \beta=2/3\ \text{or}\ 8/9.
+\]
+With $b_n=(\beta)_n/n!$, induction gives
+$\|v_n\|_2\le\|v_0\|_2b_n\le\|v_0\|_2$. For
+$0<\delta\le |x|\le\rho<1$ on a fixed branch,
+\[
+ \left\|F_\lambda(x)-x^a\sum_{n=0}^Dv_nx^n\right\|_2
+ \le |x^a|\,\|v_0\|_2
+       \sum_{n>D}b_n\rho^n
+ \le |x^a|\,\|v_0\|_2\frac{\rho^{D+1}}{1-\rho}.
+\]
+The negative-binomial sum equals
+$(1-\rho)^{-\beta} I_\rho(D+1,\beta)$. A sharper bound replaces $\|v_0\|_2$
+by
+$\|\sum_{n\le D}v_n\|_2/(\sum_{n\le D}b_n)$, by restarting the partial-sum
+norm recurrence after the actual computed prefix.
+
+Normalization has its own controlled error. Write $U=FC^{-1}$,
+$U_D=F_DC_D^{-1}$, $C=F(x_0)$, $C_D=F_D(x_0)$, and let
+$\eta_x\ge\|F-F_D\|_2$, $\eta_0\ge\|C-C_D\|_2$. If
+$s_D=\sigma_{\min}(C_D)>\eta_0$, then
+\[
+ \|U-U_D\|_2\le
+ \|C_D^{-1}\|_2\eta_x+
+ (\|F_D(x)\|_2+\eta_x)\|C_D^{-1}\|_2
+ \frac{\eta_0}{s_D-\eta_0}.
+\]
+Thus on every such compact set the ordered limit of the realized charged mode
+preparations converges to the specified normalized KZ family. The total error
+can be separated into finite-width moments, regulator bias, descendant tail,
+and the displayed normalization perturbation. For a compact preparation family
+the corresponding uniform bound is multiplied by its coefficient norm bound.
+No cancellation-sensitive pointwise relative bound is asserted.
+
+This theorem concerns a sequence of actual finite charged mode polynomials with
+known physical Ward data. It is neither exact finite-$L$ conformal symmetry nor
+an identification of a single original bare local charge-six point functional
+with individual KZ blocks. General sewing convergence is consistent with this
+framework \cite{Gui2020Sewing}; the explicit two-dimensional recurrence above
+already provides the needed local grade bound.
+
+\paragraph{A finite-regulator obstruction for bare point readouts.}
+Fix a finite neural width, $0<p_-<p_+<\infty$, all other insertion
+positions, and any finite polynomial in point-evaluation fields and finitely
+many point derivatives. Its coefficients are independent of the moving point
+$z$. Perform the finite Berezin contraction and then the stated frequency
+average, without inserting an external coordinate-dependent singular factor.
+The resulting function $F(z,\bar z)$ is bounded and real analytic on the
+whole real plane. Indeed every term is a finite product of bounded
+trigonometric features and bounded powers of frequencies; compact frequency
+support permits termwise differentiation and a globally convergent local
+real-analytic expansion. Coincident points remain regular at this cutoff.
+
+If $F$ is holomorphic on any nonempty open subset, its real-analytic
+derivative $\partial_{\bar z}F$ vanishes on that subset and hence everywhere
+on the connected real plane. Thus $F$ is bounded and entire; Liouville's
+theorem makes it constant. In particular a nonconstant individual chiral
+block cannot be an exactly equal bare point-readout expectation at these
+finite regulators. For the two systems tested here, both $R_0$ residues
+are invertible, so the only constant solution of their homogeneous KZ
+equations is the zero solution.
+
+This is an obstruction for the specified class, not a universal no-go for
+all probes. Coordinate-dependent factors, contour/angular readouts and limits
+of increasingly singular regulators fall outside its hypotheses. Nor does it
+exclude the possibility of extracting a projective block after a general
+common nonholomorphic spectator. The positive results use precisely such
+nonlocal angular charged readouts and controlled limits. Their finite
+approximations are actual neural observables; exact finite-width chiral
+symmetry is not required or inferred.
+
+
+\paragraph{The actual shared-bank pairing.}
+For the grade-two study at its original regulator, we also evaluated the
+shared-bank expectation
+\[
+ \mathbb E[f(x)A_L(x)^TPB_L(x)].
+\]
+The same frequency bank is used on both sides.
+This requires degree-twelve moments, rather than multiplying the two means.
+At $L=131072$ the RRMS defect is $5.249\%$, compared with $5.373\%$ for the
+product of means. The single-bank joint response fluctuation at $x_0$ is
+$3.633\%$ RMS relative to its mean. These distinct quantities are not flatness
+or concentration certificates for an individual block.
+
+The exact collision recurrence distinguishes one slot of a monomial with
+multi-index $n$. Summing its same-feature block $b$, including that slot,
+gives
+\[
+ M_n(L)=\sum_{b\ni i}\binom{n-e_i}{b-e_i}\mu_b
+ L^{1-|b|}(1-L^{-1})^{|n|-|b|}M_{n-b}(L-1).
+\]
+Conjugate modes reverse their angular harmonics. An independent multivariate
+exponential-generating-function calculation verifies every delivered pairing
+and covariance exponent; direct frequency Monte Carlo checks are retained.
+The release documents a corrected missing elementary radial factor in an
+initial Monte Carlo verifier. The production collision formula was unchanged.

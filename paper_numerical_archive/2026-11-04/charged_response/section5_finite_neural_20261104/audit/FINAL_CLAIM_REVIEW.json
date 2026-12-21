@@ -1,0 +1,66 @@
+{
+  "status": "PASS final scientific-scope and source-to-number review",
+  "reviewed_files": [
+    {
+      "path": "manuscript/REALIZED_PREPARATIONS.tex",
+      "sha256": "08e9b089830ddd6901023730045b3255f3efff8fa29ba998e4450bcc166db7f5"
+    },
+    {
+      "path": "REALIZATION_REPORT.txt",
+      "sha256": "e98734b4217b4147a1280d73ca3632d25b834afc3442e689002e5f08efa8e87e"
+    },
+    {
+      "path": "START_HERE.txt",
+      "sha256": "acb58472893be25db08cc13981af6bcf2c530f37eaf92efbd46011607f31c1b6"
+    }
+  ],
+  "checks": {
+    "probe_pair_not_single_pure_outgoing_probe": true,
+    "full_two_stage_not_Wick_of_mean": true,
+    "source_48_real_fit_16_real_validation": true,
+    "known_zero_imaginary_channels_not_extra_data": true,
+    "target_preparation_zero_distinguished_from_basis_computation": true,
+    "known_grade_evolution_not_learned_dynamics": true,
+    "no_instrument_noise_declared": true,
+    "exact_source_least_squares_stronger": true,
+    "equal_count_target_trained_comparator": true,
+    "low_width_physical_failures_preserved": true,
+    "finite_grade_angular_not_barepoint_allgrade": true,
+    "conditional_older_geometric_deviation_disclosed": true,
+    "reference_grid_numeric_scope_corrected": true,
+    "real_reference_basis_transpose_convention_declared": true,
+    "source_fit_reuse_across_target_widths_declared": true
+  },
+  "reference_CAR_grade2_RRMS_on_archived_grid_covering_point1_to_point4": {
+    "source": 0.005128407423631864,
+    "target": 0.007684729505056407
+  },
+  "primary_highwidth_results": [
+    {
+      "direction": "A_to_B",
+      "L": 131072,
+      "native_RRMS": 0.0033330193252178964,
+      "prediction_KZ_RRMS": 0.030153248777517426,
+      "actual_native_KZ_RRMS": 0.030218676531189242,
+      "equal_total_target_NN_RRMS": 0.003000146061789219,
+      "all_five_families_native_pass": true
+    },
+    {
+      "direction": "B_to_A",
+      "L": 131072,
+      "native_RRMS": 0.0035250826481341957,
+      "prediction_KZ_RRMS": 0.02666712706789705,
+      "actual_native_KZ_RRMS": 0.026261149913589733,
+      "equal_total_target_NN_RRMS": 0.003637713834970154,
+      "all_five_families_native_pass": true
+    }
+  ],
+  "mandatory_remaining_corrections": [],
+  "prior_correction_applied": "The0.51%/0.77%referenceerrorsrefer to the full archived grid[0.1,0.4], not just[0.105,0.395]; manuscript now matches.",
+  "additional_clarifications_applied": [
+    "Real reference bases are now declared before G=SS^T.",
+    "Each source fit is explicitly reused across target widths, with no per-width extra acquisition claim."
+  ],
+  "scope_judgment": "The finite-grade angular charged probe-pair realization and actual two-stage NNFT preparation-learning claim are supported. The text does not claim a single local pure bra, all-grade barepoint KZ identification, exact finite-width affine symmetry, neural superiority, or universal acquisition speedup.",
+  "audit_limits": "Scientific review within this research run, not external collaborator reproduction; no full manuscript figure/bibliography build."
+}

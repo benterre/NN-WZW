@@ -1,0 +1,150 @@
+NONLINEAR PAIRED-PREPARATION LEARNING — EXECUTED PROBE
+4 November 2026
+
+This is a new synthetic paired-preparation task in the certified SU(2)3/SU(3)2
+physical block spaces. It does not amend the earlier S5-T2 fusion benchmark or
+claim a direct finite-neural charged-correlator identification.
+
+The nontrivial unknown is a preparation-dependent source covector ell(s), not
+an orbit-label permutation. A public perfect block-space pairing P0 identifies
+the paired target state d(s)=P0^{-1}ell(s) at x0=1/2. Both systems' KZ operators,
+normalization, the exact pairing, the preparation-family basis and Gaussian
+prior are available to every method. They do not determine the actual unknown
+preparation coefficients, so an exact KZ solver cannot replace observation of
+the unknown preparation.
+
+The source scalar readouts are ell(s)^T U_A(x)e_i. Target readouts are
+[e_j^T U_B(x)P0^{-1}]ell(s). This declares a paired-preparation protocol, not a
+claim that arbitrary source and target states are automatically related. The
+outgoing source object is a covector. No unsupported ket-to-ket identification
+is used. P0=f(1/2)P with the fixed U(1) normalization and normalized fundamental
+transports U_A(1/2)=U_B(1/2)=I.
+
+The preparation function ell(s) has 14 unknown real coefficients: a public seven-
+feature Fourier family in each of two components, with public independent
+Gaussian prior. Synthetic noise is independent homoskedastic real Gaussian of
+standard deviation0.02. It is not advertised as measured NNFT Monte Carlo noise.
+The source-only tanh32/tanh32/linear2 network learns ell(s). The target readout is
+an exact fixed physical layer. Cross-ratio propagation is supplied public KZ
+physics, not learned by this network. The unknown nonlinear preparation family,
+not the normalized KZ fundamental solution, is what requires data.
+
+A single forward development family selected no architecture sweep: the fixed
+network, Adam0.01,1200updates, validation every25updates, and a 10% finite-family
+error gate were sealed before five new forward confirmation families were
+inspected. Their weights, histories, data, paired-point predictions, public
+matrices and identities are saved. Reverse direction was later sealed separately
+using the unchanged chosen settings and five new family/noise seeds, with forward
+outcomes disclosed. It is a separate prospective extension, not an independent
+preregistration predating development. All frozen source/dependency hashes remain
+checkable. A local hash is an identity record, not external preregistration.
+
+Each source-only neural learner consumes48 scalar fitting observations and16
+source validation observations. Both count:64 source observations and zero
+target observations. The source KZ/Fourier Gaussian estimator consumes the same
+source observations. Equal-total native-target neural and exact Gaussian
+estimators consume48target fitting+16target validation observations instead.
+The joint Gaussian estimator consumes both64source+64target observations; its
+smaller error is not a free or equal-total advantage. The wrong-pairing and
+unshared zero-target-prior controls are diagnostic ablations, not competitive
+information-equivalent alternatives to the exact Gaussian estimator.
+
+RESULTS: MEAN PAIRED-POINT TARGET RRMS OVER ALL FIVE NEW FAMILIES
+
+method                         SU2->SU3       SU3->SU2
+source neural + duality         .02751390      .02618160
+source exact Gaussian + duality .01363331      .01489360
+equal-total native-target NN    .01034776      .00942727
+equal-total native-target GLS   .00622808      .00715347
+joint Gaussian (double total)  .00561811      .00640162
+wrong-pairing neural control    .85929954      1.22513815
+unshared no-target prior mean   1.00000000     1.00000000
+
+All five families per direction meet the frozen target-RRMS<0.10 criterion with
+zero target observations. Forward neural range:.02486946--.03281019. Reverse
+range:.01149027--.06474467; the less accurate reverse family is retained.
+Neural transfer is WORSE on average than the strong source Gaussian estimator,
+and equal-total native target acquisition gives lower error than source-only
+transfer. These are useful transfer-of-learned-preparation results, not evidence
+for neural superiority, total acquisition savings, or speedup.
+
+The primary test has201 held-out PAIRS(s,x), not a Cartesian201x201 grid. The
+preparation coordinates are an offset grid, approximately[-1,1], precisely
+linspace(-1,1,201)+0.0000123; target cross ratios are.11 through.89. Train and
+validation preparation coordinates are separate. Subsequent supplementary
+checks evaluate all201preparations x161crossratios in[.1,.9], using saved states
+without retraining or changing the gate. Forward Cartesian mean neural RRMS is
+.02262912. The independent reverse replay includes its Cartesian result.
+
+INDEPENDENT NUMERICAL REPLAY
+
+replay_preparation.py reconstructs all forward neural outputs from selected
+weights using NumPy; it also assembles the physical source design explicitly
+and re-solves the public Gaussian estimator. The maximum neural discrepancy is
+6.66e-16 and Gaussian coefficient discrepancy0. Frozen source hash is unchanged.
+replay_reverse.py performs the same independent calculations and checks every
+reverse frozen dependency. No replay executes training.
+
+The code's neural fit interface receives only public designs and permitted
+fitting/validation responses, never hidden coefficients or final target test
+responses. The root review has inspected this dependency separation. It is not
+an OS-enforced capability audit: an expanded publication release should make
+that operational separation as explicit as in the previous S5-T2 tooling.
+
+EXACT EXPECTED-RISK CALCULATION
+
+PREPARATION_ANALYTIC_RISK.json computes the conjugate Gaussian risk directly
+from the known prior, observation design and noise, without actual response
+values. Posterior covariance is (C_prior^{-1}+X^T Sigma^{-1}X)^{-1}; integrated
+target MSE is tr(G C_post G^T). The reported relative risk divides by PRIOR
+expected target energy, so its square root is not the same statistic as the
+mean of realized per-family RRMS ratios in the empirical table.
+
+Forward expected-relative-RMSE with64source and0target observations is.01140180.
+With0source, the fixed tested target-only policy gives.33570457 at8target
+observations and.08595761 at16target observations. Thus already acquired source
+data can avoid incremental target observations in this specified model. But
+64source observations are not free; at equal64 total observations, target-only
+expected-relative-RMSE is.00517056, which is better. No total acquisition or cost
+advantage follows. Noise/prior assumptions define the theorem's scope.
+
+The expected-risk curve is a structural analytic check, not a new empirically
+confirmed generic sample-complexity law. The exact Gaussian estimator is the
+strong benchmark for this public finite-dimensional preparation family. It can
+be more accurate than the network while still showing how duality makes source
+observations useful for learning target observables.
+
+SCIENTIFIC CLAIM THAT CAN BE DEVELOPED
+
+"In controlled paired-preparation experiments on the certified physical block
+spaces, a neural readout learned from noisy source observations predicts held-
+out target preparation responses through the exact duality pairing with zero
+target observations. The exact preparation prior gives a stronger Gaussian
+estimator, and no neural or equal-total-acquisition advantage is claimed."
+
+This is a narrower but nonvacuous learning statement. The neural model learns an
+unknown function; the exact physical relation supplies a fixed output layer.
+The old supplied-map-versus-computable-map comparison did not contain such an
+unknown preparation. Neither result implies native finite-width neural charged
+correlators have already been identified with individual WZW blocks.
+
+ARTIFACTS AND REPRODUCTION
+
+- preparation_family.py: development,freeze,confirmation commands.
+- PREPARATION_FREEZE.json, PREPARATION_CONFIRMATION.json: forward protocol/results.
+- reverse_preparation.py: separate reverse freeze/confirmation extension.
+- reverse/FREEZE.json, reverse/CONFIRMATION.json: reverse protocol/results.
+- replay_preparation.py, replay_reverse.py: selected-state no-training replay.
+- PREPARATION_REPLAY.json, reverse/REPLAY.json: actual replay results.
+- confirmation/ and reverse/confirmation/: every family, both selected neural
+  states, permitted observations, public designs, truth and scalar results.
+- preparation_risk.py, PREPARATION_ANALYTIC_RISK.json: exact forward risk curve.
+- PREPARATION_CARTESIAN_CHECK.json: explicitly supplementary forward check.
+- probe_kz_unknown_frame.py: earlier exploratory GL(2) frame-calibration probe;
+  not the preferred capstone and not part of the frozen preparation evidence.
+
+Use PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1. The original
+frozen code imports the prior immutable NN-WZW sources by their identified local
+path. A portable release must vendor those verified dependencies or configure
+that path without changing the scientific definitions; the root package should
+not claim this directory is already portable by itself.

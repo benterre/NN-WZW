@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "new_training_fits": 0,
+  "scope": "Fixed-grade actual finite-neural charged angular probe-pair readouts; not an all-grade bare-point theorem",
+  "environment": {
+    "python": "3.11.11",
+    "numpy": "1.25.2",
+    "scipy": "1.11.4",
+    "torch": "2.0.0.post101"
+  },
+  "manifest": {
+    "status": "NOT_PRESENT during pre-packaging verification"
+  },
+  "input_provenance": {
+    "status": "PASS",
+    "fixed_arrays": 40,
+    "vendor_files": 56,
+    "manuscript_baselines": 2
+  },
+  "physical_polynomials": {
+    "status": "PASS",
+    "fixed_probe_inputs": "included package-relative arrays",
+    "empirical_whitening_or_KZ_imputation": false,
+    "checks": [
+      {
+        "side": "su2_3",
+        "trial": 0,
+        "polynomial_relative_scaled_error": 5.3500327181868874e-17
+      },
+      {
+        "side": "su2_3",
+        "trial": 1,
+        "polynomial_relative_scaled_error": 2.1348247862194827e-16
+      },
+      {
+        "side": "su2_3",
+        "trial": 2,
+        "polynomial_relative_scaled_error": 3.222006468468305e-16
+      },
+      {
+        "side": "su2_3",
+        "trial": 3,
+        "polynomial_relative_scaled_error": 1.645106774287247e-16
+      },
+      {
+        "side": "su2_3",
+        "trial": 4,
+        "polynomial_relative_scaled_error": 3.796046581041355e-16
+      },
+      {
+        "side": "su3_2",
+        "trial": 0,
+        "polynomial_relative_scaled_error": 1.711844844147623e-16
+      },
+      {
+        "side": "su3_2",
+        "trial": 1,
+        "polynomial_relative_scaled_error": 1.7076946048504125e-16
+      },
+      {
+        "side": "su3_2",
+        "trial": 2,
+        "polynomial_relative_scaled_error": 3.77561684295907e-16
+      },
+      {
+        "side": "su3_2",
+        "trial": 3,
+        "polynomial_relative_scaled_error": 2.553333756394178e-16
+      },
+      {
+        "side": "su3_2",
+        "trial": 4,
+        "polynomial_relative_scaled_error": 2.9217274530451488e-16
+      }
+    ]
+  },
+  "public_KZ_references": {
+    "status": "PASS",
+    "pairing_max_error": 0.0,
+    "public_transport_max_error": {
+      "source": 0.0,
+      "target": 0.0
+    },
+    "all_KZ_scoring_targets_max_error": 7.860379014346108e-13
+  },
+  "manuscript": {
+    "status": "PASS byte-identical composition",
+    "patches": [
+      "FROM_CAPSTONE_CANDIDATE.patch",
+      "FROM_UPGRADE_RELEASE.patch"
+    ],
+    "section_syntax": 0,
+    "full_manuscript_build": "NOT_RUN: original graphic assets remain missing"
+  },
+  "independent_primary_study_replay": {
+    "status": "PASS independent20selected-state, exact-expectation integration, source-access and score audit",
+    "new_training_fits": 0,
+    "selected_states_replayed": 20,
+    "frozen_dependency_hashes_unchanged": true,
+    "source_only_fit_API_verified": true,
+    "KZ_truth_not_used_in_training": true,
+    "independent_set_partition_enumeration": "restricted-growth strings, Bell numbers1,2,5,15,52,203",
+    "exact_ensemble_polynomial_reconstruction_relative": 2.8420468630097322e-15,
+    "max_neural_forward_discrepancy": 1.3322676295501878e-15,
+    "max_selected_validation_discrepancy": 3.875175733688424e-19,
+    "max_operator_discrepancy": 0.0,
+    "max_score_discrepancy": 2.2737367544323206e-13,
+    "max_mean_operator_imaginary_part": 0.0,
+    "source_observation_cost": "48nonzero realfit+16nonzero realvalidation; known-zeroimaginarychannelsarenotadditionaldata",
+    "target_basis_cost": "Bothsourceandtargetbasisoperatorscomputedfrompublicphysicalreadouts; zero observedUNKNOWN targetpreparationvalues, notzero targetbasiscomputation",
+    "scope": "Actualfulltwo-stageNNFT finitegrade charged angularpolynomial probe-pair readouts; suppliedgradeevolutionweights; not barepoint/allgradeKZidentity"
+  },
+  "primary_results_at_L131072": [
+    {
+      "direction": "A_to_B",
+      "L": 131072,
+      "native_full_ensemble_target_RRMS": 0.0033330193252178973,
+      "prediction_to_full_KZ_RRMS": 0.03015324877751744,
+      "actual_native_to_full_KZ_RRMS": 0.030218676531189242,
+      "exact_source_LS_native_RRMS": 1.3778974182150222e-15,
+      "equal_total_target_NN_RRMS": 0.003000146061789216,
+      "wrong_pairing_native_RRMS": 1.2316576882115133,
+      "all_five_primary_native_cells_pass": true
+    },
+    {
+      "direction": "B_to_A",
+      "L": 131072,
+      "native_full_ensemble_target_RRMS": 0.003525082648134198,
+      "prediction_to_full_KZ_RRMS": 0.02666712706789705,
+      "actual_native_to_full_KZ_RRMS": 0.026261149913589733,
+      "exact_source_LS_native_RRMS": 1.0623437845255178e-15,
+      "equal_total_target_NN_RRMS": 0.003637713834970161,
+      "wrong_pairing_native_RRMS": 1.0529631493464813,
+      "all_five_primary_native_cells_pass": true
+    }
+  ],
+  "all_80_native_prediction_gates_pass": true,
+  "elapsed_seconds": 3.7175291249877773
+}

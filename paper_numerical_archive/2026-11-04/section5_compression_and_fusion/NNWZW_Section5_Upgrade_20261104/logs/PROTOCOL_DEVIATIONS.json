@@ -1,0 +1,25 @@
+[
+  {
+    "stage": "pre-freeze",
+    "defect": "guard correctly blocked private files but also blocked reading its own selected checkpoint; allow worker to read own output directory",
+    "contaminated_final_outcomes_seen": false,
+    "preserved_failed_attempts": [
+      "stage_a/cost_fixture_out_attempt1_read_own_checkpoint_defect",
+      "development/transfer_runs/q3_lr0.01_init4000_attempt1_read_own_checkpoint_defect"
+    ],
+    "trained_models_in_failed_attempts": 4,
+    "resolution": "same jobs replayed; protected-file and privileged-field fixtures still required to fail"
+  },
+  {
+    "stage": "pre-freeze",
+    "defect": "development orchestrator redundantly serialized the publicly derivable exact map as a singleton candidate; move all source-only inference into worker and pass no candidate on source-only pilot jobs",
+    "private_target_label_use": false,
+    "new_settings_or_seed_trials": false,
+    "action": "preserve all old pilot outputs and repeat every matched development problem with the minimized interface"
+  },
+  {
+    "stage": "post-freeze supplemental verification, before unblinding",
+    "note": "A real-convention validation fixture briefly overlapped the two single-thread training processes; raw Ward covectors and singlet maps had zero imaginary parts. Training matrices, seeds, objectives and selections were unchanged; include any scheduling effect in measured costs. No test scores were read.",
+    "result": "stage_a/real_conventions.json"
+  }
+]

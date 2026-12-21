@@ -1,0 +1,100 @@
+{
+  "method": {
+    "means": [
+      0.0,
+      0.17053681248703745,
+      0.7577263335162285,
+      0.0,
+      -0.04922944757659638,
+      0.4509640627900649
+    ],
+    "simultaneous_ci95": [
+      [
+        -0.13652917061090042,
+        0.13652917061090042
+      ],
+      [
+        0.03400764187613703,
+        0.30706598309793787
+      ],
+      [
+        0.6211971629053281,
+        0.894255504127129
+      ],
+      [
+        -0.13652917061090042,
+        0.13652917061090042
+      ],
+      [
+        -0.18575861818749678,
+        0.08729972303430404
+      ],
+      [
+        0.3144348921791645,
+        0.5874932334009653
+      ]
+    ],
+    "radius": 0.13652917061090042,
+    "replicates": 10000,
+    "unit": "paired partition means after initialization/relabeling averages; conditional fixed-tensor partition mechanism; no independent semantic-group/theory claim"
+  },
+  "effects": [
+    {
+      "Q": 3,
+      "contrast": "S_minus_E",
+      "mean": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "reason": "same map, training data, seed, selected checkpoint and predictions by proved cache equivalence"
+    },
+    {
+      "Q": 3,
+      "contrast": "E_minus_kernel",
+      "mean": 0.17053681248703745,
+      "simultaneous95": [
+        0.03400764187613703,
+        0.30706598309793787
+      ]
+    },
+    {
+      "Q": 3,
+      "contrast": "Exact_risk",
+      "mean": 0.7577263335162285,
+      "simultaneous95": [
+        0.6211971629053281,
+        0.894255504127129
+      ]
+    },
+    {
+      "Q": 5,
+      "contrast": "S_minus_E",
+      "mean": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "reason": "same map, training data, seed, selected checkpoint and predictions by proved cache equivalence"
+    },
+    {
+      "Q": 5,
+      "contrast": "E_minus_kernel",
+      "mean": -0.04922944757659638,
+      "simultaneous95": [
+        -0.18575861818749678,
+        0.08729972303430404
+      ]
+    },
+    {
+      "Q": 5,
+      "contrast": "Exact_risk",
+      "mean": 0.4509640627900649,
+      "simultaneous95": [
+        0.3144348921791645,
+        0.5874932334009653
+      ]
+    }
+  ],
+  "scope": "conditional partition-mechanism estimates on fixed non-calibration tensor groups; no theory-population or independent-group significance"
+}

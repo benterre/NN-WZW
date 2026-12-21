@@ -1,0 +1,65 @@
+{
+  "campaign_id": "level_rank_capacity_v1",
+  "runtime_seconds": 1.27,
+  "certified_su_targets": [
+    "SU(2)_3",
+    "SU(2)_4",
+    "SU(2)_5",
+    "SU(3)_2",
+    "SU(3)_4",
+    "SU(4)_2",
+    "SU(4)_3",
+    "SU(5)_2"
+  ],
+  "certified_level_rank_pairs": [
+    "SU(2)_3<->SU(3)_2",
+    "SU(2)_4<->SU(4)_2",
+    "SU(2)_5<->SU(5)_2",
+    "SU(3)_4<->SU(4)_3"
+  ],
+  "u37_u73_is_certified_here": false,
+  "u37_status": "NOT CERTIFIED in this repository. The certified set tops out at SU(3)_4<->SU(4)_3. Its profile is computed from the same analytic cost laws and is labelled EXTRAPOLATED, not certified.",
+  "laws": {
+    "primitive": "C_primitive = 2NK, invariant under N<->K",
+    "current_width": "C_current_width = N^2-1, ratio (N^2-1)/(K^2-1)",
+    "current_compute": "C_current_compute = N^2 K, ratio N/K",
+    "kernel": "Gram = K (kappa (x) H_eps), kappa = (1/2) I",
+    "effective_dimension": "d_eff(l) = sum_p (N^2-1) (K mu_p/2)/((K mu_p/2)+l)"
+  },
+  "controls": {
+    "direct_contraction_matches_cost_counts": true,
+    "gram_spectrum_matches_kronecker_formula": true,
+    "wrong_copy_multiplicity_breaks_level_scaling": true,
+    "shuffled_generator_basis_preserves_spectrum": true,
+    "normalized_currents_remove_amplitude_not_multiplicity": {
+      "amplitude_equalised": true,
+      "multiplicity_still_differs": true,
+      "su3_rank": 64,
+      "su4_rank": 120
+    },
+    "semantic_counts_reproduce_frozen_hashes": {
+      "certification_csv": "96984923e625f07aeb5f04071f11d7af4f903250a19c3b6d366c5b856d7f8a81",
+      "qdims_csv": "1d7bbd5db6b28a5c383927152e23b474e1552378822ac52c97fb73f49158810f",
+      "nnwzw": {
+        "b_odd.json": "4a2fc84e8ef2398174b596c9254b8131fe7d0b01db1bd774dd109e0c919ab0d2",
+        "bd_resolved.json": "ce28684ce2e5cf744da4bfc553b79aa74684cb08429b1a482df5d7ae4268ebb1",
+        "c_type.json": "68c9442bd1699d629d4923c214993f56ad4942f620dcf2bb7e91df8bf00393d8",
+        "summary.json": "5df01ea482d3cdf8b96a240dd1f4f4405af052d6d10b050bb40fa6c11ac22fdd"
+      }
+    }
+  },
+  "no_duality_claimed": true,
+  "progress_log": [
+    "certified SU targets: [(2, 3), (2, 4), (2, 5), (3, 2), (3, 4), (4, 2), (4, 3), (5, 2)]",
+    "certified level-rank pairs (both sides present): [(2, 3), (2, 4), (2, 5), (3, 4)]",
+    "A: 10/10 cost counts confirmed by direct contraction",
+    "B: factorisation exact on 40 grids; spectra match Kronecker: True",
+    "C: bridge cardinality 10, U-primary count invariant under swap: True",
+    "  control direct_contraction_matches_cost_counts: True",
+    "  control gram_spectrum_matches_kronecker_formula: True",
+    "  control wrong_copy_multiplicity_breaks_level_scaling: True",
+    "  control shuffled_generator_basis_preserves_spectrum: True",
+    "  control normalized_currents_remove_amplitude_not_multiplicity: recorded",
+    "  control semantic_counts_reproduce_frozen_hashes: recorded"
+  ]
+}

@@ -1,0 +1,262 @@
+--- a/CANONICAL_UPGRADED.tex
++++ b/CANONICAL_UPGRADED.tex
+@@ -131,7 +131,7 @@
+ \affiliation[b]{Institute of Physics, University of Amsterdam, 904 Science Park, 1098 XH Amsterdam, Netherlands}
+ \affiliation[c]{Department of Mathematical Sciences, Ulsan National Institute of Science and Technology, 50 UNIST-gil, Ulsan 44919, South Korea}
+ 
+-\abstract{We use level-rank duality of current algebras in Wess-Zumino-Witten models to investigate which properties of Neural Network Field Theories are determined by exact field-theoretic structures and which depend on their neural realization. We construct positive-level affine current algebras using bosonic Wakimoto and fermionic Fourier-Berezin architectures, and develop the fermionic construction to study charged sectors and conformal-block data, finding agreement with independent WZW calculations at the orders tested. We then show that neural presentations with identical limiting current algebras and elementary covariances can exhibit distinct finite-width corrections with approximation accuracy depending on the observable, regulator, and architecture. Matched polarized-flag optimization improves a specified finite Galerkin approximation in two tested conditions. In the fusion-transfer benchmark, the supplied correspondence matches a source-only algebraic construction, so no additional prediction or target-query advantage is established. Together, these results demonstrate how duality provides a framework for understanding and exploiting exact mathematical structure while exposing the statistical and computational choices that distinguish finite neural realizations.
++\abstract{We use level-rank duality of current algebras in Wess-Zumino-Witten models to investigate which properties of Neural Network Field Theories are determined by exact field-theoretic structures and which depend on their neural realization. We construct positive-level affine current algebras using bosonic Wakimoto and fermionic Fourier-Berezin architectures, and develop the fermionic construction to study charged sectors and conformal-block data, finding agreement with independent WZW calculations at the orders tested. We then show that neural presentations with identical limiting current algebras and elementary covariances can exhibit distinct finite-width corrections with approximation accuracy depending on the observable, regulator, and architecture. Matched polarized-flag optimization improves a specified finite Galerkin approximation in two tested conditions. Explicit charged angular probe-pair readouts realize a finite-grade preparation family in the Fourier--Berezin networks. Source-trained neural readouts predict unknown paired-sector preparations with zero target preparation observations and mean held-out RRMS below $0.4\%$ for the specified neural observables. Exact source estimators remain stronger, and no general reduction in total acquisition or computation is established. Together, these results demonstrate how duality provides a framework for understanding and exploiting exact mathematical structure while exposing the statistical and computational choices that distinguish finite neural realizations.
+ }
+ 
+ \maketitle
+@@ -181,7 +181,7 @@
+ Two further finite-resource questions are addressed after passing to the fermionic operator completion.  First, retaining an optimized finite-dimensional subspace of the CAR/Fock one-particle geometry preserves exact anticommutation relations for the retained modes but generally spoils closure of the composite affine currents.  Compression is tested through an explicitly fixed-lift Galerkin sewing approximation, without producing a finite-rank WZW model.  Matched real polarized-flag experiments give adaptive improvements in two of five declared finite conditions, while the tested neural overparameterization does not establish added value over direct optimization of the same flag.  
+ 
+ Second, we study whether exact duality relations can reduce the data needed to align finite learning interfaces.  For four level--rank pairs, independently supplied Kac--Peterson modular matrices and Verlinde fusion rules determine correspondences between integrable representations grouped into simple-current orbits, up to automorphisms preserving the fusion data \cite{KacPeterson:1984,Verlinde:1988}.  This yields a concrete task: recover the correspondence when the source and target orbit labels have been independently permuted.  % Historical calibration-excluded and ordered-triple results are retained as controls in Section 5.
+-For the two prediction directions, a new grouped experiment protects target test classes and their true source counterparts. Public representation data and the available Young-transpose construction already determine the match, so receiving the correspondence gives no added accuracy over that source-only construction. Historical blind-alignment improvements do not establish an advantage against this stronger comparator. Sampled Fourier--Berezin weights are not transferred.
++For the two prediction directions, a new grouped experiment protects target test classes and their true source counterparts. Public representation data and the available Young-transpose construction already determine the match, so receiving the correspondence gives no added accuracy over that source-only construction. Historical blind-alignment improvements do not establish an advantage against this stronger comparator. We therefore also learn an unknown charged-probe preparation, whose actual coefficients are not determined by the public KZ equations. The exact pairing transfers its learned source readout to target observations, with no target observations used in fitting or selection. Explicit angular charged probe-pair polynomials implement this experiment at finite neural width, with supplied grade evolution and a separate KZ accuracy check. The paired sector readouts share the fermionic parent; sampled Fourier--Berezin weights are not transferred.
+ 
+ Together these results separate three roles of field-theoretic structure in neural modeling.  The free-field construction determines which affine operators and charged channels can be built from an ensemble; level-rank duality relates selected limiting sectors and supplies independent representation-theoretic information; finite width, regulator, mode compression and estimator design determine how economically particular observables are approximated.  
+ 
+@@ -206,7 +206,7 @@
+ Retained one-particle subspaces preserve canonical anticommutation relations without generally preserving affine closure. A fixed-lift reference-reduced Galerkin readout and matched polarized-flag families permit a reproducible comparison. Adaptation passes the declared finite-seed gate in two conditions; the neural parameterization does not pass the separate added-value gate. The resulting approximation geometry depends on the observable and is distinct from finite neural feature width.
+ 
+ \item \textbf{Learning from level-rank duality.}
+-Exact modular and fusion data give correspondences between simple-current orbit labels of paired WZW theories. A capability-separated grouped benchmark tests source-trained fusion predictions with a repaired input-pair-invariant model. In the declared public-information regime, a source-only Young-transpose construction and the supplied exact map give identical predictions, so no extra generalization or query saving is established. The interface transfers source predictions under declared algebraic information rather than neural weights or sampled fields; it does not establish a runtime advantage.
++Exact modular and fusion data give correspondences between simple-current orbit labels of paired WZW theories. A capability-separated grouped benchmark tests source-trained fusion predictions with a repaired input-pair-invariant model. In the declared public-information regime, a source-only Young-transpose construction and the supplied exact map give identical predictions. A separate experiment realizes unknown preparations as actual finite-neural angular charged probe-pair readouts. Source observations determine their transfer to paired-sector expectations without measurements of the unknown target preparations. All ten prescribed neural fits meet the fixed native-observable accuracy criterion. Exact source estimators are more accurate, and no universal total-acquisition or runtime advantage is established.
+ %\BS{Thanks for adding this.}
+ 
+ \end{itemize}
+@@ -214,12 +214,12 @@
+ %\paragraph{For physics readers.} \BS{Do we want to make this a more complete summary of the results?} \textcolor{red}{The physical reference is a specified chiral current sector.} \BS{?} Different free-field constructions can realize that sector while retaining different auxiliary state spaces. The bosonic direct/coset experiment compares two \textcolor{red}{regulated Wakimoto readouts}\BS{presentations?} of the same $\widehat{\mathfrak{su}}(2)_3$ stress sector, whereas level--rank duality relates the row and column algebras of a common fermionic parent and selected charged conformal-block data. Our neural parameter functional fixes elementary and composite correlations, while the CAR/Fock completion, null quotients and sewing prescriptions supply additional operator-theoretic structure. The finite-grade KZ checks and the regulator-sensitive coset stress calculation should be read with these different levels of identification in mind. \BS{Include what we do with it? $\hookrightarrow$ get info about NN, etc.}
+ 
+ \paragraph{For physics readers.}
+-The WZW current algebra provides an exact reference against which different neural constructions can be compared. We realize positive-level affine currents using both bosonic Wakimoto and fermionic Fourier--Berezin architectures. In the bosonic construction, we compare a direct $SU(2)_3$ presentation with one obtained from the $SU(6)_1/SU(3)_2$ coset. Although both reproduce the same continuum current sector, their finite-width corrections, regulator dependence and computational costs differ. We also find that changing the neural parameter distribution can alter higher-point correlations while preserving the elementary two-point functions. The fermionic construction gives a complementary perspective: a common free-fermion theory produces paired current algebras and charged sectors, whose descendant expansions agree with independent WZW calculations through the tested orders. We then test fixed-lift finite-mode approximation and fusion prediction under protected grouped partitions. The supplied orbit map does not improve over its computation from available representation data. Together, these results establish how exact field-theoretic relations can be used to investigate the  properties of neural realizations.
++The WZW current algebra provides an exact reference against which different neural constructions can be compared. We realize positive-level affine currents using both bosonic Wakimoto and fermionic Fourier--Berezin architectures. In the bosonic construction, we compare a direct $SU(2)_3$ presentation with one obtained from the $SU(6)_1/SU(3)_2$ coset. Although both reproduce the same continuum current sector, their finite-width corrections, regulator dependence and computational costs differ. We also find that changing the neural parameter distribution can alter higher-point correlations while preserving the elementary two-point functions. The fermionic construction gives a complementary perspective: a common free-fermion theory produces paired current algebras and charged sectors, whose descendant expansions agree with independent WZW calculations through the tested orders. We then test fixed-lift finite-mode approximation and fusion prediction under protected grouped partitions. The supplied orbit map does not improve over its computation from available representation data. A separate paired-preparation experiment constructs actual charged angular probe-pair polynomials in the finite neural fields. Their source measurements permit prediction of the unknown paired target preparations. The measured correlators include finite-width frequency collisions; their finite-grade KZ error is reported separately. The original bare pointwise and all-grade block identification remains open. Together, these results establish how exact field-theoretic relations can be used to investigate the  properties of neural realizations.
+ 
+ %\paragraph{For machine learning readers.} \BS{Same comment as above} The architecture consists of a sampled feature law and explicit composite readouts. Matching elementary covariances leaves higher-order statistics and regulated errors sensitive to the implementation. We separately measure population correlation bias at fixed insertion points, finite-width effects, operator-mode truncation error and the number of target fusion values needed to identify a label correspondence. Feature width, operation count, estimator variance and training cost are separate resource measures. The reported bias minimizations and mode-subspace experiments concern their declared objectives. In the new transfer test, Exact matches the source-only public construction under the declared information regime. The transferred information is algebraic; neural weights and sampled features remain theory-specific. These distinctions make the field-theoretic constraints useful without assuming that they choose a unique finite neural implementation. 
+ 
+ \paragraph{For machine learning readers.}
+-Our results show how exact field-theoretic structures can inform the design and comparison of neural networks. Matching elementary two-point functions does not guarantee the same behaviour for more complicated observables at finite width. We find that changing the frequency distribution can improve approximation accuracy without increasing network width, although the best choice depends on the observable. Different neural constructions of the same limiting current algebra also exhibit substantial differences in accuracy and computational cost. We further show that averaging over selected neural parameters can reduce sampling variance, and that adapted polarized subspaces improve the declared finite Galerkin approximation in specified conditions. Finally, we use level--rank duality to transfer predictions of fusion coefficients between paired theories. With protected grouped inputs, supplying the exact map does not improve prediction over the source-only public algebraic construction; the result does not establish an additional target-observation saving. Together, these results illustrate how mathematical structure can guide approximation and learning, while leaving important choices about neural architecture and computational resources.\bigskip
++Our results show how exact field-theoretic structures can inform the design and comparison of neural networks. Matching elementary two-point functions does not guarantee the same behaviour for more complicated observables at finite width. We find that changing the frequency distribution can improve approximation accuracy without increasing network width, although the best choice depends on the observable. Different neural constructions of the same limiting current algebra also exhibit substantial differences in accuracy and computational cost. We further show that averaging over selected neural parameters can reduce sampling variance, and that adapted polarized subspaces improve the declared finite Galerkin approximation in specified conditions. Finally, we distinguish a fixed fusion-label matching task from learning an unknown probe preparation. Public representation data already determines the former match. In the latter task, explicit finite-neural charged probe-pair readouts realize a two-direction preparation family, and source-trained networks predict unknown paired-sector expectations without target preparation observations. The exact preparation relation and basis operators are supplied, while the unknown preparation requires data. Exact source estimators are stronger, and equal-count direct target acquisition is competitive. Together, these results illustrate how mathematical structure can guide approximation and learning, while leaving important choices about neural architecture and computational resources.\bigskip
+ 
+ The remainder of the paper is organized as follows. Section~\ref{sec:background} establishes the bosonic and fermionic neural current constructions; Section~\ref{sec:quantized_neural_transport} develops charged-state geometry and four-point transport; Section~\ref{sec:finite_width_regulator_design} analyses the direct/coset finite-width and resource comparisons; Section~\ref{sec:finite_resource_geometry} studies mode compression and semantic transfer; and Section~\ref{sec:discussion} discusses the outstanding mathematical and computational questions.
+ 
+@@ -1546,7 +1546,7 @@
+  {\sum_{x\in S,c}\|F_c^{\rm ref}(x)\|_2^2},\qquad R_S=\sqrt{\mathcal E_S}.
+  \label{eq:compression_observable_objective}
+ \end{align}
+-The $161$ equally spaced cross ratios in $[0.1,0.9]$ are partitioned into five contiguous blocks with endpoints $0.1$, $0.26$, $0.42$, $0.58$, $0.74$, $0.9$, assigning boundaries to the left. Fitting uses blocks $0,1$ ($65$ nodes), selection block $3$ ($32$), and final scoring blocks $2,4$ ($64$). Channels and orthonormal singlet components have equal weights. Each scored subset has its own reference denominator; nodes within a curve are not independent experimental units.
++The $161$ equally spaced cross ratios in $[0.1,0.9]$ use the frozen zero-based index blocks $0$--$32$, $33$--$63$, $64$--$96$, $97$--$128$, and $129$--$160$. Fitting uses blocks $0,1$ ($64$ nodes), selection block $3$ ($32$), and final scoring blocks $2,4$ ($65$). Channels and orthonormal singlet components have equal weights. Each scored subset has its own reference denominator; nodes within a curve are not independent experimental units.
+ 
+ Direct (D) and neural (N) optimization use the same full real flag chart, including directions between sea and particle spaces and between retained and unused coordinates. A common off-block skew matrix $\Omega(z)$ gives $Q=Q_0 e^{\Omega(z)}E_m$, where $E_m=(I_m,0)^T$, with dimension $m_-m_++m(48-m)$. D optimizes $z$; N emits it from a fixed-input $8\to32\to\dim z$ tanh/linear network. Its output bias makes N an overparameterization of the same family, not extra geometric expressivity. Five prescribed initial flags coincide in D and N. A two-setting, five-start development allowance selects Adam learning rates $0.01$ and $0.001$, respectively; both receive $64$ gradient evaluations, clipping at $10$ and post-update checkpoint selection every eight steps. The checkpoint parameters, optimizer state, frame and recorded objective refer to the same state.
+ 
+@@ -1576,6 +1576,33 @@
+  \label{eq:charged_projector_gap_closure}
+ \end{align}
+ and is undefined for nonpositive or smaller-than-$10^{-6}$ denominators. It is not an optimization certificate. Distances between sea and particle projectors are separately reported in Frobenius and operator norms; similar functional errors need not identify the same flag. Exact retained CAR does not imply affine closure. The historical $432/476$ curvature counts were coordinate-direction scans, omitted some flag directions, and were not Hessian spectra; no positive-semidefinite Hessian or strict-minimum claim is made.
++
++
++\paragraph{A null-preserving reference-state alternative.}
++An additional finite-grade construction addresses the lift dependence directly.
++Let $S_n$ contain the physical reference descendant vectors as its rows, so that
++$G_n=S_nS_n^T$. For Ward arrays $C_n,D_n$, their physical Riesz vectors are
++$u_n=S_n^TG_n^+C_n$ and $v_n=S_n^TG_n^+D_n$. A linear contraction $T_U$ on
++particle/hole excitation Fock space then gives the projected coefficient
++$\phi_n[(T_Uv_n)^T(T_Uu_n)]$. Genuine null vectors remain zero under this map.
++At grades through two, reference Fock and affine Grams agree within
++$2.84\times10^{-14}$ and null residuals after compression are at most
++$4.37\times10^{-15}$. The polarization is essential: an ordinary electron-wedge
++projection would annihilate the charge-two states in the tested dimensions.
++The new window has $36$ electron modes; retaining six hole and six particle
++quasiparticle modes gives $360$ excitation states from a $1107$-state reference.
++These are different resources from the earlier full-flag experiment.
++
++This defines a grade-diagonal projected reference-state approximation, not a
++new affine representation. On a separately declared shorter domain, its grade-two
++reference passes the sampled $5\%$ physical-accuracy check. A three-start,
++source-to-target pilot in a flavour-preserving radial family returns Hardy-level
++accuracy, rather than an adaptive improvement. Arbitrary per-grade projectors
++onto the Ward ket-support can instead reproduce fixed-coupling sewing exactly
++at ranks at most four or nine; that analytic baseline prevents treating such
++unconstrained fixed-observable compression as a learning result. The physical
++construction and its neutral pilot are retained separately from the preceding
++fixed-lift optimization results.
+ 
+ \subsection{Fusion-label transfer}
+ \label{sec:duality_transfer}
+@@ -1680,7 +1707,164 @@
+ \label{tab:finite_semantic_unseen_transfer}
+ \end{table}
+ 
+-The new experiments separate correct algebraic identification, predictive performance, observation cost and mode approximation. They establish neither a generic learning advantage from a supplied duality certificate over available representation data nor end-to-end physical-block efficiency. Neural weights and sampled fields are not transferred. The compression conclusions concern the declared finite Galerkin observable and prescribed starts; a direct neural identification of individual conformal blocks remains a separate problem.
++\subsection{Realizable charged preparations and finite-neural transfer}
++\label{sec:duality_preparation_learning}
++
++We now realize the preparation readouts as explicit polynomials of the finite
++Fourier--Berezin networks, rather than supplying arbitrary block-space data.
++The construction uses angular modes and charged probe pairs. It does not assert
++that a single local charge-balancing probe realizes every preparation, or that
++the original point-insertion correlator is an individual WZW block at finite
++width.
++
++\paragraph{Actual charged probe-pair readouts.}
++At fixed grade $n$, in the real reference bases used here, let $S_{\lambda n}$
++contain the physical reference descendant states and let
++$G_{\lambda n}=S_{\lambda n}S_{\lambda n}^T$. The reference Ward
++arrays define physical Riesz vectors
++\[
++ u_{\lambda n a}=S_{\lambda n}^TG_{\lambda n}^+C_{\lambda n a},\qquad
++ v_{\lambda n b}=S_{\lambda n}^TG_{\lambda n}^+D_{\lambda n b}.
++\]
++Their fixed Fock coefficients specify finite polynomials $\mathcal U_{\lambda n a,L}$
++and $\mathcal V_{\lambda n b,L}$ in the actual inner and outer angular neural
++readouts of \eqref{eq:fermionic_neural_mode_network}. Each polynomial is Wick
++ordered conditionally on the sampled frequencies. Its net charge is $+2$ or
++$-2$, respectively. No empirical covariance inverse, whitening, positive Gram,
++or finite-width CAR is imposed.
++
++Writing $\Phi_{\lambda,i,ba}$ for the fixed external invariant tensors, define
++the finite-grade neural response columns by
++\begin{align}
++ (F_{X,L})_{i\lambda}(x)
++ =\sum_{n=0}^{D}x^{\alpha_\lambda+n}
++ \sum_{a,b}\Phi_{\lambda,i,ba}
++ \mathbb E_{\Theta_F}\!
++ [\mathcal V_{\lambda n b,L}\mathcal U_{\lambda n a,L}].
++ \label{eq:capstone_realized_neural_response}
++\end{align}
++The expectation includes both Berezin contraction and the original frequency
++law. The powers of $x$, reference Ward data and basis normalizations are supplied
++by the declared grading. Thus $x$ is the evolution parameter of this specified
++angular sewing readout; \eqref{eq:capstone_realized_neural_response} is not a
++derivation of the bare pointwise four-point functional.
++
++Let $C_X$ be the exact CAR finite-grade response at $x_0=0.2$, and set
++$A_L=F_{A,L}C_A^{-1}$, $B_L=F_{B,L}C_B^{-1}$. These are fixed reference basis
++changes, not normalizations fitted to neural outputs. For an unknown preparation
++covector $\ell(s)$ and fixed readouts $v,w$, the source and target observables are
++\begin{align}
++ y_{A,L}(s,x;v)&=\ell(s)^T A_L(x)v,\\
++ y_{B,L}(s,x;w)&=w^TB_L(x)P_0^{-1}\ell(s),\qquad
++ P_0=x_0^{1/6}(1-x_0)^{1/3}P .
++ \label{eq:capstone_realized_paired_readouts}
++\end{align}
++Here $P$ is the independently certified continuum pairing, in the verified
++invariant bases. These equations specify paired preparations; independently
++chosen preparations need not obey this contract.
++
++The first scalar is an explicit finite sum of charged polynomial products with
++coefficients
++$\ell_i(C_A^{-1}v)_\lambda x^{\alpha_\lambda+n}\Phi_{\lambda,i,ba}$;
++the target has the analogous coefficients
++$w_i(C_B^{-1}P_0^{-1}\ell)_\lambda$. This proves realizability as a probe-pair
++readout. The invariant contractions generally have bra/ket matrix ranks four or
++nine, so they need not factor into one pure outgoing probe at a fixed ket.
++At $L=131072$, the two full-ensemble preparation maps at $x_0$ have minimum
++singular values $0.97394$ and $0.97398$, establishing two independent preparation
++directions in the tested family.
++
++\paragraph{Finite-width expectation and physical accuracy.}
++Cross contractions of the actual neural modes form an empirical complex pairing
++$\Gamma_L$. It need not be positive or equal to the CAR pairing. Through grade
++two, the charged response coefficients are fixed linear combinations of eight
++monomials in its nonzero entries:
++\[
++ a^2,\quad ac,\quad a^4,\quad c^2,\quad bd,\quad ae,\quad a^3c,\quad a^6,
++ \qquad
++ \Gamma_L=\begin{pmatrix}a&0&b\\0&c&0\\d&0&e\end{pmatrix}.
++\]
++Their finite-$L$ frequency expectations retain every repeated-feature term.
++Set partitions carry weights $(L)_{|\pi|}/L^r$, with $203$ partitions at degree
++six. Angular integration enforces the exact harmonic selection rule; radial
++Bessel-product quadrature supplies the remaining moments. Evaluating the
++response at $\mathbb E\Gamma_L$ would omit these corrections.
++
++For a fixed mode bank and regulator, continuity of these finite polynomials and
++the law of large numbers give the Gaussian regulated limit as $L\to\infty$.
++The radially ordered regulator limit then gives the reference CAR matrix
++elements. This is a fixed-grade ordered-limit statement, not a uniform all-grade
++or joint-limit theorem. Direct feature, determinant, independent polynomial,
++frequency Monte Carlo and quadrature checks are supplied in the release.
++
++The experiment fixes $D=2$, $\alpha=1/2$, $p\in[0.001,400]$,
++$\epsilon_F=0.02$, outer radius $R=1$ and inner radius $S=1/2$. On the reference
++grid covering $x\in[0.1,0.4]$, the CAR grade-two reference has RRMS errors $0.51\%$ and
++$0.77\%$ against independent full KZ transport. Actual finite-neural responses
++also have regulator and width errors. At very small widths the frequency
++collision terms produce large physical bias; those failures are retained.
++The finite-width pairing is not asserted to be exactly flat.
++
++\paragraph{Learning from source preparations.}
++The public preparation family contains a constant and sine/cosine features at
++frequencies $(0.7,1.4,2.1)$ in each of two components. Its fourteen actual
++coefficients are unknown; independent Gaussian coefficient draws define the
++test families. A $1\to32\to32\to2$ tanh network learns $\ell(s)$ from the actual
++source expectations in \eqref{eq:capstone_realized_paired_readouts}. All field
++laws, probe tensors, reference data, pairing and preparation-family basis are
++public to every method. No KZ response is used as a training label.
++
++Each learner receives $48$ real source fitting observations and $16$ real source
++validation observations. The frequency-averaged responses are real; known zero
++imaginary channels are not charged as extra observations. Adam uses learning
++rate $0.01$ for $2000$ steps, with source-only selection every $25$ steps. Five
++new families in each direction are frozen before their outcomes are inspected.
++The source width is $131072$; target widths range from $4$ to $2097152$.
++The primary test uses $201$ held-out preparation controls paired with $29$
++geometry nodes excluding every fitting and validation geometry.
++
++\begin{table}[t]\centering\small
++\begin{tabular}{lrrr}\toprule
++source sector $\to$ target sector & neural target & KZ reference & target-trained NN\\
++\midrule
++$SU(2)_3\to SU(3)_2$ & $0.3333\%$ & $3.0153\%$ & $0.3000\%$\\
++$SU(3)_2\to SU(2)_3$ & $0.3525\%$ & $2.6667\%$ & $0.3638\%$\\
++\bottomrule\end{tabular}
++\caption{Mean held-out RRMS over all five frozen families in each direction,
++at target width $L=131072$. The first column compares the transferred prediction
++with the actual two-stage finite-neural target correlator; the second compares
++that prediction with independent full KZ transport. Source transfer uses $64$
++source preparation observations and zero target preparation observations.
++The last column instead uses $64$ target observations and no source observations.
++Both sector basis responses are computed from the public field law; their
++construction costs are recorded separately.}
++\label{tab:capstone_realized_preparations}
++\end{table}
++
++Every frozen family/width native-prediction cell passes the prescribed $10\%$
++aggregate RRMS criterion. This is a finite-family statement, not uniform accuracy
++for every preparation or a population result over theories. An exact
++source-only least-squares estimator in the public preparation family recovers
++the noiseless native targets to numerical precision; the neural predictor does
++not improve on that estimator. Equal-count target-trained networks are also
++competitive. No neural superiority, universal total-acquisition saving or
++speedup is established. The benefit is prediction of unknown paired target
++preparations from already acquired source information.
++
++Both source and target basis-response operators are computed from the public
++field law. Zero target preparation observations therefore does not mean zero
++target-sector computation. The simulations add no instrument noise: they test
++the specified ensemble correlations themselves. The learned object is the
++unknown preparation map, not space-time propagation or a new duality.
++
++This closes the finite-grade angular probe-pair realization used in this test.
++It does not identify the original charge-six bare point correlator with an
++individual block, establish exact finite-width affine symmetry, or prove an
++all-grade neural block theorem. Separate tests of richer bare point probes
++recover rank-two native responses but fail the individual-KZ identification
++check. Those negative controls remain part of the evidence.
++
++The experiments separate algebraic identification from learning an unknown preparation. A supplied and a publicly computed fusion map give the same predictions. In the paired-preparation task, the exact relation instead converts measured source information into target predictions for a state-dependent quantity not fixed by metadata. The finite-grade angular probe-pair construction realizes the tested preparations in actual Fourier--Berezin correlators. Its accuracy and resource claims are restricted to the stated mode bank, grade, regulator and domain. Identification of the original bare point correlator at all grades and end-to-end physical-block efficiency remain separate questions.
+ 
+ %==============================================================================
+ \section{Discussion and outlook}
+@@ -1697,6 +1881,8 @@
+ 
+ The transfer study separates supplied correspondence, public representation data, observed coefficients and evaluation labels for simple-current orbit fusion. These algebraic inputs are computed independently of the finite Fourier parameter ensemble.  In the new protected grouped experiments, the public Young-transpose construction already supplies the exact map, and matches the predictions obtained by receiving it. The comparison is not between possessing duality knowledge and its absence. The complete honest query curves therefore establish no additional observation saving against the strongest source-only comparator. Historical ordered-triple and privileged-query results remain controls, not the new primary evidence. Neural weights are not transferred, and no end-to-end physical-block cost advantage is established. The number of elementary fermionic channels remains $2NK$ under rank--level exchange, while current-component and local readout counts differ.
+  
++The charged probe-pair experiment provides a different use of duality from label matching. Actual finite Fourier--Berezin angular polynomials realize the tested preparation readouts, with full frequency expectations rather than Gaussianized mean-kernel contractions. Public response operators do not determine the unknown preparation map; learning it through source observations supplies paired target predictions. The construction is a finite-grade angular sewing readout with explicit approximation errors. It does not imply an exact finite-width WZW theory or an all-grade identity for the bare point correlator. The acquisition benefit is conditional on source information, with no neural-specific or total-cost advantage established.
++
+ The immediate analytical problem is to connect finite-neural charged correlators to individual WZW conformal blocks. This requires a sufficiently rich family of charged probes, identification of their continuum descendant couplings and null-state quotients, and control of the width, regulator and grade limits used in sewing. On the finite-resource side, the natural next step is a cost-aware comparison that jointly records population bias, estimator variance, mode-truncation error and the actual expense of realizing the chosen readouts and alignment interface.  Such comparisons would determine when exact duality data are useful to a finite learning system without conflating algebraic correspondence with equality of architectures. The point of duality in this setting is precisely to hold a structural reference fixed while exposing which approximation and learning properties depend on the neural presentation.
+ 
+ \paragraph{Acknowledgments}  The authors would like to thank Christian Ferko, Jim Halverson, and ... for useful conversations [...]. B.~R.~is supported by NWO vidi grant 016.Vidi.189.182.
