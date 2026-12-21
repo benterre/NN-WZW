@@ -1,0 +1,38 @@
+{
+  "campaign_id": "level_rank_capacity_v1",
+  "engine_commit": "08f2f966db247da4296c39f4f27aebd463772017",
+  "readout": "J_M(z) = sum_{r=1}^K : chi_{r,i} M^i_j psi^j_r :,  <psi_i(z)chi_j(w)> = delta_ij/(z-w)",
+  "source_of_certified_targets": "./nnwzw_experiments/outputs/sun_neural_affine_current_certification.csv",
+  "source_tree_is_unversioned": true,
+  "source_sha256": "96984923e625f07aeb5f04071f11d7af4f903250a19c3b6d366c5b856d7f8a81",
+  "no_duality_claimed": true,
+  "lambda_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "sample_grids": [
+    {
+      "points": 6,
+      "epsilon": 0.3
+    },
+    {
+      "points": 8,
+      "epsilon": 0.3
+    },
+    {
+      "points": 8,
+      "epsilon": 0.1
+    },
+    {
+      "points": 12,
+      "epsilon": 0.05
+    }
+  ],
+  "environment": {
+    "python": "3.11.11",
+    "platform": "Darwin"
+  }
+}

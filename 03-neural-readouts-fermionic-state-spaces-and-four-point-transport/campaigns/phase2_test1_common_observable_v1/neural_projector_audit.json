@@ -1,0 +1,31 @@
+{
+  "question": "does the existing learned isometry move the projector?",
+  "per_configuration": [
+    {
+      "ambient": 64,
+      "rank": 8,
+      "max_projector_deviation": 4.440892098500626e-16,
+      "max_unitarity_deviation": 8.881784197001252e-16,
+      "projector_is_invariant": true,
+      "verdict": "EXISTING_NEURAL_LIFT_GAUGE_ONLY"
+    },
+    {
+      "ambient": 64,
+      "rank": 16,
+      "max_projector_deviation": 6.661338147750939e-16,
+      "max_unitarity_deviation": 8.881784197001252e-16,
+      "projector_is_invariant": true,
+      "verdict": "EXISTING_NEURAL_LIFT_GAUGE_ONLY"
+    },
+    {
+      "ambient": 128,
+      "rank": 32,
+      "max_projector_deviation": 8.881784197001252e-16,
+      "max_unitarity_deviation": 8.881784197001252e-16,
+      "projector_is_invariant": true,
+      "verdict": "EXISTING_NEURAL_LIFT_GAUGE_ONLY"
+    }
+  ],
+  "verdict": "EXISTING_NEURAL_LIFT_GAUGE_ONLY",
+  "reason": "the R3 isometry acts INSIDE the fixed m-dimensional span, so P_theta = P_0 to machine precision and no physical prediction changes"
+}

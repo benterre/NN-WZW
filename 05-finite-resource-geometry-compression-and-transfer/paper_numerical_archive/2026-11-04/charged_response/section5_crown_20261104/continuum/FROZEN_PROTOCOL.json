@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-04T14:55:52.347372+00:00",
+  "status": "Prospective original-law continuum ladder before new outcomes; prior eps.02 result known",
+  "epsilon_ladder": [
+    0.2,
+    0.1,
+    0.05,
+    0.02,
+    0.01,
+    0.005,
+    0.002,
+    0.001,
+    0.0005
+  ],
+  "alpha": 0.5,
+  "lower_rule": "epsilon\u00b2",
+  "upper_rule": "(log(16)-3log(epsilon))/epsilon",
+  "width_rules": {
+    "fixed131072": 131072,
+    "moderate_joint": "ceil(16/epsilon\u00b2)",
+    "conservative_joint": "ceil(1000/epsilon\u00b2)"
+  },
+  "quadrature_orders": [
+    16,
+    24
+  ],
+  "domain": "unchanged prior34nodegrid in[.1,.4],x0=.2,CARgrade2normalization",
+  "metric": "fullresponsematrixFrobeniusRRMS; uniformnodeerror separately",
+  "primary_endpoint": "conservativejoint at epsilon.0005: report1%aggregatebudget forbothsides; no uniform1%claim",
+  "proof_scope": "analytic regulator/width majorants plus numericallyvalidated fixedgrade reference; not outward-roundedinterval KZ certification",
+  "source_sha256": {
+    "./section5_crown_20261104/continuum/regulator_ladder.py": "d64aab7a745d9c54de51a0a3c35115b6856735ae483ebf4e23cb315988834765",
+    "./section5_finite_neural_20261104/ensemble_mode/MODE_POLYNOMIALS.npz": "638951c3893e98f688db865025fcccd8b1430540c8cb09223ba242d2939493a1",
+    "./section5_finite_neural_20261104/identification/finitegrade_frozen/REFERENCE.npz": "df86c857d58e472167f0b79a624a756566d1f0dd287894777177e3d98741668c",
+    "./section5_finite_neural_20261104/ensemble_mode/exact_mode_expectation.py": "e39a9660181ff3e88b5afefdcda4f4a710b82ed9b9bfca976d981dfef4f58b1b"
+  }
+}

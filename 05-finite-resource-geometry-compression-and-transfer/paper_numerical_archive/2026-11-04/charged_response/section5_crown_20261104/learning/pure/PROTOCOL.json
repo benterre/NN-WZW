@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-04T15:07:58.601820+00:00",
+  "status": "Frozen before new teacher-family/noise/learner outcomes; public pure basis diagnostics known",
+  "input": "./section5_crown_20261104/pure_probe/mean_frozen/PURE_ENSEMBLE_DESIGNS.npz",
+  "input_sha256": "1b999e1d249d3a3881575a4284092f9844781d05052d5abc98e3c8d1c83c5294",
+  "directions": [
+    "A_to_B",
+    "B_to_A"
+  ],
+  "families_per_direction": 5,
+  "family_starts": [
+    810101,
+    810201
+  ],
+  "preparations": "Two-component unknown12-unit tanh teacher, uniform hiddenweights[-4,4],biases[-2,2],Gaussian outputweights/sqrt12 plusGaussianconstant; not public linear Fourier coefficients",
+  "source_cost": "24controls x2scalarrealreadouts=48fit;8controls x2=16validation;zero unknown target prep observations",
+  "geometry_sensors": [
+    0.1,
+    0.4
+  ],
+  "test": "FullCartesian201unseen controls x everystrictinteriorgeometry",
+  "noise_fractions": [
+    0.0,
+    0.01
+  ],
+  "noise_definition": "Independent additive Gaussian instrument noise sd=fraction*public operatorRMS; NOT frequency MonteCarlo error",
+  "model": "1-32tanh-32tanh-2,Adam.01,2000steps,sourcevalidationevery25;no settingsweep",
+  "baselines": "Source RBF kernelridge selected by sourcevalidation12candidates thenall64sourceobservationsrefit; equal-countdirecttargetNN; wrongpreparationmap; zero prior",
+  "primary_gate": "All family/direction/noisecases nativeRRMS<10%; aggregate notuniformbound",
+  "physics_scope": "Pure coherent charged bra/fixedket and fixedbra/chargedket with explicit rotationprojection and actualradialfield evaluation; fullfrequencymeans from input; suppliedpublic Warddata andsectorweights",
+  "script_sha256": "94b3a967633764cb01c8ac55ac80e1507f4e8c1b693a6ddd708e4c2fadebf428"
+}

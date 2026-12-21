@@ -1,0 +1,54 @@
+{
+  "utc": "2026-11-04T14:06:41.369681+00:00",
+  "status": "FROZEN before new preparation-family outcomes; physical-bank diagnostic outcomes known",
+  "families_forward": [
+    510101,
+    510102,
+    510103,
+    510104,
+    510105
+  ],
+  "families_reverse": [
+    510201,
+    510202,
+    510203,
+    510204,
+    510205
+  ],
+  "source_frequency_seed": 940331,
+  "heldout_target_frequency_seeds": [
+    940332,
+    940333,
+    940334
+  ],
+  "frequency_roles": "first-bank assignment fixed before its response scores; all four banks retained",
+  "source_width": 524288,
+  "target_width": 524288,
+  "grade": 2,
+  "regulator": {
+    "epsilon": 0.02,
+    "lower": 0.001,
+    "upper": 400,
+    "R": 1.0,
+    "S": 0.5
+  },
+  "actual_probe": "Conditional-Wick-ordered charge+2/-2 physical Riesz polynomials, actual neural angular modes; x^alpha+n grade weights explicitly supplied",
+  "source_observations": "96realfit+32realvalidation from24+8controlpreparations and2complexreadouts; no extraGaussianinstrumentnoise",
+  "target_observations": "zero in source-transferred fit/selection; equal-totaltargetNN comparator separatelycharged128real",
+  "unknown_preparation": "public7Fourierfamily, hidden14realcoefficients; actual sourceoutgoingprobe ell(s), pairedtarget incomingstateP0^-1ell(s)",
+  "model": "Unchanged tanh32/tanh32/linear2,Adam.01,2000steps,sourcevalidationevery25",
+  "test": "201heldoutpreparationcontrols;30heldoutxnodes from.105 to.395; eachcontrolpairedwithcyclingx;3heldoutneuralfrequencybanks",
+  "primary_rule": "Native target RRMS<.10 in every new family/heldout-bank cell, both directions",
+  "physical_reference_check": "Report actualnative and learnedprediction errors against independentlyintegratedfullKZ; report5%and10%rateswithoutchanginggates",
+  "limits": "finitegradeangularsewnreadout, not allgrade or original barepointcharge6functional; no exactfiniteLaffine/KZclaim",
+  "dependencies": {
+    "finitegrade_learning.py": "97933523897f71263ddbad684a14b397e731d1d137b437425037b1ade3734d7f",
+    "native_learning.py": "8ba4033b35390a6088707ba37615a7d92a9cbc520a3e6e1462d8ad0c8203c864",
+    "identification/highwidth_frozen/REFERENCE.npz": "dd10af45cf8e004282d4b91e12c0c98ac64b2148a2d08dc772af384f3e0cdefd",
+    "identification/highwidth_frozen/PROTOCOL.json": "81e72b051838d81c772cfc9e0e3f4c486ea477a1f9f0f4a8bd6819b7531a1f39",
+    "identification/highwidth_frozen/L524288_seed940331.npz": "f0fd03f07e9d588dabe894fb70ec277c37e2cbd84c498a95dfd335171a831334",
+    "identification/highwidth_frozen/L524288_seed940332.npz": "84d444296567de86cb222a9090b8a9b00fd50a5e22aff2a120e476f3b4b35039",
+    "identification/highwidth_frozen/L524288_seed940333.npz": "b55a2bcc86229a7f3c3c37198be98e9a3be444dc37eed7b6b5ee5450fb0e3217",
+    "identification/highwidth_frozen/L524288_seed940334.npz": "cbcf16bcb1681817d35fafe3d0954c09a8065cfdea86e7db4580b53142a341e9"
+  }
+}

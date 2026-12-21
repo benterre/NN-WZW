@@ -1,0 +1,45 @@
+{
+  "cpu_only": true,
+  "level_bank": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10
+  ],
+  "samples": 4096,
+  "widths": [
+    8,
+    32,
+    128
+  ],
+  "seed": 2026100102,
+  "limits": "m -> infinity at finite cutoffs; endpoints at positive momentum damping; damping -> zero at separated positions",
+  "normalization": "A_b=2 sqrt(L/v_b), A_g=sqrt(L/(i v_g)); no fitting",
+  "finite_law": {
+    "ir": 0.08,
+    "uv": 3.0,
+    "eps": 0.7,
+    "alpha": 0
+  },
+  "current_readouts": {
+    "e": {
+      "b0": "1"
+    },
+    "h": {
+      "a0": "I*Q",
+      "b0 g0": "2"
+    },
+    "f": {
+      "a0 g0": "-I*Q",
+      "b0 g0 g0": "-1",
+      "g1": "-k"
+    },
+    "T": {
+      "a0 a0": "-1/2",
+      "a1": "-I/Q",
+      "b0 g1": "-1"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+Compression and fusion archival lineage: PASS
+
+All 47 displayed metric cells in Tables 2, 3 and 14 match both the November 16 arXiv source and December 17 PRD source, to the displayed four decimals.
+Table 2 (tab:charged_projector_fits): revised S5-C2; scoring/compression_summary.json, backed by 105 saved scored cases and 75 optimizer checkpoints.
+Table 3 (tab:s5t2_predictions): final S5-T2; scoring/transfer_summary.json, backed by 300 jobs, 4,500 neural checkpoints, saved scalers/predictions, source capabilities and raw finite tensors.
+Table 14 (tab:s5c2_physical_errors): saved reference/KZ scalar and five-seed means of saved direct/neural total_physical_test_RRMS. No prediction or model was re-evaluated.
+Appendix E (app:s5_upgrade_methods): protocol details correspond to frozen S5-C2.json and S5-T2.json. These are internal frozen protocols, not external preregistrations.
+Tables 4–6 belong to the separately staged charged-response archives. Their stable labels and numbering were checked; their values are not certified by this compression/fusion audit.
+
+Original: ./NNWZW_Section5_Upgrade_20261104
+Staged: ./numerical_archive_recovery/repository/paper_numerical_archive/2026-11-04/section5_compression_and_fusion/NNWZW_Section5_Upgrade_20261104
+Full source archive: ./NNWZW_Section5_Upgrade_20261104_Source.zip
+SHA256: 5cc43002f4268493475d1815e2a3fe04f4bf30df11809a43870cc78358c6e6e3
+Archive: 149,835,104 bytes; 8,874 ZIP members; adjacent declared checksum matches.
+Do not use the much smaller campaign/review ZIPs as numerical archives.
+
+The earlier Hardy values .1543/.6881/.5114 belong to the legacy full-basis readout. The published revised .0458/.5792/.3871 belong to the fixed-reference-lift Galerkin readout; OLD_VS_NEW_CONTROLS.json preserves the distinction.
+
+Frozen inputs and seeds are preserved in protocols/, stage_a/, confirmatory/, development/, inputs/ and the scored NPZ/JSON records. NNWZW_EXPERIMENTS is explicitly set to the bundled original/nnwzw_experiments package by src/paths.py.
+
+Fast no-training replay candidates, only from a fresh expendable extraction:
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python src/replay.py compression
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python src/replay.py transfer
+These commands were not executed in this archival audit. Existing original replay reports recorded 105 compression frames and all 4,500 fusion models; their self-reproduction scope is preserved in the JSON.
+
+This audit is an archival match and completeness check, not a claim of successful compression, neural superiority, query savings or physical continuum accuracy. Original negative gates and finite-reference limitations remain unchanged.

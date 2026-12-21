@@ -1,0 +1,29 @@
+{
+  "scope": "exploratory source-to-target physical mode-compression pilot; frozen before learned target scores; previous baseline/reference information known",
+  "created_utc": "2026-11-04T13:21:14.711238+00:00",
+  "reference": "complete charge+2 energy-window Fock, width3, grade2; already physical Riesz states; no compressed-current reconstruction",
+  "family": "flavour-preserving radial hole/particle maps U_h=v_h tensor I6 and U_p=v_p tensor I6; each v normalized in R3;12 retained quasi modes",
+  "source": "SU2_3 both channels, physical block observations at x=.1,.25,.4",
+  "target": "SU3_2 both channels; unseen x=.105..395 at30gridpoints",
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "steps": 64,
+  "learning_rate": 0.05,
+  "selection": "source training loss only; no target reads",
+  "baselines": [
+    "Hardy",
+    "three fixed random radial maps seeds80100..80102",
+    "source-trained shared parent radial compression",
+    "target-trained same family, same source-node pattern, explicitly target-labelled comparator"
+  ],
+  "limitations": "fixed physical low-grade window, new shorter domain; no universal theorem, no runtime advantage, no independently preregistered significance",
+  "hashes": {
+    "su2_3_physical_capability.npz": "55551201692a783c0fa7289ddddd42fb1ef4f847791e4e8996f4fce3ebd04570",
+    "su3_2_physical_capability.npz": "4ff9e18d7949c363a0e5f99d063f91c279ea58bafaa4708c41c1426825198a9c",
+    "radial_worker.py": "57ce805f1c0eb788d8120ccc6aa0fa9c5f9fbe715b29a004a2b83251fb0231c2",
+    "polarized_fock_probe.py": "b40b3acccb5ad0dfe4cc17c6c951cab6006dd032eb56a9424cf4734ee71f561a"
+  }
+}

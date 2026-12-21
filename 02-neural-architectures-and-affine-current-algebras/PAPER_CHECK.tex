@@ -1,0 +1,217 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\section{Audited bosonic current sector}
+\subsection{Direct SU(2) construction}
+\subsubsection{Bosonic neural Wakimoto currents and their signs}
+\label{sec:explicit-neural-Wakimoto}
+
+We specify a commuting Fourier construction of the $SU(2)_k$ current
+sector, with $k>0$ and feature width $m$.  Its affine level is a property
+of the composite readout, not of an elementary Gaussian variance.
+Let $0<p_-<p_+<\infty$, $\epsilon_p>0$, and
+\begin{align}
+ L&=\int_{p_-}^{p_+}e^{-\epsilon_p p}\frac{dp}{p},
+ &dP(W)&=\frac{e^{-\epsilon_p p}}{2\pi Lp}\,dp\,d\theta,
+ &W&=pe^{i\theta},\quad 0\leq\theta<2\pi .
+ \label{eq:wa-law}
+\end{align}
+The corresponding area density is
+$e^{-\epsilon_p|W|}/(Z|W|^2)$ on the annulus, with $Z=2\pi L$.
+This is the $\alpha=0$ prior.  Independently for each $j$, draw
+$W_j$ from this law, $a_j\sim\mathcal N(0,v_b)$,
+$b_j,c_j\sim\mathcal N(0,v_g)$, and
+$\eta_j\sim\operatorname{Unif}[0,2\pi)$, with $v_b,v_g>0$.
+Amplitudes, phases and frequencies are mutually independent.
+We retain the historical shared scalar/ghost frequency pool;
+the amplitudes are independent even when the frequencies are shared.
+Independent scalar and ghost pools define a separate finite-width
+control with the same limiting elementary contractions.
+
+Put $u_j(z)=W_jz+\bar W_j\bar z$ and
+$\sqrt{W_j}=\sqrt{p_j}e^{i\theta_j/2}$.  The literal raw fields are
+\begin{align}
+ \phi_0(z)&=\frac1{\sqrt m}\sum_j a_j\cos(u_j(z)+\eta_j),\nonumber\\
+ \gamma_0(z)&=\frac1{\sqrt m}\sum_j\sqrt{2W_j}
+       [b_j\cos u_j(z)+ic_j\sin u_j(z)],\nonumber\\
+ \beta_0(z)&=\frac1{\sqrt m}\sum_j\sqrt{2W_j}
+       [c_j\cos u_j(z)-ib_j\sin u_j(z)].
+ \label{eq:wa-raw-fields}
+\end{align}
+The two ghosts share both frequencies and amplitudes within each pair.
+All coefficients are ordinary random variables.  Choose the principal
+root in $A_g$ and define
+\begin{align}
+ A_b=2\sqrt{L/v_b},\qquad A_g=\sqrt{L/(iv_g)},\qquad
+ \phi=A_b\phi_0,\quad \beta=A_g\beta_0,\quad\gamma=A_g\gamma_0 .
+ \label{eq:wa-normalization}
+\end{align}
+
+For $d=z-w\ne0$, $r=|d|$, direct amplitude, phase and angular
+integration gives
+\begin{align}
+ K_n(r)&=\frac1{2^{n-1}(n-1)!}
+ \int_{2rp_-}^{2rp_+}x^{n-1}e^{-\epsilon_p x/(2r)}J_n(x)\,dx,
+ \qquad n\geq1,\nonumber\\
+ \langle\phi(z)\phi(w)\rangle
+ &=2\int_{p_-}^{p_+}e^{-\epsilon_p p}J_0(2pr)\frac{dp}{p}.\nonumber
+\end{align}
+\begin{align}
+ \langle\partial\phi(z)\phi(w)\rangle&=-K_1(r)/d,
+ &\langle\partial\phi(z)\partial\phi(w)\rangle&=-K_2(r)/d^2,\nonumber\\
+ \langle\beta(z)\gamma(w)\rangle&=-K_1(r)/d,
+ &\langle\gamma(z)\beta(w)\rangle&=+K_1(r)/d,\nonumber\\
+ \langle\beta(z)\beta(w)\rangle&=0,
+ &\langle\gamma(z)\gamma(w)\rangle&=0.
+ \label{eq:wa-contractions}
+\end{align}
+Here $J_n$ is a Bessel function.  For example, phase averaging gives
+$\langle a_j^2\sin(u_j(z)+\eta_j)\cos(u_j(w)+\eta_j)\rangle
+=v_b\sin(u_j(z)-u_j(w))/2$; differentiating the cosine field
+supplies the minus sign.  The raw ghost contraction is
+$-iv_g K_1(r)/(Ld)$, whose multiplication by $A_g^2$ gives the
+negative unit convention in \eqref{eq:wa-contractions}.
+Wirtinger differentiation acts on $r$ as well as $d$:
+$\partial_z(d^{-n}K_n)=-n d^{-n-1}K_{n+1}$ and the $w$
+derivative has the opposite sign.  A harmonic $h$ uses
+$x=2hrp$ and damping $\epsilon_p/(2hr)$.
+
+The chiral expectations above are unconjugated products, not the
+Hermitian covariance $\mathbb E[X(z)\overline{X(w)}]$.
+First take $m\to\infty$ at fixed regulator, obtaining a joint Gaussian
+limit.  Then remove the endpoints at fixed positive damping, and
+finally let $\epsilon_p\downarrow0$ at separated insertions.
+In this order $K_n\to1$ and the scalar covariance is
+$-\log|d|^2$ up to an infrared constant, which is subtracted or
+avoided by derivatives.  Conditional Gaussian amplitudes do not
+make the finite-width joint field law Gaussian after averaging
+frequencies and phases.
+
+Let $A=\partial\phi$ and $Q=\sqrt{2(k+2)}>0$.  Colons now mean
+elementary chiral Wick ordering.  In our primary negative ghost
+convention the currents are
+\begin{align}
+ e&=\beta,& h&=iQA+2:\!\beta\gamma\!:,\nonumber\\
+ f&=-iQ:\!A\gamma\!:-k\partial\gamma-:\!\beta\gamma^2\!:,
+ &J^1&=(e+f)/2,\quad J^2=(e-f)/(2i),\quad J^3=h/2.
+ \label{eq:explicit-Wakimoto-efh}
+\end{align}
+In raw coordinates the coefficients of $e$; the two terms in $h$;
+and the three terms in $f$ are respectively
+$A_g$; $iQA_b,2A_g^2$; and $-iQA_bA_g,-kA_g,-A_g^3$.
+Thus normalizing fields while leaving raw readout coefficients fixed
+changes the construction.  The alternative convention is obtained by
+$\beta_+=\beta$, $\gamma_+=-\gamma$: then
+$h=iQA-2:\!\beta_+\gamma_+\!:$ and
+$f=iQ:\!A\gamma_+\!:+k\partial\gamma_+-:\!\beta_+\gamma_+^2\!:$.
+Every gamma derivative and Wick subtraction is transported with
+the same sign.  The physical currents are unchanged.
+
+Two contractions display the relative sign directly.  With
+$j=:\!\beta\gamma\!:$, the ghost double contraction is
+$\langle\beta(z)\gamma(w)\rangle
+ \langle\gamma(z)\beta(w)\rangle=-d^{-2}$, so
+\begin{align}
+ h(z)h(w)&\sim \underbrace{Q^2/d^2}_{\text{scalar}}
+                 \underbrace{-4/d^2}_{\text{ghost}}=2k/d^2,\nonumber\\
+ e(z)f(w)&\sim
+ \underbrace{-k\langle\beta(z)\partial\gamma(w)\rangle}_{k/d^2}
+ +\frac{iQA(w)+2j(w)}d
+ =\frac{k}{d^2}+\frac{h(w)}d .
+ \label{eq:wa-worked}
+\end{align}
+The derivative is at the second insertion:
+$\langle\beta(z)\partial\gamma(w)\rangle=-d^{-2}$.
+The remaining ordered products give
+$he\sim2e/d$, $eh\sim-2e/d$, $hf\sim-2f/d$,
+$fh\sim2f/d$, $fe\sim k/d^2-h/d$, and regular $ee$ and $ff$.
+In $ff$ the possible second- and first-order poles cancel by
+$Q^2-4-2k=0$, including Taylor terms of the uncontracted fields.
+Consequently, with $\operatorname{tr}(t_at_b)=\delta_{ab}/2$,
+\begin{align}
+ J^a(z)J^b(w)&\sim\frac{k\delta^{ab}}{2d^2}
+                       +\frac{i\varepsilon^{ab}{}_{c}J^c(w)}d,\nonumber\\
+ \langle J^a\rangle&=0,
+ &\langle J^a(z_1)J^b(z_2)\rangle&=\frac{k\delta^{ab}}{2z_{12}^2},\nonumber\\
+ \langle J^a(z_1)J^b(z_2)J^c(z_3)\rangle
+ &=-\frac{ik\varepsilon^{abc}}{2z_{12}z_{23}z_{31}} .
+ \label{eq:wa-current-tensors}
+\end{align}
+Here $z_{ij}=z_i-z_j$; expressions are continued from radially
+ordered products.  The signed three-point tensor agrees with
+affine Ward recursion, as do mixed four-current contractions.
+
+Affine normal products are regular point-splitting coefficients,
+including Taylor contributions; denote them by $:\cdot:_{\rm aff}$.
+Their sum, calculated from \eqref{eq:explicit-Wakimoto-efh}, is
+\begin{align}
+ \tfrac12:\!hh\!:_{\rm aff}+:\!ef\!:_{\rm aff}+:\!fe\!:_{\rm aff}
+ &=-(k+2):\!A^2\!:-iQ\partial A-2(k+2):\!\beta\partial\gamma\!:,
+ \nonumber\\
+ T&=-\tfrac12:\!A^2\!:-\frac{i}{Q}\partial A
+                         -:\!\beta\partial\gamma\!: .
+ \label{eq:explicit-Wakimoto-stress}
+\end{align}
+This agrees with de Boer--Feh\'er under
+$(p,q,j_0)=(-\beta,-\gamma,-iQA)$ and
+$(I_-,I_0,I_+)=(e,-h,f)$ \cite{deBoerFeher1997}.
+In raw fields the three stress coefficients are
+$-A_b^2/2,-iA_b/Q,-A_g^2$.
+Ordinary commuting multiplication instead gives
+$T_{\rm pol}=-:\!A^2\!:/2-k:\!\beta\partial\gamma\!:/(k+2)$;
+centering cannot restore its missing background charge or ghost term.
+
+Independent elementary contractions yield the full identities
+\begin{align}
+ T(z)J^a(w)&\sim J^a(w)/d^2+\partial J^a(w)/d,\nonumber\\
+ T(z)T(w)&\sim\frac{c/2}{d^4}+\frac{2T(w)}{d^2}
+                               +\frac{\partial T(w)}d,\nonumber\\
+ \frac c2&=\underbrace{\frac12}_{\text{scalar quadratic}}
+            \qquad\underbrace{-\frac6{Q^2}}_{\text{background charge}}
+            \qquad\underbrace{+1}_{\text{ghost}}
+          =\frac{3k}{2(k+2)} .
+ \label{eq:wa-virasoro}
+\end{align}
+There is no third-order pole in $TJ^a$.  Moreover
+$\langle T\rangle=0$,
+$\langle T_1T_2\rangle=c/(2z_{12}^4)$,
+$\langle T_1T_2T_3\rangle=c/(z_{12}^2z_{23}^2z_{31}^2)$, and
+$\langle T(z_1)J^a(z_2)J^b(z_3)\rangle
+=k\delta^{ab}/(2z_{12}^2z_{13}^2)$.
+At $k=3$ the computed central charge is $9/5$.
+The literal normalized polynomial has twice the fourth-pole
+coefficient $43/25$ and fails the Virasoro and current-weight tests.
+
+For comparison, $K$ independent fundamental commuting ghost copies
+with positive ordered ghost sign give
+\begin{align}
+ B_M(z)B_P(w)\sim
+ -\frac{K\operatorname{tr}(MP)}{d^2}
+ -\frac{B_{[M,P]}(w)}d,\qquad
+ B_M=\sum_{r=1}^K:\!\beta_rM\gamma_r\!: .
+\end{align}
+After fixing the invariant form and factoring the multiplicity,
+$\Xi=\sigma_{\rm central}/\sigma_{\rm bracket}^2=-1$ for this
+bilinear ansatz, whereas \eqref{eq:wa-current-tensors} has $\Xi=+1$.
+Rescaling leaves $\Xi$ unchanged.  Wakimoto adds a scalar, nonlinear
+and derivative terms, and therefore lies outside that ansatz.
+The bilinear argument requires Wick factorization; finite-width
+connected moments survive centering.
+
+These statements establish the continuum Gaussian current sector.
+Finite cutoffs have no strict coincident CFT pole, and finite widths
+retain repeated-feature and pool-sharing corrections.  The positive
+affine sign is compatible with the standard compact physical
+adjoint and quotient; it establishes neither positivity of the
+entire auxiliary ghost space nor absence of Monte Carlo phase
+cancellation.  Integrable primary sectors require additional
+module, zero-mode, screening and contour data, and a full nonchiral
+WZW model requires a left--right pairing.
+\begin{thebibliography}{9}
+\bibitem{deBoerFeher1997} J. de Boer and L. Feh\'er, Wakimoto realizations of current algebras: an explicit construction, Commun. Math. Phys. 189 (1997) 759--793, arXiv:hep-th/9611083.
+\bibitem{DiFrancesco:1997nk} P. Di Francesco, P. Mathieu and D. S\'en\'echal, Conformal Field Theory, Springer, New York (1997).
+\end{thebibliography}
+\end{document}

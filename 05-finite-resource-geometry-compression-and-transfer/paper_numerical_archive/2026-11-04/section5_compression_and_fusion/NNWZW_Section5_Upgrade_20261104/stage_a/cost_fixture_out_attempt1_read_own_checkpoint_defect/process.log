@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "./NNWZW_Section5_Upgrade_20261104/src/transfer_worker.py", line 44, in <module>
+    if __name__=='__main__':run(sys.argv[1],sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./NNWZW_Section5_Upgrade_20261104/src/transfer_worker.py", line 36, in run
+    model=Model(featuresL.shape[1],0,'S3' if rec['id']=='student_S3' else 'S2');arr=np.load(out/rec['checkpoint']);model.p={k:arr[k] for k in model.p};pr=predict(model,rec['info'],featuresL,tar['orbits'],te);preds[rec['id']]=pr.tolist()
+                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/site-packages/numpy/lib/npyio.py", line 427, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./NNWZW_Section5_Upgrade_20261104/src/capabilities.py", line 24, in hook
+    if not allowed:raise PermissionError('capability blocked '+str(p))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: capability blocked ./NNWZW_Section5_Upgrade_20261104/stage_a/cost_fixture_out/student_S2_01324.npz

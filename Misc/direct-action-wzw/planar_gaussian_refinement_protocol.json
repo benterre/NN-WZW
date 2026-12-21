@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "model": "direct Gaussian tangent networks; not compact interacting WZW",
+  "action": "k/(4*pi) sum_a theta_a.T K_D theta_a",
+  "level": 40.0,
+  "coordinate_networks": 3,
+  "cases": [
+    [
+      24,
+      8.0
+    ],
+    [
+      36,
+      8.0
+    ],
+    [
+      48,
+      8.0
+    ]
+  ],
+  "separations": [
+    0.75,
+    1.0,
+    1.5
+  ],
+  "angles": [
+    0.0,
+    0.7853981633974483,
+    1.5707963267948966,
+    2.356194490192345
+  ],
+  "centres": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -0.25,
+      -0.25
+    ],
+    [
+      0.25,
+      -0.25
+    ],
+    [
+      -0.25,
+      0.25
+    ],
+    [
+      0.25,
+      0.25
+    ]
+  ],
+  "derivative": "FE two-face cell average, bilinear interpolation of cell centres, D=(Dx-iDy)/2",
+  "stress": "T=-k sum_a (D u_a)^2, from metric variation of stated action",
+  "fit": "complex least-squares A in TT=A/(2*z^4), unweighted all prescribed pairs",
+  "checks": {
+    "minimum_separation_over_h": 4.0,
+    "minimum_boundary_distance_over_separation": 2.0,
+    "max_spin4_relative_spread": 0.1,
+    "max_pole_relative_residual": 0.1,
+    "max_same_volume_refinement_relative_change": 0.05,
+    "max_same_spacing_volume_relative_change": 0.05
+  },
+  "sample_case": [
+    24,
+    8.0
+  ],
+  "sample_count_per_seed": 8192,
+  "sample_seeds": [
+    186071,
+    294821
+  ],
+  "sample_batch_size": 256,
+  "negative_controls": [
+    "omit factor 1/2 in D",
+    "use Dx only, omit holomorphic derivative"
+  ],
+  "benchmark_values_used_in_estimation": false,
+  "acceptance_scope": "regulator pole diagnostic only; no interacting-WZW acceptance",
+  "experiment_note": "Focused UV refinement; unchanged fit, derivative and acceptance; independent refined Gaussian samples."
+}

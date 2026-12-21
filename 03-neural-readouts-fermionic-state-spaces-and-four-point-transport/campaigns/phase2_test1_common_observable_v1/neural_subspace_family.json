@@ -1,0 +1,50 @@
+{
+  "construction": "A=[[0,-B^dag],[B,0]], U=exp(A), P=U P_0 U^dag",
+  "network": "small tanh MLP whose output generates B_theta",
+  "car_exact_for_all_parameters": true,
+  "families": [
+    {
+      "ambient_L": 24,
+      "rank_m": 4,
+      "hidden": 12,
+      "n_parameters": 2188,
+      "max_dP_dtheta_frobenius": 3.3000738640671172,
+      "mean_dP_dtheta_frobenius": 0.2970815603752145,
+      "moves_subspace": true,
+      "grassmannian_dimension": 160,
+      "accessible_tangent_rank": 160,
+      "projector_hermitian": true,
+      "projector_idempotent": true,
+      "projector_rank": 4
+    },
+    {
+      "ambient_L": 24,
+      "rank_m": 8,
+      "hidden": 16,
+      "n_parameters": 4496,
+      "max_dP_dtheta_frobenius": 4.825712054060861,
+      "mean_dP_dtheta_frobenius": 0.39759359860121585,
+      "moves_subspace": true,
+      "grassmannian_dimension": 256,
+      "accessible_tangent_rank": 256,
+      "projector_hermitian": true,
+      "projector_idempotent": true,
+      "projector_rank": 8
+    },
+    {
+      "ambient_L": 32,
+      "rank_m": 8,
+      "hidden": 12,
+      "n_parameters": 5100,
+      "max_dP_dtheta_frobenius": 4.014857605734437,
+      "mean_dP_dtheta_frobenius": 0.3166846068795138,
+      "moves_subspace": true,
+      "grassmannian_dimension": 384,
+      "accessible_tangent_rank": 384,
+      "projector_hermitian": true,
+      "projector_idempotent": true,
+      "projector_rank": 8
+    }
+  ],
+  "verdict": "GENUINE_SUBSPACE_MOVING_FAMILY"
+}

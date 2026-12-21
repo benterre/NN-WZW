@@ -1,0 +1,589 @@
+{
+  "status": "COMPLETED frozen simulated measurement confirmation; not a native finite-width NNFT experiment",
+  "protocol_sha256": "8abdafb9c9b1e9f346a00736abb408e3e9de49d9548892ec94ecd87b731bc239",
+  "no_training_search": true,
+  "no_neural_advantage_claim": true,
+  "comparative_design_warning": "Equal-total target-only design uses fixed additional sensors, not a proved globally optimal acquisition policy.",
+  "rows": [
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 0,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 0,
+      "analytic_MSE": 4.99028817924886,
+      "normalized_analytic_MSE": 1.0,
+      "MC_MSE": 4.913359462726309,
+      "state_cluster_standard_error": 0.1627867544060203,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 0,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 0,
+      "analytic_MSE": 0.031249771374340388,
+      "normalized_analytic_MSE": 0.006262117587574695,
+      "MC_MSE": 0.030898020064097313,
+      "state_cluster_standard_error": 0.00046512543384334335,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 0,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 4,
+      "analytic_MSE": 0.022387166881119636,
+      "normalized_analytic_MSE": 0.004486147107538259,
+      "MC_MSE": 0.0216403469268905,
+      "state_cluster_standard_error": 0.0003338047611706304,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 0,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 4.9590384078745195,
+      "MC_target_only_minus_joint": 4.882461442662211,
+      "paired_state_cluster_95_approx": [
+        4.563386365862826,
+        5.201536519461596
+      ]
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 0,
+      "arm": "wrong-pairing",
+      "MC_MSE": 9.516994682311914,
+      "source_observations": 4,
+      "target_observations": 0
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 1,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 1,
+      "analytic_MSE": 2.4571640035943187,
+      "normalized_analytic_MSE": 0.4923891998486092,
+      "MC_MSE": 2.479629201554291,
+      "state_cluster_standard_error": 0.11638792432187971,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 1,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 1,
+      "analytic_MSE": 0.003991931749042984,
+      "normalized_analytic_MSE": 0.0007999401248293943,
+      "MC_MSE": 0.0039799721549281745,
+      "state_cluster_standard_error": 4.582898745909448e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 1,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 5,
+      "analytic_MSE": 0.016683855634833013,
+      "normalized_analytic_MSE": 0.0033432649649792917,
+      "MC_MSE": 0.01628557792304134,
+      "state_cluster_standard_error": 0.00026076631097282676,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 1,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 2.453172071845276,
+      "MC_target_only_minus_joint": 2.4756492293993633,
+      "paired_state_cluster_95_approx": [
+        2.247526698911918,
+        2.7037717598868087
+      ]
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 1,
+      "arm": "wrong-pairing",
+      "MC_MSE": 10.527087303927194,
+      "source_observations": 4,
+      "target_observations": 1
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 2,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 2,
+      "analytic_MSE": 0.5192821296096767,
+      "normalized_analytic_MSE": 0.10405854551025934,
+      "MC_MSE": 0.5285468609005145,
+      "state_cluster_standard_error": 0.009822245195313637,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 2,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 2,
+      "analytic_MSE": 0.0025924063018871774,
+      "normalized_analytic_MSE": 0.0005194902997119873,
+      "MC_MSE": 0.0025887718827978857,
+      "state_cluster_standard_error": 2.9997373233796202e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 2,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 6,
+      "analytic_MSE": 0.014694557460859998,
+      "normalized_analytic_MSE": 0.002944631037935735,
+      "MC_MSE": 0.014307049033233842,
+      "state_cluster_standard_error": 0.00022768584664098105,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 2,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 0.5166897233077895,
+      "MC_target_only_minus_joint": 0.5259580890177165,
+      "paired_state_cluster_95_approx": [
+        0.5067035517597285,
+        0.5452126262757044
+      ]
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 2,
+      "arm": "wrong-pairing",
+      "MC_MSE": 10.07527702661057,
+      "source_observations": 4,
+      "target_observations": 2
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 4,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 4,
+      "analytic_MSE": 0.022387166881119636,
+      "normalized_analytic_MSE": 0.004486147107538259,
+      "MC_MSE": 0.0216403469268905,
+      "state_cluster_standard_error": 0.0003338047611706304,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 4,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 4,
+      "analytic_MSE": 0.001795747618563281,
+      "normalized_analytic_MSE": 0.0003598484805006948,
+      "MC_MSE": 0.001826882515175093,
+      "state_cluster_standard_error": 2.4459041034931737e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 4,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 8,
+      "analytic_MSE": 0.006940098521672343,
+      "normalized_analytic_MSE": 0.0013907209909302211,
+      "MC_MSE": 0.006905182149488919,
+      "state_cluster_standard_error": 0.00010846487956405265,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 4,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 0.020591419262556355,
+      "MC_target_only_minus_joint": 0.019813464411715408,
+      "paired_state_cluster_95_approx": [
+        0.019161324398649822,
+        0.020465604424780993
+      ]
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 4,
+      "arm": "wrong-pairing",
+      "MC_MSE": 7.916955378078871,
+      "source_observations": 4,
+      "target_observations": 4
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 8,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 8,
+      "analytic_MSE": 0.006940098521672343,
+      "normalized_analytic_MSE": 0.0013907209909302211,
+      "MC_MSE": 0.006905182149488919,
+      "state_cluster_standard_error": 0.00010846487956405265,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 8,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 8,
+      "analytic_MSE": 0.0014390426969361745,
+      "normalized_analytic_MSE": 0.00028836865632733455,
+      "MC_MSE": 0.0014725869762022025,
+      "state_cluster_standard_error": 2.225795660697534e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 8,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 12,
+      "analytic_MSE": 0.004978510741981514,
+      "normalized_analytic_MSE": 0.0009976399284281176,
+      "MC_MSE": 0.004953514884566763,
+      "state_cluster_standard_error": 7.377890540048848e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 8,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 0.005501055824736169,
+      "MC_target_only_minus_joint": 0.005432595173286717,
+      "paired_state_cluster_95_approx": [
+        0.005226760691790931,
+        0.005638429654782502
+      ]
+    },
+    {
+      "direction": "A_to_B",
+      "target_budget_for_joint": 8,
+      "arm": "wrong-pairing",
+      "MC_MSE": 6.009717736168749,
+      "source_observations": 4,
+      "target_observations": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 0,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 0,
+      "analytic_MSE": 4.714998106076682,
+      "normalized_analytic_MSE": 1.0000000000000002,
+      "MC_MSE": 4.627024160773082,
+      "state_cluster_standard_error": 0.1494012610393612,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 0,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 0,
+      "analytic_MSE": 0.07888073058185259,
+      "normalized_analytic_MSE": 0.01672974809474287,
+      "MC_MSE": 0.0773552107892233,
+      "state_cluster_standard_error": 0.0012122784977485663,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 0,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 4,
+      "analytic_MSE": 0.010013741012657127,
+      "normalized_analytic_MSE": 0.002123805945913623,
+      "MC_MSE": 0.009706696914839021,
+      "state_cluster_standard_error": 0.0001441385170395926,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 0,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 4.6361173754948295,
+      "MC_target_only_minus_joint": 4.549668949983858,
+      "paired_state_cluster_95_approx": [
+        4.25686313886461,
+        4.842474761103107
+      ]
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 0,
+      "arm": "wrong-pairing",
+      "MC_MSE": 9.976815482675097,
+      "source_observations": 4,
+      "target_observations": 0
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 1,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 1,
+      "analytic_MSE": 2.5349850639479814,
+      "normalized_analytic_MSE": 0.5376428594278536,
+      "MC_MSE": 2.5041993045801365,
+      "state_cluster_standard_error": 0.11183755011040164,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 1,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 1,
+      "analytic_MSE": 0.004134627040140583,
+      "normalized_analytic_MSE": 0.0008769095866256834,
+      "MC_MSE": 0.004136496752810652,
+      "state_cluster_standard_error": 5.2229196058704805e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 1,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 5,
+      "analytic_MSE": 0.006287678133092528,
+      "normalized_analytic_MSE": 0.0013335483899747445,
+      "MC_MSE": 0.006160102987214784,
+      "state_cluster_standard_error": 9.482317817608766e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 1,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 2.5308504369078406,
+      "MC_target_only_minus_joint": 2.5000628078273257,
+      "paired_state_cluster_95_approx": [
+        2.28086344361646,
+        2.7192621720381913
+      ]
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 1,
+      "arm": "wrong-pairing",
+      "MC_MSE": 9.18260657974682,
+      "source_observations": 4,
+      "target_observations": 1
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 2,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 2,
+      "analytic_MSE": 0.1248861178847597,
+      "normalized_analytic_MSE": 0.02648699216311597,
+      "MC_MSE": 0.12455734636969015,
+      "state_cluster_standard_error": 0.0020108943838780848,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 2,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 2,
+      "analytic_MSE": 0.0027024668243605973,
+      "normalized_analytic_MSE": 0.0005731639257453068,
+      "MC_MSE": 0.002721513297778947,
+      "state_cluster_standard_error": 3.5476248329815794e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 2,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 6,
+      "analytic_MSE": 0.00601393447021054,
+      "normalized_analytic_MSE": 0.0012754903257457923,
+      "MC_MSE": 0.005884429329336354,
+      "state_cluster_standard_error": 9.082717551565758e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 2,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 0.1221836510603991,
+      "MC_target_only_minus_joint": 0.1218358330719112,
+      "paired_state_cluster_95_approx": [
+        0.11789601461155913,
+        0.12577565153226328
+      ]
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 2,
+      "arm": "wrong-pairing",
+      "MC_MSE": 9.137411883332046,
+      "source_observations": 4,
+      "target_observations": 2
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 4,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 4,
+      "analytic_MSE": 0.010013741012657127,
+      "normalized_analytic_MSE": 0.002123805945913623,
+      "MC_MSE": 0.009706696914839021,
+      "state_cluster_standard_error": 0.0001441385170395926,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 4,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 4,
+      "analytic_MSE": 0.001620758545836251,
+      "normalized_analytic_MSE": 0.00034374532277063277,
+      "MC_MSE": 0.0016408357597500723,
+      "state_cluster_standard_error": 2.241329827300528e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 4,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 8,
+      "analytic_MSE": 0.0031043421907094066,
+      "normalized_analytic_MSE": 0.0006583973356656359,
+      "MC_MSE": 0.0030854567403428546,
+      "state_cluster_standard_error": 4.698829472564356e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 4,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 0.008392982466820876,
+      "MC_target_only_minus_joint": 0.00806586115508895,
+      "paired_state_cluster_95_approx": [
+        0.007785470669212679,
+        0.008346251640965219
+      ]
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 4,
+      "arm": "wrong-pairing",
+      "MC_MSE": 7.5657220599095965,
+      "source_observations": 4,
+      "target_observations": 4
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 8,
+      "arm": "target-only",
+      "source_observations": 0,
+      "target_observations": 8,
+      "analytic_MSE": 0.0031043421907094066,
+      "normalized_analytic_MSE": 0.0006583973356656359,
+      "MC_MSE": 0.0030854567403428546,
+      "state_cluster_standard_error": 4.698829472564356e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 8,
+      "arm": "duality-joint",
+      "source_observations": 4,
+      "target_observations": 8,
+      "analytic_MSE": 0.0011242343160032392,
+      "normalized_analytic_MSE": 0.00023843791465246359,
+      "MC_MSE": 0.001128382547776346,
+      "state_cluster_standard_error": 1.5987209658322534e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 8,
+      "arm": "equal-total-target-only",
+      "source_observations": 0,
+      "target_observations": 12,
+      "analytic_MSE": 0.0022547044529878887,
+      "normalized_analytic_MSE": 0.0004781983793550266,
+      "MC_MSE": 0.002235785552192493,
+      "state_cluster_standard_error": 3.287476531536476e-05,
+      "independent_states": 1000,
+      "noise_repeats_nested": 8
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 8,
+      "arm": "paired-effect",
+      "analytic_target_only_minus_joint": 0.0019801078747061674,
+      "MC_target_only_minus_joint": 0.001957074192566509,
+      "paired_state_cluster_95_approx": [
+        0.0018710135454661346,
+        0.002043134839666883
+      ]
+    },
+    {
+      "direction": "B_to_A",
+      "target_budget_for_joint": 8,
+      "arm": "wrong-pairing",
+      "MC_MSE": 4.39979869937848,
+      "source_observations": 4,
+      "target_observations": 8
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "scope": "exploratory frozen small pilot; no confirmatory population claims or efficiency claims",
+  "protocol": {
+    "scope": "exploratory source-to-target physical mode-compression pilot; frozen before learned target scores; previous baseline/reference information known",
+    "created_utc": "2026-11-04T13:21:14.711238+00:00",
+    "reference": "complete charge+2 energy-window Fock, width3, grade2; already physical Riesz states; no compressed-current reconstruction",
+    "family": "flavour-preserving radial hole/particle maps U_h=v_h tensor I6 and U_p=v_p tensor I6; each v normalized in R3;12 retained quasi modes",
+    "source": "SU2_3 both channels, physical block observations at x=.1,.25,.4",
+    "target": "SU3_2 both channels; unseen x=.105..395 at30gridpoints",
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "steps": 64,
+    "learning_rate": 0.05,
+    "selection": "source training loss only; no target reads",
+    "baselines": [
+      "Hardy",
+      "three fixed random radial maps seeds80100..80102",
+      "source-trained shared parent radial compression",
+      "target-trained same family, same source-node pattern, explicitly target-labelled comparator"
+    ],
+    "limitations": "fixed physical low-grade window, new shorter domain; no universal theorem, no runtime advantage, no independently preregistered significance",
+    "hashes": {
+      "su2_3_physical_capability.npz": "55551201692a783c0fa7289ddddd42fb1ef4f847791e4e8996f4fce3ebd04570",
+      "su3_2_physical_capability.npz": "4ff9e18d7949c363a0e5f99d063f91c279ea58bafaa4708c41c1426825198a9c",
+      "radial_worker.py": "57ce805f1c0eb788d8120ccc6aa0fa9c5f9fbe715b29a004a2b83251fb0231c2",
+      "polarized_fock_probe.py": "b40b3acccb5ad0dfe4cc17c6c951cab6006dd032eb56a9424cf4734ee71f561a"
+    }
+  },
+  "reference_quality": [
+    {
+      "side": "su2_3",
+      "RRMS": 0.006285167331724876,
+      "max_node_relative": 0.016180822013568533
+    },
+    {
+      "side": "su3_2",
+      "RRMS": 0.009336566439596072,
+      "max_node_relative": 0.022916612122257835
+    }
+  ],
+  "rows": [
+    {
+      "side": "su2_3",
+      "arm": "Hardy",
+      "seed": null,
+      "physical_test_RRMS": 0.0594051256142303,
+      "finite_reference_RRMS": 0.05396385458506546,
+      "vh": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "vp": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "Random",
+      "seed": 0,
+      "physical_test_RRMS": 0.9405340536085752,
+      "finite_reference_RRMS": 0.9403456141494546,
+      "vh": [
+        2.0095185910331863,
+        0.4734468367220303,
+        0.4911409035577317
+      ],
+      "vp": [
+        0.9401253403584057,
+        1.194350129563052,
+        -1.1317027570007354
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "SourceTrained",
+      "seed": 0,
+      "physical_test_RRMS": 0.0594051256142303,
+      "finite_reference_RRMS": 0.05396385458506546,
+      "vh": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "vp": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "TargetTrained",
+      "seed": 0,
+      "physical_test_RRMS": 0.0594051256142303,
+      "finite_reference_RRMS": 0.05396385458506546,
+      "vh": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "vp": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "Random",
+      "seed": 1,
+      "physical_test_RRMS": 0.9899221558338082,
+      "finite_reference_RRMS": 0.9898917429881581,
+      "vh": [
+        -0.26252562698892273,
+        -0.2876191879006546,
+        -0.25919481198331185
+      ],
+      "vp": [
+        0.38405840552966186,
+        1.1283168704095385,
+        0.27037805194901876
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "SourceTrained",
+      "seed": 1,
+      "physical_test_RRMS": 0.0594161245301051,
+      "finite_reference_RRMS": 0.053973908318652536,
+      "vh": [
+        -0.0016630752799838783,
+        0.0009489632500268069,
+        1.5799559392827212
+      ],
+      "vp": [
+        1.7379120365800564,
+        0.006620365765323411,
+        0.005326664452234795
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "TargetTrained",
+      "seed": 1,
+      "physical_test_RRMS": 0.059405179581104695,
+      "finite_reference_RRMS": 0.05396390553420362,
+      "vh": [
+        0.0002809347633199894,
+        0.0007724739395713698,
+        1.5563635236335238
+      ],
+      "vp": [
+        1.7789259403708808,
+        0.00042027982059402607,
+        0.0002785432864995563
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "Random",
+      "seed": 2,
+      "physical_test_RRMS": 0.8066164751077839,
+      "finite_reference_RRMS": 0.8060142272517015,
+      "vh": [
+        -0.5493128233783487,
+        0.14425521338277375,
+        -1.4879562114058829
+      ],
+      "vp": [
+        0.7596392024824813,
+        0.7584327363560808,
+        -0.38390704749450166
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "SourceTrained",
+      "seed": 2,
+      "physical_test_RRMS": 0.05940886591279929,
+      "finite_reference_RRMS": 0.05396740557392731,
+      "vh": [
+        -0.005032144606059742,
+        -0.005062567336672127,
+        1.5757225327404043
+      ],
+      "vp": [
+        1.3682758863574467,
+        -0.0007517008973012091,
+        0.0029900901896614237
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "TargetTrained",
+      "seed": 2,
+      "physical_test_RRMS": 0.05940583054093329,
+      "finite_reference_RRMS": 0.05396450542389678,
+      "vh": [
+        -0.000870955853770027,
+        -0.0014953375804644276,
+        1.5927725013102174
+      ],
+      "vp": [
+        1.4008391046589697,
+        -0.001014752958876758,
+        0.0012962322492276219
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "Hardy",
+      "seed": null,
+      "physical_test_RRMS": 0.10243860843987117,
+      "finite_reference_RRMS": 0.09461290950480013,
+      "vh": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "vp": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "Random",
+      "seed": 0,
+      "physical_test_RRMS": 0.9397500817958649,
+      "finite_reference_RRMS": 0.939428862894793,
+      "vh": [
+        2.0095185910331863,
+        0.4734468367220303,
+        0.4911409035577317
+      ],
+      "vp": [
+        0.9401253403584057,
+        1.194350129563052,
+        -1.1317027570007354
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "SourceTrained",
+      "seed": 0,
+      "physical_test_RRMS": 0.10243860843987117,
+      "finite_reference_RRMS": 0.09461290950480013,
+      "vh": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "vp": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "TargetTrained",
+      "seed": 0,
+      "physical_test_RRMS": 0.10243860843987117,
+      "finite_reference_RRMS": 0.09461290950480013,
+      "vh": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "vp": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "Random",
+      "seed": 1,
+      "physical_test_RRMS": 0.9881945645425572,
+      "finite_reference_RRMS": 0.9881373126768769,
+      "vh": [
+        -0.26252562698892273,
+        -0.2876191879006546,
+        -0.25919481198331185
+      ],
+      "vp": [
+        0.38405840552966186,
+        1.1283168704095385,
+        0.27037805194901876
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "SourceTrained",
+      "seed": 1,
+      "physical_test_RRMS": 0.10245261555833428,
+      "finite_reference_RRMS": 0.09462629848444366,
+      "vh": [
+        -0.0016630752799838783,
+        0.0009489632500268069,
+        1.5799559392827212
+      ],
+      "vp": [
+        1.7379120365800564,
+        0.006620365765323411,
+        0.005326664452234795
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "TargetTrained",
+      "seed": 1,
+      "physical_test_RRMS": 0.10243866481453638,
+      "finite_reference_RRMS": 0.09461296381348412,
+      "vh": [
+        0.0002809347633199894,
+        0.0007724739395713698,
+        1.5563635236335238
+      ],
+      "vp": [
+        1.7789259403708808,
+        0.00042027982059402607,
+        0.0002785432864995563
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "Random",
+      "seed": 2,
+      "physical_test_RRMS": 0.8077649040203304,
+      "finite_reference_RRMS": 0.8067252356558752,
+      "vh": [
+        -0.5493128233783487,
+        0.14425521338277375,
+        -1.4879562114058829
+      ],
+      "vp": [
+        0.7596392024824813,
+        0.7584327363560808,
+        -0.38390704749450166
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "SourceTrained",
+      "seed": 2,
+      "physical_test_RRMS": 0.10244242463691998,
+      "finite_reference_RRMS": 0.09461659298150654,
+      "vh": [
+        -0.005032144606059742,
+        -0.005062567336672127,
+        1.5757225327404043
+      ],
+      "vp": [
+        1.3682758863574467,
+        -0.0007517008973012091,
+        0.0029900901896614237
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "TargetTrained",
+      "seed": 2,
+      "physical_test_RRMS": 0.1024394603181913,
+      "finite_reference_RRMS": 0.09461372557261487,
+      "vh": [
+        -0.000870955853770027,
+        -0.0014953375804644276,
+        1.5927725013102174
+      ],
+      "vp": [
+        1.4008391046589697,
+        -0.001014752958876758,
+        0.0012962322492276219
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "side": "su2_3",
+      "arm": "Hardy",
+      "mean_RRMS": 0.0594051256142303,
+      "all_prescribed_RRMS": [
+        0.0594051256142303
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "Random",
+      "mean_RRMS": 0.9123575615167224,
+      "all_prescribed_RRMS": [
+        0.9405340536085752,
+        0.9899221558338082,
+        0.8066164751077839
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "SourceTrained",
+      "mean_RRMS": 0.05941003868571156,
+      "all_prescribed_RRMS": [
+        0.0594051256142303,
+        0.0594161245301051,
+        0.05940886591279929
+      ]
+    },
+    {
+      "side": "su2_3",
+      "arm": "TargetTrained",
+      "mean_RRMS": 0.0594053785787561,
+      "all_prescribed_RRMS": [
+        0.0594051256142303,
+        0.059405179581104695,
+        0.05940583054093329
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "Hardy",
+      "mean_RRMS": 0.10243860843987117,
+      "all_prescribed_RRMS": [
+        0.10243860843987117
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "Random",
+      "mean_RRMS": 0.9119031834529174,
+      "all_prescribed_RRMS": [
+        0.9397500817958649,
+        0.9881945645425572,
+        0.8077649040203304
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "SourceTrained",
+      "mean_RRMS": 0.1024445495450418,
+      "all_prescribed_RRMS": [
+        0.10243860843987117,
+        0.10245261555833428,
+        0.10244242463691998
+      ]
+    },
+    {
+      "side": "su3_2",
+      "arm": "TargetTrained",
+      "mean_RRMS": 0.10243891119086629,
+      "all_prescribed_RRMS": [
+        0.10243860843987117,
+        0.10243866481453638,
+        0.1024394603181913
+      ]
+    }
+  ],
+  "interpretation": "SourceTrained receives SU2 physical couplings/labels only; shared radial parent map evaluated on unseen SU3 labels. TargetTrained is a separately target-labelled comparator, not zero target observations."
+}

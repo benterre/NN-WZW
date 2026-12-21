@@ -1,0 +1,1439 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\title{Direct matrix neural networks for WZW fields:\\a working report on the compact regulator}
+\author{Research working document}
+\date{10 September 2026}
+\setcounter{tocdepth}{1}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct finite ensembles of matrix-valued neural fields with target
+$\SU(2)$. The parameter measure is obtained from nodal Haar measure, and the
+Euclidean Wess--Zumino phase is retained. We derive the action, its local
+quaternion form, the change between two Wess--Zumino potentials, and the
+normalization of current and metric responses. Independent matrix and
+quadrature calculations test these expressions. We also reproduce the failure
+of earlier stress-tensor fits. An exactly integrated Gaussian control shows
+that the old separations do not support a planar pole approximation, while
+the fitted covariance is structurally singular. A further operator audit
+separates smearing the metric stress from squaring a smeared derivative.
+An independent compact ensemble has finite Haar Ward residuals consistent
+with zero and an empirical block-variance reduction of $41.7$ for one coarse
+stress diagnostic.
+A paired Ward comparison resolves a defect in the naive current. We derive
+the missing variation of the quaternion interpolation. Its inserted residual
+is consistent with zero on 8192 configurations, and the worst saved fields
+show quadrature convergence. A bounded matrix-field correlation resolves
+a Wess--Zumino effect at the coarsest cutoff. Continuum acceptance remains
+incomplete. These results do not
+establish a continuum interacting central charge,
+a level--rank correspondence, or an AdS/CFT prediction. The saved ensembles
+use a fixed north-potential quadrature with a numerical pole floor. An explicit
+finite-action family exposes its global limitation; floor-independent score
+moments have not been established. A geometric phase and kinetic integral
+pass a separate deterministic audit. Their observed change on a fixed
+256-field subset is small, without a global importance-variance guarantee.
+\end{abstract}
+{\footnotesize\makeatletter\let\originalsectionentry\l@section\def\l@section{\vspace{-2pt}\originalsectionentry}\makeatother\tableofcontents}
+
+\section{Question and scope}
+
+A WZW field is a map $g:\Sigma\to G$. Its action combines the metric energy
+of a sigma model with a Wess--Zumino term. At the conformal point, the theory
+has chiral currents and a stress tensor. Our question is whether these
+quantum observables can be measured from an ensemble of direct group-valued
+neural fields. The target $G$ is not a gauge group in this construction.
+The metric and topology of $\Sigma$ are separate from the target geometry.
+
+A network architecture specifies fields but does not specify their quantum
+measure. An ensemble of network parameters induces a distribution of
+functions, as emphasized in the NN--FT framework of ref.~\cite{NNFT}.
+Here the action and measure are explicit inputs. No exact WZW central charge,
+correlation function, quantum Sugawara coefficient or level shift is supplied
+to sampling or operator normalization. The existing Wakimoto implementation
+is a separate reference and supplies no production observables.
+
+This report concerns a square approximation to $\R^2$, a controlled Gaussian
+diagnostic, and the local and global geometry needed for $\SU(2)$. Statements
+about continuum WZW, other groups, dualities, punctures and noncompact
+production ensembles remain open. Software checks and scientific acceptance
+are recorded separately.
+
+The saved interacting data use a fixed quadrature of the north WZ potential,
+with a literal floor $|\mathbf q|\geq10^{-12}$ in its coefficient. This is a
+particular regulated action, whose global equivalence to the geometric WZ
+phase is not established. Fields can approach the omitted target point with
+finite kinetic action. The uncapped coefficient then has singular score
+moments; the implemented floor cuts off this argument but introduces
+uncontrolled dependence on that floor. Reported block errors and variance
+reductions describe the sampled region. They are not a proof of global
+integrability or a floor-independent Monte Carlo variance. The bounded
+matrix correlators remain well-defined observables of the specified
+unit-phase regulator. The importance of the exceptional region at the
+sampled levels is not measured here. A geometric phase must also be paired
+with a consistently integrated kinetic action; changing only one term does
+not settle every possible field-space singularity.
+
+ The present document is a working report rather
+than a final paper of conclusive results.
+
+\section{Action and conventions}
+
+We use the simply connected target $G=\SU(2)$ in its defining two-dimensional
+representation. Let $t_a=\sigma_a/2$, with
+$\Tr(t_at_b)=\delta_{ab}/2$. Write
+\begin{equation}
+ X=i\mathbf u\cdot\boldsymbol\sigma,
+ \qquad A=g^{-1}\dd g=i\mathbf a\cdot\boldsymbol\sigma,
+ \qquad z=x+iy,\qquad \partial_z=\frac12(\partial_x-i\partial_y).
+\end{equation}
+The Euclidean action is
+\begin{align}
+ S_E[g;h]&=S_{\rm kin}[g;h]+ik\Gamma[g],\\
+ S_{\rm kin}[g;h]&=-\frac{k}{8\pi}\int_\Sigma
+ \sqrt h\,h^{\mu\nu}\Tr(A_\mu A_\nu)\,\dd^2x,\label{eq:action}\\
+ \Gamma[g]&=\frac1{12\pi}\int_B\Tr(\widetilde g^{-1}\dd\widetilde g)^3,
+ \qquad \partial B=\Sigma .\label{eq:gamma}
+\end{align}
+We orient a radial extension by $\dd t\wedge\dd x\wedge\dd y$.
+Thus $S_{\rm kin}=k(4\pi)^{-1}\int\mathbf a_\mu^2$ on the plane.
+Products of complex chiral components are bilinear, without conjugation.
+For this target the phase is independent of extension when $k\in\Z$;
+section~\ref{sec:wz} gives an explicit normalization check. We take $k>0$.
+
+The regulator uses a square of side $L$, divided into $n^2$ cells and $2n^2$
+triangles, with lattice spacing $a=L/n$. Boundary group values are the
+identity. This is a finite-volume variational problem. General WZW boundary
+conditions require additional data: a boundary submanifold and a relative
+Wess--Zumino two-form. The action variation and the associated current gluing
+are discussed in ref.~\cite{Boundary}. Identity pinning does not validate
+arbitrary conformal branes.
+
+\section{Neural fields and their measure}
+
+\subsection{Full nodal width}
+
+Let $\lambda_v(x)$ be the continuous piecewise-linear hat functions of the
+mesh, restricted to free nodes. A coordinate network may be written
+\begin{equation}
+ \mathbf u_\theta(x)=\sum_{m=1}^{M}\theta_{ma}\phi_m(x)\,\mathbf e_a,
+ \qquad B_{vm}=\phi_m(x_v),\qquad M=V_{\rm free}.
+\end{equation}
+We require $B$ to be square and invertible. Then
+$u_v^a=B_{vm}\theta_{ma}$ is a change of coordinates on the finite nodal
+configuration space. Hat features and a complete spectral basis are different
+bases of this same space when their interpolation is held fixed. The sampler
+uses a spectral change of coordinates which whitens the quadratic kinetic
+energy; it does not add a Gaussian prior.
+
+Define the finite measure first as $\prod_v\dd\mu_H(g_v)$ and then pull it
+back to $\theta$. With $J(\mathbf u)$ the chart density and $\mathcal C$
+the chosen chart cell, the regulated expectation is
+\begin{equation}
+ \langle O\rangle_\Lambda=
+ \frac{\displaystyle\int_{\mathcal C}\dd^{3M}\theta\,
+ |\det B|^3\prod_v J(\mathbf u_v)
+ e^{-S_{{\rm kin},\Lambda}[g_\theta]-ik\Gamma_\Lambda[g_\theta]}O[g_\theta]}
+ {\displaystyle\int_{\mathcal C}\dd^{3M}\theta\,
+ |\det B|^3\prod_v J(\mathbf u_v)
+ e^{-S_{{\rm kin},\Lambda}[g_\theta]-ik\Gamma_\Lambda[g_\theta]}}.
+ \label{eq:measure}
+\end{equation}
+Here $\Lambda$ includes the mesh, interpolation, quadrature and boundary
+prescription. The constant determinant cancels. Equation~\eqref{eq:measure}
+is a justified finite regulator; its continuum limit is a separate question.
+In particular, choosing the classical ratio of kinetic and WZ couplings at
+finite mesh does not prove that all counterterms and composite operators
+have reached the conformal point.
+
+A truncated or redundant architecture does not admit this square Jacobian
+argument. One must specify its induced measure and, when relevant, integrate
+over redundant fibres. Multiplying node Haar densities into a Gaussian
+coefficient prior does not solve that problem. No truncated architecture is
+used for the compact measurements discussed here.
+
+\subsection{Exponential and Cayley coordinates}
+
+Write $g=q_0\mathbf1+i\mathbf q\cdot\boldsymbol\sigma$, where
+$q_0^2+\mathbf q^2=1$. Direct multiplication gives
+\begin{equation}
+ \mathbf a=q_0\dd\mathbf q-\mathbf q\,\dd q_0+
+ \mathbf q\times\dd\mathbf q .\label{eq:maurer}
+\end{equation}
+The sign of the cross product is reversed for $\dd g\,g^{-1}$.
+For exponential coordinates, $r=|\mathbf u|$ and
+\begin{align}
+ q_0&=\cos r,&\mathbf q&=\sinc(r)\mathbf u,\\
+ \mathbf a&=\sinc(r)\cos r\,\dd\mathbf u
+ +[1-\sinc(r)\cos r]\frac{\mathbf u(\mathbf u\cdot\dd\mathbf u)}{r^2}
+ +\sinc^2(r)\mathbf u\times\dd\mathbf u .\label{eq:expjet}
+\end{align}
+The limits at $r=0$ are regular. The metric has radial eigenvalue one and
+transverse eigenvalues $\sinc^2r$. Consequently
+\begin{equation}
+ \dd\mu_H(g)=\frac{1}{2\pi^2}\left(\frac{\sin r}{r}\right)^2\dd^3u,
+ \qquad 0\leq r<\pi .\label{eq:haar}
+\end{equation}
+The chart is one-to-one away from its cut locus.
+
+Cayley coordinates $\mathbf v\in\R^3$, $s=|\mathbf v|$, give
+\begin{align}
+ g&=(\mathbf1+i\mathbf v\cdot\boldsymbol\sigma)
+ (\mathbf1-i\mathbf v\cdot\boldsymbol\sigma)^{-1},\\
+ q_0&=\frac{1-s^2}{1+s^2},&\mathbf q&=\frac{2\mathbf v}{1+s^2},&r&=2\arctan s,\\
+ \mathbf a&=\frac{2[(1-s^2)\dd\mathbf v+
+ 2\mathbf v(\mathbf v\cdot\dd\mathbf v)+2\mathbf v\times\dd\mathbf v]}
+ {(1+s^2)^2},\\
+ S_{\rm kin}&=\frac{k}{\pi}\int\frac{(\partial_\mu\mathbf v)^2}{(1+s^2)^2}\dd^2x,
+ &\dd\mu_H&=\frac{4\dd^3v}{\pi^2(1+s^2)^3}.
+\end{align}
+This chart omits $-\mathbf1$. Interpolating Cayley coordinates and
+interpolating exponential coordinates define different finite field spaces.
+The implementation rejects unbounded flat Cayley measure as an unjustified
+negative control. Flat exponential coordinates on the bounded chart cell
+provide a finite, explicitly different comparison measure.
+
+\subsection{Normalized quaternion interpolation}
+
+A distinct field regulator interpolates unit node quaternions:
+\begin{equation}
+ Q_\theta(x)=\frac{\sum_v\lambda_v(x)Q_v}
+ {|\sum_v\lambda_v(x)Q_v|},\qquad Q_v=(q_{0v},\mathbf q_v)\in S^3 .
+ \label{eq:qinterp}
+\end{equation}
+Node quaternions are sampled with product Haar measure, using either of the
+preceding coordinate charts. Left and right $\SU(2)$ multiplication act by
+orthogonal transformations of $\R^4$. Equation~\eqref{eq:qinterp} is therefore
+exactly equivariant under those transformations. By contrast, interpolation
+of logarithms is not equivariant under general multiplication at finite mesh.
+The identity boundary ensemble preserves global conjugation; a general left
+or right multiplication also changes its boundary data.
+
+The denominator in eq.~\eqref{eq:qinterp} must remain nonzero. Exact zeros on
+a triangle require exceptional dependent node quaternions, but near-zero
+values can cause large derivatives. Diagnostics at quadrature points do not
+bound the minimum over an entire face. Similarly, a sampled distance from
+$-\mathbf1$ does not prove that the entire field lies in the north chart.
+These remain regulator checks rather than assumptions to hide in the sampler.
+Independent Gaussian radii must be removed at the nodes before interpolation;
+otherwise they affect the between-node field and are not redundant variables.
+
+For smooth maps from a compact two-dimensional surface to $S^3$, the image
+has measure zero. An arbitrarily small constant left rotation can therefore
+make the image avoid $-\mathbf1$. The resulting principal coordinates are
+smooth and bounded. Thus fixed-chart smooth fields are dense in the smooth
+topology. This statement concerns smooth configurations, not convergence of
+the quantum measure, whose fields need not be smooth.
+
+\subsection{A comparison of two finite field spaces}
+
+The exponential of an affine algebra field and the normalized interpolation
+of its nodal quaternions agree at every node. They differ between nodes.
+We compare them on one smooth noncommuting field with nonzero WZ integral,
+using the same nodes and integration rule. An independent tensor rule fixes
+the reference matrix field, its derivatives and action. At $n=32$, the
+relative matrix $L^2$ errors are $0.001589$ and $0.001540$ for the exponential
+and normalized fields, respectively. Their relative $H^1$ seminorm errors
+are $0.08891$ and $0.08734$. Both errors decrease at $n=8,16,32$.
+
+Global left and right multiplication commute with normalized quaternion
+interpolation: the field and derivative discrepancies are below
+$5\times10^{-16}$ in this test. Exponentiating the interpolated logarithms
+of the transformed nodes gives field discrepancies near $0.04$. This is an
+interpolation test with transformed boundary values, not a symmetry of the
+identity-pinned ensemble. Conversely, the exponential interpolation exactly
+reproduces an affine commuting algebra field, while normalized interpolation
+has matrix error $1.46\times10^{-4}$ for the chosen control. These results
+support the normalized field for preserving group actions. They do not show
+that it is the most accurate representation for every field or observable.
+
+
+There is also a global regularity tradeoff. If every principal nodal
+logarithm satisfies $|\mathbf u_i|<\pi$, convexity gives
+$|\sum_i\lambda_i\mathbf u_i|<\pi$ on the whole face. This exponential
+field has no affine raw zero and avoids the north potential's omitted
+point. Since $\mathbf Q=(\sin r/r)\mathbf u$, its pullback is
+\begin{equation}
+ B_N=\frac{2r-\sin2r}{4\pi r^3}
+ \mathbf u\cdot(\mathbf u_x\times\mathbf u_y).
+\end{equation}
+The coefficient approaches $1/(3\pi)$ at zero and $1/(2\pi^3)$ at
+$r=\pi$. The apparent pole cancels before numerical evaluation.
+This analytical advantage must be weighed against the finite loss of
+left/right equivariance. It does not establish equivalence of the two
+finite measures or their continuum limits.
+
+\section{Wess--Zumino term and global checks}\label{sec:wz}
+
+For the extension $g_t=e^{tX}$, eq.~\eqref{eq:gamma} becomes
+\begin{equation}
+ \Gamma=\frac1{4\pi}\int_0^1\dd t\int_\Sigma
+ \Tr\bigl(X[A_x(t),A_y(t)]\bigr)\dd^2x
+ =\int_\Sigma\frac{2r-\sin2r}{4\pi r^3}
+ \mathbf u\cdot(\partial_x\mathbf u\times\partial_y\mathbf u)\dd^2x .
+ \label{eq:wzlocal}
+\end{equation}
+The coefficient tends to $1/(3\pi)$ at the origin. For Cayley coordinates it
+is replaced by $[4\arctan s-\sin(4\arctan s)]/(4\pi s^3)$, multiplying
+$\mathbf v\cdot(\mathbf v_x\times\mathbf v_y)$.
+
+Let $\Omega_2$ denote the area form on the unit two-sphere,
+$\int_{S^2}\Omega_2=4\pi$. Direct radial integration gives
+\begin{equation}
+ H=\frac{\sin^2r}{\pi}\dd r\wedge\Omega_2,
+ \quad B_N=\frac{2r-\sin2r}{4\pi}\Omega_2,
+ \quad B_S=B_N-\frac12\Omega_2 .\label{eq:patches}
+\end{equation}
+The first potential is regular at $\mathbf1$ and the second at $-\mathbf1$.
+Their difference has period $2\pi$. For the map
+$g(\mathbf n)=\cos r\,\mathbf1+i\sin r\,\mathbf n\cdot\boldsymbol\sigma$,
+the north and south extensions obey
+\begin{equation}
+ \Gamma_N=2r-\sin2r,\qquad \Gamma_S=\Gamma_N-2\pi .
+\end{equation}
+Their phases agree for integer $k$. More generally $\int_{S^3}H=2\pi$,
+so a change of extension shifts $\Gamma$ by $2\pi$ times its degree.
+The global construction uses overlap line-bundle data, as in
+ref.~\cite{Gerbe}. Choosing $B_N$ or $B_S$ independently on faces without
+those transitions is not a global WZ prescription. The numerical kernel
+currently uses $B_N$ and records proximity diagnostics.
+
+For $C=\dd h\,h^{-1}$, the differential identity
+\begin{equation}
+ \Tr A(gh)^3=\Tr A(g)^3+\Tr A(h)^3-3\dd\Tr(A(g)\wedge C)
+\end{equation}
+implies the Polyakov--Wiegmann formula in our conventions:
+\begin{align}
+ \Gamma[gh]&=\Gamma[g]+\Gamma[h]-\frac1{4\pi}
+ \int_\Sigma\Tr(A_xC_y-A_yC_x)\dd^2x\pmod{2\pi},\\
+ S_E[gh]&=S_E[g]+S_E[h]-\frac{k}{\pi}
+ \int_\Sigma\Tr(A_zC_{\bar z})\dd^2x\pmod{2\pi i k}.
+ \label{eq:pw}
+\end{align}
+The global statement for simply connected targets, and the possible extra
+phases for quotient groups, are given in ref.~\cite{PW}.
+
+The independent test uses two smooth torus fields with genuinely nonzero
+WZ integrals. For $x,y\in[0,2\pi)$ take
+\begin{align}
+ \mathbf u&=((0.35+0.15\cos y)\cos x,
+ (0.35+0.15\cos y)\sin x,0.15\sin y),\\
+ \mathbf v&=(0.2+0.13\sin(x+y),0.1+0.17\cos x,0.11\sin y).
+\end{align}
+Matrix multiplication and independently differentiated matrices give
+$\Gamma[g]=0.04714018$, $\Gamma[h]=-0.00747483$,
+$\Gamma[gh]=0.06536993$, and the cross term $0.02570457$.
+The residual is $9.5\times10^{-12}$ on a $12^2$ grid and below
+$10^{-16}$ on a $24^2$ grid. Separate tests compare the local density with
+a radial matrix integral, reverse orientation, and compare the two sphere
+extensions. These establish conventions and implementation facts for the
+tested fields, not global chart coverage of a production ensemble.
+
+\section{Currents, metric response and Ward identities}
+
+For the complexified infinitesimal right variation $\delta g=g t_a\epsilon^a$,
+eq.~\eqref{eq:pw} gives
+\begin{equation}
+ \delta S_E=-\frac1\pi\int J^a\partial_{\bar z}\epsilon^a\,\dd^2x,
+ \qquad J^a=k\Tr(t_aA_z)=ik a_z^a .\label{eq:current}
+\end{equation}
+The continuum charge convention is consequently
+$J^a(z)g(w)\sim g(w)t_a/(z-w)$. It is fixed by charge action, not a
+current two-point coefficient. In the older archive, the stored matrix is
+$J_{\rm mat}=-kA_z$; the corresponding components are
+$J^a=-\Tr(t_aJ_{\rm mat})$. A naive doubled projection would change the
+normalization. Real group variations have $\epsilon=i\alpha$.
+
+At fixed nodal coordinates, vary the inverse metric by
+$\delta h^{xx}=\eta$, $\delta h^{yy}=-\eta$ and
+$\delta h^{xy}=\chi$, with real sources. Direct variation of
+ eq.~\eqref{eq:action} gives
+\begin{equation}
+ \delta S_E=-\frac1\pi\operatorname{Re}\int(\eta+i\chi)T_{\rm bare}\,\dd^2x,
+ \qquad T_{\rm bare}=\frac{k}{2}\Tr(A_zA_z)=-k\mathbf a_z^2 .
+ \label{eq:metric}
+\end{equation}
+The WZ term is metric independent. This calculation fixes the bare response;
+it does not show that this composite is already the renormalized quantum
+stress tensor. Counterterms and mixing must be determined independently of
+the desired central charge.
+
+A useful exact finite check rotates node values by
+$g_v\mapsto g_v\exp(i\alpha f_vt_a)$. Product Haar measure is invariant,
+so the actual regulated action satisfies
+\begin{equation}
+ \langle\delta O-O\delta S_{E,\Lambda}\rangle_\Lambda=0.
+ \label{eq:finiteward}
+\end{equation}
+Comparing its score with $-(i/\pi)\int J^a\partial_{\bar z}f$ defines an
+explicit regulator defect. Its inserted correlations must shrink under
+refinement before a continuum current Ward identity is supported. Since
+eq.~\eqref{eq:finiteward} holds for other actions too, it alone does not
+identify WZW. The parameter-dilation score and polynomial integration by
+parts provide further finite checks, with their chart boundary terms stated.
+
+Once conservation and holomorphy are separately supported, an independent
+normalization of a renormalized stress candidate can use the translation
+contour Ward identity
+\begin{equation}
+ \oint_w\frac{\dd z}{2\pi i}\,
+ \langle T(z)O(w)O(v)\rangle=\partial_w\langle O(w)O(v)\rangle .
+\end{equation}
+Before these properties are established, one must use the full stress-flux
+translation identity, including the mixed component. A constant conformal
+vector near $w$ removes the unknown primary dimension
+from this integral. Calibration and validation must use separate data and
+insertions. The eventual extraction from
+$\langle T(z)T(0)\rangle_{\rm conn}\sim c/(2z^4)$ also requires a planar
+window, angular tests and controlled operator and cutoff dependence.
+
+\section{Reproducing and explaining the previous fit failure}
+
+The old $n=4$ torus fit uses eight separations with $r/a$ between $1$ and
+$2\sqrt2$, and $r/L$ between $0.25$ and $0.707$. None supports a limit
+$a\ll r\ll L$. The larger retained run reproduces the bare coefficient
+$0.782\pm0.011$, with reduced chi-squared $64.27$. Reblocking changes it to
+$0.408\pm0.038$. These are rejected fit outputs, not central charges.
+
+There is also a precise covariance defect. Sixteen leave-block replicas
+supply a covariance of rank at most fifteen for sixteen real components.
+The shorter run has eight replicas and rank at most seven. A pseudoinverse
+cannot recover information in the discarded directions. The arithmetic
+reproduction agrees with the saved correlators and covariance, but does not
+justify a chi-squared sampling distribution when the covariance itself is
+estimated from such a small number of blocks.
+
+The shape failure can be tested without Markov sampling or a WZ phase.
+In the old coordinates $X=x_aT_a$, with
+$\Tr(T_aT_b)=-\delta_{ab}/2$, the exact finite tangent model is
+\begin{equation}
+ S_0=\frac{k}{16\pi}\sum_a x_a^T K x_a,
+ \quad C_x=\frac{8\pi}{k}K^+,
+ \quad T_f=-\frac{k}{4}\sum_a(D_fx_a)^2 .
+\end{equation}
+The constant mode is removed. Gaussian integration gives
+\begin{equation}
+ \langle T_fT_g\rangle_{0,\rm conn}
+ =\frac{3k^2}{8}(D_fC_xD_g^T)^2 .\label{eq:oldgaussian}
+\end{equation}
+This is a direct regulated Gaussian computation, not an inserted WZW
+correlator. At the old offsets, the real parts of $2z^4\langle TT\rangle$
+range from $0.8225$ to $11.3089$, and the largest imaginary magnitude is
+$9.8696$. The best unweighted planar fit has relative residual $0.7983$.
+An independent Fourier diagonalization of the periodic graph and the stencil
+$(-1,1+i,-i)/(2a)$ reproduce all eight values to $2.97\times10^{-13}$.
+The failure therefore cannot be repaired by sample count alone.
+
+\IfFileExists{../output/direct_wzw_followup/prior_failure_diagnosis.pdf}{
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../output/direct_wzw_followup/prior_failure_diagnosis.pdf}
+\caption{Reproduction of the earlier failures and the finite Gaussian control.
+The plotted bare pole coefficients do not represent accepted central charges.}
+\end{figure}
+}{}
+
+\subsection{A metric-operator correction}
+
+The planar Gaussian follow-up initially formed a composite by averaging
+face derivatives and then squaring. This differs at finite mesh from the
+metric response, which squares on each face before smearing. With fixed
+probe weights $W_{pf}$ the corrected operator is
+\begin{equation}
+ T_p=-k\sum_fW_{pf}\sum_{a=1}^3(D_fu_a)^2,
+ \qquad C_u=\frac{2\pi}{k}K_D^{-1}.
+\end{equation}
+Here $K_D$ is the Dirichlet stiffness matrix and $u_a=x_a/2$, up to an
+orthogonal choice of Pauli axes. Its exact Gaussian covariance is
+\begin{equation}
+ \langle T_pT_q\rangle_{0,\rm conn}
+ =6k^2\sum_{fg}W_{pf}W_{qg}(D_fC_uD_g^T)^2 .\label{eq:metricgaussian}
+\end{equation}
+It is not $6k^2[(WD)C_u(WD)^T]_{pq}^2$. The metric-source check now fixes
+absolute normalization and rejects an omitted factor of $1/2$ in $D_z$;
+a scale-invariant shape check cannot do that. Independent three-coordinate
+Gaussian quadrature verifies the corrected Wick expression at a tiny
+regulator to $1.1\times10^{-16}$.
+
+At fixed $L=8$ and common physical separation $r=1.5$, the deterministic
+metric-stress coefficients are shown in table~\ref{tab:gaussian}. Each fit
+uses four angles and five centres. Their variation is a systematic cutoff
+effect, not Monte Carlo error. The result supports further planar tests,
+but the nonmonotonic refinement and the remaining finite-volume and angular
+effects do not establish a continuum limit.
+\begin{table}[t]
+\centering
+\begin{tabular}{ccc}
+\toprule
+$n$ & Fitted Gaussian quartic coefficient & Relative fit residual\\
+\midrule
+24 & 2.95619 & 0.07083\\
+36 & 2.90863 & 0.02632\\
+48 & 3.07686 & 0.05789\\
+\bottomrule
+\end{tabular}
+\caption{Common-window results of the exact finite Gaussian metric control.
+These are not finite-level interacting WZW central charges.}
+\label{tab:gaussian}
+\end{table}
+
+\IfFileExists{../output/direct_wzw/planar_metric_control_v3/metric_stress_comparison.pdf}{
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../output/direct_wzw/planar_metric_control_v3/metric_stress_comparison.pdf}
+\caption{Finite Gaussian metric-stress calculation and comparison with the
+previous gradient-first composite. Operator order matters at finite cutoff.}
+\end{figure}
+}{}
+
+Direct products of the independently sampled Gaussian fields expose a
+separate variance problem. At $n=24$, two samples of size $8192$ give
+common-window fits $11.45-6.33i$ and $-2.99+3.65i$, with real and imaginary
+standard errors of order six. The exact finite result is $2.95619$.
+The resulting intervals do not distinguish useful physical alternatives.
+This failure occurs even with independent samples, so improving HMC mixing
+alone cannot remove it.
+
+A further test fixes 25 equally weighted physical origins on a $5\times5$
+grid in $[-0.25,0.25]^2$, at the same separation $r=1.5$ and four angles.
+It asks whether the sparse probes moved relative to the lattice under
+refinement. The estimator and the additional mesh $n=32$ were prescribed
+before evaluating that mesh, without a central-charge target. The coefficients
+at $n=24,32,36,48$ are $3.05068,3.03395,3.00594,3.02859$. Every pair changes
+by less than $1.5\%$. The held-out $n=32$ has angular spread $7.66\%$ and
+origin-averaged pole residual $5.84\%$, passing the respective $10\%$ diagnostic
+gates. The coarsest $n=24$ has angular spread $11.39\%$ and fails. This
+improves one Gaussian regulator test; it leaves volume, separation and
+interacting-theory tests open.
+
+\subsection{Variance reduction from an identity}
+
+Let the coefficient action, including the measure density and phase, be
+$S(\theta)$, and choose a vector field $V$ for which boundary terms vanish.
+Integration by parts gives a zero-mean control
+\begin{equation}
+ \mathcal L_SV=\nabla\cdot V-V\cdot\nabla S,
+ \qquad \langle\mathcal L_SV\rangle=0.
+\end{equation}
+For whitened Gaussian coordinates and
+$O_0=(\theta^TA\theta)(\theta^TB\theta)$, with ordinary symmetric $A,B$,
+define
+\begin{align}
+ E_0&=\Tr A\Tr B+2\Tr(AB),\\
+ C&=2\Tr A\,B+2\Tr B\,A+4(AB+BA),\\
+ f&=-\frac14O_0-\frac18\theta^TC\theta .
+\end{align}
+Then $(\Delta-\theta\cdot\nabla)f=O_0-E_0$. An unbiased alternative for a
+full observable $O$ is
+\begin{equation}
+ O_{\rm cv}=O-O_0+E_0+(\nabla S-\theta)\cdot\nabla f .
+ \label{eq:control}
+\end{equation}
+The known term is a Gaussian coefficient integral, not a WZW output.
+The identity has been tested by direct quadrature in a compact non-Gaussian
+toy with a complex phase. Its measured benefit in the compact interacting
+regulator is reported below. All reweighted errors include the common random
+denominator and are estimated from contiguous blocks.
+
+\section{Compact sampling and present acceptance}
+
+The new sampler uses full nodal Haar measure and kinetic-whitened HMC.
+For the positive proposal,
+\begin{equation}
+ U_\Lambda=S_{{\rm kin},\Lambda}-\sum_v\log J(\mathbf u_v),
+ \qquad
+ \langle O\rangle_\Lambda=
+ \frac{\langle Oe^{-ik\Gamma_\Lambda}\rangle_+}
+ {\langle e^{-ik\Gamma_\Lambda}\rangle_+}.
+\end{equation}
+Metropolis correction is applied after a reversible leapfrog proposal.
+Proposals outside the exponential chart cell are rejected. Step-size
+adaptation is confined to warmup. The continuation of the force outside the
+cell defines the proposal, not the accepted target density. CPU double
+precision is the default; the disabled discrete GPU is not used.
+
+Independent checks compare exponentials and Cayley matrices, directional
+derivatives, Maurer--Cartan forms, Haar Jacobians, WZ integrals and leapfrog
+reversibility. A one-free-node exponential model has
+$S_{\rm kin}=kr^2/\pi$ and $\Gamma=0$. Its radial density is proportional
+to $\sin^2r\exp(-kr^2/\pi)$ on $[0,\pi)$, so HMC can be checked against
+one-dimensional quadrature. That test passes at $k=2$. It establishes the
+sampler in a tractable regulator; it does not test an interacting WZ phase.
+
+% VERIFIED_HMC_RESULTS_INSERT_HERE
+The independent validation ensemble has four chains with 2048 retained
+configurations each, $n=8$, $L=8$, $k=32$, triangle quadrature order three
+and seed $2026091202$. Shorter whitened trajectories reduce the kinetic
+integrated autocorrelation time from $7.83$ in the pilot to $1.716$ in this
+run. Its kinetic effective sample size is $4775$ and split-$\widehat R$ is
+$1.00094$. The phase mean is $0.807752+0.008325i$, with joint complex standard
+error $0.006707$. These observations support useful sampling overlap at this
+cutoff.
+
+Let $R_{\rm fin}=\langle\delta O-O\delta S_\Lambda\rangle$ be the exact
+finite Haar Ward numerator and let $R_J$ replace the action variation by the
+continuum current source. Table~\ref{tab:wardvalidation} shows their real
+parts. The decisive comparison is the paired difference $R_J-R_{\rm fin}$,
+formed on each configuration before reweighting. This preserves the strong
+correlation between the two quantities. Both finite numerators are
+consistent with zero at the reported precision, while both paired current
+defects are resolved. The unweighted root-mean-square relative differences
+between the two action variations are $7.47\%$ and $9.16\%$.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Observable & Broad profile & Local profile\\
+\midrule
+$\operatorname{Re}R_{\rm fin}$ & $0.02032\pm0.01577$ & $0.02401\pm0.01711$\\
+$\operatorname{Re}R_J$ & $0.06377\pm0.01528$ & $0.07709\pm0.01648$\\
+$\operatorname{Re}(R_J-R_{\rm fin})$ & $0.043444\pm0.000768$ & $0.053082\pm0.001011$\\
+\bottomrule
+\end{tabular}
+\caption{Validation of the finite sampling identity and measurement of the
+current regulator defect. Errors are one standard error from a joint
+phase-reweighted delete-one-block jackknife with block size 32. The paired
+differences have imaginary parts consistent with zero.}
+\label{tab:wardvalidation}
+\end{table}
+
+The Stein identity reduces the variance of the real all-pair pole coefficient
+by a factor $41.7$ at block size 32. The raw and improved estimates are
+$0.029038\pm0.001519$ and $0.030937\pm0.000235$, respectively. Their paired
+difference is $0.001900\pm0.001678$. Thus the variance reduction is observed
+without a resolved discrepancy between estimators. However, none of the
+$n=8$ probe pairs pass the prescribed separation and boundary window, and
+the relative pole residual is about $0.99$. These coefficients are coarse
+observable diagnostics, with no central-charge interpretation.
+
+Independent matrix replay passes the software checks on the saved ensemble.
+A separate quadrature audit compares saved order-three values against an
+independent order-seven rule. Representative kinetic and stress changes
+exceed the respective $10^{-4}$ and $10^{-3}$ tolerances. The order-five to
+order-seven comparison passes those gates on the audited configurations.
+Fresh order-five ensembles at fixed $k=32$ and $n=8,16$ have therefore been
+completed. They supply the fields for the operator and matrix-correlation
+checks below. A full cutoff comparison of interacting expectation
+values is not claimed here.
+
+\IfFileExists{../output/direct_wzw_followup/continuation_diagnostics.pdf}{
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../output/direct_wzw_followup/continuation_diagnostics.pdf}
+\caption{Continuation diagnostics computed from saved samples and Gaussian
+arrays. The panels compare HMC mixing, finite and current Ward numerators,
+raw and improved coarse pole estimators, and prescribed origin averaging.
+The current defect motivates the interpolation correction below. Continuum
+tests remain unresolved. The Gaussian panel uses no exact WZW coefficient.}
+\label{fig:continuation}
+\end{figure}
+}{}
+
+\subsection{The current induced by the interpolation}
+
+The nonzero paired defect compares two different field variations. Rotating
+the nodes and then interpolating does not give pointwise right multiplication
+by a varying group element. This difference can be derived before averaging.
+On one triangle write
+\begin{equation}
+ R=\sum_i\lambda_i Q_i,\qquad \rho=|R|,\qquad Q=R/\rho,
+ \qquad f=\sum_i\lambda_i f_i .
+\end{equation}
+Let $\mathsf R_a$ be the antisymmetric real matrix that represents right
+multiplication by $i\sigma_a/2$ on quaternions. Define
+\begin{equation}
+ M_\mu=\sum_i\lambda_i(x_i-x)_\mu Q_i,\qquad
+ \Xi_{a\mu}=\frac{(1-QQ^T)\mathsf R_aM_\mu}{\rho}.
+ \label{eq:xi}
+\end{equation}
+Since $f$ is affine within the triangle, the induced variation is exactly
+\begin{equation}
+ \delta_a Q=f\mathsf R_aQ+\Xi_{a\mu}\partial_\mu f.
+ \label{eq:nodalvariation}
+\end{equation}
+The second term vanishes for a constant profile or a constant field.
+Differentiating eq.~\eqref{eq:nodalvariation}, using
+$\mathsf R_a^T=-\mathsf R_a$ and $\partial_\nu\partial_\mu f=0$ on a face,
+gives the additional kinetic variation. The WZ contribution follows from
+$H_Q(U,V,W)=\det(Q,U,V,W)/\pi$. Relative to the naive prediction
+$\mathcal P_a=-i\pi^{-1}\int J^a\partial_{\bar z}f$, the result is
+\begin{align}
+ \mathcal P_a^{\rm imp}={}&\mathcal P_a+
+ \frac{k}{2\pi}\int\sum_\nu
+ \partial_\nu Q\cdot\partial_\nu\Xi_{a\mu}\,
+ \partial_\mu f\,\dd^2x\nonumber\\
+ &+\frac{ik}{\pi}\int
+ \det(Q,\Xi_{a\mu},\partial_xQ,\partial_yQ)\,
+ \partial_\mu f\,\dd^2x .\label{eq:currentimprovement}
+\end{align}
+The contraction $\Xi_{a\mu}\partial_\mu f$ is continuous across shared edges,
+even when its separate coefficients differ. It vanishes on the pinned
+boundary. Cartan boundary terms therefore cancel between faces and vanish
+on the external boundary. This argument requires a nonsingular interpolated
+field and a consistent WZ definition. A calculation with quadrature for
+$B_N$ retains an integration error in Stokes' formula.
+
+We compare eq.~\eqref{eq:currentimprovement} with direct differentiation of
+the nodal action on the first and last retained configurations of each of
+the four order-five chains. These eight fields are fixed while the integration
+order changes. Table~\ref{tab:currentimprovement} shows that the correction
+removes the resolved interpolation defect, with the residual decreasing
+under quadrature refinement.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{cccc}
+\toprule
+Order & Maximum naive defect & Maximum corrected defect & Relative RMS\\
+\midrule
+3 & $4.9101\times10^{-1}$ & $3.0637\times10^{-4}$ & $9.5368\times10^{-5}$\\
+5 & $4.8998\times10^{-1}$ & $1.9954\times10^{-6}$ & $3.9990\times10^{-7}$\\
+7 & $4.8998\times10^{-1}$ & $1.2332\times10^{-8}$ & $2.0261\times10^{-9}$\\
+\bottomrule
+\end{tabular}
+\caption{Deterministic action-variation check on eight fixed fields from the
+$n=8$, $L=8$, $k=32$ order-five ensemble. Maxima include the two profiles,
+three generators and eight fields. The final column is the larger of the
+two profile-wise relative RMS residuals. These are integration diagnostics,
+not uncertainties on an expectation value.}
+\label{tab:currentimprovement}
+\end{table}
+
+Independent tests vary the interpolated $2\times2$ matrices and compare the
+kinetic and WZ terms separately. Spatial finite differences check both
+$\Xi$ and its derivative. The identity field and a commuting circle provide
+zero-WZ controls. Changing the kinetic coefficient to $0.65$ leaves the
+expected mismatch in the naive chiral response, so the correction does not
+automatically enforce that response for a different action. All six tests
+pass. This establishes a finite interpolation chain rule. It does not
+establish holomorphy, the renormalized continuum current, or the stress
+normalization needed for a central-charge measurement.
+
+\subsection{The full order-five current check}
+
+The completed $n=8$, $k=32$ order-five ensemble contains 8192 configurations.
+We evaluate the naive and improved action variations on all of them and form
+their inserted differences from the finite Haar score before reweighting.
+Table~\ref{tab:fullcurrent} gives the real parts at block size 32. The improved
+imaginary parts are also consistent with zero. The correction accounts for
+the measured finite current defect without fitting a charge coefficient.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Profile & Naive inserted defect & Improved inserted defect\\
+\midrule
+Broad & $0.0456185\pm0.0008340$ & $(1.440\pm1.439)\times10^{-8}$\\
+Local & $0.0557965\pm0.0011342$ & $(1.841\pm1.949)\times10^{-8}$\\
+\bottomrule
+\end{tabular}
+\caption{Phase-reweighted differences of the current and finite Haar Ward
+numerators on the full order-five $n=8$ ensemble. Errors use joint
+chain-preserving block deletion. The imaginary improved defects are
+$(0.0928\pm1.586)\times10^{-8}$ and
+$(-2.331\pm2.231)\times10^{-8}$.}
+\label{tab:fullcurrent}
+\end{table}
+
+The original differences, improved differences and contact terms share the
+same ratio denominator. Their six real components are therefore analyzed
+jointly. Dividing by the measured contact is allowed only when its own
+signal-to-noise ratio passes five and every deleted denominator is finite
+and nonzero. Both profiles pass these gates at block sizes 16, 32 and 64.
+An independent deletion calculation reproduces the estimates and covariance
+to $4.9\times10^{-15}$. Six additional statistics tests check correlation,
+invalid denominators and the reconstruction from saved arrays. None of
+these checks establishes a sampling distribution beyond the stated block
+analysis.
+
+Small ensemble means do not bound the residual on every configuration.
+The broad maximum occurs at chain 1, sample 902, and the local maximum at
+chain 2, sample 1495; these indices are zero-based. We freeze that selection
+and reevaluate both profiles on both fields. A separate NumPy calculation
+uses the direct variation
+\begin{equation}
+ V_a=\delta_a Q-f\mathsf R_aQ,\qquad
+ \delta\rho=Q\cdot\delta R,\qquad
+ \delta Q=\frac{\delta R}{\rho}-\frac{R\delta\rho}{\rho^2}.
+\end{equation}
+It differentiates this expression in space and contracts $\partial Q$ with
+$\partial V$, without the moment tensors in eq.~\eqref{eq:xi}. Ordinary
+$2\times2$ matrix products give the naive current, and a $4\times4$
+determinant gives the WZ correction. The two independent corrections agree
+within $2.91\times10^{-15}$.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{ccc}
+\toprule
+Quadrature order & Broad maximum residual & Local maximum residual\\
+\midrule
+5 & $3.60023\times10^{-4}$ & $3.04985\times10^{-4}$\\
+7 & $2.11267\times10^{-5}$ & $1.33827\times10^{-5}$\\
+9 & $1.29189\times10^{-6}$ & $8.40578\times10^{-7}$\\
+11 & $8.10171\times10^{-8}$ & $4.83156\times10^{-8}$\\
+\bottomrule
+\end{tabular}
+\caption{Quadrature refinement on the two worst saved configurations.
+Each profile maximum includes both fields and all three generators.
+The kinetic residual stays below $1.89\times10^{-14}$; the remaining error
+is in the WZ variation. The selection, sources and protocol precede
+reevaluation. No new sampling or change of ensemble weights is made.}
+\label{tab:worstcurrent}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\textwidth]{../output/direct_wzw_followup/su2_hmc_validation_k32_n8_q5/worst_configuration_quadrature_v2/worst_configuration_quadrature.pdf}
+\caption{Quadrature convergence on the two fixed worst-current configurations.
+Only the action-response integration is changed; sampling weights are retained.}
+\label{fig:worstcurrent}
+\end{figure}
+
+The order-five archive is reproduced exactly. Table~\ref{tab:worstcurrent}
+shows convergence of its exceptional residuals, while the naive defects
+remain of order one. This supports a quadrature origin for the remainder
+on these fields. It does not replace an ensemble comparison between
+actions defined with different quadrature rules.
+
+The same predetermined first-and-last selection gives eight fields at
+$n=16$, $k=32$. The largest corrected residual over profiles and generators
+falls from $1.2813\times10^{-3}$ at order three to $2.5542\times10^{-5}$ at
+order five and $5.5869\times10^{-7}$ at order seven. This is a held-out
+configuration check at a finer cutoff. A full improved-current ensemble
+analysis at $n=16$ has not been completed.
+
+\subsection{Stress precision and exact target inversion}
+
+The $n=24$, $k=128$, $L=8$ pilot has 4096 saved configurations and 20 pairs
+inside the prescribed geometric window. Its phase mean is
+$0.402265+0.008028i$. At block size 32, the first Stein control gives the
+complex pole coefficient
+\begin{equation}
+ A_{\rm cv}=(2.0664\pm1.3908)+i(-2.0087\pm1.1859),
+ \qquad \hbox{relative residual}=0.9246 .
+\end{equation}
+The raw real error is $24.28$, so the control removes substantial variance.
+The remaining precision and shape still fail the scientific acceptance test.
+The all-pair diagnostic has much smaller errors but includes separations
+outside the accepted window and cannot supply a central charge.
+
+There is a further exact finite symmetry. For exponential coordinates,
+$\theta\mapsto-\theta$ sends $g\mapsto g^{-1}$. The positive kinetic--Haar
+measure is even and $\Gamma$ is odd. If
+$\phi(\theta)=e^{-ik\Gamma(\theta)}$, pair the numerator as
+\begin{equation}
+ N_O(\theta)=\frac12\bigl[\phi(\theta)O(\theta)
+                  +\phi(\theta)^*O(-\theta)\bigr],\qquad
+ D(\theta)=\cos(k\Gamma(\theta)).
+ \label{eq:inversionpair}
+\end{equation}
+Then $\langle O\rangle=\mathbb E_+[N_O]/\mathbb E_+[D]$.
+This retains the signed denominator and the full complex numerator.
+Spatial chiral stress components need not become real under target
+inversion. Connected subtraction and both ratios are recomputed inside
+every deleted block. Pairing does not double the number of independent
+configurations.
+
+In this pilot, $23.27\%$ of cosines are negative, their mean is $0.402265$,
+and their block signal-to-noise ratio is $36.63$. Combining inversion pairing
+with the first control gives
+\begin{equation}
+ A_{\rm pair}=(2.9897\pm1.0083)+i(-1.7005\pm0.8177),
+ \qquad \hbox{relative residual}=0.7855 .
+\end{equation}
+The improvement is useful but insufficient. It supplies neither an accepted
+pole shape nor a precise continuum coefficient.
+
+A second Gaussian--Poisson control was tested separately before production.
+Its test measure is the three-dimensional toy
+$S=|q|^2/2+iW$, $W=\eta xyz$, and its observable is
+$O=ab|q|^4$, with $a=1+0.2i$, $b=0.7-0.35i$.
+For $\mathcal L_0=\Delta-q\cdot\nabla$, the first residual is
+$P=-3iabW(|q|^2+5)$. The polynomial
+\begin{equation}
+ f_1=\frac{iab}{5}W(3|q|^2+43),\qquad \mathcal L_0f_1=P
+\end{equation}
+gives a second unbiased estimator $15ab+i\nabla W\cdot\nabla f_1$.
+The full complex score is required. Integrating $y,z$ conditionally gives
+a real nonoscillatory one-dimensional reference integral; the ratio
+influence variances are independent Gaussian polynomial integrals.
+For $\eta=1,2,4$, all mean identities and refinement gates pass, but the
+ratios of first-control variance to second-control variance are only
+$0.1457$, $0.03471$ and $0.008500$. The second control therefore increases
+the variance by factors about $6.86$, $28.8$ and $118$. This is a rejected
+variance remedy in the tested stronger-phase toy. Matching a mean phase
+does not identify that toy with a many-mode WZW ensemble.
+
+\subsection{A bounded correlation of the matrix field}
+
+We also measure the direct group-field observable
+\begin{equation}
+ C_g(x,y)=\left\langle\frac12\Tr\bigl[g(x)g(y)^\dagger\bigr]\right\rangle.
+ \label{eq:gcorrelator}
+\end{equation}
+The configuration value is the Euclidean scalar product of two unit
+quaternions and lies in $[-1,1]$. It is even under simultaneous target
+inversion, so eq.~\eqref{eq:inversionpair} gives a real signed-cosine ratio
+without discarding information. We average over five fixed centres and
+four angles at each of $r=0.75,1,1.5$. The control removes the WZ term while
+keeping the same kinetic action and nodal Haar measure. Its expectation is
+an ordinary average in the positive proposal. The difference between
+these two theories is estimated on the same blocks.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+Regulator & Full WZ & WZ removed & Paired difference\\
+\midrule
+$n=8$, $k=32$, order 5 & $0.906742\pm0.000602$ & $0.904465\pm0.000580$ & $0.002278\pm0.000225$\\
+$n=8$, $k=32$, order 3 & $0.906269\pm0.000588$ & $0.904023\pm0.000577$ & $0.002245\pm0.000219$\\
+$n=16$, $k=32$, order 5 & $0.846530\pm0.003474$ & $0.842750\pm0.001095$ & $0.003780\pm0.003444$\\
+$n=24$, $k=128$, order 3 & $0.950015\pm0.000578$ & $0.949498\pm0.000397$ & $0.000518\pm0.000445$\\
+\bottomrule
+\end{tabular}
+\caption{Direct matrix correlation at $r=1.5$, with block size 32. The
+second $n=8$ row is an independent-seed ensemble with a different action
+quadrature. It is not a repeat at identical action. Errors in the difference
+retain the full covariance.}
+\label{tab:gcorrelator}
+\end{table}
+
+At $n=8$ and order five, the WZ effect exceeds the frozen five-standard-error
+criterion at all three separations. The independent order-three ensemble
+also resolves the effect. At $n=16$ and in the $k=128$ pilot, the paired
+differences remain unresolved. These are finite matrix-field correlations.
+No primary-field renormalization, conformal weight or continuum two-point
+formula is used or inferred. Independent affine triangle solves and Pauli
+matrix reconstruction agree with saved probe values within
+$6.67\times10^{-16}$. Literal block deletion reproduces means and replicas
+within $1.04\times10^{-14}$ and covariance within $1.90\times10^{-17}$.
+Signed-denominator and overflow guards pass on all four finite archives.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../output/direct_wzw_followup/field_wz_response.pdf}
+\caption{Direct matrix-field correlations with and without the WZ phase.
+Each panel has its own vertical scale. Both independent $n=8$ ensembles are
+shown with their distinct action quadratures. Errors in the phase effect
+come from a paired block calculation; the figure uses no CFT correlator.}
+\label{fig:fieldresponse}
+\end{figure}
+
+A compact physics milestone requires more than these structural tests:
+independent chains must agree, phase reweighting must have overlap, the
+improved current must pass independent charge and chirality tests, and the
+metric stress must support
+stable angular and separation dependence. Cutoff, volume, representation
+and quadrature changes must be separated. No accepted interacting central
+charge is asserted in this version.
+
+\section{Global quadrature obstruction and geometric repair}\label{sec:georepair}
+
+The local north potential is regular near $I$ but singular at $-I$.
+For $Q=(Q_0,\mathbf Q)$, set $s=|\mathbf Q|$ and
+$r=\operatorname{atan2}(s,Q_0)$. Near the south pole,
+\begin{equation}
+ B_N(Q_x,Q_y)=\left[\frac1{2s^3}-\frac1{3\pi}+O(s^2)\right]
+ \mathbf Q\cdot(\mathbf Q_x\times\mathbf Q_y).
+\end{equation}
+The pointwise potential can diverge while the group-valued field remains
+regular. This matters when the potential, rather than its geometric
+integral, is made the finite action.
+
+\subsection{An explicit regular family}
+
+On an interior triangle, fix a quadrature point with positive barycentric
+coordinates $\lambda_i$. Choose three south-node vectors
+\begin{equation}
+ \mathbf q_1=(a,0,\epsilon),\quad
+ \mathbf q_2=(0,a,\epsilon),\quad
+ \mathbf q_3=(-a\lambda_1/\lambda_3,-a\lambda_2/\lambda_3,\epsilon),
+ \qquad (q_i)_0=-\sqrt{1-|\mathbf q_i|^2}.
+\end{equation}
+All other nodes are $I$. At $\epsilon=0$, the selected point is $-I$,
+with nonzero raw normalization and rank-two spatial derivatives. The whole
+field is regular: any two of the displayed nodal vectors are noncollinear,
+while the scalar part of an all-south face stays negative. This field is
+represented by the same full-rank NN coefficient map as the sampled fields.
+
+The frozen example has $n=4$, $L=4$, $k=32$, order five and $a=0.3$.
+Its barycentric coordinates are
+$(0.230765344947,0.384617327526,0.384617327526)$.
+At zero displacement the minimum raw norm over all closed faces is
+$0.0442521247169$. The maximal node displacement up to $\epsilon=0.03$
+is $0.0300038474359$. The triangle inequality therefore gives a uniform
+positive lower bound $0.0142482772810$ on that interval. These numerical
+geometric bounds are checked in the original four-dimensional affine space.
+
+A common three-vector displacement has a nonsingular Jacobian at the
+selected target point. The omitted-point locus thus has codimension three.
+The uncapped fixed-rule potential and a generic score contraction obey
+\begin{equation}
+ \Gamma_Q\sim\frac{0.00612644698239}{\epsilon^2},
+ \qquad |\nabla\Gamma_Q|\sim s^{-3}.
+\end{equation}
+The fixed kinetic action tends to $547.8115280$ and the log Haar density to
+$-13.135115434$. Neither supplies a compensating zero. With transverse
+measure $s^2\,\dd s\,\dd\Omega$, the generic absolute first score moment
+contains $\int\dd s/s$ and the second contains $\int\dd s/s^4$.
+A unit phase does not restore absolute integrability. Particular insertions
+may cancel leading terms, but such cancellation needs its own derivation.
+
+The literal source floors $s$ at $\delta=10^{-12}$. Below that floor,
+the density instead scales as $s/\delta^3$. Thus the uncapped argument does
+not prove infinite moments for this finite-floor kernel. It exposes
+uncontrolled cutoff dependence: the generic first absolute contribution
+grows logarithmically and the second as $\delta^{-3}$. The numerical
+importance of this exceptional region in the saved chains is not measured.
+The older order-three sources also impose quadrature raw norm
+$\rho>10^{-8}$ and principal radius $r<\pi-10^{-8}$; their smaller internal
+raw and Haar floors lie outside accepted support. The order-five sources
+use the unguarded raw norm and $r<\pi$. These distinct supports are retained
+in the provenance, rather than identified with one target.
+
+\subsection{Whole-face charts and consistent integration}
+
+Choose a constant anchor $p\in S^3$ and integrate the uncapped north
+potential for $p^{-1}Q$, provided the original image avoids $-p$.
+Normalized positive affine combinations have the same image as positive
+conical rays. Active spans, edges and vertices determine the negative
+minimum of $p\cdot Q$ on each face. Unresolved small singular directions
+must not be discarded. If $m=\min_i p\cdot q_i$ and $\rho_{\min}$ is the
+whole-face minimum raw norm, a conservative fallback is
+\begin{equation}
+ p\cdot Q\geq
+ \begin{cases}m,&m\geq0,\\
+ \max(-1,m/\rho_{\min}),&m<0.
+ \end{cases}
+\end{equation}
+Independent tests exposed both a rank-truncation error in the cone margin
+and a thin-triangle failure of Gram-matrix normal equations. The repaired
+raw minimum uses direct affine least squares, together with all edge and
+vertex candidates. An unresolved raw zero is rejected. The certificates
+are numerical geometry checks, without interval error bounds.
+
+The constant external boundary can be collapsed to give a map from $S^2$.
+Left multiplication preserves $H=\operatorname{vol}_{S^3}/\pi$ and its
+integral $2\pi$. Two fillings differ by an integer degree, so two safe
+anchors yield $\Gamma_p-\Gamma_{p'}\in2\pi\Z$ and equal phases at integer
+$k$. The transformed boundary need only remain constant, not equal to $I$.
+For a continuous tangent variation vanishing on the external boundary,
+\begin{equation}
+ \delta\Gamma=\frac1\pi\int_\Sigma
+ \det(Q,\delta Q,Q_x,Q_y)\,\dd^2x.\label{eq:geocurvature}
+\end{equation}
+This is the variation of the geometric functional. It is not the exact
+derivative of the old capped, fixed-rule potential. Anchor choices and
+adaptive integration decisions are not differentiated.
+
+Subcells retain their barycentric coordinates in the original triangle;
+they do not define a new normalized interpolation. Refinement resolves the
+raw affine diameter relative to the minimum norm. The kinetic integral
+is refined together with the phase. Write $t_\mu=(Q\cdot R_\mu)/\rho$.
+Its ambient node gradient is
+\begin{equation}
+ \frac{\partial S_{\rm kin}}{\partial q_i}
+ =\frac{k}{2\pi}\int\frac{
+ \sum_\mu(\partial_\mu\lambda_i)Q_\mu
+ -\lambda_i\bigl(|\dd Q|^2Q+\sum_\mu t_\mu Q_\mu\bigr)}{\rho}
+ \,\dd^2x.\label{eq:geokineticgradient}
+\end{equation}
+Project onto the nodal tangent space and set pinned-node variations to zero.
+This follows by differentiating
+$\delta Q=\lambda_i(1-QQ^T)\delta q_i/\rho$.
+Both gradients are pulled through the explicit NN map.
+
+All six prescribed pole-family fields and eight prescribed archived fields
+pass two successive refinements at orders seven, eleven and seventeen.
+The largest final two-anchor phase gap is $1.35\times10^{-13}$.
+At $\epsilon=0$, $\Gamma_{\rm geo}=\pi$ and
+$S_{\rm kin}^{\rm geo}=467.438052623$; an odd-level check gives phase $-1$.
+At negative displacement the chosen representative jumps by $2\pi$,
+while the phase and curvature remain smooth. The kinetic difference from
+the old limiting value is about $80.37$ in this regular family.
+The eight ordinary archived fields instead have maximum kinetic change
+$4.397\times10^{-5}$ and phase change $5.722\times10^{-7}$.
+Fifteen independent tests pass, including matrix derivatives, the two
+conditioning counterexamples and an odd-level pole crossing.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../output/direct_wzw_followup/geometric_action_figure_v1/geometric_action_repair.pdf}
+\caption{The fixed quadrature and geometric integrals on the prescribed
+regular south-pole family. Only positive displacements are plotted for
+$\Gamma$; the value at zero is stated separately, without connecting
+representatives across an anchor change. The fixed kinetic limit is
+inferred from the displayed small-displacement values. Neither panel
+measures the probability of the family.}
+\label{fig:georepair}
+\end{figure}
+
+\subsection{Field-space singularities and old-archive reweighting}
+
+A separate issue occurs near a raw zero inside an affine face. Generically,
+four raw constraints minus two movable worldsheet coordinates give
+codimension two. Locally
+$R\simeq A\xi+\eta_1n_1+\eta_2n_2$, with rank-two $A$ and
+$\eta^2=\eta_1^2+\eta_2^2$.
+The geometric phase score scales as $1/\eta$. A fixed kinetic point rule
+can miss the narrowing feature, leaving a logarithmic second-moment
+obstruction under the transverse measure $\eta\,\dd\eta$.
+If $a,b>0$ are the singular values of $A$ in orthonormal worldsheet
+coordinates, the integrated kinetic action instead gives
+\begin{equation}
+ S_{\rm kin}^{\rm geo}=\alpha\log(1/\eta)+O(1),
+ \qquad \alpha=\frac{k}{4}\left(\frac ab+\frac ba\right)\geq\frac k2.
+\end{equation}
+This removes that generic second-score-moment obstruction for $k>0$.
+It is not a proof for nongeneric intersections or all observables.
+
+Changing the action on old kinetic samples requires the full weight
+\begin{equation}
+ w=e^{-(S_{\rm kin}^{\rm geo}-S_{\rm kin}^{Q})}e^{-ik\Gamma_{
+ \rm geo}}.
+\end{equation}
+This importance estimator has a separate tail problem. When a raw zero
+approaches an old quadrature point, the unguarded old action can behave
+as $C/\eta^2$, whereas the geometric action is logarithmic. The second
+weight moment contains $e^{S_{\rm kin}^{Q}-2S_{\rm kin}^{\rm geo}}$ and
+can diverge despite the local codimension-four volume. Finite hard guards
+can cut off this mechanism but then exclude part of the unrestricted
+target support. Neither finite observed overlap nor a phase repair proves
+a global importance variance.
+
+A frozen subset selects 64 midpoint bins from each of the four $n=8$,
+order-five chains. All 256 geometric integrations converge. Its kinetic
+changes range from $-5.2242\times10^{-4}$ to $-1.4450\times10^{-6}$,
+and its maximum phase change is $9.842\times10^{-6}$. The observed amplitude
+Kish ratio is $255.9999993$ out of 256. Phase signal-to-noise ratios range
+from $19.4$ to $22.1$ over the recorded block choices. At separation $1.5$,
+the geometric-full minus old-full matrix correlator is
+\begin{equation}
+ (-2.5365\times10^{-7})-i(4.8890\times10^{-8}).
+\end{equation}
+The paired real error is $1.34\times10^{-7}$ at block eight and
+$1.53\times10^{-7}$ at block sixteen, conditional on this observed archive.
+Independent Pauli-matrix reconstruction and literal block deletion agree
+within $2.22\times10^{-16}$ and $1.67\times10^{-15}$, respectively.
+An independent order-25/37 matrix integral of the worst kinetic-change
+field agrees within $1.14\times10^{-13}$ in the kinetic action and
+$2.75\times10^{-15}$ in phase. This is a bounded overlap diagnostic,
+not a geometric-target production ensemble.
+
+\subsection{A direct sampling control}
+
+Local nodal proposals $q'_v=hq_v$ with state-independent node selection
+and inversion-symmetric increments have a Haar-symmetric transition law.
+For resolved proposals, Metropolis acceptance
+$\min(1,e^{-\Delta S_{\rm kin}^{\rm num}})$ obeys detailed balance with
+respect to the deterministic numerical kinetic action. The implementation
+halts and preserves an unresolved proposal, without counting a false
+Metropolis rejection.
+A successful finite run tests the resolved region; it does not supply a
+global kernel at unresolved states. Principal logarithms
+and the inverse full-rank feature matrix reconstruct NN coefficients;
+no extra coordinate Jacobian is needed when the sampling variables are
+already distributed in Haar measure.
+
+With one free node and every other node fixed to $I$, write
+$q=(\cos\theta,\sin\theta\,\mathbf n)$. The face images have rank one and
+$\Gamma=0$. An independent direct integral gives
+\begin{equation}
+ S_{\rm kin}^{\rm geo}(\theta)=\frac{kK}{4\pi}
+ \left(1-\cos\theta+\theta\tan\frac\theta2\right),
+ \qquad K=\sum_{f\ni v}A_f|\nabla\lambda_v|^2.
+\end{equation}
+Indeed, the squared derivative along a face is
+$\sin^2\theta/[1-2\lambda(1-\lambda)(1-\cos\theta)]^2$, and its
+triangle integral has measure $2A(1-\lambda)\,\dd\lambda$.
+The independent radial law is
+$\sin^2\theta\,e^{-S_{\rm kin}^{\rm geo}(\theta)}\,\dd\theta$.
+On the regular mesh $K=4$. This tests the positive-action sampler without
+a CFT formula.
+
+The completed $k=8$ control uses four chains, 512 warmup updates per chain
+and 2048 retained fields per chain. All 10240 proposals resolve; acceptance
+is $0.707$--$0.719$. The independent radial comparison gives
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+Observable & Direct radial integral & Sample mean, block-64 error\\
+\midrule
+$q_0$ & $0.7626778811$ & $0.7577295\pm0.0071679$\\
+$q_0^2$ & $0.6132451200$ & $0.6063954\pm0.0093970$\\
+$\theta^2$ & $0.5087052669$ & $0.5197880\pm0.0164242$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every moment lies within $0.78$ standard errors at both block sizes 32 and
+64. Classical split $\widehat R$ is $1.0098$--$1.0108$ and the stated pooled
+initial-monotone ESS is $555$--$563$, passing the frozen thresholds 1.1 and
+100. These are observed-chain diagnostics, not proofs of mixing. All saved
+kinetic actions agree with the radial integral within $1.11\times10^{-14}$.
+A separate scalar-face quadrature checks its derivation within
+$5.33\times10^{-15}$. The phase was not numerically evaluated for this
+rank-one control.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../output/direct_wzw_followup/geometric_metropolis_n2_validation_v1/radial_audit_v2/radial_validation.pdf}
+\caption{Independent validation of the one-node positive-action NN sampler.
+The curve follows from the normalized affine kinetic action and Haar
+measure. The right panel shows deviations from its three radial moments,
+with one block-64 error. No CFT correlator or central charge enters the
+reference. Adjacent blocks are not assumed independent in a mathematical
+sense; the errors and mixing diagnostics describe the observed chains.}
+\label{fig:radial}
+\end{figure}
+
+A subsequent $n=4$ smoke run keeps two chains of 64 fields. All 128
+geometric phases converge; no proposal integration fails. The matrix
+reconstruction error is $7.01\times10^{-16}$. This short run is an
+implementation check, without a mixing, full-interacting-observable or
+continuum claim.
+
+\subsection{The finite translation check}
+
+The existing order-five ensemble also has a finite nodal translation Ward
+check, including the Haar divergence, metric term and interpolation and
+face-convective terms. The $n=8$ finite Ward residuals are consistent with
+zero: at block 32, widths one and two give
+$-0.0007504\pm0.0022809$ and $0.0003131\pm0.0022091$.
+Every tested metric-normalization ratio is withheld because its denominator
+signal-to-noise ratio, $3.93$--$4.11$, fails the frozen threshold five.
+The regulator contributions can be as large as the metric contribution.
+Thus this check supplies no accepted stress normalization. It concerns
+the older finite action, not the new geometric measure.
+
+\section{The noncompact obstruction and its scope}
+
+The previous real-contour $\SL(2,\R)$ action has a directly identifiable
+negative direction. For any nonconstant real feature $f(x)$, take
+\begin{equation}
+ g_s=\begin{pmatrix}e^{sf/2}&0\\0&e^{-sf/2}\end{pmatrix},
+ \qquad A_\mu=\frac{s}{2}(\partial_\mu f)
+ \begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\end{equation}
+All Maurer--Cartan components commute, so $\Gamma=0$, while
+\begin{equation}
+ S_{\rm kin}[g_s]=-
+ \frac{k s^2}{16\pi}\int(\partial_\mu f)^2\dd^2x\longrightarrow-\infty .
+\end{equation}
+The reproduced finite-element energy is $32$ at $k=3$; for $s=8$ the action
+is $-122.230996$. The invariant form $-\Tr$ has signature $(-,-,+)$ on
+the displayed real algebra basis. Reversing its sign exchanges the negative
+directions and does not make it positive definite. This invalidates an
+unqualified positive Euclidean sampling prescription on this real contour.
+It does not exclude another integration cycle or a justified continuation.
+
+Infinite target zero-mode volume is a separate issue. If both action and
+measure are exactly invariant under global left multiplication, fixing one
+group value factors out the infinite Haar volume. Constant maps alone form
+a measure-zero subspace and would not prove this statement. The old
+logarithm-interpolation action lacks exact finite global invariance, so the
+zero-mode argument must be applied to the invariant theory rather than
+silently to that discretization.
+
+The Euclidean $H_3^+=\SL(2,\mathbb C)/\SU(2)$ model provides a different
+possible matrix target. Its positive Hermitian determinant-one matrices and
+coordinate action are described in section~2 of ref.~\cite{Teschner}.
+A successful $H_3^+$ calculation would not by itself construct Lorentzian
+$\SL(2,\R)$ or its universal cover. Matrix values in the defining
+representation do not record the unwrapped timelike coordinate of that cover.
+
+For the bosonic string on $\mathrm{AdS}_3\times\mathcal M$ with NS--NS
+background, one must specify the universal-cover target, spectral-flow
+sectors and the remaining worldsheet theory, then impose the physical-state
+constraints. These distinctions enter explicitly in ref.~\cite{MO}.
+Worldsheet and spacetime observables are different. No spacetime correlator
+or AdS/CFT test follows from a worldsheet central charge alone, and no such
+observable has been measured here.
+
+\section{Next scientific milestones}
+
+The first task is a controlled direct sampler of the geometric positive
+action, followed by an independently normalized compact interacting benchmark.
+Only after it passes should the calculation expand in levels and target
+rank. A level--rank test must specify representations, global forms, centre
+identifications, phases and any additional sectors. For example, the
+representation map discussed in section~3 of ref.~\cite{LevelRank} is
+one-to-one only after the stated equivalences. Agreement of two bare
+quartic coefficients cannot establish that correspondence.
+
+The surface extension should proceed through a verified sphere and torus,
+then a genus-two metric and atlas or mesh. Genus alone does not specify a
+Riemann surface or its complex structure. Punctures require labelled operator
+insertions and local regularization, while boundary components require a
+relative WZ problem and gluing conditions. Normalized local correlators do
+not automatically determine partition functions or sewing data.
+
+For noncompact targets, the next task is to derive an admissible direct-NN
+measure and integration cycle, including zero modes and global sectors.
+Any stabilizer, clipping procedure or omitted phase must be shown removable
+or declared part of a different theory. These are outstanding tasks in a
+dependency-ordered research program, not conclusions of the present tests.
+
+\appendix
+\section{Evidence and reproducibility}
+
+\begingroup
+\emergencystretch=3em
+The main action and HMC implementation is \path{direct_wzw_su2.py}; its
+independent mathematical tests are in \path{test_direct_wzw_su2_theory.py}.
+The earlier files and raw ensembles are preserved. Reproduction and its
+separate Fourier review are saved under \path{output/direct_wzw_followup/},
+in \path{prior_reproduction.json} and \path{prior_independent_review.json}.
+The corrected planar metric control is in
+\path{output/direct_wzw/planar_metric_control_v3/}, with its frozen protocol,
+raw Gaussian samples, exact arrays and figures. The denser origin test is
+in \path{output/direct_wzw/planar_origin_control_v4/}. The compact toy control
+is in \path{output/direct_wzw/stein_control_toy_v1/}. The independent compact
+validation, its exact source snapshot, raw samples and Ward and Stein
+analyses are in \path{output/direct_wzw_followup/su2_hmc_validation_k32_n8/}.
+The paired Ward result is saved as \path{ward_paired_defect.json}; its
+subsequent reproducible implementation must preserve these joint errors.
+The interpolation correction is in \path{direct_wzw_current_improvement.py},
+with independent checks in \path{test_direct_wzw_current_improvement.py}.
+Its representative-state arrays and protocol are under
+\path{output/direct_wzw_followup/su2_hmc_validation_k32_n8_q5/current_improvement_v2/}.
+The figure data and source hashes are in \path{continuation_figure_data.json}.
+The full current analysis is in the order-five run's
+\path{current_improvement_ensemble/}; its independent statistics replay is
+in \path{statistics_v2/}. Worst-field selection and quadrature replay are in
+\path{worst_configuration_quadrature_v2/}, produced by
+\path{audit_direct_wzw_worst_current.py}. The original worst-field replay is
+preserved.
+
+The representation test is in \path{interpolation_benchmark_v2/} under \path{output/direct_wzw_followup/}.
+The completed $n=16$ run is
+\path{output/direct_wzw_followup/su2_hmc_refinement_k32_n16_q5/}; the higher-level
+pilot is \path{output/direct_wzw_followup/su2_hmc_pilot_k128_n24/}.
+Each direct matrix-correlation analysis is saved in its run's
+\path{field_correlators_v1/} with source copies, observables and joint block
+replicas. Independent source and matrix replay, denominator validation and
+literal block-deletion checks are in \path{field_correlators_stats_v2/}.
+The guarded replay reproduces the original arrays exactly. The inversion stress analysis is in the pilot's
+\path{antithetic_analysis/}. Its original protocol omitted two dependency
+hashes; a supplemental source manifest records those dependencies during
+the unchanged run. A guarded post-run replay leaves the 61 saved numerical
+arrays unchanged. This provenance limitation is retained in the archive.
+The stronger-phase second-control toy is under
+\path{output/direct_wzw_followup/second_stein_strong_phase_v2/}.
+The pole family and source-specific floor audit are in
+\path{south_pole_quadrature_v2/}; the geometric replay is in
+\path{geometric_wz_validation_v1/}, both below
+\path{output/direct_wzw_followup/}. Their independent theory and
+conditioning audits bind the source copies. The 256-field analysis is in
+the order-five $n=8$ run's \path{geometric_reweight_v1/}; its separate
+\path{independent_audit_v1/} contains matrix probes, literal statistics and
+a higher-order worst-field integral. The mathematical derivations and
+support qualifications are in \path{GEOMETRIC_ACTION_REPAIR.md}.
+The one-node sampler and its independent radial comparison are in
+\path{geometric_metropolis_n2_validation_v1/}; the latter uses
+\path{radial_audit_v2/}. The version-one audit is preserved; version two
+corrects the word ``independent to ``nonoverlapping for block means,
+with all numerical arrays unchanged. The tiny multiple-node smoke is in
+\path{geometric_metropolis_n4_smoke_v1/}.
+
+\par\endgroup
+
+\begin{samepage}
+Run the core independent checks from the project root:
+\begin{verbatim}
+.\.venv\Scripts\python.exe -m unittest test_direct_wzw_su2_theory -v
+.\.venv\Scripts\python.exe -m unittest test_direct_wzw_current_improvement -v
+.\.venv\Scripts\python.exe -m unittest test_audit_direct_wzw_worst_current -v
+.\.venv\Scripts\python.exe -m unittest test_direct_wzw_geometric_wz -v
+\end{verbatim}
+\end{samepage}
+The project environment is Python 3.14.3 and all new calculations run on
+the CPU.
+checks. The geometric smoke and main replay confirm connection and final
+flush. The independent reweight audit passes numerically, but its final
+relay flush was not confirmed within five seconds; that transport result
+is recorded separately. No credentials are archived and CUDA is not probed.
+New production runs must use
+new output directories and freeze their estimator and acceptance protocol
+before external benchmark comparison. Configuration, source hashes, seeds,
+raw arrays and the joint reweighting analysis belong to each saved run.
+Resumption starts from \path{RESEARCH_STATE.md}, \path{RESEARCH_PLAN.md}
+and \path{RESEARCH_EVIDENCE.jsonl}.
+
+\section{Source-to-claim notes}
+
+Ref.~\cite{NNFT}, sections~1.1--1.2, distinguishes a network architecture
+from its parameter and field distributions. We use that distinction, but
+derive eq.~\eqref{eq:measure} directly at full nodal rank.
+
+Ref.~\cite{Boundary}, section~2, eqs.~(1)--(2), (15) and (17), specifies
+local action, currents and stress; section~3, eqs.~(38)--(43), displays
+boundary variation and gluing. Its worldsheet is Minkowski. Equations
+\eqref{eq:current}--\eqref{eq:metric} were derived above in the stated
+Euclidean conventions.
+
+Ref.~\cite{Gerbe}, section~2, eqs.~(2.2)--(2.4), (2.23), (2.25) and
+(2.38)--(2.39), gives local potentials and overlap line bundles. Our
+$\SU(2)$ potentials in eq.~\eqref{eq:patches} follow by radial integration.
+Ref.~\cite{PW}, sections~I--II, eqs.~(1), (3)--(7), supplies the global PW
+statement. Its curvature has integral periods; ours is $2\pi$ times that
+curvature at unit level. The sign follows from
+$h\dd h^{-1}=-\dd h\,h^{-1}$.
+
+Ref.~\cite{MO}, section~2, eqs.~(1)--(15) and section~2.2,
+distinguishes matrix coordinates, the universal cover, physical-state
+constraints and spectral flow. Ref.~\cite{Teschner}, section~2,
+eqs.~(1)--(2), defines the separate $H_3^+$ matrix target and action.
+Ref.~\cite{LevelRank}, sections~2--3, states the representation and boundary
+data relevant to its level--rank relations. No spectrum, modular matrix,
+fusion coefficient or exact central charge from these sources is used as
+a measured output here.
+
+\begin{thebibliography}{9}
+\bibitem{NNFT}
+M.~Demirtas, J.~Halverson, A.~Maiti, M.~D.~Schwartz and K.~Stoner,
+\emph{Neural Network Field Theories: Non-Gaussianity, Actions, and Locality},
+\href{https://arxiv.org/abs/2307.03223}{arXiv:2307.03223}.
+\bibitem{Boundary}
+K.~Gaw\k edzki, I.~T.~Todorov and P.~Tran-Ngoc-Bich,
+\emph{Canonical Quantization of the Boundary Wess--Zumino--Witten Model},
+\href{https://arxiv.org/abs/hep-th/0101170}{hep-th/0101170}.
+\bibitem{Gerbe}
+K.~Gaw\k edzki and N.~Reis,
+\emph{Basic gerbe over non simply connected compact groups},
+\href{https://arxiv.org/abs/math/0307010}{math/0307010}.
+\bibitem{PW}
+K.~Gaw\k edzki and K.~Waldorf,
+\emph{Polyakov--Wiegmann Formula and Multiplicative Gerbes},
+\href{https://arxiv.org/abs/0908.1130}{arXiv:0908.1130}.
+\bibitem{Teschner}
+J.~Teschner,
+\emph{On structure constants and fusion rules in the
+$\SL(2,\mathbb C)/\SU(2)$ WZNW model},
+\href{https://arxiv.org/abs/hep-th/9712256}{hep-th/9712256}.
+\bibitem{MO}
+J.~Maldacena and H.~Ooguri,
+\emph{Strings in AdS$_3$ and the $\SL(2,\R)$ WZW Model.
+Part 1: The Spectrum},
+\href{https://arxiv.org/abs/hep-th/0001053}{hep-th/0001053}.
+\bibitem{LevelRank}
+S.~G.~Naculich and H.~J.~Schnitzer,
+\emph{Level-rank duality of untwisted and twisted D-branes},
+\href{https://arxiv.org/abs/hep-th/0601175}{hep-th/0601175}.
+\end{thebibliography}
+\end{document}

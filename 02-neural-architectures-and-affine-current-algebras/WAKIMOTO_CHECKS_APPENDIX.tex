@@ -1,0 +1,145 @@
+\section{Contraction checks and finite-neural scope}
+\label{app:wakimoto-sign-checks}
+
+Write $A=\partial\phi$, $b=\beta$, $g=\gamma$, and
+$Q^2=2(k+2)$. In the primary convention $bg\sim-1/d$ and
+$gb\sim+1/d$, where $d=z-w$. Complete elementary pairings and
+Taylor expansion give all nine ordered products:
+\begin{equation}
+\begin{array}{c|ccc}
+ &e(w)&h(w)&f(w)\\ \hline
+e(z)&0&-2e(w)/d&k/d^2+h(w)/d\\
+h(z)&2e(w)/d&2k/d^2&-2f(w)/d\\
+f(z)&k/d^2-h(w)/d&2f(w)/d&0
+\end{array}
+\end{equation}
+Zero denotes a regular OPE. This table is unchanged by transporting to
+the positive ghost convention. Flipping the elementary sign without
+transport gives instead $he\sim-2e/d$ and $ef\sim-k/d^2-h/d$.
+
+For the potentially nonclosing product, write
+$f=X+Y+Z$ with $X=-iQ:Ag:$, $Y=-k\partial g$, $Z=-:bg^2:$.
+The double contractions combine to
+\begin{equation}
+ \frac{(Q^2-4)g(z)g(w)-k[g(z)^2+g(w)^2]}{d^2}.
+\end{equation}
+Both its second-order pole and its Taylor-generated first-order pole
+are proportional to $Q^2-4-2k=0$.
+The remaining possible poles are proportional to
+$[A(z)g(w)^2-g(z)^2A(w)]/d$ or
+$[g(z)^2b(w)g(w)-b(z)g(z)g(w)^2]/d$;
+their numerators vanish at coincidence. No higher pole occurs.
+
+The regular affine products are
+\begin{align}
+ :hh:_{\rm aff}&=-Q^2:A^2:+4iQ:Abg:+4:b^2g^2:
+                  +4:(\partial b)g:-4:b\partial g:,\nonumber\\
+ :ef:_{\rm aff}&=-iQ:Abg:-k:b\partial g:-:b^2g^2:,\nonumber\\
+ :fe:_{\rm aff}&=-iQ:Abg:-(k+2):b\partial g:-:b^2g^2:
+                  -iQ\partial A-2:(\partial b)g:.
+\end{align}
+Thus $:fe:_{\rm aff}-:ef:_{\rm aff}=-\partial h$.
+The derivative terms are present even though the elementary fields commute.
+They produce the stress tensor in the main text.
+
+Complete cross-insertion Wick pairings agree with independent affine
+Ward recursion in mixed spectator channels. In addition to the
+three-current tensor, explicit nontrivial examples are
+\begin{align}
+ \langle e_1f_2e_3f_4\rangle
+ &=k^2\left(\frac1{z_{12}^2z_{34}^2}+\frac1{z_{14}^2z_{23}^2}\right)
+   +\frac{2k}{z_{12}z_{14}z_{23}z_{34}},\nonumber\\
+ \langle h_1h_2e_3f_4\rangle
+ &=\frac{2k^2}{z_{12}^2z_{34}^2}
+   +\frac{4k}{z_{13}z_{14}z_{23}z_{24}},\nonumber\\
+ \langle f_1f_2e_3e_4\rangle
+ &=k^2\left(\frac1{z_{13}^2z_{24}^2}+\frac1{z_{14}^2z_{23}^2}\right)
+   -\frac{2k}{z_{13}z_{14}z_{23}z_{24}}.
+\end{align}
+These are continuum current-sector expressions, not unchanged
+finite-network observables.
+
+The table separates the central charge extracted from the signed
+fourth pole of the verified stress from the comparison target.
+The last columns are twice-fourth-pole diagnostics of failing
+commuting polynomials, not valid WZW central charges.
+\begin{center}
+\begin{tabular}{c|c|c|c|c|c}
+$k$ & computed level & computed $c$ & target $3k/(k+2)$
+ & literal $k+2$ & legacy $k+1$\\ \hline
+1&1&1&1&$11/9$&$11/4$\\
+2&2&$3/2$&$3/2$&$3/2$&$8/3$\\
+\textbf{3}&\textbf{3}&$\mathbf{9/5}$&$\mathbf{9/5}$&$43/25$&$43/16$\\
+4&4&2&2&$17/9$&$68/25$\\
+5&5&$15/7$&$15/7$&$99/49$&$11/4$\\
+10&10&$5/2$&$5/2$&$43/18$&$344/121$
+\end{tabular}
+\end{center}
+For $T_{\rm pol}=T_b+\lambda T_g$, $\lambda=k/(k+2)$, the
+second pole is $2T_b+2\lambda^2T_g$, rather than $2T_{\rm pol}$,
+and the current $e$ has weight $\lambda$. The accidental fourth-pole
+agreement at $k=2$ therefore does not validate that polynomial.
+Removing only the background charge instead gives a valid auxiliary
+Virasoro tensor with $c=3$, but leaves third poles $-2/d^3$ in $Th$
+and $2g/d^3$ in $Tf$.
+
+\paragraph{Independent parameter integrals.}
+Finite-annulus quadrature integrates the actual trigonometric coefficient
+rows over radial momentum, angle and scalar phase. Radial and angular
+orders 96 and 192 are compared; eight uniform phase nodes are exact
+for the trigonometric degree of the tested fourth moments.
+All elementary contractions, both insertion-point derivatives and
+finite-width $hh$, $ef$ and $TT$ reference moments are checked.
+For separated continuum limits, the independent Laplace reduction
+\begin{equation}
+ \int_0^\infty e^{-\epsilon_p p}J_n(2rp)\,dp
+ =\frac{[(\sqrt{\epsilon_p^2+4r^2}-\epsilon_p)/(2r)]^n}
+ {\sqrt{\epsilon_p^2+4r^2}}
+\end{equation}
+and its $n-1$ damping derivatives determine the spectral kernels.
+Finite momentum quadrature checks this reduction through $n=4$.
+The normalized missing UV tail is bounded by
+\begin{equation}
+ \frac{(2r)^n\Gamma(n,\epsilon_p p_+)}
+ {2^{n-1}(n-1)!\epsilon_p^n},
+\end{equation}
+while $|J_n(2rp)|\leq (rp)^n/n!$ gives a separate IR bound.
+The strict coincidence limit at fixed regulator has no CFT pole.
+
+At $k=3$, $r=1$, $p_-=10^{-6}$, $p_+=100/\epsilon_p$, the signed
+Gaussian diagnostic $2d^4\langle TT\rangle$ is
+\begin{center}
+\begin{tabular}{c|ccccc}
+$\epsilon_p$&0.1&0.03&0.01&0.003&0.001\\ \hline
+computed&1.498500&1.705905&1.768294&1.790453&1.796814
+\end{tabular}
+\end{center}
+Its continuum value is $1.8$; the finite damping discrepancy is
+retained as cutoff bias. Endpoint errors at the last setting are
+bounded, for $r=1$, by $10^{-12}$ for $K_1$ in the IR and
+$1.28\times10^{-26}$ for $K_4$ in the UV. Numerical roundoff and
+quadrature refinement are separate errors. Three different complex
+insertion configurations and levels $1,2,3,4,5,10$ are evaluated.
+
+\paragraph{Finite-feature corrections and sampling.}
+For four components of a centered iid feature sum, the exact identity is
+\begin{equation}
+ \mathbb E[X_iX_jX_lX_n]_m
+ =(1-1/m)\sum_{\rm pairings}C_{ab}C_{cd}
+  +\frac1m\mathbb E[F_iF_jF_lF_n].
+\end{equation}
+Shared scalar/ghost pools affect the last term even when their
+elementary cross covariances vanish. Independent pools factor separately.
+Centering a bilinear does not remove this fourth cumulant.
+Fresh CPU samples at $k=3$, widths $8,32,128$ and the fixed law
+$(p_-,p_+,\epsilon_p)=(0.08,3,0.7)$ retain all repeated features.
+The main estimates integrate ordinary amplitudes conditionally on fresh
+frequencies and phases, including internal contractions; raw-network
+controls additionally draw Gaussian amplitudes on the same pools.
+They are distinct estimators of the same specified finite expectation,
+and neither is a Gaussian-target feature-index U-statistic.
+Observed real and imaginary block errors and reblocking are recorded
+separately. The stochastic campaign is bounded and checks finite-law
+implementation, rather than establishing a precision Monte Carlo
+measurement of the continuum central charge. Higher sampled channels
+without a separate closed finite-width integral remain diagnostic.

@@ -1,0 +1,71 @@
+{
+  "utc": "2026-11-04T14:59:56.649375+00:00",
+  "status": "Prospective D3 physical-state actual-neural expectation ladder before new outcomes;D2outcomesknown",
+  "epsilon_ladder": [
+    0.02,
+    0.005,
+    0.002,
+    0.001,
+    0.0005
+  ],
+  "widths": [
+    131072,
+    2097152,
+    33554432
+  ],
+  "additional_width": "ceil(1000/epsilon\u00b2)",
+  "lower": "epsilon\u00b2",
+  "upper": "(log32\u22123logepsilon)/epsilon",
+  "alpha": 0.5,
+  "reference": "unchanged priorxgrid,KZbasisU(.2)=I;nativeD3normalizationderivedonlyfromCARcoeffs",
+  "quadrature": [
+    16,
+    24
+  ],
+  "primary_precision_cell": {
+    "epsilon": 0.001,
+    "L": 2097152,
+    "metric": "uniformmaxnodephysicalerror<.01 inbothsides;reportallcells"
+  },
+  "scope": "finitegrade3actualangularneuralchargedpolynomials; nobarepointallgradeclaim",
+  "variables": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "dependencies": {
+    "./section5_crown_20261104/continuum/grade3_refined.py": "a5891dff832af55aa1939284d38e38beaec3eeb0ef41ec6bf7f16fde19ef66f3",
+    "./section5_crown_20261104/audit/GRADE3_MODE_POLYNOMIALS.npz": "62195f7b95b3f6fb309c42c2c3cee9f5d94d6b2626177e10b300c1f2a0b3460b",
+    "./section5_crown_20261104/audit/GRADE3_POLYNOMIAL_EXTRACTION.json": "ffdf1a8a3e81493e317a51833cb09db902bb5f620070a9427a15b2d6739ef88f",
+    "./section5_finite_neural_20261104/identification/finitegrade_frozen/REFERENCE.npz": "df86c857d58e472167f0b79a624a756566d1f0dd287894777177e3d98741668c"
+  }
+}

@@ -1,0 +1,1186 @@
+ \documentclass[a4paper,11pt]{article}
+\pdfoutput=1 % if you are submitting a pdflatex (i.e. if you have images in pdf, png or jpg format)
+\usepackage{jheppub} % for details on the use of the package, please see the JHEP-author-manual
+
+\expandafter\let\csname equation*\endcsname\relax
+\expandafter\let\csname endequation*\endcsname\relax
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{bm}
+\usepackage{dsfont}
+\usepackage{xcolor}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{comment}
+
+
+% fix overlapping appendix titles in table of contents
+\usepackage{etoolbox}
+\makeatletter
+\newlength{\iotocappendixwidth}
+\preto\appendix{%
+  \addtocontents{toc}{\protect\iotocappendixfix}%
+}
+\newcommand{\iotocappendixfix}{%
+  \settowidth{\iotocappendixwidth}{\textbf{Appendix A.1}}%
+  \patchcmd{\l@section}{1.5em}{\iotocappendixwidth}{}{}%
+  \patchcmd{\l@subsection}{2.3em}{\iotocappendixwidth}{}{}%
+}
+\makeatother
+
+\newtheorem{definition}{Definition}[section]
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\bC}{\mathbb{C}}
+\newcommand{\bE}{\mathbb{E}}
+\newcommand{\bF}{\mathbb{F}}
+\newcommand{\bN}{\mathbb{N}}
+\newcommand{\bQ}{\mathbb{Q}}
+\newcommand{\bT}{\mathbb{T}}
+\newcommand{\bZ}{\mathbb{Z}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\sA}{\mathsf{A}}
+\newcommand{\sB}{\mathsf{B}}
+\newcommand{\sC}{\mathsf{C}}
+\newcommand{\sD}{\mathsf{D}}
+\newcommand{\sE}{\mathsf{E}}
+\newcommand{\sF}{\mathsf{F}}
+\newcommand{\sG}{\mathsf{G}}
+\newcommand{\sH}{\mathsf{H}}
+\newcommand{\sI}{\mathsf{I}}
+\newcommand{\sJ}{\mathsf{J}}
+\newcommand{\sK}{\mathsf{K}}
+\newcommand{\sL}{\mathsf{L}}
+\newcommand{\sM}{\mathsf{M}}
+\newcommand{\sN}{\mathsf{N}}
+\newcommand{\sO}{\mathsf{O}}
+\newcommand{\sP}{\mathsf{P}}
+\newcommand{\sQ}{\mathsf{Q}}
+\newcommand{\sR}{\mathsf{R}}
+\newcommand{\sS}{\mathsf{S}}
+\newcommand{\sT}{\mathsf{T}}
+\newcommand{\sU}{\mathsf{U}}
+\newcommand{\sV}{\mathsf{V}}
+\newcommand{\sW}{\mathsf{W}}
+\newcommand{\sX}{\mathsf{X}}
+\newcommand{\sY}{\mathsf{Y}}
+\newcommand{\sZ}{\mathsf{Z}}
+\newcommand{\mf}[1]{\mathfrak{#1}}
+\newcommand{\fsu}{\mathfrak{su}}
+\newcommand{\fu}{\mathfrak{u}}
+\newcommand{\hfu}{\widehat{\mathfrak{u}}}
+\newcommand{\hfsu}{\widehat{\mathfrak{su}}}
+\newcommand{\half}{\tfrac{1}{2}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Tr}{\operatorname{TR}}
+\newcommand{\str}{\operatorname{str}}
+\newcommand{\vev}[1]{\langle #1 \rangle}
+\newcommand{\normal}[1]{:\!#1\!:}
+\newcommand{\OPE}{\sim}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\vph}{\varphi}
+\newcommand{\vt}{\vartheta}
+\newcommand{\vp}{\varpi}
+\newcommand{\vs}{\varsigma}
+\newcommand{\vr}{\varrho}
+
+
+%======================= TEMPORARY COMMENTS COMMANDS =========================
+\definecolor{cardinal}{rgb}{0.6,0,0}
+\definecolor{darkgreen}{rgb}{0,0.5,0}
+\newcommand\BR[1]{{\textcolor{cardinal}{[[BR: #1]]}}}
+\newcommand\PC[1]{\textcolor{blue}{[[PC: #1]]}}
+\newcommand\BS[1]{\textcolor{orange}{[[BS: #1]]}}
+%==============================================================================
+
+
+
+
+
+\begin{document}
+
+\title{Learning from Duality in Neural Network Field Theories
+%\\
+%\BR{Alts: Learning with Duality..., Learning from Level-Rank Duality...}
+}
+\author[a]{Pietro Capuozzo,}
+\emailAdd{pietro.capuozzo17@alumni.imperial.ac.uk}
+\author[b]{Brandon Robinson,}
+\emailAdd{b.j.robinson@uva.nl}
+\author[c]{and Benjamin Suzzoni}
+\emailAdd{b.suzzoni@benterre.com}
+
+
+
+\affiliation[a]{STAG Research Centre, University of Southampton, Southampton, SO17 1BJ, UK}
+\affiliation[b]{Institute of Physics, University of Amsterdam, 904 Science Park, 1098 XH Amsterdam, Netherlands}
+\affiliation[c]{Department of Mathematical Sciences, Ulsan National Institute of Science and Technology, 50 UNIST-gil, Ulsan 44919, South Korea}
+
+\abstract{We use exact dualities in Wess--Zumino--Witten models to study representation and learning in Neural Network Field Theories. After constructing positive-level affine current algebras and conformal blocks, we use level--rank duality to compare physically equivalent representations at finite resources. We find that equivalent descriptions can have different finite-width corrections, regulator dependence, compression geometry, and computational cost, even when their infinite-width physics agrees. Within covariance-equivalent feature families, the representation preferred by finite-bias, statistical, and learning objectives need not coincide. Exact duality also provides side information for transfer between representations, reducing the calibration required in the finite interfaces studied here. These results position duality as a controlled tool for separating physical invariants from representation-dependent effects in machine learning.
+}
+
+\maketitle
+\tableofcontents
+
+%==============================================================================
+\section{Introduction}\label{sec:introduction}
+%==============================================================================
+\BR{First draft of intro done; edit and add citations as needed.}
+
+Duality plays a central role in contemporary theoretical and mathematical physics: it teaches us that the same fundamental physics can admit very different representations, e.g. \cite{Seiberg:1994rs,Giveon:1994fu}. Two descriptions may encode identical observables while organizing degrees of freedom, symmetries, and computational structure in strikingly different ways. Passing between duality frames can expose different aspects of the same underlying physical processes and often provides access to otherwise inaccessible computational regimes. This raises a natural question in the physics-for-AI paradigm: when two architectures are known to describe the same underlying physics, which aspects of learning are constrained by that equivalence, and which remain presentation dependent? In this work we study this question in Neural Network Field Theories (NNFTs), using exact dualities in two-dimensional Conformal Field Theory (CFT) as a controlled setting in which the underlying physics is known independently of the learning problem.
+
+NNFT provides a natural setting for this question because it relates ensembles of neural networks to field-theoretic structures while retaining an explicit notion of representation at finite width and finite regulator. In the infinite-width limit, suitable neural architectures can reproduce free and conformal field theories \cite{Halverson:2020trp,Halverson:2021aot,Halverson:2024axc,Robinson:2025ybg}, whereas finite-width realizations retain additional statistical and computational structure that is not fixed by the limiting covariance \cite{Yaida:2020,Roberts:2021principles,Demirtas:2023fir,Ferko:2026luj,Harvey:2026iqd}.
+
+Wess--Zumino--Witten (WZW) models occupy a distinguished place in theoretical and mathematical physics. They furnish exactly solvable interacting two-dimensional CFTs and have played important roles in the study of rational CFT, string theory, representation theory, and three-dimensional topological field theory \cite{Wess:1971yu,Witten:1983tw,Moore:1988qv,Gepner:1986wi,DiFrancesco:1997nk}. Their combination of non-Abelian symmetry and analytic control makes them a natural setting in which to investigate questions that would be difficult to isolate in a generic interacting field theory.
+
+The exact control of WZW models originates in their enlarged chiral symmetry. In addition to the Virasoro algebra, their conserved currents generate an affine Kac--Moody algebra $\widehat{\mathfrak g}_k$, from which the stress tensor can be constructed through the Sugawara construction \cite{Sugawara:1968,Kac:1990gs}. At positive integer level the allowed integrable affine primaries form a finite set, and their correlation functions decompose into conformal blocks constrained by the affine Ward identities and the Knizhnik--Zamolodchikov equations \cite{Kac:1990gs,Knizhnik:1984nr}.  Consequently, the current algebra, primary spectrum, conformal weights, and monodromy of conformal blocks provide a collection of exact, nontrivial observables against which different representations of the same theory can be compared.
+
+Among the exact relations between WZW models, level--rank duality is especially well suited to this purpose. It relates the representation-theoretic data of $\widehat{\mathfrak{su}}(N)_K$ and $\widehat{\mathfrak{su}}(K)_N$ under an exchange of rank and level, with corresponding relations between integrable sectors, fusion data, and conformal blocks \cite{Naculich:1990pa,Naculich:1990hg,Nakanishi:1990hj,Ostrik:2014LevelRankTensorCategories}. The correspondence becomes particularly transparent in the free-fermion conformal embedding
+\begin{equation}
+\widehat{\mathfrak{su}}(N)_K \oplus \widehat{\mathfrak{su}}(K)_N\oplus \widehat{\mathfrak{u}}(1)_{NK} \subset \widehat{\mathfrak{u}}(NK)_1 ,
+\end{equation}
+which underlies standard conformal-embedding realizations of level--rank duality \cite{Nakanishi:1990hj,Naculich:1990pa,DiFrancesco:1997nk}. Here the two current algebras arise as commuting sectors of a common parent theory. Level--rank duality therefore supplies an exact correspondence between physically matched sectors while leaving their representation in terms of currents, descendants, and finite computational degrees of freedom manifestly different.
+
+
+Our strategy is to realize these dual WZW descriptions within a common NNFT framework.  We begin from regulated neural fields whose infinite-width covariances reproduce the free-field kernels entering standard realizations of the current algebra, and construct the WZW observables as composite readouts of these fields.  The resulting operator algebra depends not only on the limiting covariance but also on the statistics and finite representation of the underlying neural degrees of freedom.  This allows us to separate two questions: whether the neural construction reproduces the exact WZW theory in the appropriate limit, and how different realizations of that same theory behave at finite width, finite regulator, and finite computational resources.  In this way, level--rank duality becomes not merely a target symmetry to reproduce, but a controlled probe of representation in NNFT.
+
+\iffalse
+A first lesson is that matching the neural covariance is not by itself sufficient to reproduce the desired conformal field theory.  For commuting microscopic neural fields, the natural bilinear currents reproduce the required free-field contractions but generate the central term with the wrong sign for a positive-level compact affine algebra. \BS{In the Wakimoto representation, everything is bosonic, and there are no sign problems there, right?}  This obstruction is removed by a fermionic neural realization: imposing canonical anticommutation relations on the microscopic fields produces bilinear currents with the correct positive affine level.  For an \(N\times K\) array of fermionic neural degrees of freedom, the row and column bilinears generate commuting \(\widehat{\mathfrak{su}}(N)_K\) and \(\widehat{\mathfrak{su}}(K)_N\) current algebras inside a common \(\widehat{\mathfrak{u}}(NK)_1\) parent theory.  The construction therefore realizes the level--rank pair within a single neural ensemble and provides direct access to its affine descendants, Sugawara stress tensor, primary sectors, and conformal blocks.
+\fi
+
+
+\BR{Trying a different version of the above graph}  A first lesson is that matching the neural covariance is not by itself sufficient to reproduce the desired CFT.  Within the commuting positive-stochastic bilinear class considered here, the natural current readouts reproduce the required elementary free-field contractions but generate a wrong relative sign affine central term for a positive-level compact current algebra.  This is a restriction on that particular architecture class not the bosonic free-field construction generically: e.g. Wakimoto realization combine bosonic $\beta\gamma$ systems with Heisenberg and derivative contributions, and thus lie outside the bilinear no-go theorem.  A particularly direct positive-level construction is instead provided by the underlying fermionic substrate with canonical anticommutation relations.  For an $N\times K$ array of such fields, row and column bilinears generate commuting $\widehat{\mathfrak{su}}(N)_K$ and $\widehat{\mathfrak{su}}(K)_N$ current algebras inside a common $\widehat{\mathfrak{u}}(NK)_1$ parent theory.  This construction realizes the level-rank pair within a common neural architecture and provides the operator framework used below to construct affine descendants, the Sugawara stress tensor, primary sector, and conformal blocks.
+
+Level--rank duality then supplies the interface through which these locally certified neural sectors can be compared.  We keep this step logically separate from the neural current and primary construction.  The modular \(S\) and \(T\) matrices, charge conjugation, and Verlinde fusion tensor are computed in a separately validated representation-theoretic backend, while an explicit bridge identifies its primary labels and simple-current orbits with the certified neural sectors.  For the \(SU(N)_K\leftrightarrow SU(K)_N\) pairs considered here, the resulting cominimal correspondence is bijective and preserves the audited fusion structure.  Thus the equivalence used in our learning experiments is exact on a specified semantic interface, without requiring the two local neural presentations themselves to be identical.
+
+
+This separation between physical equivalence and neural presentation makes it possible to ask which quantities are actually invariant under the duality.  The answer is considerably more restrictive than equality of the underlying WZW data.  Exchanging \(N\) and \(K\) preserves the primitive Cauchy-kernel channel budget \(2NK\), but changes the dimensions of the current sector, the cost of tensorized current readouts, and the number of local primary presentations.  More generally, finite-width and regulator-dependent corrections are properties of the chosen realization rather than of the duality class itself.  Level--rank duality therefore provides a controlled example in which the infinite-resource physical target is fixed while statistical, geometric, and computational properties of its neural representation can vary.
+
+Concretely, we realize the positive-level affine and primary sectors using typed fermionic neural fields with regulated Cauchy-kernel covariances.  For \(K\) copies transforming in the fundamental and antifundamental representations of \(SU(N)\), deterministic bilinear readouts generate the \(\widehat{\mathfrak{su}}(N)_K\) currents, with the copy sum producing the level-\(K\) central term.  Typed primary readouts are then certified by their singular current--primary products and conformal weights.  These statements are established through audits of the singular parts of regulated neural product expansions rather than inferred from covariance matching alone.  In particular, the primitive neural fields remain Gaussian: the non-Abelian structure resides in the deterministic composite readouts and their singular composition laws.  We certify the affine-current and integrable-primary sectors for all eight theories entering the level--rank pairs studied below.
+
+Having fixed the limiting physical theory, we next ask whether equivalent realizations approach that theory in the same way.  They need not.  We compare a direct realization of \(SU(2)_3\) with the corresponding \(SU(2)_3\) sector embedded in an \(SU(6)_1\) parent construction.  The two realizations agree on the audited exact current data and low-grade current-state geometry, but their finite deformations span different response spaces and their implementations incur different computational costs.  Moreover, a negative-control readout can preserve the complete current two-point data while failing affine closure and changing higher current correlators.  Thus equality of a covariance, or even of a substantial collection of low-order observables, does not by itself identify the finite neural realization.  This provides a field-theoretic counterpart to the broader problem of comparing learned representations only after specifying which transformations and observables are to be regarded as meaningful \cite{Kornblith:2019cka,Williams:2021shape,Bansal:2021stitching}.
+
+The distinction persists even without changing the limiting covariance.  We construct covariance-equivalent finite-width feature families for which the normalized elementary two-point functions are exactly unchanged, while higher composite-current observables acquire different finite-width corrections.  The representation that minimizes a fixed physical bias need not minimize sampling variance or estimator mean-square error, and need not give the best performance on a separate finite learning task.  The preferred representation can also change with the regulator: an improvement at fixed finite cutoff need not persist uniformly along regulator removal.  These results sharpen the familiar observation that finite-width neural ensembles contain higher-order statistical information beyond their Gaussian-process kernel \cite{Yaida:2020,Roberts:2021principles,Demirtas:2023fir}: even after the limiting covariance and the target WZW sector are held fixed, there remains nontrivial freedom in how efficiently and accurately composite physical observables are represented at finite resources.
+
+Level--rank duality supplies a complementary and more structured comparison between representations.  We keep the local neural construction logically separate from the global representation-theoretic data: the Kac--Peterson modular matrices and Verlinde fusion tensor are evaluated in a separately validated backend \cite{KacPeterson:1984,Verlinde:1988}, and an explicit bridge identifies this data with the certified neural primary sectors.  For the tested \(SU(N)_K\leftrightarrow SU(K)_N\) pairs, the resulting cominimal correspondence gives an exact finite semantic interface while the local neural presentations retain different current dimensions and operator costs \cite{Naculich:1990pa,Naculich:1990hg,Nakanishi:1990hj,Ostrik:2014LevelRankTensorCategories}.  When this bridge is withheld, recovering the correct correspondence becomes a finite alignment problem requiring target-side calibration; when it is supplied, the duality fixes the alignment without such calibration, up to intrinsic automorphisms of the fusion data.  In this precise sense, exact physical structure can act as side information for transfer between otherwise inequivalent neural representations.
+
+Our results separate three questions: whether a neural architecture realizes the required WZW operator structure, which data are preserved between physically equivalent presentations, and which properties remain architecture dependent at finite resources.  We first identify a sign obstruction for commuting bilinear constructions and show that a fermionic CAR architecture instead realizes the required positive-level affine algebra.  The same operator framework extends to affine modules, primary sectors, and conformal-block sewing, and provides a controlled setting in which to test level--rank duality beyond covariance data alone.
+
+At finite resources, physical equivalence does not imply architectural equivalence.  Distinct architectures for the same WZW sector can have different response geometry and computational cost, while covariance-equivalent feature families can exhibit different higher-point corrections and different finite-width optima.  Conversely, exact duality supplies structural information that can remove a finite semantic-alignment problem between presentations. 
+
+The remainder of the paper is organized as follows.  Section~2 develops the architecture-first NNFT construction and the positive-level affine current algebra.  Section~3 develops the WZW state-space, primary, conformal-block, and level--rank structures.  Section~4 studies the dependence of finite neural presentations on architecture, width, regulator, and computational resources.  Section~5 examines semantic alignment and learning across dual presentations.  Section~6 discusses the broader implications, limitations, and directions for future work.
+
+
+
+\begin{comment}
+%==============================================================================
+\section{Architectures for Free Field Representations}
+%==============================================================================
+\BR{Maybe this section should be retitled?  Something a bit less WZW forward? }
+\BS{Pietro's original edits. Copied here for reference}\bigskip
+
+\subsection{Neural Networks as Gaussian Processes}
+\label{sec:nnft_background}
+
+Consider a scalar neural network $f(x;\Theta)$ parametrized by weights $\Theta$, with $N$-dimensional hidden layers. In the infinite-width limit $N\to\infty$, a functional generalization of the Central Limit Theorem implies that the random function $f(~\cdot~;\Theta)$ converges in distribution, over the ensemble of random initializations, to a Gaussian Process (GP) on the input space. In particular, a centered GP is fully characterized by its two-point function
+\begin{align}
+    \cK(x,y) \equiv \bE_\Theta[f(x;\Theta)f(y;\Theta)]~.
+\end{align}
+This is the NN-GP correspondence \cite{Neal:1996,NIPS1996_ae5e3ce4,Lee:2017wiy}. In field-theoretic language, the NN ensemble is identified with a generalized free field $\phi(x)$ whose propagator is the kernel $\cK$ \cite{Halverson:2021aot}.  For a centered GP, all odd-point correlation functions over the ensemble vanish; furthermore, by Wick's or Isserlis' theorem, all connected $n$-point correlators with $n>2$ vanish, whilst the $2n$-point correlators are fully determined by the kernel above as follows,
+\begin{align}
+    \bE_\Theta\!\left[\prod_{i=1}^{2n} f(x_i;\Theta)\right]
+    = \sum_{\substack{\text{pairings}~P\\\text{of}~\{1,\ldots,2n\}}}~\prod_{(i,j)\in P} \cK(x_i, x_j)~.
+    \label{eq:wick}
+\end{align}
+At finite $N$, connected correlators are generated at order $1/N$ \cite{Yaida:2020,Roberts:2021principles}, providing a systematic perturbation theory.
+
+\subsection{The LK boson and the $\beta\gamma$ sector}
+
+Let us now review the separate neural network realizations of the 2d free boson $\phi$ and of the $\beta\gamma$ system as discussed in \cite{Robinson:2025ybg}. The free boson $\phi$ can be represented as the following random Fourier feature expansion of a Gaussian field,
+\begin{align}
+    \phi(z;\Theta) = \frac{1}{\sqrt{N_\phi}}\sum_{i=1}^{N_\phi} a_i
+    \cos(\mathbf{k}_i\cdot\mathbf{x} + b_i)\,,
+    \label{eq:cosnet}
+\end{align}
+where $\mathbf{x}=(x_1,x_2)\in\mathbb R^2$ encodes the complex coordinate $z=x_1+ix_2$. This architecture defines a single-layer feedforward network with $N_\phi$ hidden neurons, each with cosine activation, and parameters $\Theta=\{\mathbf{k}_i,a_i,b_i\}_{i=1}^{N_\phi}$. In each network initialization, the wavevectors $\mathbf{k}_i$ are drawn i.i.d. via $\vert\mathbf{k}_i\vert\sim p_A$ and $\operatorname{arg}(\mathbf{k}_i)\sim\operatorname{Uniform}[0,2\pi)$, where
+\begin{align}
+p_A(\vert\mathbf{k}_i\vert)=\frac{1}{\ln(\Lambda_\text{UV}/\Lambda_\text{IR})}\frac{1_A(\vert\mathbf{k}_i\vert)}{\vert\mathbf k_i\vert}
+\end{align}
+where $1_A$ is the indicator over the interval $A=[\Lambda_\text{IR},\Lambda_\text{UV}]\subseteq\mathbb R^+$. We fix the mode amplitudes to be $a_i=\sqrt{2\ln(\Lambda_\text{UV}/\Lambda_\text{IR})C_\phi}$ for some constant $C_\phi$. The phases $b_i$ are instead sampled as $b_i\sim\operatorname{Uniform}[0,2\pi)$. Equivalently, the induced 2d density is $p(\mathbf k)\propto1/\vert \mathbf k\vert^2$; it was argued in \cite{Robinson:2025ybg} that this choice is the unique spectral density whose Fourier transform produces the correct ``Log-Kernel'' (LK) propagator
+\begin{align}
+    \mathcal K_\text{LK}(z,w)&=\mathbb{E}_\Theta[\phi(z;\Theta)\phi(w;\Theta)]=C_\phi\int_{\Lambda_\text{IR}}^{\Lambda_\text{UV}}\frac{\mathrm{d}q}{q}~J_0(q\vert z-w\vert)\\\nonumber
+    &=-C_{\phi}\ln\vert z-w\vert+C_\phi\ln\left(\frac{2}{\Lambda_\text{IR}e^\gamma}\right)+\mathcal{O}\left(\Lambda_\text{IR}\vert z-w\vert\right)^2+\mathcal{O}\left(\Lambda_\text{UV}\vert z-w\vert\right)^{-3/2}
+\end{align}
+where we expanded in the window $\Lambda_\text{UV}^{-1}\ll \vert z-w\vert \ll \Lambda_\text{IR}^{-1}$. We will henceforth set $C_\phi=1$ to recover the canonical normalization. The term involving the Euler-Mascheroni constant $\gamma$ can be absorbed into a redefinition of the reference scale, and is therefore physically unimportant.
+
+We can further define the holomorphic current as the random field $J_\phi(z)=i\partial\phi(z)$ derived from the LK boson readout. The sector's stress-energy tensor is the quadratic composite field
+\begin{align}
+    T_\phi(z;\Theta)=\frac{1}{2C_\phi}:J_\phi J_\phi:(z;\Theta)
+\end{align}
+where the normal-ordering prescription, following \cite{Robinson:2025ybg}, consists in subtracting the vacuum expectation value, $:AB:=AB-\langle AB\rangle$.
+
+The root $\beta\gamma$ sector is instead constructed as the following symplectic pair of bosonic fields \cite{Robinson:2025ybg}, \PC{Asymmetry in notation: parameters appear explicitly in $\phi(z;\Theta)$ but not in $\gamma(z)$ and $\beta(z)$}
+\begin{subequations}
+\begin{align}
+\gamma(z;\Theta)&=\frac{1}{\sqrt{N_{\beta\gamma}}}\sum_{i=1}^{N_{\beta\gamma}}a_i(w_{1,i}u_i(z)+w_{2,i}v_i(z))\\
+\beta(z;\Theta)&=\frac{-1}{\sqrt{N_{\beta\gamma}}}\sum_{i=1}^{N_{\beta\gamma}}a_i(w_{1,i}v_i(z)-w_{2,i}u_i(z))
+\end{align}
+\end{subequations}
+where $w_{1,i},w_{2,i}\overset{\text{i.i.d.}}{\sim}\mathcal{N}(0,1)$, the amplitudes $a_i=\sqrt{\tfrac i2\ln(\Lambda_\text{UV}/\Lambda_\text{IR})C_{\beta\gamma}}$ for constant $C_{\beta\gamma}$, and we introduced the features
+\begin{subequations}
+\begin{align}
+u_i(z)&=\hspace{0.25em}\sqrt{2k_i}e^{-i\theta_i/2}\cos(\mathbf{k}_i\cdot\mathbf{x}+b_i)\\
+v_i(z)&=i\sqrt{2k_i}e^{-i\theta_i/2}\sin(\mathbf{k}_i\cdot\mathbf{x}+b_i).
+\end{align}
+\end{subequations}
+The wavevectors $\mathbf{k}_i$ are sampled as in the LK boson architecture. This architecture produces the following mixed kernel,
+\begin{align}
+    \bE_\Theta[\beta(z;\Theta)\gamma(w;\Theta)]&=C_{\beta\gamma}\frac{J_0(\Lambda_\text{IR}\vert z-w\vert)-J_0(\Lambda_\text{UV}\vert z-w\vert)}{z-w}\\\nonumber
+    &=\frac{C_{\beta\gamma}}{z-w}+\mathcal{O}\left(\Lambda_\text{IR}^2\vert z-w\vert\right)+\mathcal{O}\left(\Lambda_\text{UV}^{-1/2}\vert z-w\vert^{-3/2}\right),
+\end{align}
+which, choosing $C_{\beta\gamma}=1$, recovers the expected Cauchy kernel in the window $\Lambda_\text{UV}^{-1}\ll \vert z-w\vert \ll \Lambda_\text{IR}^{-1}$. On the other hand, the same-field correlators $\bE_\Theta[\beta(z)\beta(w)]$ and $\bE_\Theta[\gamma(z)\gamma(w)]$ vanish identically. The stress-energy tensor of the $\beta\gamma$ system is
+\begin{align}
+    T_{\beta\gamma}(z;\Theta)=~:\beta\partial\gamma:(z;\Theta).
+\end{align}
+We also note here the following result for the $\beta\partial\gamma$ two-point function,
+\begin{subequations}
+\begin{align}
+\bE_\Theta[\beta(z;\Theta)\partial\gamma(w;\Theta)]&=\frac{C_{\beta\gamma}}2e^{-2i\arg(z-w)}\int_{\Lambda_\text{IR}}^{\Lambda_\text{UV}}\mathrm dq~q~J_2(q\vert z-w\vert)\\
+    &=C_{\beta\gamma}e^{-2i\arg(z-w)}\left[\frac{J_0(\Lambda_\text{IR}\vert z-w\vert)-J_0(\Lambda_\text{UV}\vert z-w\vert)}{\vert z-w\vert^2}+\right.\\\nonumber
+&\hspace{3.5cm}\left.+\frac{\Lambda_\text{IR}J_1(\Lambda_\text{IR}\vert z-w\vert)-\Lambda_\text{UV}J_1(\Lambda_\text{UV}\vert z-w\vert)}{2\vert z-w\vert}\right],
+\end{align}
+\end{subequations}
+which in the $\Lambda_\text{IR}\ll\vert z-w\vert\ll\Lambda_\text{UV}$ window is
+\begin{align}
+    \bE_\Theta[\beta(z;\Theta)\partial\gamma(w;\Theta)]=\frac{C_{\beta\gamma}}{(z-w)^2}+\text{\PC{terms which do not vanish as cutoffs are removed}}
+\end{align}
+
+\PC{Note: Most correlators do not perfectly recover the expected ideal-WZW correlators in the window $\Lambda_\text{UV}^{-1}\ll\vert z-w\vert\ll\Lambda_\text{IR}^{-1}$. Using instead $\vert\mathbf{k}_i\vert\sim p_A$, where $p_A$ is now the following probability distribution, which basically implements Ben's regulator (plus a probably unnecessary IR regulator),
+\begin{align}
+p_A(\vert\mathbf{k}_i\vert)=\frac{1}{Z_A\vert\mathbf{k}_i\vert}\left(1-\exp\left(-\frac{\vert\mathbf{k}_i\vert}{\Lambda_\text{IR}}\right)\right)\exp\left(-\frac{\vert\mathbf{k}_i\vert}{\Lambda_\text{UV}}\right)
+\end{align}
+where
+\begin{align}
+Z_A=\ln\left(1+\frac{\Lambda_\text{UV}}{\Lambda_\text{IR}}\right)
+\end{align}
+and taking the LK boson and $\beta\gamma$ system to have amplitudes $a_i=\sqrt{2Z_AC_\phi}$ and $a_i=\sqrt{\tfrac i2 Z_AC_{\beta\gamma}}$ respectively, then all correlators recover exactly the ideal-theory correlators as the $\Lambda$ cutoffs are removed, unlike the correlators above with hard-cutoffs in $\Lambda$; e.g.,
+\begin{subequations}\allowdisplaybreaks
+\begin{align}\allowdisplaybreaks
+\mathbb E_\Theta[\beta(z)\gamma(w)]&=\frac{C_{\beta\gamma}}{z-w}\left[\frac{\Lambda^{-1}_\text{UV}+\Lambda^{-1}_\text{IR}}{\sqrt{\left(\Lambda^{-1}_\text{UV}+\Lambda^{-1}_\text{IR}\right)^2+\vert z-w\vert^2}}-\frac{\Lambda^{-1}_\text{UV}}{\sqrt{\Lambda^{-2}_\text{UV}+\vert z-w\vert^2}}\right]\\
+&\to\frac{C_{\beta\gamma}}{z-w}\qquad\text{exactly}\\
+\mathbb{E}_\Theta[\beta(z)\partial\gamma(w)]&=\frac{C_{\beta\gamma}}{(z-w)^2}\left[\frac{\Lambda^{-1}_\text{UV}+\Lambda^{-1}_\text{IR}}{\sqrt{\left(\Lambda^{-1}_\text{UV}+\Lambda^{-1}_\text{IR}\right)^2+\vert z-w\vert^2}}-\frac{\Lambda^{-1}_\text{UV}}{\sqrt{\Lambda^{-2}_\text{UV}+\vert z-w\vert^2}}\right.\\\nonumber
+&\quad\left.+\frac{\vert z-w\vert^2}{2}\left(\frac{\Lambda^{-1}_\text{UV}+\Lambda^{-1}_\text{IR}}{\left(\left(\Lambda^{-1}_\text{UV}+\Lambda^{-1}_\text{IR}\right)^2+\vert z-w\vert^2\right)^{3/2}}-\frac{\Lambda^{-1}_\text{UV}}{\left(\Lambda^{-2}_\text{UV}+\vert z-w\vert^2\right)^{3/2}}\right)\right]\\
+&\to\frac{C_{\beta\gamma}}{(z-w)^2}\qquad\text{exactly}\\
+\mathbb{E}_\Theta\left[\phi(z)\phi(w)\right]&=C_\phi\ln\left(\frac{\Lambda^{-1}_\text{UV}+\Lambda^{-1}_\text{IR}+\sqrt{\left(\Lambda^{-1}_\text{UV}+\Lambda^{-1}_\text{IR}\right)^2+\vert z-w\vert^2}}{\Lambda^{-1}_\text{UV}+\sqrt{\Lambda^{-2}_\text{UV}+\vert z-w\vert^2}}\right)\\
+&\to-C_\phi\ln\vert z-w\vert\qquad\text{exactly (up to usual additive constant)}
+\end{align}
+\end{subequations}
+}
+
+
+% For the $\beta\gamma$ ghost system (bosonic, commuting weights) needed to represent
+% first-order fields, the spin-weighted basis functions
+% $u_j(z) = \sqrt{2k_j}e^{-i\theta_{k_j}/2}\cos(k_j\cdot z)$ and
+% $v_j(z) = i\sqrt{2k_j}e^{-i\theta_{k_j}/2}\sin(k_j\cdot z)$
+% with a $1/|k|$ spectral prior yield the Cauchy Kernel \cite{Robinson:2025ybg}:
+% \begin{align}
+%     \bE[\beta(z)\gamma(w)] = \frac{1}{z-w}\,.
+%     \label{eq:cauchy_kernel}
+% \end{align}
+
+% The key result of \cite{Robinson:2025ybg} is that the Virasoro algebra
+% emerges from the statistics of the neural modes.
+% Expanding $\phi$ into angular momentum modes via the Jacobi--Anger identity yields
+% stochastic mode functionals $\alpha_m(\Theta)$, which are Bessel-weighted linear
+% combinations of the random weights.
+% The Virasoro generators $L_n$ are then bilinears in these modes (with normal ordering
+% $\normal{AB}\equiv AB - \bE[AB]$):
+% \begin{align}
+%     L_n(\Theta) = \frac{1}{2}\sum_{m\in\mathbb{Z}}\normal{\alpha_{n-m}\alpha_m}\,,
+% \end{align}
+% and their algebra is encoded in the variance $C_{\alpha\alpha} = \bE[\alpha_m\alpha_{-m}]/m$.
+% Calibrating $C_{\alpha\alpha}=1$ gives the free-boson central charge $c=1$.
+% Numerical validation yielded $c_\text{exp} = 0.9787\pm0.0421$, within 2.2\% of the
+% theoretical value.
+
+% \subsection{WZW Models and Kac--Moody Algebras}
+% \label{sec:wzw_background}
+
+\subsection{The WZW Action and Conserved Currents}
+
+% The WZW model \cite{Wess:1971yu,Witten:1983ar} is a nonlinear sigma model on a
+% compact simple Lie group $G$ with action:
+% \begin{align}
+%     S_\text{WZW}[g] = \frac{k}{16\pi}\int_\Sigma d^2x\,\Tr(g^{-1}\partial^\mu g)^2
+%     + \frac{k}{24\pi}\int_B \epsilon^{\mu\nu\rho}\Tr(g^{-1}\partial_\mu g\,
+%     g^{-1}\partial_\nu g\,g^{-1}\partial_\rho g)\,,
+%     \label{eq:wzw_action}
+% \end{align}
+% where $g:\Sigma\to G$, $B$ is a 3-manifold with $\partial B=\Sigma$,
+% and $k\in\mathbb{Z}_{>0}$ is the level (the Wess--Zumino term is topological and
+% quantized in integer units).
+% The equations of motion $\bar\partial(g^{-1}\partial g)=0$ and $\partial(\bar\partial g\,g^{-1})=0$
+% imply the existence of two conserved chiral currents:
+% \begin{align}
+%     J(z) = -k(\partial g)g^{-1}\,,\quad
+%     \bar J(\bar z) = k\,g^{-1}\bar\partial g\,.
+% \end{align}
+% Expanding in the generators $\{t^a\}$ of $\mathfrak{g}$ with normalization
+% $\Tr(t^at^b) = \half\delta^{ab}$:
+% $J(z) = \sum_a J^a(z)t^a$, the Laurent modes $J^a_n = \oint \frac{dz}{2\pi i}z^n J^a(z)$
+% generate the affine Kac--Moody algebra $\hat{\mathfrak{g}}_k$ \cite{Kac:1990gs}:
+% \begin{align}
+%     [J^a_m, J^b_n] = \sum_c f^{abc}J^c_{m+n} + k\,m\,\delta^{ab}\delta_{m+n,0}\,.
+%     \label{eq:km_algebra}
+% \end{align}
+% In terms of OPEs (using the standard $f^{12c}$ structure constants of $\mathfrak{g}$):
+% \begin{align}
+%     J^a(z)J^b(w) \OPE \frac{k\,\delta^{ab}}{(z-w)^2} + \frac{\sum_c f^{abc}J^c(w)}{z-w}\,.
+%     \label{eq:km_ope}
+% \end{align}
+% The level $k$ controls the size of the Schwinger term (central extension) and counts
+% the degree of freedom in the theory.
+
+The WZW model \cite{Wess:1971yu,Witten:1983ar} at level $k$ on a Riemann surface $\Sigma$ is a non-linear $\sigma$-model on a group manifold $G$ with action
+\begin{align}
+    S_\text{WZW}[g] = \frac{k}{16\pi}\int_{\Sigma} \mathrm{d}^2x~\Tr\left(g^{-1}\partial^\mu g g^{-1}\partial_\mu g\right)
+    + \frac{k}{24\pi}\int_{B}\mathrm{d}^3y~\epsilon^{\mu\nu\rho}\Tr(\tilde g^{-1}\partial_\mu \tilde g \tilde g^{-1}\partial_\nu \tilde g \tilde g^{-1}\partial_\rho \tilde g)
+    \label{eq:wzw_action}
+\end{align}
+describing the dynamics of a group-valued field $g:\Sigma\to G$, where $\tilde g$ denotes an extension of $g$ from $\Sigma$ to a 3-manifold $B$ for which $\partial B=\Sigma$. Quantization of the level $k$ makes the theory independent of the choice of extension $\tilde g$. The equations of motion $\bar\partial(g^{-1}\partial g)=0$ and $\partial(\bar\partial g g^{-1})=0$ imply the existence of two conserved chiral currents:
+\begin{align}
+    &J(z) = -k(\partial g)g^{-1},&
+    &\bar J(\bar z) = k g^{-1}\bar\partial g.&
+\end{align}
+Expanding $J(z) = \sum_{a=1}^{\operatorname{dim}\mathfrak g} J^a(z)t^a$ in a basis of generators $\{t^a\}_a$ of $\mathfrak{g}$ with normalization $\Tr(t^at^b) = \half\delta^{ab}$, the Laurent modes $J^a_n = \oint \frac{\mathrm dz}{2\pi i}z^n J^a(z)$ generate the affine Kac--Moody algebra $\hat{\mathfrak{g}}_k$ \cite{Kac:1990gs}:
+\begin{align}
+    [J^a_m, J^b_n] = \sum_{c=1}^{\operatorname{dim}\mathfrak g} f^{abc}J^c_{m+n} + k m \delta^{ab}\delta_{m+n,0},
+    \label{eq:km_algebra}
+\end{align}
+where $f^{abc}$ are the structure constants of $\mathfrak g$. At the level of the holomorphic operator product expansion (OPE),
+\begin{align}
+    J^a(z)J^b(w) \OPE \frac{k\delta^{ab}}{(z-w)^2} + \frac{\sum_c f^{abc}J^c(w)}{z-w}~.
+    \label{eq:km_ope}
+\end{align}
+\end{comment}
+
+
+%==============================================================================
+\BR{Testing out a reworked version of background}
+\BS{Thanks. Given the focus on the free-fermion construction in the introduction, we should probably introduce that architecture separately from the Wakimoto one. I'll keep my edits commented, so people can easily revert back to the original presentation if needed.}
+
+\BS{Here's a TL;DR recap of my suggested changes. Both the free-fermion and Wakimoto (bosons) should be introduced. Due to their differring nature, I suggest we do so separately, and converge on their current-algebras (where both become identical). Since the focus is on less on WZW and more on the actual NNGP, we could use the names
+\begin{enumerate}
+    \item[(i)] free fermions: fermionic substrate, Grassmannian substrate, etc
+    \item[(ii)] Wakimoto: bosonic substrate, Wakimoto substrate, etc
+\end{enumerate}
+}\bigskip
+
+\BS{Additional comments/questions:
+\begin{enumerate}
+    \item Want to keep things as WZW-agnostic as possible, right? However, without proper introduction, it becomes hard to understand why a given infinite-width neural-network should realize a given part of the algebra. Should we perhaps still introduce WZW either in a dedicated section at the start or in an appendix and refer to non-ML readers, interested in more details, there?
+\end{enumerate}
+}
+
+\BS{
+Ok. Brandon says Wakimoto has a central charge sign problem. I need to double check this. If true, edit everything below to only have fermions.
+-> Still keep Wakimoto, but move to appendix.
+}
+
+\section{Neural architectures and output affine current algebra}
+\label{sec:background}
+
+% \BS{In this section, we present the main ingredients needed in the construction of a Neural-Network (NN) representation of the Wess-Zumino-Witten (WZW) theories. The Neural-Network-Gaussian-Process (NNGP) correspondence \cite{Neal:1996, NIPS1996_ae5e3ce4, Lee:2017wiy, Halverson:2021aot} tells us that, in order to establish such a representation at the infinite-width limit, we must do so using a collection of free-fields. This restriction naturally extends to free anti-commuting fields too \cite{}. Consequently, the rest of this section will de dedicated to constructing such free field realizations of the WZW theories. In a first instance, we construct a representation built from a collection of bosonic NN, which follows the Wakimoto representation in the field theory language \cite{}. We call this the \emph{bosonic substrate}. Then, we introduce a complementary, fermionic representation, composed of anti-commuting, or Grassmannian, NN. We call this the \emph{fermionic substrate}. Both substrates independently reproduce the affine currents which generate the Kac-Moody algebra... WIP}
+
+\BS{Intro: me + chatGPT pass (aka probably needds some rework)}
+
+In this section, we introduce the ingredients for neural-network
+(NN) realizations of Wess--Zumino--Witten (WZW) current algebras.
+Our starting point is the neural-network--Gaussian-process
+(NNGP) correspondence
+\cite{Neal:1996, NIPS1996_ae5e3ce4, Lee:2017wiy,
+Halverson:2021aot}: for a broad class of randomly initialized
+networks, suitable assumptions on the parameter prior and width
+scaling yield a Gaussian process in the infinite-width limit.
+By choosing architectures and priors whose kernels reproduce
+the required free-field propagators, we can therefore use
+free-field representations as a route to neural realizations
+of WZW currents. The elementary fields have Gaussian limiting
+correlations, while the physical currents are constructed as
+composite observables of these fields.
+
+We consider two complementary constructions. First, we introduce
+a \emph{bosonic substrate} consisting of neural realizations of
+Cartan scalar fields and commuting first-order
+$\beta\gamma$ fields. Combined with the appropriate composite
+readouts, derivative corrections, and normal-ordering
+prescriptions, these implement the Wakimoto representation
+\cite{deBoerFeher1997}. Second, we introduce a
+\emph{fermionic substrate} consisting of Grassmann-valued neural
+fields equipped with a Gaussian Berezin functional
+\cite{Robinson:2025ybg}. This provides the fermionic analogue
+of the free-field construction: the elementary correlators
+obey signed Wick contraction rules, and normally ordered
+fermion bilinears generate the desired affine current sectors
+\cite{DiFrancesco:1997nk}.
+
+Throughout, we distinguish the \emph{neural substrate}, comprising
+the elementary feature maps and coefficient functionals, from
+the \emph{operator construction}, which specifies the physical
+readouts, vacuum, and normal ordering. For a fixed
+$SU(N)_K$ target, the appropriate current sector in either
+construction realizes the positive-level affine algebra
+$\widehat{\mathfrak{su}}(N)_K$ in the controlled infinite-width
+and regulator-removal limits. This agreement concerns the
+physical current sector; it does not identify the underlying
+finite neural ensembles. Their different finite-width
+corrections and computational properties provide the basis
+for the architecture comparisons developed below.
+\BS{End of intro.}
+
+%-------------------------------------------------------------------------------
+\subsection{Gaussian neural fields and free-field substrates}
+\label{sec:gaussian}
+%-------------------------------------------------------------------------------
+We begin with the NNGP correspondence \cite{Neal:1996, NIPS1996_ae5e3ce4, Lee:2017wiy, Halverson:2021aot}.  Let $f(x;\Theta)$ denote an NN of width $L$ with random parameters drawn from some prior $\Theta\sim P_\Theta$.  For a broad class of architectures, the infinite-width limit is a Gaussian process with covariance kernel
+\begin{align}
+\label{eq:nngp_kernel}
+   \cK(x,y) = \bE_\Theta\!\left[f(x;\Theta)f(y;\Theta)\right].
+\end{align}
+For a centered Gaussian process, all odd moments vanish, and even moments are determined by factorization
+\begin{align}
+    \label{eq:nngp-n-pt}
+    \bE_\Theta\!\left[\prod_{i=1}^{2n}f(x_i;\Theta)\right] = \sum_{P}\prod_{i,j\in P} \cK(x_i,x_j),
+\end{align}
+where the sum is over pairings of the $2n$ insertions. At finite width the induced field theory generally contains non-Gaussian corrections with connected higher point functions subleading in the large width expansion \cite{Yaida:2020, Roberts:2021principles}.
+
+The constructions below use architectures whose infinite-width kernels reproduce the elementary singular functions entering free-field descriptions of 2d CFTs.  The first is the free 2d boson whose kernel contains a logarithmic singular structure.  A convenient realization with inputs drawn from $\bC$ is the Random Fourier Feature (RFF), e.g. cos-net, architecture with a truncated set of $L_\phi$ modes
+\begin{align}
+    \phi(z;\Theta) = \frac{1}{\sqrt{L_{\phi}}}
+\sum_{i=1}^{L_{\phi}}
+a_i
+\cos\!\left(\mathbf k_i\!\cdot\!\mathbf x+b_i\right)
+,
+\label{eq:LK-boson}
+\end{align}
+with an isotropic spectral measure proportional to $d^2k/\vert\mathbf k\vert^2$ between `infrared' and `ultraviolet' regulators $\Lambda_{\rm IR/UV}$.  With the appropriate normalization, its covariance approaches
+\begin{align}\label{eq:phi-kernel}
+    \bE_\Theta\!\left[\phi(z;\Theta)\phi(w;\Theta)\right]\longrightarrow - C_\phi \log\vert z-w\vert + \mathrm{const}
+\end{align}
+as the regulators are removed.  We refer to this as the Log-Kernel (LK) architecture \cite{Robinson:2025ybg}.
+
+In the construction below, we will also require an architectural substrate that reproduces the first-order Cauchy Kernel.  Following the same RFF construction of the free boson LK architecture, we introduce a commuting pair $\beta,\gamma$ of architectures that obey 
+\begin{align}
+    \bE_\Theta\!\left[\beta(z;\Theta)\gamma(w;\Theta)\right] = \mathcal K_{\mathrm{CK}}^{(\Lambda)}(z,w)
+\longrightarrow
+\frac{C_{\beta\gamma}}{z-w},
+\label{eq:beta-gamma-kernel}
+\end{align}
+while
+\begin{align}
+    \mathbb E_{\Theta}[\beta(z;\Theta)\beta(w;\Theta)]
+=
+\mathbb E_{\Theta}[\gamma(z;\Theta)\gamma(w;\Theta)]
+=0 .
+\end{align}We call this the Cauchy-kernel (CK) architecture. Explicit feature maps and the regulator profiles used in the numerical implementations are collected in Appendix~\ref{app}; here we will need only the regulated kernels and their continuum limits.
+
+Eqs.~\eqref{eq:phi-kernel} and \eqref{eq:beta-gamma-kernel} specify the elementary two-point (covariance) data of the neural fields.  On their own, they do not specify the operator algebra of composite observables constructed from those primitive fields.  In particular, the statistics of the microscopic degrees of freedom, choice of vacuum and normal ordering convention, and the composite readout all enter when singular products are formed.  At the level of the Gaussian covariance, this is a distinction with very little difference but becomes essential once we are considering affine currents whose simple- and double-pole coefficients must satisfy a fixed relative sign.
+
+Thus, we make a distinction throughout the work below between what we call the \emph{neural substrate}, i.e the regulated feature map and its elementary kernels, and the \emph{operator construction} that sits on top of those substrates.  An interpretation as a neural construction of a WZW-like model will only be applied after the resulting composite currents in the operator construction realize the required positive level affine algebra.
+
+\BS{ChatGPT pasted below. Please edit.}
+\subsubsection{Normalized parameter laws and regulated elementary fields}
+\label{sec:normalized-neural-priors}
+
+We now specify one set of parameter laws and feature maps realizing
+these elementary kernels. This is a sufficient construction, not a
+unique prior singled out by the WZW model. Write $N$ for the matrix
+size of $SU(N)$, $K\in\mathbb Z_{>0}$ for its affine level, and $L_s$
+for the width of an elementary field. All distributions are first
+defined at finite cutoffs.
+
+Let $W=pe^{i\theta}$, with $0<p_-<p_+<\infty$, and set
+\begin{align}
+  \vartheta_W(z)&=Wz+\bar W\bar z,
+  &q&=p/p_0,
+  &\Lambda&=(p_-,p_+,\epsilon),
+\end{align}
+where $p_0>0$ is a reference momentum and $\epsilon>0$ is a
+momentum-damping parameter. For $z=x_1+ix_2$, our convention is
+$\vartheta_W(z)=\mathbf k\cdot\mathbf x$, with
+$\mathbf k=2(\operatorname{Re}W,-\operatorname{Im}W)$.
+Thus cutoffs on $|\mathbf k|$ correspond to twice the cutoffs on $p$.
+
+Define
+\begin{align}
+ \mathcal L_\alpha^{(\Lambda)}
+ &=\int_{p_-}^{p_+}
+   (p/p_0)^{2\alpha}e^{-\epsilon p}\frac{dp}{p},
+ \label{eq:spectral-normalizer-explicit}\\
+ d\nu_\alpha^{(\Lambda)}(W)
+ &=\frac{(|W|/p_0)^{2\alpha}e^{-\epsilon|W|}}
+ {2\pi\mathcal L_\alpha^{(\Lambda)}|W|^2}
+ \mathbf 1_{\{p_-\leq|W|\leq p_+\}}\,d^2W
+ \nonumber\\
+ &=\frac{(p/p_0)^{2\alpha}e^{-\epsilon p}}
+ {\mathcal L_\alpha^{(\Lambda)}p}\,dp\,\frac{d\theta}{2\pi}.
+ \label{eq:annulus-prior-explicit}
+\end{align}
+We abbreviate $\mathcal L_\alpha^{(\Lambda)}$ by
+$\mathcal L_\alpha$. In particular,
+\begin{align}
+ \mathcal L_0
+ &=E_1(\epsilon p_-)-E_1(\epsilon p_+),
+ &E_1(x)&=\int_x^\infty e^{-t}\frac{dt}{t}.
+\end{align}
+At $\epsilon=0$, understood at finite endpoints,
+$\mathcal L_0=\log(p_+/p_-)$.
+
+For each scalar field take independent parameters
+\begin{align}
+ W_j&\overset{\mathrm{iid}}\sim\nu_\alpha^{(\Lambda)},
+ &a_j&\overset{\mathrm{iid}}\sim\mathcal N(0,1),
+ &v_j&\overset{\mathrm{iid}}\sim\operatorname{Unif}[0,2\pi),
+\end{align}
+and define
+\begin{align}
+ \phi(z)
+ =\frac{2\sqrt{\mathcal L_\alpha}}{\sqrt{L_\phi}}
+ \sum_{j=1}^{L_\phi}
+ q_j^{-\alpha}a_j
+ \cos\!\bigl(\vartheta_{W_j}(z)+v_j\bigr).
+ \label{eq:normalized-LK-explicit}
+\end{align}
+Different scalar fields have independent parameter pools.
+
+For each commuting first-order pair, independently draw
+\begin{align}
+ W_j&\overset{\mathrm{iid}}\sim\nu_\alpha^{(\Lambda)},
+ &b_j,c_j&\overset{\mathrm{iid}}\sim\mathcal N(0,1).
+\end{align}
+Choose
+$\sqrt{W_j}=\sqrt{p_j}e^{i\theta_j/2}$ for
+$\theta_j\in[0,2\pi)$, and introduce
+\begin{align}
+ U_j(z)&=\sqrt{2W_j}\cos\vartheta_{W_j}(z),
+ &V_j(z)&=i\sqrt{2W_j}\sin\vartheta_{W_j}(z).
+ \label{eq:CK-trigonometric-features}
+\end{align}
+The normalized ghost fields are
+\begin{align}
+ \gamma(z)
+ &=\frac{\sqrt{-i\mathcal L_\alpha}}
+         {\sqrt{L_{\beta\gamma}}}
+   \sum_{j=1}^{L_{\beta\gamma}}
+   q_j^{-\alpha}\bigl[b_jU_j(z)+c_jV_j(z)\bigr],
+ \label{eq:normalized-gamma-explicit}\\
+ \beta(z)
+ &=\frac{\sqrt{-i\mathcal L_\alpha}}
+         {\sqrt{L_{\beta\gamma}}}
+   \sum_{j=1}^{L_{\beta\gamma}}
+   q_j^{-\alpha}\bigl[c_jU_j(z)-b_jV_j(z)\bigr].
+ \label{eq:normalized-beta-explicit}
+\end{align}
+The members of a ghost pair share their frequencies and amplitudes.
+Different ghost pairs, and all scalar and ghost sectors, are
+independent in this construction. Additional frequency sharing
+defines a different finite-width ensemble.
+
+Writing $d\nu_G(a)=e^{-a^2/2}da/\sqrt{2\pi}$, the priors are
+\begin{align}
+ dP_\phi
+ &=\prod_{j=1}^{L_\phi}
+ d\nu_\alpha^{(\Lambda)}(W_j)\,
+ d\nu_G(a_j)\,\frac{dv_j}{2\pi},\\
+ dP_{\beta\gamma}
+ &=\prod_{j=1}^{L_{\beta\gamma}}
+ d\nu_\alpha^{(\Lambda)}(W_j)\,
+ d\nu_G(b_j)\,d\nu_G(c_j).
+ \label{eq:bosonic-product-priors}
+\end{align}
+All these variables are ordinary commuting random variables.
+In particular, the bosonic ghosts do not have Grassmann-valued
+coefficients.
+
+For $d=z-w\ne0$, $r=|d|$, define
+\begin{align}
+ F_n^{(\Lambda)}(r)
+ =\frac{1}{2^{n-1}(n-1)!}
+ \int_{2rp_-}^{2rp_+}
+ x^{n-1}e^{-\epsilon x/(2r)}J_n(x)\,dx,
+ \qquad n\geq1.
+ \label{eq:explicit-regulated-poles}
+\end{align}
+Here $J_n$ denotes a Bessel function, not a current. The factor
+$\epsilon/(2r)$ follows from $x=2rp$: momentum damping must not
+be confused with damping in the rescaled integration variable.
+
+Direct parameter integration gives, at every elementary width,
+\begin{align}
+ \mathbb E[\phi(z)\phi(w)]
+ &=2\int_{p_-}^{p_+}
+ e^{-\epsilon p}J_0(2pr)\frac{dp}{p},
+ \label{eq:normalized-scalar-covariance}\\
+ \mathbb E[\partial\phi(z)\partial\phi(w)]
+ &=-\frac{F_2^{(\Lambda)}(r)}{d^2},\\
+ \mathbb E[\beta(z)\gamma(w)]
+ &=-\frac{F_1^{(\Lambda)}(r)}{d},
+ &\mathbb E[\gamma(z)\beta(w)]
+ &=+\frac{F_1^{(\Lambda)}(r)}{d},
+ \label{eq:normalized-ghost-covariance}\\
+ \mathbb E[\beta(z)\beta(w)]
+ &=\mathbb E[\gamma(z)\gamma(w)]=0.
+\end{align}
+These chiral products contain no complex conjugation. Their
+$\alpha$-independence follows from cancellation of the spectral
+factor $q^{2\alpha}$ against the two architectural factors
+$q^{-\alpha}$, including normalization. Higher finite-width
+moments need not have this cancellation.
+
+Our conventions fix $C_\phi=2$ and $C_{\beta\gamma}=-1$ in
+the preceding kernel formulas. The scalar covariance tends to
+$-\log|z-w|^2$ up to an infrared constant; its holomorphic
+contraction is $-\log(z-w)$.
+
+More precisely, the CFT limits below mean that widths first tend
+to infinity at fixed $\Lambda$, followed by $p_-\downarrow0$ and
+$p_+\uparrow\infty$ at fixed $\epsilon>0$, and finally
+$\epsilon\downarrow0$, at separated insertions. The scalar
+infrared constant is subtracted or avoided by differentiating.
+In this order $F_n^{(\Lambda)}\to1$. Finite-cutoff fields are
+smooth and non-holomorphic, and finite-width fields retain
+higher connected moments; neither is automatically an exact CFT.
+
+\subsubsection{Bosonic Wakimoto current construction}
+\label{sec:explicit-neural-Wakimoto}
+
+For $SU(N)_K$, the standard Wakimoto construction uses $N-1$
+Cartan bosons and one commuting first-order pair for each
+positive root, hence $N(N-1)/2$ ghost pairs. We realize each
+with the priors above and use the quantum Wakimoto currents,
+including their derivative corrections and normal ordering
+\cite{deBoerFeher1997}. The level is encoded in this current
+map, not in a unique elementary probability distribution.
+
+For $SU(2)_K$, one scalar and one ghost pair suffice. With
+Eq.~\eqref{eq:normalized-ghost-covariance}, set
+\begin{align}
+ e&=\beta,
+ &h&=i\sqrt{2(K+2)}\,\partial\phi+2:\!\gamma\beta\!:,
+ \nonumber\\
+ f&=-i\sqrt{2(K+2)}:\!\partial\phi\,\gamma\!:
+       -K\partial\gamma-:\!\beta\gamma^2\!:.
+ \label{eq:explicit-Wakimoto-efh}
+\end{align}
+In the Gaussian/continuum limit,
+\begin{align}
+ h(z)h(w)&\sim\frac{2K}{(z-w)^2},
+ &h(z)e(w)&\sim\frac{2e(w)}{z-w},\\
+ h(z)f(w)&\sim-\frac{2f(w)}{z-w},
+ &e(z)f(w)&\sim\frac{K}{(z-w)^2}+\frac{h(w)}{z-w}.
+ \label{eq:explicit-Wakimoto-affine}
+\end{align}
+Equivalently,
+$J^1=(e+f)/2$, $J^2=(e-f)/(2i)$ and $J^3=h/2$ obey
+\begin{align}
+ J^a(z)J^b(w)
+ \sim\frac{K\delta^{ab}/2}{(z-w)^2}
+      +\frac{i\varepsilon^{ab}{}_{c}J^c(w)}{z-w}.
+\end{align}
+For example, the Cartan double-pole coefficient is
+$(K+2)/2-1=K/2$: the bosonic contribution compensates the
+negative contribution of the ghost bilinear. Restricting the
+construction to simple commuting bilinear currents would miss
+this mechanism.
+
+The stress tensor is
+\begin{align}
+ T_{\rm Wak}
+ &=-\frac12:\!(\partial\phi)^2\!:
+   -\frac{i}{\sqrt{2(K+2)}}\partial^2\phi
+   -:\!\beta\partial\gamma\!:,
+ &c&=\frac{3K}{K+2}.
+ \label{eq:explicit-Wakimoto-stress}
+\end{align}
+For general $SU(N)$, an orthonormal Cartan basis gives
+\begin{align}
+ T_{\rm Wak}
+ &=-\frac12:\!\partial\boldsymbol\phi\cdot
+                 \partial\boldsymbol\phi\!:
+ -\frac{i}{\sqrt{K+N}}\boldsymbol\rho_W\cdot
+                    \partial^2\boldsymbol\phi
+ -\sum_{\ell\in\Delta_+}:\!\beta_\ell\partial\gamma_\ell\!:,
+ \label{eq:general-Wakimoto-stress}\\
+ c&=(N-1)-\frac{12\boldsymbol\rho_W^2}{K+N}
+        +N(N-1)
+   =\frac{K(N^2-1)}{K+N}.
+\end{align}
+Here $\Delta_+$ is the positive-root set and
+$\boldsymbol\rho_W^2=N(N^2-1)/12$ for roots of squared length
+two. The Cartan basis and background-charge orientation are
+chosen consistently with the current formulas.
+
+Normal ordering is the free-field/affine prescription; it is
+not, for a general composite, subtraction of its overall mean.
+For finite numerical fields we retain the specified current and
+stress readouts as regulated composite observables, rather than
+reconstructing them from nonexistent finite-cutoff holomorphic
+poles. Their finite-width corrections are part of the
+architecture under study.
+
+These formulas first establish the affine current construction.
+Physical integrable WZW modules additionally require null-state
+reduction and, in free-field primary-correlator constructions,
+the appropriate zero modes, screenings and contours
+\cite{deBoerFeher1997}. A full nonchiral theory also requires its
+left--right pairing. The unrestricted auxiliary Fock space is
+not asserted to be the complete physical WZW Hilbert space.
+
+\subsubsection{Grassmann-valued Fourier features}
+\label{sec:explicit-Grassmann-neural-fields}
+
+An alternative realization replaces the commuting microscopic
+coefficient algebra by a Grassmann algebra. We call these fields
+\emph{Grassmann-valued}; this differs from a Grassmannian manifold
+of one-particle subspaces. We use the trigonometric Majorana
+feature construction of Ref.~\cite{Robinson:2025ybg}, with
+Fourier phase, normalization and Berezin ordering fixed below.
+This specifies a Fourier--Berezin regulator, not an identification
+with a finite CAR mode truncation.
+
+For definiteness, draw one ordinary spatial pool
+$\mathcal W=(W_1,\ldots,W_{L_F})$ with
+\begin{align}
+ dP_{\mathcal W}
+ =\prod_{j=1}^{L_F}d\nu_\alpha^{(\Lambda)}(W_j).
+ \label{eq:fermionic-ordinary-prior}
+\end{align}
+We share this pool among fermion flavors, keeping flavor
+symmetry manifest conditional on $\mathcal W$. This sharing is
+part of the finite architecture. Independent flavor pools can
+have the same limiting propagators without defining the same
+finite ensemble.
+
+For $A=1,\ldots,2NK$ and $j=1,\ldots,L_F$, introduce generators
+$\xi_{Aj},\bar\xi_{Aj}$ satisfying
+\begin{align}
+ \{\xi_{Aj},\xi_{B\ell}\}
+ =\{\bar\xi_{Aj},\bar\xi_{B\ell}\}
+ =\{\xi_{Aj},\bar\xi_{B\ell}\}=0.
+\end{align}
+The bar labels a second Grassmann generator; it is not ordinary
+complex conjugation. Define
+\begin{align}
+ \langle\mathcal O\rangle_{\rm Gr}
+ =\int\left[\prod_{A,j}d\bar\xi_{Aj}\,d\xi_{Aj}\right]
+ \exp\!\left(-\sum_{A,j}\bar\xi_{Aj}\xi_{Aj}\right)
+ \mathcal O,
+ \label{eq:explicit-Berezin-Gaussian}
+\end{align}
+with a fixed ordering of pairs and the one-pair orientation
+\begin{align}
+ \int d\bar\xi\,d\xi\;\xi\bar\xi=1.
+\end{align}
+It follows that
+\begin{align}
+ \langle1\rangle_{\rm Gr}&=1,
+ &\langle\xi_{Aj}\bar\xi_{B\ell}\rangle_{\rm Gr}
+ &=\delta_{AB}\delta_{j\ell},\\
+ \langle\bar\xi_{Aj}\xi_{B\ell}\rangle_{\rm Gr}
+ &=-\delta_{AB}\delta_{j\ell},
+ &\langle\xi\xi\rangle_{\rm Gr}
+ &=\langle\bar\xi\bar\xi\rangle_{\rm Gr}=0.
+ \label{eq:explicit-Berezin-pairings}
+\end{align}
+Writing $e^{-\xi\bar\xi}$ instead while retaining these same
+pairings would change the convention inconsistently.
+
+Using the ordinary features $U_j,V_j$ in
+Eq.~\eqref{eq:CK-trigonometric-features}, define
+\begin{align}
+ \chi^A(z)
+ =\frac{\sqrt{i\mathcal L_\alpha}}{\sqrt{L_F}}
+ \sum_{j=1}^{L_F}q_j^{-\alpha}
+ \bigl[\xi_{Aj}U_j(z)+\bar\xi_{Aj}V_j(z)\bigr].
+ \label{eq:normalized-neural-Majorana}
+\end{align}
+There is no additional real Gaussian amplitude in this
+definition. The Grassmann coefficients replace that role.
+The prefactor differs from the commuting ghost prefactor
+because the desired fermionic propagator has the opposite sign.
+
+The complete expectation combines ordinary and Berezin
+integration:
+\begin{align}
+ \langle\mathcal O\rangle_F
+ =\int dP_{\mathcal W}\;
+ \left\langle
+ \mathcal O[\chi(\mathcal W,\xi,\bar\xi)]
+ \right\rangle_{\rm Gr}.
+ \label{eq:mixed-ordinary-Grassmann-expectation}
+\end{align}
+The outer measure is a positive probability measure. The inner
+functional is a normalized Grassmann Gaussian, not a probability
+distribution over numerical Grassmann samples.
+
+Conditional on $\mathcal W$,
+\begin{align}
+ \langle\chi^A(z)\chi^B(w)\rangle_{\rm Gr}
+ &=\delta^{AB}S_{\mathcal W}(z,w),\\
+ S_{\mathcal W}(z,w)
+ &=\frac{2\mathcal L_\alpha}{L_F}
+ \sum_{j=1}^{L_F}q_j^{-2\alpha}W_j
+ \sin\!\bigl(
+ \vartheta_{W_j}(z)-\vartheta_{W_j}(w)
+ \bigr).
+ \label{eq:conditional-fermion-kernel}
+\end{align}
+This kernel is antisymmetric under $z\leftrightarrow w$.
+Ordinary feature averaging gives, at every width,
+\begin{align}
+ \langle\chi^A(z)\chi^B(w)\rangle_F
+ =\delta^{AB}\frac{F_1^{(\Lambda)}(|z-w|)}{z-w}
+ \longrightarrow\frac{\delta^{AB}}{z-w}.
+ \label{eq:normalized-fermion-propagator}
+\end{align}
+
+At fixed features, higher moments obey the signed fermionic
+Wick rule:
+\begin{align}
+ \left\langle\prod_{a=1}^{2n}\chi^{A_a}(z_a)
+ \right\rangle_{\rm Gr}
+ =
+ \operatorname{Pf}\!\left[
+ \delta^{A_aA_b}S_{\mathcal W}(z_a,z_b)
+ \right]_{a,b=1}^{2n}.
+\end{align}
+The outer average of this Pfaffian need not equal the Pfaffian
+of the averaged kernel at finite width. Thus Gaussian
+Grassmann coefficients do not eliminate finite-feature
+corrections. At fixed regulator, the empirical kernel
+concentrates as $L_F\to\infty$, recovering the quasifree
+fermionic correlations.
+
+\subsubsection{Fermionic currents, CAR and the level--rank embedding}
+\label{sec:explicit-fermionic-WZW}
+
+Relabel the $2NK$ Majorana constituents as $\chi^{ia,s}$, with
+$i=1,\ldots,N$, $a=1,\ldots,K$ and $s=1,2$. Define
+\begin{align}
+ \psi_{ia}(z)
+ &=\frac{\chi^{ia,1}(z)+i\chi^{ia,2}(z)}{\sqrt2},
+ &\widetilde\psi_{ia}(z)
+ &=\frac{\chi^{ia,1}(z)-i\chi^{ia,2}(z)}{\sqrt2}.
+ \label{eq:explicit-complex-fermions}
+\end{align}
+The tilde denotes the chiral conjugate species, not an
+antiholomorphic field or pointwise complex conjugation of the
+regulated Fourier output. Their contractions are
+\begin{align}
+ \langle\psi_{ia}(z)\widetilde\psi_{jb}(w)\rangle_F
+ &=
+ \langle\widetilde\psi_{ia}(z)\psi_{jb}(w)\rangle_F
+ =
+ \delta_{ij}\delta_{ab}
+ \frac{F_1^{(\Lambda)}(|z-w|)}{z-w},\\
+ \langle\psi_{ia}(z)\psi_{jb}(w)\rangle_F
+ &=
+ \langle\widetilde\psi_{ia}(z)
+        \widetilde\psi_{jb}(w)\rangle_F=0.
+\end{align}
+Fermionic exchange antisymmetry includes exchanging both
+species and insertion positions.
+
+Choose Hermitian generators with
+$\operatorname{tr}_N(t^At^B)=\delta^{AB}/2$ and
+$\operatorname{tr}_K(T^aT^b)=\delta^{ab}/2$. The row,
+column and number currents are
+\begin{align}
+ J^A(z)
+ &=\sum_{a=1}^K\sum_{i,j=1}^N
+ :\!\widetilde\psi_{ia}(z)(t^A)_{ij}\psi_{ja}(z)\!:,\\
+ \widetilde J^a(z)
+ &=\sum_{i=1}^N\sum_{b,c=1}^K
+ :\!\widetilde\psi_{ib}(z)(T^a)_{bc}\psi_{ic}(z)\!:,\\
+ j(z)
+ &=\sum_{i=1}^N\sum_{a=1}^K
+ :\!\widetilde\psi_{ia}(z)\psi_{ia}(z)\!:.
+ \label{eq:fermionic-row-column-currents}
+\end{align}
+Normal ordering refers to the chiral fermion vacuum.
+In the quasifree/continuum limit, signed Wick contractions give
+\begin{align}
+ J^A(z)J^B(w)
+ &\sim
+ \frac{K\delta^{AB}/2}{(z-w)^2}
+ +\frac{if^{AB}{}_{C}J^C(w)}{z-w},\\
+ \widetilde J^a(z)\widetilde J^b(w)
+ &\sim
+ \frac{N\delta^{ab}/2}{(z-w)^2}
+ +\frac{i\widetilde f^{ab}{}_{c}\widetilde J^c(w)}{z-w},\\
+ J^A(z)\widetilde J^a(w)&\sim0,
+ &j(z)j(w)&\sim\frac{NK}{(z-w)^2}.
+ \label{eq:fermionic-positive-affine-levels}
+\end{align}
+The mixed OPE of $j$ with either traceless-current sector is
+also regular. The multiplicities $K$ and $N$ count the flavors
+contributing to the respective double contractions.
+
+This realizes the free-fermion conformal embedding
+\begin{align}
+ \widehat{\mathfrak{su}}(N)_K
+ \oplus\widehat{\mathfrak{su}}(K)_N
+ \oplus\widehat{\mathfrak{u}}(1)_{NK}
+ \subset\widehat{\mathfrak{u}}(NK)_1,
+ \label{eq:explicit-fermionic-level-rank}
+\end{align}
+with the standard branching qualifications
+\cite{DiFrancesco:1997nk,Nakanishi:1990hj,
+Ostrik:2014LevelRankTensorCategories}. Number-conserving
+bilinears generate the indicated parent current algebra;
+the full fermion theory contains additional charged fields.
+
+The stress tensor and Sugawara decomposition are
+\begin{align}
+ T_F
+ &=-\frac12\sum_{i,a}
+ \left(
+ :\!\widetilde\psi_{ia}\partial\psi_{ia}\!:
+ +:\!\psi_{ia}\partial\widetilde\psi_{ia}\!:
+ \right),\\
+ T_F
+ &=\frac{1}{N+K}\sum_A:\!J^AJ^A\!:
+ +\frac{1}{N+K}\sum_a:\!\widetilde J^a\widetilde J^a\!:
+ +\frac{1}{2NK}:\!jj\!:,
+ \label{eq:fermionic-stress-decomposition}\\
+ c_F
+ &=\frac{K(N^2-1)}{N+K}
+ +\frac{N(K^2-1)}{N+K}+1=NK.
+\end{align}
+The nonabelian sectors are complementary, not identical CFTs.
+Extracting $SU(N)_K$ requires selecting its current/module
+sector or the appropriate commutant; the entire $NK$-fermion
+theory is not identified with $SU(N)_K$.
+
+To relate Berezin integration to the operator construction,
+choose the Neveu--Schwarz vacuum and introduce modes
+\begin{align}
+ \widehat\psi_{ia}(z)
+ &=\sum_{r\in\mathbb Z+1/2}
+ \widehat\psi_{ia,r}z^{-r-1/2},\\
+ \widehat{\widetilde\psi}_{ia}(z)
+ &=\sum_{r\in\mathbb Z+1/2}
+ \widehat{\widetilde\psi}_{ia,r}z^{-r-1/2},
+\end{align}
+with
+\begin{align}
+ \{\widehat\psi_{ia,r},
+   \widehat{\widetilde\psi}_{jb,s}\}
+ &=\delta_{ij}\delta_{ab}\delta_{r+s,0},\\
+ \{\widehat\psi_r,\widehat\psi_s\}
+ &=
+ \{\widehat{\widetilde\psi}_r,
+   \widehat{\widetilde\psi}_s\}=0.
+ \label{eq:fermionic-CAR-not-Grassmann}
+\end{align}
+Positive modes annihilate the vacuum and
+$(\widehat\psi_{ia,r})^\dagger
+ =\widehat{\widetilde\psi}_{ia,-r}$.
+These are operator CAR, unlike the identically zero
+anticommutators of Grassmann integration variables. Berezin
+integration encodes the corresponding ordered Wick
+contractions; it does not identify the integration generators
+with CAR operators.
+
+For example, for $|z|>|w|$, a canonical finite Hardy contraction
+is
+\begin{align}
+ G_M(z,w)
+ =\sum_{n=0}^{M-1}z^{-n-1}w^n
+ =\frac{1-(w/z)^M}{z-w}
+ \longrightarrow\frac1{z-w}.
+ \label{eq:Hardy-versus-RFF-regulator}
+\end{align}
+A CAR/one-particle-subspace construction uses such truncations
+or their projector generalizations. This is a different finite
+regulator from the random annular Fourier construction above.
+Exact oscillator CAR at finite resource do not imply an exact
+affine current algebra or exact WZW conformal blocks at that
+resource. The continuum vacuum, affine modules and appropriate
+intertwiners supply the additional structure for primary
+sectors and sewn blocks.
+
+Both descriptions therefore access the same specified
+continuum current observables through different microscopic
+constructions. Their finite priors, corrections, estimators
+and computational geometry must still be compared explicitly.
+
+\BS{End of ChatGPT paste. Serioulsy, please edit the above.}
+
+%------------------------------------------------------------------------------
+\BR{Wiring in a version of the sign issue subsection}
+\subsection{Sign obstruction in commuting bilinear currents}
+%------------------------------------------------------------------------------
+Consider $K$ independent copies of an $N$-component commuting first-order pair: $\beta_{ri}(z)$, $\gamma_{r}{}^j(z)$ for $i,j=1,\ldots,N$ and $r=1,\ldots, K$ whose covariances have the singular limits
+\begin{align}
+    \bE_{\Theta}\!\left[\beta_{ri}(z;\Theta)\gamma_{s}{}^j(w;\Theta)\right]\sim\frac{\delta_{rs}\delta_{i}{}^j}{z-w}
+\end{align}
+with all other covariances vanishing as above. Here $\sim$ denotes the singular part extracted after performing the contractions at finite regulator and taking the appropriate limits to remove the regulator.  For $M\in\mathfrak{su}(N)$, define the normally ordered bilinear
+\begin{align}
+    J_M(z;\Theta) = \sum_{r=1}^K:\!\beta_{ri}M^i{}_j\gamma_r{}^j\!:(z;\Theta),
+\end{align}
+where normal ordering subtracts the regulated self-contraction determined by the same neural ensemble.  The non-Abelian structure is therefore introduced entirely through the deterministic matrix-valued readout $M\mapsto J_M$; it is not present in the elementary covariance structure.
+
+Because the engineered fields commute, reversing the two members of the Cauchy pairs induces an orientation reversal in the kernel.  Consider $\vert z\vert >\vert w\vert$:
+\begin{align}
+    \bE_{\Theta}\!\left[\beta_{ri}(z;\Theta)\gamma_r{}^j(w;\Theta)\right]\sim \frac{\delta_i{}^j}{z-w},\qquad \bE_{\Theta}\!\left[\gamma_{r}{}^j(z;\Theta)\beta_{ri}(w;\Theta)\right]\sim-\frac{\delta_i{}^j}{z-w}.
+\end{align}
+Thus, the double Wick contraction in the current covariance $J_MJ_N$ has the opposite sign from the product of two identically oriented Cauchy kernels
+\begin{align}
+    \bE_\Theta\!\left[J_M(z;\Theta)J_N(w;\Theta)\right]\supset &M^i{}_jN^k{}_l\bE_\Theta\!\left[\beta_{ri}(z;\Theta)\gamma_r{}^l(w;\Theta)\right]\bE_\Theta\!\left[\gamma_r{}^j(z;\Theta)\beta_{rk}(w;\Theta)\right]\\\nonumber &\sim -\frac{\Tr(MN)}{(z-w)^2}.
+\end{align}
+The $K$ independent copies contribute additively, so the central term acquires an overall sign.
+
+To determine the Lie-algebraic simple-pole coefficient, it is necessary to probe the same readouts inside higher correlation functions. Let $\mathcal O(\Theta)$ denote any product of regulated spectator readouts whose insertion points remain separated from $z$ and $w$. Performing a single Wick contraction between the two currents gives
+\begin{align}
+&\mathbb E_\Theta\!\left[J_M(z;\Theta)J_N(w;\Theta)\mathcal O(\Theta)\right]
+\sim-\frac{K\,\operatorname{tr}(MN)}{(z-w)^2}\mathbb E\Theta[\mathcal O(\Theta)]-\frac{1}{z-w}
+\mathbb E_\Theta\!\left[J_{[M,N]}(w;\Theta)\mathcal O(\Theta)\right]+\cdots ,
+\label{eq}
+\end{align}
+where the omitted terms are less singular as $z\to w$. Equation~\eqref{eq} is the architecture-level statement: both the central coefficient and the Lie-algebraic coefficient are extracted from ensemble expectations of deterministic neural readouts.
+
+We can state this a bit more generically and independent of the overall current normalization.  Write the singular covariance jet schematically
+\begin{align}
+    \bE_\Theta\!\left[J_M(z;\Theta)J_N(w;\Theta)\cO(\Theta)\right] \sim K\frac{\sigma_k \Tr(MN)}{(z-w)^2}\bE_\Theta\!\left[\cO(\Theta)\right] + \frac{\sigma_f }{z-w}\bE_{\Theta}\!\left[J_{[M,N]}(w;\theta)\cO(\Theta)\right] + \ldots
+\end{align}
+Under rescaling of the deterministic readout $J_M\mapsto \lambda J_M$, $\sigma_f\mapsto\lambda\sigma_f$ and $\sigma_k\mapsto \lambda^2\sigma_k$ so that $\Xi\equiv\sigma_k/\sigma_f^2$ is invariant.  The commuting bilinear architecture gives $\Xi=-1$ whereas the correlation identities of positive-level compact affine theory require $\Xi=1$.  Thus, the mismatch measured by $\Xi$ cannot be removed by rescaling the readouts.  
+
+The failure is therefore not due to the elementary neural covariances: the architecture reproduces the required Cauchy kernel by construction.  It arises only after composite readouts are formed and their higher singular expectations are evaluated.  This provides a concrete example of why agreement at the level of the two-point kernels does not by itself determine the field theory encoded by a neural architecture.  Note though that this statement is scoped to the positive-stochastic bilinear class above.  It does not apply to bosonic free-field architectures in general.  In particular a Wakimoto construction uses a larger neural substrate together with non-linear and derivative readouts, so it can be made to evade this proposed obstruction.
+
+In what follows we consider the same Cauchy-type one-particle data but replaces the commuting fields by fermionic degrees of freedom satisfying canonical anticommutation relations.  Their exchange statistics change the corresponding expectation identities and permit a positive affine central term.
+%==============================================================================
+
+%==============================================================================
+\section{Level--rank duality and conformal blocks}
+%==============================================================================
+Having constructed positive-level affine currents, we now turn to the state spaces and conformal blocks of the corresponding WZW-like theories.  The main structure that we will exploit is level-rank duality, which relates the affine theories $\widehat{\mathfrak{su}}(N)_K\leftrightarrow\widehat{\mathfrak{su}}(K)_N$ through their common free-fermion realization.  This is particularly useful in the present setting because the two theories can be constructed from teh same underlying fermionic architecture, while their current algebras, primary sectors, and descendant spaces are organized differently. In the following section, we will focus mainly on the simplest non-trivial example $NK=6$ and use it to construct an explicit pair of conformal blocks related by level-rank.
+
+%------------------------------------------------------------------------------
+\subsection{Common fermionic presentation}
+\label{sec:}
+%------------------------------------------------------------------------------
+
+
+%------------------------------------------------------------------------------
+\subsection{}
+\label{sec:}
+%------------------------------------------------------------------------------
+
+
+%==============================================================================
+\section{Finite-width presentations and regulator design}
+%==============================================================================
+\BS{Keep things focused on $\widehat{\mathfrak{su}(2)}_3\leftrightarrow \widehat{\mathfrak{su}(3)}_2$ here and refer to the appendix for more details. Highlight optimal point.}
+
+\BR{Short to-do list to orient writing (more for my own sake for later editing}
+\begin{itemize}
+    \item  Define finite-width family and what $\alpha$ means [careful that we don't overload $\alpha$].   Covariance equivalent spectral family $p_\alpha(W)$ and feature weight compensator $\vert W\vert^{-\alpha}$.  Chiral and Hermitian two-point functions are $\alpha$ independent: varying just changes presentation.
+    \item Distinguish finite-width vs. regulator sourced errors.  
+    \item Exact inverse-width structure of composite observables.  $G_R(m,\alpha;\rho) = G_R(\infty;\rho) + \sum_j c_{R,j}(\alpha;\rho)m^{-j}$.  $\alpha$ dependence is in coeffs not asymptotic features.  Covariance equivalence does not imply that finite composite current corrections are equal.
+    \item Maybe move the heatmap figures into the section?  They look nice and would give some good visuals for any reporting of numerics.
+    \item Explain no universal choice of `optimal' $\alpha$.  Be careful to elucidate what optimality is, too. Regulator dependence appears in selecting optimal $\alpha$. 
+    \item Something about resource allocation: equal width is not equal computational resources because of different sizes of scalar/ghost architecture pools. Feature count or cost reporting along with any width sweeps
+    \item Learning experiment should be advertised but held off in full until section 5.
+    \item What the section should demonstrate: exact covariance equivalence in $\alpha$-indexed family; exact inverse-width polynomial expansion under fixed readout structure; strong $\alpha$ dependence in composite observables; objective dependent optima at finite width; regulator dependent ordering.
+\end{itemize}
+%==============================================================================
+\section{Finite-resource geometry, compression and transfer}
+%==============================================================================
+
+%==============================================================================
+\section{Discussion and outlook}
+%==============================================================================
+
+\newpage
+\appendix
+%==============================================================================
+\section{Regulated distribution at infinite-width}
+\BS{Idea: describe the choices of cutoffs here, analytically. Also include a treatment of the distribution choice (as a function of $\alpha$). This is necessary as the analytic constraints on the regulator depend explicitly on $\alpha$. The next appendix will list more results on the affect these have on the finite-width realizations.}
+
+\paragraph{Remark (Smooth vs.\ Hard Cutoffs and Exact Kernel Recovery).}
+The hard-cutoff annulus distribution $p_A$ defined above produces propagators that approach their continuum limits with subleading Bessel-function corrections of order $(\Lambda_\text{UV}|z-w|)^{-3/2}$ and $(\Lambda_\text{IR}|z-w|)^{2}$ in the physical window. In applications where exact recovery of the continuum kernel in the $\Lambda_\text{IR}\to 0$, $\Lambda_\text{UV}\to\infty$ limit is required, one may replace the hard-cutoff annulus by a smooth-cutoff distribution:
+\begin{align}
+    p_A^{(\text{smooth})}(|\mathbf{k}_i|) = \frac{1}{Z_A}\frac{1}{|\mathbf{k}_i|}\left(1-e^{-|\mathbf{k}_i|/\Lambda_\text{IR}}\right)e^{-|\mathbf{k}_i|/\Lambda_\text{UV}}\,,
+\end{align}
+with normalization $Z_A = \ln(1 + \Lambda_\text{UV}/\Lambda_\text{IR})$. With this distribution and amplitude normalization $a_i = \sqrt{2Z_A C_\phi}$ (or the appropriate $\beta\gamma$ analog), the correlators exactly reproduce their ideal-CFT forms in the cutoff-removal limit:
+\begin{align}
+    \bE_\Theta[\phi(z;\Theta)\phi(w;\Theta)] &\to -C_\phi\ln|z-w|\,,\\
+    \bE_\Theta[\beta(z;\Theta)\gamma(w;\Theta)] &\to \frac{C_{\beta\gamma}}{z-w}\,,\\
+    \bE_\Theta[\beta(z;\Theta)\partial\gamma(w;\Theta)] &\to \frac{C_{\beta\gamma}}{(z-w)^2}\,,
+\end{align}
+without subleading Bessel corrections. In this paper, we retain the hard-cutoff formulation for consistency with the broader NN-FT literature~\cite{Halverson:2021aot,Robinson:2025ybg}, but note that the smooth-cutoff alternative is available for high-precision numerical applications.
+
+\BS{See if we can map this back to Ferko's treatment of 'fitness of a prior' in his August paper.}
+
+\section{Optimal distribution at finite-width}
+\BS{Describe in this appendix the effect of different choices of $\alpha$ on the various representations of our WZW models. The $\widehat{\mathfrak{su}(2)}_3\leftrightarrow \widehat{\mathfrak{su}(3)}_2$ case should still be kept in the main text. Here, we just need to describe the effect on the other level-rank dualities and comment on the line of optimality.}\bigskip
+
+\noindent\BS{Let me know if you think this full treatment should be in the main text.}\bigskip
+
+\noindent\BS{Also let me know if you believe that I should further study the effect of the cutoff data: cutoff function (functional form + $\epsilon$ value), $\Lambda_{IR}$ and $\Lambda_{UV}$. I have a personal preference towards 'YES' as those are important hyperparameters that might change the answer to the question of "what network representation is optimal?".}\bigskip
+
+\noindent\BS{JUST PLACING THINGS HERE FOR LATER}
+
+\begin{align}
+    \phi_\alpha(z) &= \frac{1}{\sqrt{N}}\sum_{i=1}^m\frac{a_i}{|W_i|^\alpha}\cos(W_iz+\bar{W_i}\bar{z}+\gamma_i)
+\end{align}
+
+\begin{subequations}
+\begin{align}
+    p_{\alpha}(W) &= \frac{1}{Z(\alpha)}|W|^{2\alpha-2}\mathds{1}_A(W)\\
+    Z(\alpha) &= 2\pi\int_{\Lambda_{IR}}^{\Lambda_{UV}}k^{2\alpha-1}dk
+\end{align}
+\end{subequations}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.9\linewidth]{Virasoro Neural Networks/SU2_3_aggregate_main_comparison.pdf}
+    \caption{PLACEHOLDER FIGURE (results are still valid, it just needs proper formatting)}
+    \label{fig:SU2_3_alpha_width}
+\end{figure}
+%==============================================================================
+
+\bibliographystyle{JHEP}
+\bibliography{DefectNNs,NNWZW_RELATED_WORK,NNWZW_RELATED_WORK_realdata_v1_2026-09-11}
+\end{document}
